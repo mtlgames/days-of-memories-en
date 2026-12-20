@@ -305,10 +305,11 @@ def glossary():
     rows = []
     if not GLOSSARY.exists():
         return rows
-    phrasing = False
+    phrasing = places = False
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             phrasing = line.strip() == "## Phrasing (from play)"
+            places = line.strip() == "## Places"
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if phrasing:
             if line.startswith("|") and cells[0] not in ("Avoid", "") and not set(cells[0]) <= set("-: "):
@@ -318,7 +319,12 @@ def glossary():
         if line.startswith("|") and len(cells) >= 2 and cells[0] not in ("JP", "") and not set(cells[0]) <= set("-: "):
             avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
             rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
+            if places:  # places take no honorific in English (glossary ruling)
+                PLACES.update(x.strip() for x in cells[0].split("/"))
     return rows
+
+
+PLACES = set()
 
 
 def problems(entry, en, terms):
@@ -359,7 +365,7 @@ def problems(entry, en, terms):
                     if re.search(rf"(?<!\w){re.escape(a)}(?!\w)", en, re.I)]
             continue
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
-    names = [j for jps, _, _ in terms for j in jps]
+    names = [j for jps, _, _ in terms for j in jps if j not in PLACES]
     for jp_form, en_form in HONORIFICS.items():
         if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")

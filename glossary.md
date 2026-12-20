@@ -183,6 +183,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - 師匠 -> Master (capital, no article); 師範 alone -> the head instructor. 飛燕鳳凰脚 / 飛燕鳳来脚 / 飛燕鳳翼脚 -> Hien Ho-Oh Kyaku / Hien Ho-Rai Kyaku / Hien Ho-Yoku Kyaku. Title + さん keeps the honorific (マネージャーさん -> Manager-san).
 - Mature's フフ -> "Heh" (Ufufu is Shermie's). 姉様 (Kagura sisters, Rimururu) -> Big Sister / Sister (either; Chizuru's 御姉様 -> Sister).
 - 闇路蓆徹 -> the Yamiji Kotetsu; 龍巳十四郎 -> Jushiro Tatsumi; 御庭番衆 -> Oniwaban; 半 / 丁 -> Odd / Even.
+- エゲレス (Edo mangling of England) -> Ingland / Inglish (エゲレス人 -> Inglander, エゲレス語 -> Inglish); proper イギリス -> England. サーシャ -> Sasha; 圭殿 -> Kei-dono.
 - Places take no honorific in English even if the JP adds さん (Fio's "NeoGeo World-san" -> "NeoGeo World"). Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
 - でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
 - Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).
