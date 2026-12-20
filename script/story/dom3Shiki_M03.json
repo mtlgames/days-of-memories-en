@@ -1,0 +1,184 @@
+{
+ "file": "Script/dom3Shiki_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_M03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（すっかり暗くなってしまっ{n}た……）{H}（ん？人影が……{n}こんな夜更けに誰だ？{n}まさか、もののけ！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ！色さんか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これからお仕事……にしては、{n}遅いですね。{n}どこかへ行っていたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……声が、近い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "声？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000198_0",
+   "addr": "0x000198",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "色さんを呼ぶ声ですか？",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000198_1",
+   "addr": "0x000198",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "色さんが求める声ですか？",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それって、色さんを呼ぶ声の{n}ことですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……違う。これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ちょっと！{n}待ってくださいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……どんな人が色さんを呼んで{n}いるっていうんだ……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それって、色さんが求める人の声{n}ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私が求める……そう、{n}私の魂が求める声……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それが近いということは、その人が{n}近くまで来ているってことですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……行かなくては……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M03@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さんが求める人……{n}どんな人なんだろう）{H}",
+   "en": ""
+  }
+ ]
+}

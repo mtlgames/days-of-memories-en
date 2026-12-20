@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom1Yuri_O0727_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0727_3@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "じゃあ次は組み手ね。あたしと{n}海堂くんと、どっちと組みたい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000088_0",
+   "addr": "0x000088",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ユリ",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000088_1",
+   "addr": "0x000088",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "海堂",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん、お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "よーし、じゃあ思いっきり突いてみ{n}て！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……ユリさんにですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あたりまえじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ボクッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、大丈夫ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……{P22}くん、女だからって{n}手加減しないでよ！そんなことじゃ{n}勝負に勝つなんて無理だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめんなさい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、海堂で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレ様をご指名とは、{n}いい度胸じゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえだったら思いっきりやれそう{n}だからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ヘッ。そういうのはやってから{n}言え。思いっきり廻し蹴りでも{n}やってみな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よーし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……オマエ、1年のときより{n}弱くなったんじゃねーか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0727_3@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……{H}",
+   "en": ""
+  }
+ ]
+}

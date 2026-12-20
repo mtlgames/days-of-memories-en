@@ -1,0 +1,56 @@
+{
+ "file": "Script/dom1DefScn_Downtown.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1DefScn_Downtown@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "一人でのんびり街を歩くのも{n}悪くない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Downtown@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この靴いいな。でもこづかいがなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Downtown@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん～、今週のマンガは面白くないや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Downtown@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "このバンドの新曲、なかなかいいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Downtown@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぅ。さてと、どうするかな{H}",
+   "en": ""
+  }
+ ]
+}

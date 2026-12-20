@@ -1,0 +1,246 @@
+{
+ "file": "Script/dom2Mary_S02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_S02@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて、と……どうしようかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "バウッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うお、っと。{n}あれ、アントンじゃないか。{n}ひとりで散歩かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……行っちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちょっと付いて行ってみようかな{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "どうしたの、なにか急ぎの用事？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、そういうわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう、それじゃあね。{n}行くわよ、アントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アントンのいるところ、{n}マリーさんあり、か。{n}ほんとに仲良しだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あ、{P11}君、いいところに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、マリーさん。{n}どうしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ちょっと買い物したいんだけど、{n}初めての街だから、どこになにが{n}あるのかよくわからなくてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "よかったら、街を案内してもらえ{n}ないかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですよ。なにを買うんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ビーフカップの材料よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ビーフカップ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ああ、牛丼のことよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "さ、案内してちょうだい。{n}とびっきりの牛肉が買えるお店へ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S02@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（牛肉のことはビーフとは{n}言わないんだな……）{H}",
+   "en": ""
+  }
+ ]
+}

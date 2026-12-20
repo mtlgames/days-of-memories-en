@@ -1,0 +1,276 @@
+{
+ "file": "Script/dom3ED_Haomaru.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3ED_Haomaru@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……せめて、死ぬ前に父さんに{n}会って、謝りたかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ふわっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あたたかい。この背中は、{n}父さんの背中か……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おいおい、そんなにしがみつくなよ{n}。苦しいだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いて！え……ここは……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "気づいたか。{n}よく無事だったなぁ、おめぇ。{n}丈夫な体してるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さん！？{n}ここはいったい……俺は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "てめぇはよく頑張ったよ。見直した{n}。てめぇの進む道こそ、武士道だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ、それでここは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "今から船に乗るのよ！{n}てめぇと俺とで、{n}世界中を武者修行だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "強いヤツが現れるのは{n}うれしぃねぇ{H}ゾクゾクするぜ。{n}どうせなら、もっともっと強くして{n}やらねぇとな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと！{n}俺にはその、やり残したことが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ほら、出発の時間だ！{n}日本にしばしさよならだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんでこんなことに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ガハハ{n}{P22}、強くなるならとことん{n}高みを目指せ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "日本一じゃねぇ、世界一！{n}いや、目指す高みは天下一だ！{n}ハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ムチャクチャな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、これが俺の夏……{n}俺の武士道……。{n}日本が、遠くなってゆく……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Haomaru@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "file": "Script/dom1Jenny_O0728_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0728_3@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃー今日はおっしまーい☆{n}{P22}どんどん上達してるよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんとですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ウン、スゴイスゴイ！ご褒美に、{n}いまからどっか連れていってあげ{n}よー！どこがイーイ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000104_0",
+   "addr": "0x000104",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "OROCHi",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000104_1",
+   "addr": "0x000104",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ネオジオランド",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "OROCHiにライブ見に行き{n}ませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イイね～。今日のOROCHiはアテナの{n}シークレットライブだしね！{n}イコイコ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、そーなんですか？知らなかっ{n}たです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "マタマタァ～。それが見たくて言っ{n}たクセにぃ～。やっぱり{P22}は{n}アテナのこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなんじゃないですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃ、そーゆーコトにしてあげる☆{n}OROCHiにゴー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、クラスのやつらばっ{n}かり……。知り合いを集めた{n}シークレットライブなんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ワーオ！ヒトでいっぱいねん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、わざわざ着替えたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あのカッコじゃワレを忘れてあばれ{n}られないでしょー。トーゼンよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そんな堂々と我を忘れて暴れない{n}でください……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "みんな！今日はわたしのライブに{n}来てくれてありがとう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ア！はじまったわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "キャー！アテナー！カッコイイ{n}わよ～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっとジェニー、はしゃぎすぎ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ステキー！アタシもはやくステージ{n}でうたいた～い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いくらなんでも、アテナの{n}マイクを奪って歌いだしたりする{n}のはやめてくださいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "シツレイねっ！教師がそんなコト{n}するワケないでしょー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、じゅうぶん不安です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アテナー！サイコー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これが教師としてあるべき姿だろう{n}か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ネオジオランドで遊びませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イーわね！パーッとあそんで、疲れ{n}なんてフッ飛ばしちゃうわよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニーはどんなゲームが好きかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "たっぷり遊ぶわよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、わざわざ着替えたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モッチロン！暴れやすいカッコウ{n}じゃないとあそべないでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000848",
+   "addr": "0x000848",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（遊ぶ＝暴れる……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "おもしろそうなゲームがイッパイ{n}ね。どれがオススメなのん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この格闘ゲーム、やってみません？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "オーケー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！　バキ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00093C",
+   "addr": "0x00093C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "キャー！たのしー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっとジェニー、激しくボタン叩{n}きすぎ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0009A4",
+   "addr": "0x0009A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ボンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@0009D4",
+   "addr": "0x0009D4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アレ？画面が真っ黒になっちゃっ{n}たわよん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_3@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  }
+ ]
+}

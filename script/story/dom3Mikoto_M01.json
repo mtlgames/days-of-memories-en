@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom3Mikoto_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_M01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（命さん、ああ言ってたけど、{n}何か助ける手があるはず）{H}（もう一度会って、{n}聞いてみよう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ソナタこの前の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、病になんか負けちゃ駄目だ{n}{H}自分は呪われていると言って{n}いたけれど、追い払う方法は{n}きっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ほぅ、追い払うとな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……ソナタ、{P22}とか申したな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？？？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ソナタがワラワを追い出そうと{n}言うのかえ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ま、まさかお前が命さんの{n}言っていた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホホホホホ！{n}できるものなら、{n}やってみるがよいわっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0002A0_0",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ぜったい追い出してやるっ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0002A0_1",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "どうやったら出て行くんだ？",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺がぜったいに{n}追い出してやるぞっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホオゥ、ワラワにたてつくと言うか{n}。ワラワの力、思い知るがいい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブワッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くっ。なんて力だ……。{n}俺じゃ相手にならない……。{n}……でも、必ず……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうやったら出て行って{n}くれるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "出て行ってくれる？ハハハ！{n}ワラワはこの体が気に入って{n}いるのじゃ{H}出て行く気などない。{n}とっとと失せや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブワッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "オーホホホホ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M01@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くっ……ひとまず退散だ！）{H}",
+   "en": ""
+  }
+ ]
+}

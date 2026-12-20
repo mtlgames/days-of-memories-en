@@ -1,0 +1,336 @@
+{
+ "file": "Script/dom1Mai_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 33,
+   "speaker": "男の声",
+   "box": "dialogue",
+   "jp": "待ってくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "しつっこいな！もうあなたと私は{n}無関係だって言ってるでしょ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ？あれ、舞さんじゃない{n}か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "舞、何をそんなに怒ってるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "私は家には帰らないわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "そんなこと言わないで……お祖父さ{n}まも待ってる。さあ、帰ろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと、放してよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "ん？なんだい君は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ども、舞さん。お邪魔でしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ううん、助かったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "舞、こちらは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "私のボディーガードの{P22}君よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ボディーガード！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "君、これは僕と舞の問題なんだ。{n}下がっていてくれるかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え～っと……そうもいかないみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "おもしろいことを言うね。{n}僕と勝負する気かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……仕方ないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君！{n}アンディは骨法の達人なの！{n}ケンカはやめたほうがいいわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "一応、俺も武道をやってますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "おもしろい！斬影拳！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガシッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "な、僕の斬影拳を止めた！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君、すごいじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "アンディ、これ以上騒いだら警察が{n}来るわよ。さっさと帰りなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "く、仕方ない……今日のところは僕{n}が下がろう。だけど舞、また迎えに{n}来るからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ありがとう。{n}助かったわ、{P22}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、舞さんが止めてくれなかった{n}らやられてましたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ごめんね。アンディにはきつく{n}言っておくから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ごめん、事情は今は話せないの。{n}ごめんね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L04@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……わかりました{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom1King_S02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_S02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい。{n}今日はなんの用だい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0000C4_0",
+   "addr": "0x0000C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "女の子のことを聞く",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0000C4_1",
+   "addr": "0x0000C4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "お茶を飲みに来た",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "誰のことを聞きたいんだい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000130_0",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "アテナ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000130_1",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "舞",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000130_2",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ユリ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000130_3",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "キング",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000130_4",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページへ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "アテナか……あの子は自分の仕事が{n}どれだけ大変でも、人一倍周りに{n}気を遣う優しい子だ{H}責任感も強い。そんな子だから、{n}人との約束をとても大切にしてる{H}{P11}君も、アテナと何か約束する{n}ことがあったらきちんと約束を{n}果たしてあげないと、{H}信用を失ってしまうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "舞か……彼女は引っ越してきた{n}ばかりで、この辺のことを{n}まだよく知らないんだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いろんな場所にいるのを見かけるけ{n}ど、一番安らげる場所は自分の家の{n}はずだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そんな時、おとなりさんに気を許せ{n}る人間がいてくれれば、いろいろ話{n}してくれるだろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ユリか……彼女はほとんど自分が師{n}範をしている道場から動けないだろ{n}う{H}気になるんだったら、毎日でも会い{n}に行ってあげるといいんじゃないか{n}な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、ありがとう。でも私のこ{n}とを聞いても仕方ないだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "気にしてくれるのなら、ちょくちょ{n}く店に寄ってくれるとうれしいな。{n}ただし、夜はダメだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "な、何を言っているんだ。大人をか{n}らかうんじゃない。……でも、気に{n}かけてくれるのはうれしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0005D8_0",
+   "addr": "0x0005D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "香澄",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0005D8_1",
+   "addr": "0x0005D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ジェニー",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0005D8_2",
+   "addr": "0x0005D8",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "クーラ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0005D8_3",
+   "addr": "0x0005D8",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "レオナ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0005D8_4",
+   "addr": "0x0005D8",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページへ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "香澄か……あの子は真面目で一本{n}気な性格だから、いい加減な態度を{n}取るのはよくないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "同じ部活なんだろう？毎日きちんと{n}練習に顔を出すようにすれば、{n}見直してくれるんじゃないかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ジェニーか……正直、あまり詳しい{n}ことはわからないんだけど、確か{n}彼女は音楽が好きだったよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "それなら一緒にライブを見に行った{n}り、音楽について語るのが一番{n}いいんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "自分の好きなことを共有できる人間{n}がいると、嬉しくなるもんさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "クーラか……あの子はいろいろ複{n}雑な家庭事情があるみたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よくネオジオランドにいるようだ{n}し、一緒に遊んであげるのが{n}いいだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "仲良くなれば、そのあたりのことを{n}話してくれるさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@00092C",
+   "addr": "0x00092C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "レオナか……いろんな場所で{n}サングラスをかけて変装している{n}レオナを見かけるけど、{H}何をしているのかはよく{n}わからないな{H}ただ、人と関わることを怖がってい{n}るように見えることがあるから、{H}何か聞きたい時には慎重に言葉を{n}選ばないと心を開いてくれない{n}だろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000A3C",
+   "addr": "0x000A3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なるほど。わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_S02@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうか。ゆっくりして行きな{H}",
+   "en": ""
+  }
+ ]
+}

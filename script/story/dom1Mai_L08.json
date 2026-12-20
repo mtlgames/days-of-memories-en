@@ -1,0 +1,394 @@
+{
+ "file": "Script/dom1Mai_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_L08@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ありがとう、{P22}君。そろそろ{n}実家に顔を出さなきゃって思って{n}たし、ちょうどよかったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さんの実家って、この近くなんで{n}すか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ええ。すぐそこよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、俺はその辺をブラブラしと{n}きますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "うん。{n}{P22}君は観光を楽しんでね。{n}夜に一緒に温泉に行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とは言ってみたものの、ひとりで{n}回っても楽しくないなぁ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 33,
+   "speaker": "男の声",
+   "box": "dialogue",
+   "jp": "{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この不愉快な叫び声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いくらひとりがイヤでも、{n}お前とは絡みたくねえよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あ、このヤロー、待ちやがれ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ハァ……まったく、ついてない{n}よ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "お待たせ。{n}それじゃ温泉に行きましょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000378_0",
+   "addr": "0x000378",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そうですね",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000378_1",
+   "addr": "0x000378",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "もう寝たいです",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "よし、行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それから俺たちは男湯と女湯に{n}分かれて温泉に入った）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふ～生き返るなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "その声は……{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、海堂！こんなとこまでついて{n}来るんじゃねえよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "誰がテメェなんかについて行くか{n}よ。ここからすげえもんが{n}見えるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよすげえもんって？{n}俺にも見せろ……って、おお！{n}これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おい！さっさと代わりやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待て待て、もう少し……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ！いい加減にしろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "誰！？誰かいるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やべっ、見つかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふ～いいもの見せてもらっ{n}たぁ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "いいお湯だったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "どうしたの？顔、赤いよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ！なんでもないです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そう？それならいいけど。{n}明日は海で泳ぎましょうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！楽しみにしてます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "それじゃ、私は実家に戻るから。{n}おやすみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おやすみなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（素晴らしい一日だった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そう？せっかくいい温泉なのに{n}もったいない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L08@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（明日の海に期待しよう……）{H}",
+   "en": ""
+  }
+ ]
+}

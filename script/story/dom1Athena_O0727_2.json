@@ -1,0 +1,1880 @@
+{
+ "file": "Script/dom1Athena_O0727_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_O0727_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……。つい、来ちまった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ！……それ、ライブの{n}衣装？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだけど……。どうしたの？{n}ライブハウスに来るなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやぁ、あの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "おーい、アテナちゃん！{n}こっち来てくれないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "はーい、いま行きます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "忙しそうだな……当たり前か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。直前に決まっちゃったから。{n}でも{P22}、何か話？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "話っていうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "お～い、きみきみ。そらアカンで～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、マネージャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "サインも握手も、明日にしてくれへ{n}んか。アテナはきみら一般人とちご{n}て、忙しい身やさかいな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺ファンじゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "マネージャー、違いますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "アテナちゃん、早く！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "はい、すいません！{n}……{P22}、ゴメンね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "あ、そうか、きみ急遽派遣された{n}ライブスタッフやな！{H}そら助かるわ。じゃ、さっそく{n}やけど設営してくれるか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0004A0_0",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "手伝う",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0004A0_1",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "アテナを探す",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかりました。何をしたら{n}いいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "せやな、まずは機材を搬入して{n}くれんか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "搬入が終わったら設置や{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "次は照明のチェック{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "んで客席づくりや。ええか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "じゃ、ミスのないようにたのむで！{n}ライブは準備が命やからな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ～。えらいことになっち{n}まった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "きみ！ボケっとしてないで早く{n}作業してくれよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えーっと、まずは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000704_0",
+   "addr": "0x000704",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000704_1",
+   "addr": "0x000704",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000704_2",
+   "addr": "0x000704",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000704_3",
+   "addr": "0x000704",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000788_0",
+   "addr": "0x000788",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000788_1",
+   "addr": "0x000788",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000788_2",
+   "addr": "0x000788",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0007D4",
+   "addr": "0x0007D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000808_0",
+   "addr": "0x000808",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000808_1",
+   "addr": "0x000808",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000830",
+   "addr": "0x000830",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000884_0",
+   "addr": "0x000884",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0008FC_0",
+   "addr": "0x0008FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00092C",
+   "addr": "0x00092C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00094C",
+   "addr": "0x00094C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000980_0",
+   "addr": "0x000980",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000980_1",
+   "addr": "0x000980",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0009C8",
+   "addr": "0x0009C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0009FC_0",
+   "addr": "0x0009FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000A20",
+   "addr": "0x000A20",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000A74_0",
+   "addr": "0x000A74",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000AB8",
+   "addr": "0x000AB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000AEC_0",
+   "addr": "0x000AEC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000AEC_1",
+   "addr": "0x000AEC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000B68_0",
+   "addr": "0x000B68",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000B8C",
+   "addr": "0x000B8C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000BE0_0",
+   "addr": "0x000BE0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000C30",
+   "addr": "0x000C30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000C64_0",
+   "addr": "0x000C64",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000C64_1",
+   "addr": "0x000C64",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000C64_2",
+   "addr": "0x000C64",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000C90",
+   "addr": "0x000C90",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000CB0",
+   "addr": "0x000CB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000CE4_0",
+   "addr": "0x000CE4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000CE4_1",
+   "addr": "0x000CE4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000D0C",
+   "addr": "0x000D0C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000D2C",
+   "addr": "0x000D2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000D60_0",
+   "addr": "0x000D60",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000D84",
+   "addr": "0x000D84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000DA4",
+   "addr": "0x000DA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000DD8_0",
+   "addr": "0x000DD8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000E08",
+   "addr": "0x000E08",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000E28",
+   "addr": "0x000E28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000E5C_0",
+   "addr": "0x000E5C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000E5C_1",
+   "addr": "0x000E5C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000E84",
+   "addr": "0x000E84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000ED8_0",
+   "addr": "0x000ED8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000EFC",
+   "addr": "0x000EFC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000F1C",
+   "addr": "0x000F1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000F50_0",
+   "addr": "0x000F50",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000F74",
+   "addr": "0x000F74",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000F94",
+   "addr": "0x000F94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000FC8_0",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000FC8_1",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@000FF0",
+   "addr": "0x000FF0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001010",
+   "addr": "0x001010",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001044_0",
+   "addr": "0x001044",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001068",
+   "addr": "0x001068",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001088",
+   "addr": "0x001088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0010BC_0",
+   "addr": "0x0010BC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0010EC",
+   "addr": "0x0010EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00110C",
+   "addr": "0x00110C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001140_0",
+   "addr": "0x001140",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001140_1",
+   "addr": "0x001140",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001140_2",
+   "addr": "0x001140",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00116C",
+   "addr": "0x00116C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00118C",
+   "addr": "0x00118C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0011C0_0",
+   "addr": "0x0011C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0011C0_1",
+   "addr": "0x0011C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0011E8",
+   "addr": "0x0011E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001208",
+   "addr": "0x001208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00123C_0",
+   "addr": "0x00123C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001260",
+   "addr": "0x001260",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001280",
+   "addr": "0x001280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0012B4_0",
+   "addr": "0x0012B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0012E4",
+   "addr": "0x0012E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001304",
+   "addr": "0x001304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001338_0",
+   "addr": "0x001338",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001338_1",
+   "addr": "0x001338",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001360",
+   "addr": "0x001360",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001380",
+   "addr": "0x001380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0013B4_0",
+   "addr": "0x0013B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "客席",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0013E4",
+   "addr": "0x0013E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001404",
+   "addr": "0x001404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001438_0",
+   "addr": "0x001438",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00145C",
+   "addr": "0x00145C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00147C",
+   "addr": "0x00147C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0014B0_0",
+   "addr": "0x0014B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0014B0_1",
+   "addr": "0x0014B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0014D8",
+   "addr": "0x0014D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0014F8",
+   "addr": "0x0014F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00152C_0",
+   "addr": "0x00152C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001550",
+   "addr": "0x001550",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001570",
+   "addr": "0x001570",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0015A4_0",
+   "addr": "0x0015A4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0015C8",
+   "addr": "0x0015C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0015E8",
+   "addr": "0x0015E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00161C_0",
+   "addr": "0x00161C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00161C_1",
+   "addr": "0x00161C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00161C_2",
+   "addr": "0x00161C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001648",
+   "addr": "0x001648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001668",
+   "addr": "0x001668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00169C_0",
+   "addr": "0x00169C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00169C_1",
+   "addr": "0x00169C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0016C4",
+   "addr": "0x0016C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0016E4",
+   "addr": "0x0016E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001718_0",
+   "addr": "0x001718",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00173C",
+   "addr": "0x00173C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00175C",
+   "addr": "0x00175C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001790_0",
+   "addr": "0x001790",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0017C0",
+   "addr": "0x0017C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0017E0",
+   "addr": "0x0017E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001814_0",
+   "addr": "0x001814",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001814_1",
+   "addr": "0x001814",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00183C",
+   "addr": "0x00183C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00185C",
+   "addr": "0x00185C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001890_0",
+   "addr": "0x001890",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "搬入",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0018B4",
+   "addr": "0x0018B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0018D4",
+   "addr": "0x0018D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001908_0",
+   "addr": "0x001908",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00192C",
+   "addr": "0x00192C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@00194C",
+   "addr": "0x00194C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001980_0",
+   "addr": "0x001980",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001980_1",
+   "addr": "0x001980",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0019A8",
+   "addr": "0x0019A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0019C8",
+   "addr": "0x0019C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@0019FC_0",
+   "addr": "0x0019FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "設置",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001A20",
+   "addr": "0x001A20",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタガタガタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001A40",
+   "addr": "0x001A40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……よしっと、{n}次はどれかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001A74_0",
+   "addr": "0x001A74",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "照明",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001A98",
+   "addr": "0x001A98",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタバタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001AB4",
+   "addr": "0x001AB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふぅ、なんとか終わったぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001AEC",
+   "addr": "0x001AEC",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "きみ、よぅやってくれたな！{n}これで明日の本番も大成功や！{H}ほな、これはワイからの{n}報酬やで。体力回復や！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001B64",
+   "addr": "0x001B64",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マネージャーが肉まんをくれた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001B90",
+   "addr": "0x001B90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……なんで肉まん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001BCC",
+   "addr": "0x001BCC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタバタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001BE8",
+   "addr": "0x001BE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふぅ、なんとか終わった{n}けど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001C28",
+   "addr": "0x001C28",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "コラコラきみ！{n}ちゃんと言われたとおりに{n}してくれな困るで！{H}これで明日のライブが{n}失敗したら、きみのせいやからな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001CAC",
+   "addr": "0x001CAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？し、しまった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001CE0",
+   "addr": "0x001CE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すいません。俺、ちょっと他に{n}用事が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001D28",
+   "addr": "0x001D28",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "はぁ？ちょ、待たんかいなきみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001D54",
+   "addr": "0x001D54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はやくアテナを探さないと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001D80",
+   "addr": "0x001D80",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "コラ！君はさっきから何うろ{n}ちょろしてるんだ！？{n}部外者は退場だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0727_2@001DE8",
+   "addr": "0x001DE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（がーん！{n}追い出されてしまった！{n}しかたない、待つしかないか……）{H}",
+   "en": ""
+  }
+ ]
+}

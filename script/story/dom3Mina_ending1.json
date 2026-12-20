@@ -1,0 +1,606 @@
+{
+ "file": "Script/dom3Mina_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_ending1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "チャンプル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ミナー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、元に戻った……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……お帰り、チャンプル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ミナー……ワッサイビーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "いいの、もういいのよ、{n}チャンプル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よかったな……ミナ、チャンプル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "あなたの……おかげね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、ふたりの絆だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "ううん。あなたが……{P22}が{n}いないと、チャンプルの心を{n}知ることができなかった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "いつもいっしょにいたのに、{n}わたしを邪気から{n}守ってくれていたなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "{P22}、ほんとうに、ありがとう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もういいから。ほら、涙をふいて。{n}チャンプルも、早くミナの笑顔が{n}見たいって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "う～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……うん。そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さあ、行こうか。{n}早くミナたちの故郷を見てみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "でも、その前に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……チョートゥ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、そうか。{n}京都の俺の家に来てくれるんだな。{n}ありがとう、ミナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "ううん……うれしい、から{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、京都経由で、琉球へ出発だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "うん……帰ろう、ルーチューへ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして――{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ、これかぶってみなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "これ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さっき通った村で売っていたんだ。{n}かわった笠だね。とてもきれいだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ちり～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、やっと琉球の海に着いたんだ{n}、思いっきり泳ぐとするか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "{P22}……泳げるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もちろん！バカにするなよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "ふふ……おぼれそうになったら、{n}わたしが助けてあげる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぼれたりしないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "わじわじーっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わわっ、なんで怒るんだよ{n}チャンプル！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "ふたりで遊んでたから、{n}怒ったの……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "うう～っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった、わかった。仲間はずれに{n}なんかしないから、{n}もうぜったいに変身するなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "いゅ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "大丈夫……。これからはずっと{n}三人だよ、チャンプル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "うっさ～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ミナ……こんな自然な笑顔、{n}はじめて見るな。もう二度と{n}悲しい顔なんてさせないぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "あんま～、た～り～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした、ミナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000924",
+   "addr": "0x000924",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……わたしと{P22}が、お父さんと{n}お母さんみたいだって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@00096C",
+   "addr": "0x00096C",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ちね～じゅ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000988",
+   "addr": "0x000988",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ははは、じゃあ、チャンプルは{n}俺たちの子どもだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0009C8",
+   "addr": "0x0009C8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "わたしが……お母さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@0009EC",
+   "addr": "0x0009EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ、俺たちは家族だ。{n}けっして離れ離れになっては{n}いけないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000A3C",
+   "addr": "0x000A3C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……うん。{n}ずっと、いっしょ……ね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、もちろんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（その笑顔だけは、{n}ぜったいに曇らせない……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000B48",
+   "addr": "0x000B48",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000BF4",
+   "addr": "0x000BF4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000C64",
+   "addr": "0x000C64",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_ending1@000C7C",
+   "addr": "0x000C7C",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

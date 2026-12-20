@@ -1,0 +1,394 @@
+{
+ "file": "Script/dom2Shizuku_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_M03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "よかった……探してたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ハッピバースデートゥーユー♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ハッピバースデートゥーユー♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……ありがとう。{n}覚えてくれてたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフッ。プレゼントはワ・タ・シ、{n}なんてどう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……えええっ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "冗談だよ！ほんとからかいがいが{n}あるね、{P11}くんは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ひ、ひどい。{n}誕生日なのにいじめられた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめんごめん。あのね、{n}昨日イリュージョンのお客さんに、{H}結婚式のパンフレット用写真で、{n}新郎新婦のモデルになって{n}くれないか、って頼まれたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなの？すごいじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん……でも私、ウェディング{n}ドレスを着るのは、本当に好きな人{n}のために、って決めてたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか……それじゃ断らなきゃ{n}しょうがないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん……でもね、その、そういえば{n}{P11}くんの誕生日近いなって{n}思い出して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それでね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "えっと……もしもだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、じらさないでよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんが見たかったら、{n}見せてあげてもいいよ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0004C0_0",
+   "addr": "0x0004C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "見たい！",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0004C0_1",
+   "addr": "0x0004C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "他のプレゼントがいいな",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見たい！巳沢さんの{n}ウェディングドレス、見たいなー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめんね、ほんとは何か贈り物を{n}買いたかったんだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに言ってるんだよ！{n}これが最高のプレゼントだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ありがとう。それじゃ明日の夕方、{n}ここで待ってるから！{n}絶対来てね！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった、明日の夕方だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巳沢さんの花嫁姿か……{n}きれいなんだろうな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ずるいなぁ巳沢さん、それって{n}自分が着てみたいだけでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は他のプレゼントがいいな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……ちぇ、ひっかからなかったか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんに大事な花嫁姿を見せて{n}あげるわけないじゃない。はい、{n}プレゼントのマシュマロパン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（プレゼントっていうか、{n}これって巳沢さんのオヤツでは？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私、用事思い出したから行くね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M03@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "バイバイ{H}",
+   "en": ""
+  }
+ ]
+}

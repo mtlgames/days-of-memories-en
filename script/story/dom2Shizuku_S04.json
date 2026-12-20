@@ -1,0 +1,194 @@
+{
+ "file": "Script/dom2Shizuku_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_S04@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はなんにしようかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "どう、いっしょにランチでも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、あ……えっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（み、巳沢さんの視線が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@00018C_0",
+   "addr": "0x00018C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "遠慮します",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@00018C_1",
+   "addr": "0x00018C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いいですね",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すみません、{n}今日は遠慮しておきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう、残念ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "よかったの、{P11}くん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ふ～ん。無理しちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "べつにしてないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そう？ならいいけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですね、{n}ごいっしょさせてもらいます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごゆっくりどうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S04@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巳沢さんの笑顔って……時々怖い{n}）{H}",
+   "en": ""
+  }
+ ]
+}

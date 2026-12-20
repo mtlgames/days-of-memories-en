@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom3Shino_M06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_M06@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ、あれ？{n}千夜さんの姿がないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さーん！{n}じゃなくて……詩乃さーん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ボーっとしてたらダメよ、{n}{P22}さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわっ！{n}い、いつのまに着替えたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さんに{n}聞きたいことがあるわ。{n}どうして刀を持って旅してるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へぇ？いきなりだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "真剣に聞いてるの！{n}その刀はなんのための刀？{H}悪を斬るため？{n}それとも自分を守るため？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000224_0",
+   "addr": "0x000224",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "悪を斬るため",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000224_1",
+   "addr": "0x000224",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "大事な人を守るため",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、悪を斬るためだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "……本当？そんな話、{P22}さんの{n}口から一度も聞いたことないわよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、{n}俺はやるときはやる男だからな。{n}男は不言実行だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "……ふふ、まぁいいわ。{n}ちょっと不安だけど、{n}信用してあげる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういう意味だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "とにかく、今日は{P22}さんと{n}過ごせてよかったわ！{n}ありがと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ！なんだよ、いきなり頬に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ふいたらダメよ。{n}無事を祈るおまじないなんだから！{n}じゃあまたね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どういうことだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これは、{n}大事な人を守るための刀だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "大事な人って、誰？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは……まだわからないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "何よそれ、いい加減ねぇ。{n}素直にあたいの名前を{n}出したらいいものを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M06@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ～？{H}",
+   "en": ""
+  }
+ ]
+}

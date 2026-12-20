@@ -1,0 +1,436 @@
+{
+ "file": "Script/dom2Ed_Kyo.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Ed_Kyo@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………しーーん、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ごー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……誰かが泣いてる……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……しーん、ごー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……泣かないで、{n}僕が助けるから……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……しーん、ごーん、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（待ってて、すぐに行くから）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今度こそ、助ける）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もう手を離したりなんかしない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（僕が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……んご{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……真吾{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "起きろ、真吾！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "こんのぉ、くらい、やがれぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ、あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ボオオオオゥッ！！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うわー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "やっと起きたか、真吾{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あのね、僕の名前は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "{P11}{P22}、だろ？{n}わかってるって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったらなんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "草薙さーん！{n}準備できましたー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "おう真吾！{n}さ、{P22}も行くぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "キャンプだよ！{n}免許とったからな、キャンピング{n}カーでパーッと遊びに行こうぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "免許？いつの間に……{n}おめでとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 96,
+   "speaker": "真吾",
+   "box": "dialogue",
+   "jp": "いえ、草薙さんのためならお安い{n}御用っす！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とったの真吾さんかよ！{n}ていうか僕と真吾さん、{n}似てねぇーっ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ユキも待ってんだ。{n}さ、早いとこ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴソゴソ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まさか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "この準備リストにあるもん、{n}買ってこーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱりー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 96,
+   "speaker": "真吾",
+   "box": "dialogue",
+   "jp": "はーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "今年の夏はこいつで日本一周だー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは、今年はにぎやかな夏に{n}なりそうだ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すごい、シナリオをぜんぶ読んで{n}くれたんだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "これは私たちからのささやかな{n}プレゼントです。{n}受け取ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "おめでとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Kyo@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "私たちを見つけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

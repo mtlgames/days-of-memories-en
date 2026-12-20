@@ -1,0 +1,506 @@
+{
+ "file": "Script/dom1Kasumi_S06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_S06@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "今日の稽古はここまで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、終わった～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩、このあと何かご予定はあり{n}ますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、別にないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "それでは、一緒に帰りましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういえば、親父さんはどこに行っ{n}たんだろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わかりません。ただ、そう遠くでは{n}ないような気がするんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女の勘か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いえ、武道家の勘です。それに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩と一緒にいれば、そのうち見つ{n}かるような気がするんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだといいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、あの……だから、その……{n}わたしと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "い、いえ、なんでもありません！{n}わたし、ここで失礼します！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ？何を言いかけたんだろ{n}う）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よっしゃ～！今日の練習も終わり{n}だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩、帰りに寄りたい場所があるん{n}ですけど、一緒に行きませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、いいよ。それじゃ、行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、ここです！ここのクリーム{n}コロッケが絶品なんですよ！すみま{n}せん、クリームコロッケをふたつ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "はいよ、180円ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "えっと、お財布は……あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、財布なくしたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "食い逃げ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だ、誰が食い逃げですか！ちょっと{n}お財布を探してるだけです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "食い逃げだけは許さないよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だから違うって言ってるでしょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待った。金は俺が払{n}うから、ふたりとも落ち着けって。{n}はい、180円{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "毎度～。私はお金さえもらえれば、{n}それでいいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！わたしの濡れ衣が晴れない{n}じゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁまぁ、うまいコロッケ食いなが{n}ら帰ろうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……わかりました。いただきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（フゥ、なんとか落ち着いた{n}か……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "奥義、重ね当て！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドド～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0008A4",
+   "addr": "0x0008A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、参った{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0008BC",
+   "addr": "0x0008BC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ふぅ、今日の稽古はここまでにしま{n}しょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだな。そうだ、帰りに{n}ネオジオランドにでも寄って{n}いくか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ゲームセンターですか？……まぁ、{n}いいですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、行こう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたし、こういうところに来るの、{n}初めてです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@0009FC",
+   "addr": "0x0009FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なかなか面白いぞ、たまにはこうい{n}うのも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000A34",
+   "addr": "0x000A34",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、このぬいぐるみかわいい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000A60",
+   "addr": "0x000A60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、クレーンゲームか？よし、{n}取ってやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ウィィィン、ゴトッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000AC4",
+   "addr": "0x000AC4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "すごい、先輩！取れましたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、やるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000B0C",
+   "addr": "0x000B0C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ありがとうございます！大切にし{n}ます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S06@000B40",
+   "addr": "0x000B40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（香澄も、こんな無邪気な顔を{n}するんだな）{H}",
+   "en": ""
+  }
+ ]
+}

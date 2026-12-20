@@ -1,0 +1,1776 @@
+{
+ "file": "Script/dom3Saya_X05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_X05@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よしっ、いくぞ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "なんだあんたか。サヤならいないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、凛花ちゃん？{n}サヤさんはどこに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "サヤはイギリスに帰ったよ。{n}急だったから、寺子屋に残した{n}荷物をあたしが取りに来たんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "エ、エゲレスへ！？{n}どうしてそんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うるさい！{n}人にはそれぞれ事情があるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何も怒らなくても{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……さびしいのは、{n}あんただけじゃないんだ。{n}あたしだって、突然すぎて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "わかったなら、さっさと出て行きな{n}。邪魔だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ……。サヤさん、どうして急に{n}……？まだ、ちゃんとした告白も{n}できてないのに……くそっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ、こんなことしている場合{n}じゃないぞ。追いかけて俺の想いを{n}伝えなくちゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええーと、エゲレスってどこだ？{n}歩いたら何日ぐらいかるのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違う！エゲレスは海の向こうだ！{n}お、泳いで行けるかな……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "というか、どっちの方角なんだ！？{n}ああもう、何もわからない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "よお！何ぶつぶつ言ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、覇王丸さん。{n}その、途方に暮れていまして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "悩み事か？{n}俺がなんでも解決してやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さんに言っても仕方ないこと{n}ですよ。外国へ渡る方法なんて、わ{n}かりっこないじゃないですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "外国に？なんだ、そんなことか。{n}世界中を回って武者修行してる{n}俺にはお安いご用だがな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！世界中を！？本当ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おぅ。いろんな国で闘ったぜ。そう{n}だ、ぐりーんへるっていう、南米で{n}の死合いがまた熱くてよぉ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな武勇伝はどうでもいいんです{n}。どうか、海を渡ってエゲレスに{n}行く方法を教えてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "海を渡る方法？そうだな、鷹にぶ{n}ら下がって連れて行ってもらったり{n}、風に乗って飛んだりだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "鷹？飛ぶ？{n}お……俺には無理ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "がはは！冗談だよ。{n}おすすめは貿易船での密航だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "密航！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "俺は手形とか手に入れるの{n}面倒だったからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……昨日の朝、サヤさんが{n}見てたのは手形だったんだ！{H}あのときから、エゲレスに帰ると{n}決めていたのか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしよう、今から取ってたんじゃ{n}間に合わないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おめぇ、今まで旅してたんなら{n}持ってるんじゃないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000988",
+   "addr": "0x000988",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はっ！そう言われれば！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0009AC",
+   "addr": "0x0009AC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "とんだ抜け作だなぁ。{n}なんか知らねぇけど、頑張れよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0009EC",
+   "addr": "0x0009EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000A3C",
+   "addr": "0x000A3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁはぁ……。{n}待っていろよ、サヤさん。必ずもう{n}一度、この想いを伝えに行く……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000AA8",
+   "addr": "0x000AA8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000AC8",
+   "addr": "0x000AC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イテッ。すいません、急いでて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000B04",
+   "addr": "0x000B04",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000B18",
+   "addr": "0x000B18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん！？{n}ごめんなさい、大丈夫ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……サヤ殿のところへ、{n}行くのであろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000B88",
+   "addr": "0x000B88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですが、どうして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……これを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "花？これをサヤさんに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000BE8",
+   "addr": "0x000BE8",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "向日葵と{n}{W}過ごせし日々の{n}{W}思い抱き{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000C1C",
+   "addr": "0x000C1C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ただ君行くや{n}{W}かの女の元へ{n}{W}右京{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000C50",
+   "addr": "0x000C50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000C6C",
+   "addr": "0x000C6C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……ぐっど、らっく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000C8C",
+   "addr": "0x000C8C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000CAC",
+   "addr": "0x000CAC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "幸運を、……という意味だそうだ。{n}……サヤ殿から教わった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000CF4",
+   "addr": "0x000CF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "幸運を……ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000D54",
+   "addr": "0x000D54",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000D6C",
+   "addr": "0x000D6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（はぁはぁ……。なんとか夕方まで{n}には港につきそうだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000DB0",
+   "addr": "0x000DB0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待てっ！{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000DD8",
+   "addr": "0x000DD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門。のけ、お前の相手を{n}しているヒマはない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000E14",
+   "addr": "0x000E14",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "サヤさんのところなら行かせねぇぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000E44",
+   "addr": "0x000E44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なぜそれを！{n}……まさか、お前も！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000E78",
+   "addr": "0x000E78",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "抜けっ、{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000E94",
+   "addr": "0x000E94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "勝った方がサヤさんのところに{n}行けるということか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000ED8",
+   "addr": "0x000ED8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "今日こそ決着をつける！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000EFC",
+   "addr": "0x000EFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさかお前がそれほどの想いをサヤ{n}さんにささげていたとはな……。{n}ただのチンピラだと思っていたが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000F6C",
+   "addr": "0x000F6C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なめるな！オレはこう見えても毎日{n}寺子屋に通い、陰ながらサヤさんを{n}見てきたんだぞ！ずっとな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@000FDC",
+   "addr": "0x000FDC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ポッと出のテメェなんかに{n}負けられネェんだよッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00101C",
+   "addr": "0x00101C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "知らなかった……。{n}意外に純情なんだな。{n}なら、この勝負も必然……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001078",
+   "addr": "0x001078",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シャラ…{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001090",
+   "addr": "0x001090",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "行くぜっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0010A8",
+   "addr": "0x0010A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "来いっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0010D8",
+   "addr": "0x0010D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001104",
+   "addr": "0x001104",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001140",
+   "addr": "0x001140",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギリリッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001158",
+   "addr": "0x001158",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "く……、やるな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001174",
+   "addr": "0x001174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前もな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0011A4",
+   "addr": "0x0011A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0011DC",
+   "addr": "0x0011DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0011FC",
+   "addr": "0x0011FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギリリッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001218",
+   "addr": "0x001218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（力はほぼ互角……。{n}このままでは勝負がつかない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001264",
+   "addr": "0x001264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ならばこちらから仕掛けるまで！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001298",
+   "addr": "0x001298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "セイッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0012D4",
+   "addr": "0x0012D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カッキーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0012F8",
+   "addr": "0x0012F8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "うわっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00130C",
+   "addr": "0x00130C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……今だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00133C",
+   "addr": "0x00133C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001360",
+   "addr": "0x001360",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なんだとぉ！うわぁぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0013AC",
+   "addr": "0x0013AC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "くそぉ、オレ様が負けるなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0013DC",
+   "addr": "0x0013DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪いが、行かせてもらう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001400",
+   "addr": "0x001400",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "く……、止めを刺せ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001420",
+   "addr": "0x001420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……急所は外してある。さらばっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001458",
+   "addr": "0x001458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ならばこちらから仕掛けるまで！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00148C",
+   "addr": "0x00148C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "テイッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0014BC",
+   "addr": "0x0014BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0014DC",
+   "addr": "0x0014DC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "何っ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0014F0",
+   "addr": "0x0014F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……今だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001520",
+   "addr": "0x001520",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パッキーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001538",
+   "addr": "0x001538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、刀が折れた！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001558",
+   "addr": "0x001558",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "もらったぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001574",
+   "addr": "0x001574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、待てっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0015B4",
+   "addr": "0x0015B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0015E0",
+   "addr": "0x0015E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ウワァァァ！{n}そんな、サヤさんに告げられず{n}死ぬなんて……無念{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001680",
+   "addr": "0x001680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（はぁはぁ……。{n}ずいぶんと時間をくってしまった。{n}間に合ってくれ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0016EC",
+   "addr": "0x0016EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、サヤさん、見つけた！{n}サヤさーん！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00173C",
+   "addr": "0x00173C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん。どうしてここへ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001768",
+   "addr": "0x001768",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、まだサヤさんに伝えてないこと{n}があるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0017B0",
+   "addr": "0x0017B0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "昨日のこと？だったらもう答えたワ。{n}優しさや同情なんかで、ワタシ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001804",
+   "addr": "0x001804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違う、サヤさんは誤解している。{n}俺はサヤさんだけを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001854_0",
+   "addr": "0x001854",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "好きなんだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001854_1",
+   "addr": "0x001854",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あい、らぶ、ゆぅ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001890",
+   "addr": "0x001890",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "真剣に好きなんだ。{n}サヤさんにだけだ、{n}こんな気持ちを持ってるのは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0018F0",
+   "addr": "0x0018F0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……そう。{n}でもそれは一時の気の迷いヨ。{n}ワタシはイイ女だからネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001940",
+   "addr": "0x001940",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんはとびっきりのいい女だよ{n}。でも、気の迷いなんかじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00199C",
+   "addr": "0x00199C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あい、ららぶ、ゆぅ、だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0019D0",
+   "addr": "0x0019D0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "それを言うなら{n}Ｉ　ｌｏｖｅ　ｙｏｕ{n}でしょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001A0C",
+   "addr": "0x001A0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん覚えてる？{n}俺が一番始めにサヤさんの授業で{n}教わった言葉だよ{H}俺はその頃からサヤさんのことを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001A80",
+   "addr": "0x001A80",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001AB4",
+   "addr": "0x001AB4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "でもネ、ワタシはもうイギリスに{n}帰るのヨ。決めたノ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001AF4_0",
+   "addr": "0x001AF4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "俺も行く",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001AF4_1",
+   "addr": "0x001AF4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "行くな",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001B24",
+   "addr": "0x001B24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんが急に帰るのには訳が{n}あるんでしょう？{n}俺もいっしょに行く！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001B78",
+   "addr": "0x001B78",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "困った子ネ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001B94",
+   "addr": "0x001B94",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんたちが教えてくれたのよ{n}。死んだ人は見守ってくれている{n}から、お墓参りをしないと、って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001C04",
+   "addr": "0x001C04",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシはママのお墓に行って、{n}あの日言えなかった言葉を伝えるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001C50",
+   "addr": "0x001C50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったらなおさら俺も行かないと！{n}サヤさんのお母さんに、{n}俺もあいさつするよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001CB8",
+   "addr": "0x001CB8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、何をあいさつするの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001CE0",
+   "addr": "0x001CE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そりゃ……、いろいろと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001D20",
+   "addr": "0x001D20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行くな、サヤさん。{n}ここでずっと一緒に暮らそう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001D68",
+   "addr": "0x001D68",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "困った子ネ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001D84",
+   "addr": "0x001D84",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんたちが教えて{n}くれたのよ{H}死んだ人は見守ってくれて{n}いるから、お墓参りをしないと、{n}って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001DF4",
+   "addr": "0x001DF4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシはママのお墓に行って、{n}あの日言えなかった言葉を{n}伝えるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001E44",
+   "addr": "0x001E44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったら、{n}俺がいっしょにエゲレスに行くよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001E88",
+   "addr": "0x001E88",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "簡単に言うけど、遠い外国の地で{n}暮らすのは、アナタが思っている{n}ほど楽じゃないワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001EE8",
+   "addr": "0x001EE8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "もう一生、両親や友達と{n}会えないかもしれないし{H}それに、世の中には肌の色の違う{n}人間を受け入れない人もいるのヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001F64_0",
+   "addr": "0x001F64",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サヤさんがいればそれでいい",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001F64_1",
+   "addr": "0x001F64",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サヤさんがいない方がつらい",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@001FB8",
+   "addr": "0x001FB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんがいれば、{n}何も怖いことなんてありません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002004",
+   "addr": "0x002004",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アナタはわかってないワ{H}アナタには、アナタを大事に思って{n}くれている人がたくさんいる。{n}それを捨てて行ってはいけないワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002088",
+   "addr": "0x002088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……でも、サヤさんだって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0020B0",
+   "addr": "0x0020B0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そうね、去ろうとするワタシに{n}言えたことではないわ{H}でも、アナタはこの国が{n}生んでくれた人間。{n}ワタシは違うのよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002140",
+   "addr": "0x002140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは、寂しくないって言ったら{n}嘘になるし、不安だってあります{H}でも、俺にはサヤさんがいない{n}ことの方がつらいんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0021C4",
+   "addr": "0x0021C4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そう……ワタシと同じネ。{n}ワタシもこの町のみんなよりも、{n}ママを選んだわけだもの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002224",
+   "addr": "0x002224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺の気持ち、{n}わかってもらえましたか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002258",
+   "addr": "0x002258",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……ソウネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002288",
+   "addr": "0x002288",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "でも{P22}ちゃん、{n}忘れていることがあるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0022C0",
+   "addr": "0x0022C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0022E0",
+   "addr": "0x0022E0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシは暗殺者の娘……。{n}恨んでいる人間がたくさん{n}いるのよ{H}帰れば、命を狙われるかも{n}しれないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002350",
+   "addr": "0x002350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002364",
+   "addr": "0x002364",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そばにいれば、{P22}ちゃんに{n}だって危険が及ぶわ。{n}それでもいいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0023B4_0",
+   "addr": "0x0023B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ならばなおさら",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0023B4_1",
+   "addr": "0x0023B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サヤさんといっしょなら",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0023F8",
+   "addr": "0x0023F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ならばなおさら、ひとりで{n}行かせられない。{n}俺がサヤさんを守る！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002454",
+   "addr": "0x002454",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシ、守られるほど弱くないワヨ{n}。{P22}ちゃんより強いかも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00249C",
+   "addr": "0x00249C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "むっ……。{n}だったら旅の間にサヤさんより{n}強くなって、守ります！{H}サヤさんも言ってたじゃ{n}ないですか、旅はイイって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002520",
+   "addr": "0x002520",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そうネ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002550",
+   "addr": "0x002550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんといっしょなら、{n}何が起きても怖くなんてありません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0025A4",
+   "addr": "0x0025A4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "チョット、{P22}ちゃん。{n}いつまでも甘えるんじゃないワヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0025E8",
+   "addr": "0x0025E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういう意味じゃなくて。{n}サヤさん言ってたじゃないですか、{n}旅はイイって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00264C",
+   "addr": "0x00264C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "それはそうだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002670",
+   "addr": "0x002670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ、これを忘れてました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0026A4",
+   "addr": "0x0026A4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "これは……、右京先生の花？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0026CC_0",
+   "addr": "0x0026CC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "俺はずっとあきらめません",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0026CC_1",
+   "addr": "0x0026CC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺はずっと愛し続けます",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00271C",
+   "addr": "0x00271C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は右京さんのようにあきらめ{n}ません。ずっとサヤさんを{n}想い続けて、追いかけます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002788",
+   "addr": "0x002788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は右京さんのように、いや{n}右京さんよりもずっと深く長く、{n}サヤさんのことを愛し続けます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002808",
+   "addr": "0x002808",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@00283C",
+   "addr": "0x00283C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ゴメンネ。{n}やっぱりアナタとは行けないワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002874",
+   "addr": "0x002874",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "だって、アナタには待っている人が{n}いるもの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0028AC",
+   "addr": "0x0028AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0028CC",
+   "addr": "0x0028CC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "サヨナラ、カワイイ人。{n}またいつかどこかで出会えると{n}イイわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002930",
+   "addr": "0x002930",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002944",
+   "addr": "0x002944",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002960",
+   "addr": "0x002960",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ゼェゼェ……待てぇ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002994",
+   "addr": "0x002994",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0029AC",
+   "addr": "0x0029AC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "勝ち逃げは許さねぇぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@0029D0",
+   "addr": "0x0029D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "不死身か、お前は！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002A00",
+   "addr": "0x002A00",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "死ねェェ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002A34",
+   "addr": "0x002A34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002A64",
+   "addr": "0x002A64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあぁぁぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_X05@002A80",
+   "addr": "0x002A80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、ここまで来て……）{H}",
+   "en": ""
+  }
+ ]
+}

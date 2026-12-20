@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom1Yuri_O0730_0.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0730_0@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……今日はちゃんとユリさんを{n}引っ張っていかないとな……{H}いつも引っ張られっぱなし{n}だからな、俺。男らしいところを{n}見せよう！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ユリさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "おまたせ。待った？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ！……今日もその服装で来て{n}くれたんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん、たまにはね。……おかしくな{n}いかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごく似合ってますって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "フフ……なんか照れくさいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0001FC_0",
+   "addr": "0x0001FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "可愛いワンピースですね",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0001FC_1",
+   "addr": "0x0001FC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "きれいなイヤリングですね",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "可愛いワンピースですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "そぅ……？スカートってはきなれ{n}ないから歩きにくいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こけそうになったら俺が支えてあげ{n}ますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "そんなドジしないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "きれいなイヤリングですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え……ほんとうっ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？　えぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……これ、ママがつけてたイヤリン{n}グなんだ……。あたしの宝物なの。{n}……うれしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなんですか！……素敵なお母{n}さんだったんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_0@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

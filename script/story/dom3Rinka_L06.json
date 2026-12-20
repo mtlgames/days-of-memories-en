@@ -1,0 +1,344 @@
+{
+ "file": "Script/dom3Rinka_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_L06@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ねえ、あんた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、びっくりした。どうしたの、{n}いきなり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……、あっ、あ、あたしに稽古{n}つけてよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……今度の試合は、ぜったいに{n}負けられないんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "で、でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……やっぱりダメだよね。あたし、{n}今まであんたにひどいこといっぱい{n}言ってきたもんね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0001FC_0",
+   "addr": "0x0001FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "稽古は一人でするもの",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0001FC_1",
+   "addr": "0x0001FC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "稽古をつけてやる",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は人に教えられるほどの腕は{n}ない。それに、剣の道とは己で{n}極めるものだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……わかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "凛花ちゃんの試合は応援するよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ちょっとかわいそうだけど、{n}私怨のための稽古なんてつけられ{n}ないよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "えっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "稽古をつけてやるって言ったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ほんと！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。ビシバシやるから覚悟{n}しろよ、凛花ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……凛花でいいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "気持ちが悪いから『ちゃん』付けで{n}呼ぶなって言ってるんだよ、{n}{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう！……って、{n}俺も呼び捨てかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ……いいか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブンッ　ブンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "――いいぞ、その感じだ。{n}でも、その木刀はちょっと{n}大きすぎるかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ううん。あの刀を振るためには、{n}これぐらいじゃないと練習に{n}ならないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういえば、随分と長い刀だけ{n}ど……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "闇路蓆徹（やみじこてつ）。{n}父さんの形見さ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "父さんの興した夢想夕雲流は、{n}遠心力を利用して、大きな剣を{n}自在に操る剣技なんだ{H}あたしは、この刀で強くなるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブンッ　ブンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L06@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なるほど、あの背丈ほどある刀に{n}も、訳があったんだな……）{H}",
+   "en": ""
+  }
+ ]
+}

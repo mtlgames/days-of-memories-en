@@ -1,0 +1,226 @@
+{
+ "file": "Script/dom1Kula_O0731_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0731_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……どこだ？たしかに{n}「あいつはまた来る」って言って{n}たけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あっちだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "へっ。また俺にやられたいのか？{n}こりねぇ奴だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "コリコリするかにゃ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "うるせぇ。{n}やるならさっさとやれよ。{n}耳ざわりだ、てめぇらの声は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（敵が増えてるじゃないか……。{n}あれじゃ、いくらあの兄貴でも{n}無理だ{H}あんな大ケガをしたのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "相棒ひとりヤられたぐらいで、{n}いつまでもしつけぇんだよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "ヤられるのがわるいんだにゃ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そうか、相棒を倒されたから、{n}あんなケガでも闘おうとしてる{n}のか、あの人）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "ガタガタ言ってねぇで、まとめて来{n}いよ。今度こそかたづけてやる{n}ぜ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ハッ！ぶち殺してやるぜぇー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "とくと味わえーっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "くっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}、いくぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_1@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぉ！{H}",
+   "en": ""
+  }
+ ]
+}

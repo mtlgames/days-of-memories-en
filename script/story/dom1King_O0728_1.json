@@ -1,0 +1,526 @@
+{
+ "file": "Script/dom1King_O0728_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_O0728_1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとうございました～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（フゥ……なんとかランチタイムを{n}乗り切ったな。つ、疲れた……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いらっしゃいませ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おお、アテナか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "何やってるの？キングさんは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見てのとおり店番だよ。{n}キングさんは弟のお見舞いだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え……弟さん、病気なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、{n}手術すれば100％治るから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうなんだ。{n}……大変だね、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。そこで俺の登場ってわけだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "だいじょうぶなの？{n}{P22}が料理作ってるところとか、{n}想像つかないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、言ったな？よし、とびっきり{n}のランチを作ってやるから、{n}そこに座って待ってろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフ、期待しないで待ってる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よ～し、{n}アテナを驚かせてやるぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トントントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザッザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コトン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "できた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "すご～い、早かったねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さ、食べてみてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん、いただきまーす。パク{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "モグモグ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "モグモグ……ゴクン。{n}……あの、{P22}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう、なんだアテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなに見られてたら食べにくいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ悪い。で、どうだ味は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "う～ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ゴクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "おいしい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほんとか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん、すっごくおいしい！{n}驚いちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よ、よかったー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あれ、自信あったんじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "知り合いに食べてもらうのは初めて{n}だからな。緊張したよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "これだけおいしいお料理が作れた{n}ら、コックさんになれるんじゃ{n}ない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは無理だろ。{n}そんな甘いもんじゃねえさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そっか……そうかもしれないね。{n}プロになるのは簡単じゃないもんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そのプロのアイドルをやってる{n}アテナはやっぱすごいよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことないよ。わたしはみんな{n}に支えられたおかげで、ここまで{n}これたようなもんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなもんか？俺には単純にアテナ{n}がすごいとしか思えないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがと、{P22}。{n}それから、ごちそうさま。{n}ほんとにおいしかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう行くのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。歌のレッスンとかあって、{n}忙しいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか。がんばれよ、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。{P22}もね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_1@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アテナもがんばってるんだな……{n}俺もがんばらなくちゃな！）{H}",
+   "en": ""
+  }
+ ]
+}

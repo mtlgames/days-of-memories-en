@@ -1,0 +1,336 @@
+{
+ "file": "Script/dom2Shizuku_S08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_S08@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ね、ちょっとお参りして行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたの、急に。{n}なにか願い事でもあるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "女の子の願いは、いつだって{n}幸せな結婚よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなの？最近はそんなことも{n}ないんじゃないかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんはわかってないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "素敵な男の人に迎えに来てもらう{n}夢っていうのは、{n}いつの時代も変わらないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "白馬に乗った王子様？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフ、もう少し現実的だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たとえば？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私のことをとても必要だと言って{n}くれて、ずっといっしょに{n}いてくれる人{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "学歴とか社会的地位みたいなのは{n}いいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それもあるにこしたことは{n}ないんだろうけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "でもやっぱり一番は私のことを{n}必要としてくれること{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それって清嶺大学出身でもいいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もちろん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか……そっかそっか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日もお参りして行くの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん！{n}素敵な人が現れますようにって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まだ、出会ってないのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんの素敵な人、{n}まだ巳沢さんの前に{n}現れてないのかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうしてそんなこと聞くの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、もう現れてたらいいな、{n}と思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "クス……おかしなこと言うね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん、変だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか、変か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "変は素敵じゃないよなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私は、変なの好きだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "変だけど素敵な人……知ってるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それって……誰のこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S08@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフ、それは秘密です{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "file": "Script/dom3Mina_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_L07@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "少し疲れたな、いろは。{n}むささび屋で一服していこうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい、旦那様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……あやかしの気配……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぉ、ミナじゃないか。{n}どうした、そんなに怖い顔をして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……その人……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？いろはのこと、か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "もののけ……？{n}いえ、獣の……匂い？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "だ、旦那様？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おいミナ、何を言ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "そこをどいて……確かめないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000250_0",
+   "addr": "0x000250",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いろはをかばう",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000250_1",
+   "addr": "0x000250",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ミナの言う通りにする",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、待て、ミナ。{n}そんな言いがかりを{n}聞き入れるわけには……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "あなた……だまされてる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "だ、旦那様ぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そう言われてもな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "確かにいろはは常識では考えられ{n}ない衣をまとったりもするが、{n}それ以外に不審な点は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……あやしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ、あわわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行ってしまった……。{n}なんだったんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……うぅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ……あまり手荒なことは{n}するなよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様！{n}私を信じてくれないんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "黙りなさい！もしあやかしならば{n}……滅するのみ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キリキリ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待った！{n}ミナ、弓はいかん、弓は！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "どいて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はいろはにずいぶん世話に{n}なっているんだ。{n}……どくわけにはいかない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "チャンプル……行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ……助かった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ありがとうございます、旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あぁ。行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L07@000710",
+   "addr": "0x000710",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい……！{H}",
+   "en": ""
+  }
+ ]
+}

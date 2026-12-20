@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom2Fio_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_M03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さーーーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ、そんな笑顔でどうしたんだ{n}？走ったらまたこけるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "もー！そんなにしょっちゅう{n}コケたりしません！{H}それより、ついに完成{n}したんですよ、夏祭りの出し物！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、すごいじゃないか。{n}祭りは17日なのに、{n}もう出来上がったなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ふふっ、フィオさんにかかれば、{n}お茶の子さいさいですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。で、結局何を作ったんだ？{n}全自動おみこしとか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんなのヒミツに決まってるじゃ{n}ないですか！{n}夏祭りまでのお楽しみですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……。早く見たいなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あの、その、それで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "よかったら、わたしといっしょに{n}夏祭り、回ってくれませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんのご迷惑でなかったら{n}ですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000388_0",
+   "addr": "0x000388",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "よろこんで",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000388_1",
+   "addr": "0x000388",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ごめん",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう。{n}僕でよかったら、よろこんで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "えぇっ！ほんとうですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、嫌なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そ、そんなわけないです！{n}フィオさん、感激です！{n}はわわ、どーしましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大げさだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん。まだ、夏祭りの予定、{n}考えてなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そ、そうですか……。{n}ごめんなさい、迷惑なことを{n}言ってしまって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "迷惑じゃないよ！{n}フィオの出し物は楽しみに{n}してるから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M03@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……はい。ありがとうです{H}",
+   "en": ""
+  }
+ ]
+}

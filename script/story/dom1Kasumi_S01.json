@@ -1,0 +1,406 @@
+{
+ "file": "Script/dom1Kasumi_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_S01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たまには道場に顔を出すか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、びっくりした。いきなり後ろ{n}から声かけんなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "不覚……先輩なんかより道場に着く{n}のが遅れるとは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんかって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（丁寧な言葉遣いのくせに、失礼な{n}奴だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さぁ、稽古を始めましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そういうつもりで来たん{n}じゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "なんです？神聖な道場にぶらり遊{n}び気分で来たとでも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、後輩のくせに、先輩を威圧す{n}るなよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった！わかったけど、今は昼{n}メシを食わせてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "むむ……腹が減っては戦はできぬで{n}すか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そう、それだよ！それじゃそう{n}いうことで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（フゥ……なんとか切り抜けたか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日は道場にでも行ってみるか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この道場も年季が入ってボロくなっ{n}てきたなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、香澄、相変わらず真面目に稽古{n}か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩が不真面目すぎるんです！{n}道場に顔を出したと思えば、{n}神聖な道場をボロいなどと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪かったよ。俺ももうちょっと真面{n}目にやらねぇとな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "せ、先輩！わたしの熱い思いがつ{n}いに先輩を動かしたのですね。{n}やはり、信念は岩をも貫く{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰が岩だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さぁ、早速お手合わせ願います。{n}よろしいか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待った。俺、先生に{n}呼び出しくらってるんだ。稽古はそ{n}のあと、な？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "むむ……わかりました、では後ほど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう。それじゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たまには道場で体を動かすかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう香澄。相変わらず稽古熱心だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何をしに来たんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0007E4",
+   "addr": "0x0007E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えらくトゲのある言い方だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000810",
+   "addr": "0x000810",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たまには稽古をしようかと思ってな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "本当ですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……お手柔らかに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "では、参ります！とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシッ、バキッ、ズズン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……転んじまった。やっぱ稽{n}古不足だな、俺は。ん？どうした{n}香澄、怖い顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "やはり、先輩はお強い！なまりき{n}っているはずの体技で、わたしの技{n}をかわしきるのですから{H}これは武道天覧会が楽しみですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ、そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S01@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（出るとはひと言も言ってないんだ{n}けどな……）{H}",
+   "en": ""
+  }
+ ]
+}

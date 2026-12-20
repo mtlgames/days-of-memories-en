@@ -1,0 +1,546 @@
+{
+ "file": "Script/dom2OP_0701_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2OP_0701_3@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、ほたる。ここにいたんだ？{n}キサラは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "キサラちゃんは先に学校の外で待っ{n}てるよ。一緒に学校を出るのはまず{n}いだろうからって。早くいこ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お待たせ、キサラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "遅い！待ってる間に2回も{n}ナンパされちゃったよ{H}もし次ナンパされるまでに{n}{P22}クンが来なかったら、{n}付いて行っちゃおうかと思ったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……教育実習生と生徒の会話{n}として、これでいいのか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それで、キサラのわからなかっ{n}たところってどこ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "え？ああ、あれ嘘だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は？なんでそんな嘘つくんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンがちゃんと約束覚えてて{n}くれるか、試してみたかったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あのな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それよりキサラ。いくら幼馴染だか{n}らって、学校でそのしゃべり方は{n}しないでくれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "わかってるよ。ボクって表裏の使い{n}分け、得意だからねー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ほたるも、お兄ちゃんって呼ばない{n}ほうがいいのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな、先生のほうがいいかも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンがセンセイか。{n}なんかおかしいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ほたるもそう思う。やっぱり、{n}お兄ちゃんはお兄ちゃんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい……ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 67,
+   "speaker": "犬",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（び、びっくりしたー！{n}この犬、いつの間に足元に……{n}全然気づかなかった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "こら、アントン。{n}街中で吠えるんじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "クゥーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ごめんなさい、驚かせてしまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いえ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "よっぽどのことがないと、人前で{n}吠えたりしないんだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕って、なぜか昔から動物に好かれ{n}ないみたいなんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "へぇ、そうなの。私にはむしろ、{n}アントンがじゃれているように{n}見えるけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか？だとしたらうれしい{n}な。我が家のペットにも毎朝噛みつ{n}かれてるようなありさまなんで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう。それは大変ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それじゃ、私は急ぐから失礼するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（クールな人だな……誰だろ？{n}この辺じゃ見かけない人だけど）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "すごくキレイな人だったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、そうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、お兄ちゃん、鼻の下が伸びてる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0009AC",
+   "addr": "0x0009AC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ホントだ。{n}{P22}クンって、{n}ああいう人がタイプなんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は？ふたりともなに言ってるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000A20",
+   "addr": "0x000A20",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "なにって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000A38",
+   "addr": "0x000A38",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000A4C",
+   "addr": "0x000A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ハァ……このふたりがそろうと、{n}いつもからかわれてばっかりだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000AA8",
+   "addr": "0x000AA8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "そうだ{P22}クン、明日の夕方{n}ライブいっしょに行こうよ。{n}NESTSで八神先生のライブ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000B0C",
+   "addr": "0x000B0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ねすつ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "最近オープンしたクラブだよ。{n}知らないの？遅れてるな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん……どうしようかな。{n}今日も怒られたばっかりだし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000BBC",
+   "addr": "0x000BBC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フフッ。八神先生、A組の草薙先生{n}とは仲悪いからピリピリしてる{n}もんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ま、そんな恐いトコロも、八神先生{n}の人気につながってるみたいだし。{n}{P22}クンも見習ったら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000C78",
+   "addr": "0x000C78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000C90",
+   "addr": "0x000C90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たしかに恐いけどカッコイイよな、{n}八神先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000CD4",
+   "addr": "0x000CD4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃあ、ヤ・ク・ソ・ク、だよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000D0C",
+   "addr": "0x000D0C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "キサラちゃん、{n}ネオジオワールド寄っていかない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000D4C",
+   "addr": "0x000D4C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "サンセーイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_3@000D68",
+   "addr": "0x000D68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、こら！{H}",
+   "en": ""
+  }
+ ]
+}

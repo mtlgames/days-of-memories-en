@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom1Kula_O0730_0.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0730_0@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……今日はクーラに窓から飛び降{n}りさせないようにしないとな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "おい{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "そんなこと考えてる間に飛び降りよ{n}うとしてるぞ。いままさに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ヒュー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000144_0",
+   "addr": "0x000144",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左でキャッチ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000144_1",
+   "addr": "0x000144",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右でキャッチ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドシン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "狂也ナイスキャッチ！うまいね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "イッテーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……もぅ、前ぶれもなく落ちてくる{n}なよ、クーラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドシン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}ナイスキャッチ！{n}さっすがぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってぇ！！……だから飛び降り{n}てくるなって、クーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "アハハ！だってちゃんと受け止め{n}てくれるんだもーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_0@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こわいもの知らずなんだから、{n}もぅ）{H}",
+   "en": ""
+  }
+ ]
+}

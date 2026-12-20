@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom3Shino_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、むささび屋は閉まってるな。{n}ということは上で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "どうした千夜。{n}俺の誘いを拒む気か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ゲゲッ、牙神幻十郎だ！{n}本当に来てたんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "よしとくんな。ここは肌を売る場所{n}じゃねぇんだ。女を抱きたいなら{n}ヨソをあたっておくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "貴様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（げ、幻十郎を怒らせてる！{n}死んじゃうよぉ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0001E4_0",
+   "addr": "0x0001E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "幻十郎を呼ぶ",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0001E4_1",
+   "addr": "0x0001E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "千夜を呼ぶ",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと、幻十郎さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ム……貴様は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "嫌がってるのに、ムリヤリは{n}よくないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……まだ斬られ足りぬようだな、{n}殺ス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひぇぇぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那、身をていしてあちきを{n}助けてくれるなんて……。{n}旦那のことは一生忘れないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "勝手に殺さないでくれよ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと、千夜さん、こっち！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ああ、なんだい。{n}じゃあ幻十郎さん、ちょいと御免よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "フンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那、何の用で？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、千夜さんが困ってたから、{n}思わず呼んでしまっただけ{n}なんだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あちきを助けるなんて百年早いよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "（……ありがとう、助かったわ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L04@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……今、なんて？{H}",
+   "en": ""
+  }
+ ]
+}

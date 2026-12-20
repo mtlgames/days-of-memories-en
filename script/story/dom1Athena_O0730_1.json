@@ -1,0 +1,256 @@
+{
+ "file": "Script/dom1Athena_O0730_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_O0730_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ……。えーっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "きみ！こっちやこっちや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "助かるで。まだ見つからんし、{n}ケータイもつながらんねん、{n}アテナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……。いったい、どんな{n}状況でいなくなったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "今朝や。夜通しの打ち合わせが終{n}わって、アテナとワイは食堂で朝食{n}を食べとったんや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "そのときアテナが{n}「化粧なおしに行く」ゆうて席を{n}立って、それっきり……{H}今までこんなこと一度もなかった{n}のに、どこに行ったんや～！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何者かに誘拐されたってことは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "もちろんそのケースも考えてる。{n}でも今ンとこそんな連絡は{n}ないし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アテナ……いったい何やってん{n}だ！何があったんだよ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "アテナはなんでも気のきく賢い子{n}や。ワイへの連絡を欠かしたこと{n}なんて一度もない{H}そんなアテナに何が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……そうだ。アテナなら、誘拐し{n}ようなんて悪意を持ってるヤツ、近{n}づいてきただけでわかるはずだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誘拐なんかじゃない。さらわれたん{n}じゃないとしたら……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いなくなる前に、何か変わったこと{n}はありませんでしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "いや、いつも通りモーニングを食べ{n}とった。あと、ケータイでメール{n}チェックしとったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "メール……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "友達からやな。『おはよう』とか{n}『コンサートがんばって』とか{n}書いてあったわ{H}隣で食べとったから、チラっと{n}見えてん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "普通のメールですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "あぁ、あたりさわりない文章や。{n}……あぁ、あと、よくわからん{n}のもあった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よくわからん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "『河原の話を聞いた』って書いて{n}あったわ。まぁ、学校の友達みたい{n}やから、どーでもええ話やろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（河原の話……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_1@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "file": "Script/dom2Athena_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_L10@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮！？{n}どうしたんだよ、{n}こんなとこにひとりで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ごめん、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……この前のこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ。気にするなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……あの、大地って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕も思い出したよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだよ、あの頃、麻宮には{n}僕なんかより親しいクラスメイトが{n}いたよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "村上大地っていう男だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "幼馴染だったんだろう？{n}清嶺学園を卒業して、{n}オーストラリアに行ったって{H}聞いて以来忘れてたけど、でも、{n}どうしてそいつの名前が突然？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……誰にでも言い間違えることぐら{n}いあるよ。そんなことで帰らなくっ{n}たって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "違うの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ただの幼馴染なんかじゃ{n}なかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "好きだったの、わたし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "大地も同じだった。{n}わたしたち、離れてたけど心は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……でも、ダメになっちゃったの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……別れちゃったんだ、わたしたち{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "1年前、大地から別れたいって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、麻宮がフラれるなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "付き合いだしてすぐ離れ離れになっ{n}ちゃったから、恋人同士なんて言え{n}なかったかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "でも、わたしは平気だった。{n}どこにいたって、何をしてたって、{n}大地の心がわかったもの{H}さみしくなんかなかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "いつも大地の心が、わたしの支え{n}だった。でも、そう思ってたのは{n}わたしだけだったみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "大地は何も感じないし、離れてたら{n}いないも同然だもんね。ひとりで{n}安心してたわたしが悪いんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……じゃあ、今は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう連絡も取ってないし、{n}何もわからない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あれから何も感じなくなっちゃっ{n}た、わたし……。ただ、笑顔で{n}歌って踊る、お人形さんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ごめんなさい、{n}突然こんな話して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "忘れようと、いっぱい仕事した。{n}考える間を与えないように、{n}芸能活動に打ち込んだわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "だけど……やっぱり忘れられ{n}ないね。{P11}くんを大地と{n}間違えるなんて、最低……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "嫌いになったでしょ？わたしのこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんの優しさに逃げて{n}たんだよ、わたし。{n}ひどいよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000918",
+   "addr": "0x000918",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、迷惑かけないから。{n}わたしの休みももうすぐ終わり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "また、仕事ばかりのアイドル・麻宮{n}アテナに戻るから、安心して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@0009C8",
+   "addr": "0x0009C8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "それだけ言いたかったの。{n}{P11}くん、ありがとう。{n}さよなら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待てよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000A2C_0",
+   "addr": "0x000A2C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "元気出せよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000A2C_1",
+   "addr": "0x000A2C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "さよならなんて嫌だ",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000A68",
+   "addr": "0x000A68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "元気、出せよ。そんな悲しい顔で{n}さよならなんて、言うなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000ABC",
+   "addr": "0x000ABC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000AD8",
+   "addr": "0x000AD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕の知ってる麻宮アテナは、{n}いつも元気だぞ？{n}そんな暗い顔じゃないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000B38",
+   "addr": "0x000B38",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}くん。{n}やっぱり{P11}くんは優しいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000B90",
+   "addr": "0x000B90",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたし、この街で{P11}くんに{n}再会できて、よかった……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000BE0",
+   "addr": "0x000BE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さよならなんて嫌だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000C2C",
+   "addr": "0x000C2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "間違えてもいいよ。{n}僕のこと、そいつと重ねて{n}見ても構わない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000C78",
+   "addr": "0x000C78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だけど、さよならなんて言うなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000CA4",
+   "addr": "0x000CA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悲しい過去なんて誰にでもある。{n}無理に忘れようとするな。{n}そのままでいいんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000D10",
+   "addr": "0x000D10",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000D28",
+   "addr": "0x000D28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから、さよならなんて言うな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000D54",
+   "addr": "0x000D54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "このままお別れなんて、{n}麻宮が耐えられても、{n}僕が耐えられないから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000DA8",
+   "addr": "0x000DA8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000DC0",
+   "addr": "0x000DC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめん、わがままだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000DE8",
+   "addr": "0x000DE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなこと言われても、{n}迷惑だろうけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000E2C",
+   "addr": "0x000E2C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000E48",
+   "addr": "0x000E48",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたしも、ちょっとわがままに{n}なってもいいかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L10@000E88",
+   "addr": "0x000E88",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なんだか、{P11}くんから離れ{n}られないみたいだから……{H}",
+   "en": ""
+  }
+ ]
+}

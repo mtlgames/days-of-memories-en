@@ -1,0 +1,154 @@
+{
+ "file": "Script/dom1Kasumi_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（香澄だ。{n}相変わらず稽古熱心だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、先輩！いよいよ今日ですね、{n}きもだめし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでそんなに嬉しそうなんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたしホラー映画が大好きなん{n}です。先輩も行きますよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしようかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000160_0",
+   "addr": "0x000160",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "行く",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000160_1",
+   "addr": "0x000160",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "行かない",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行こう……かな。{n}でもきもだめしってなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わかりました。{n}そんなに怖いのなら、わたしが{n}付いて行ってあげます{H}今日の夜、ここで待ってますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（行っちまった……まぁいいか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺はやめとくよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そうですか。怖いのであれば、{n}やめておくべきですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰も怖いとは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いいんです。いかに男子といえ{n}ども、おばけは怖いものです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L02@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんか勝手に納得しちゃったな）{H}",
+   "en": ""
+  }
+ ]
+}

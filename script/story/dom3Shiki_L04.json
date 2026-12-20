@@ -1,0 +1,384 @@
+{
+ "file": "Script/dom3Shiki_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L04@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "放っておいて……私を必要とする人{n}なんていないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何だ何だ……もめ事か？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん……と、ナコルル？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ、{P22}さん！{P22}さんからも{n}言ってあげてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺に何を言えというんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "この世界に必要ない人など{n}いないということを、{n}色さんに教えてあげてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺が！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000220_0",
+   "addr": "0x000220",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わ、わかった",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000220_1",
+   "addr": "0x000220",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "む、無理だ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……わ、わかったよ。{n}え～ゴホン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、この世に必要のない人間{n}なんていないんです{H}すべての人に何らかの使命があり、{n}人は皆、それを全うするために{n}生きてるんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あなたの使命は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなたの生きる意味は何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……えっと、それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……すまん、ナコルル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "なくてはならないものなど……{n}この世界には存在しないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、何てことだ……俺は自分が{n}何のために生きてるのかもわかって{n}なかったのか……参ったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……む、無理だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺自身が必要とされているか{n}どうかもわからんのに、{n}そんな無責任なことは言えん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかし、だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は色さんがいなくなると寂しい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから、色さんを必要としてる{n}人間が、少なくともここに{n}ひとりはいるってことだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私は……必要？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "必要だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そうです、必要ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L04@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（は、恥ずかしいことを{n}叫んでしまったな……）{H}",
+   "en": ""
+  }
+ ]
+}

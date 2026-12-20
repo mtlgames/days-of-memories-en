@@ -1,0 +1,394 @@
+{
+ "file": "Script/dom3Nakoruru_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_L05@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "とぅーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぉ、{n}何ともめずらしい取り合わせだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ええ、ママハハもすっかり{n}チャンプルのことが{n}気に入ったみたいで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "チャンプル……うれしそう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それにしてもふたりとも、{n}お供が変わってるよな。{n}鷹ともののけとは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "チャンプルはもののけ{n}なんかじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ご、ごめん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "おそろしいもののけの気は……{n}山の向こうから感じます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、そうなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "ううん……あやかしは、{n}町にひそんでいる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "町に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "いいえ、向こうです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "絶対に……あっちよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁまぁ、落ち着いて。{n}ほんとにそんなのがいるかどうか、{n}俺が確認してくるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "どちらを確認しに行くんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0003A0_0",
+   "addr": "0x0003A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "町の方",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0003A0_1",
+   "addr": "0x0003A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "山の方",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、町の方へ行ってみるかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……そうですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、落ち込んでる？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、じゃあ、{n}ちょっと見に行ってくる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっと……あやしい奴は、と{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "旦那様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはか。{n}どうしたんだ、こんなところで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "晩ごはんのお買い物です。{n}すぐに仕度をしますから、{n}いっしょに帰りましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。帰ろうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あやかしは……いなかったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、山の方へ行ってみるかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……嫌い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？え？{n}俺、何かまずいこと言ったか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、まぁとりあえず{n}山の方を見てくるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さてさて……何か出るかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ぐへへへへ……うま、うま……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "いだだぎまぁず！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何だ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@000784",
+   "addr": "0x000784",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L05@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただならぬ気配を感じたんだが……{n}気のせいか{H}",
+   "en": ""
+  }
+ ]
+}

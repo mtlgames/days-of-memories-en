@@ -1,0 +1,424 @@
+{
+ "file": "Script/dom3Saya_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザワザワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだ？{n}今日はやたら人が多いな。{n}何かはじまるのか……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "お、{P22}じゃないか！{n}こっち空いてるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、覇王丸さん。{n}それに、牙神幻十郎……！？{n}これは何の騒ぎですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "何って、おめぇさん、{n}知らずに来たのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パァン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "みんな、待たせたねっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……サヤさん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんという格好！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（これは……賭博！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "どちらさんも、ようござんすか？{n}{W}ようござんすね？{n}{W}入ります……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カラカラ……シュタッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "さぁ～、張った張った！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "半だっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "丁！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "{P22}、てめぇはどっちだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000360_0",
+   "addr": "0x000360",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "半",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000360_1",
+   "addr": "0x000360",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "丁",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、半！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……パカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……ピンゾロの、丁{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "くそっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……フッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "コラ～！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっとぉ！むささび屋の二階で{n}バクチは禁止って言ったでしょ！{n}みんな、つまみ出すよっっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、めざといわね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんで俺まで～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、丁！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……パカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……ピンゾロの、丁{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "くそっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……フッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ちょいとっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "蜜蜂屋はいつから賭場に{n}なったんだい？{n}みんな、とっとと出ていきな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "マァ、バレちゃったわ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L03@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひ、ひぃ～{H}",
+   "en": ""
+  }
+ ]
+}

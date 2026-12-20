@@ -1,0 +1,524 @@
+{
+ "file": "Script/dom1Yuri_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_L09@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（誕生日を祝ってくれるって、{n}本当かな……ドキドキ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、こんにちはー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パンッ☆　パン☆　パン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "おめでとー、{P22}くーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、クラッカーか……。ユリさん、{n}ほんとうに誕生日の用意して{n}くれたんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "モチロン！{P22}くんの誕生日、{n}祝わないワケないッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかもふたりっきりだなんて……{n}サイコーだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "だ～れがふたりっきりだってぇ？{n}{P11}～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレ様のことを忘れてもらっちゃぁ{n}困るぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂……。たのむから帰ってくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "アホか！今日7月24日、何の日か{n}知らねぇのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？だから俺の生まれた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレ様の誕生日なんだよ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げぇ！？海堂と同じ誕生日かよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ふたりともおめでとー！{n}今日は3人でお祝いね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ガーン！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレだってテメーとの合同を{n}ガマンしてんだぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "3人で楽しもうねー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くっ……しかたない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "カレーをつくったから、{n}仲良く食べよう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、もっとそっち行けよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえこそ、もっと離れろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "んじゃ、いっただっきまーす！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "あまっっっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ユリ特製の甘口カレーだよ！いっ{n}ぱいあるから、残さず食べてね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "は、はい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000610_0",
+   "addr": "0x000610",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "後片付けする",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000610_1",
+   "addr": "0x000610",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "おかわりする",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぱくぱく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごちそうさま！俺、片付けます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、点数かせごうと{n}しやがって、もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん、もういいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。もう胸がいっぱいっていうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "もっと食べないとダメだよ！{n}{P22}くんは小食だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレなら大盛り3バイはいけるぞ、{n}オレの勝ちだな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "男の子はそれっくらいないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまった。逆効果か……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ばくばくばくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おかわり！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん、はやーい！{n}うれしいッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、無理しやがって、もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0008A4",
+   "addr": "0x0008A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん……。その、今日は3人{n}だったけど、今度はふたりっきり{n}で祝ってくれませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "どさくさにまぎれてナニ言って{n}やがんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000940",
+   "addr": "0x000940",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "いいよ！明日のお昼だったら空い{n}てるけど？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000978",
+   "addr": "0x000978",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあそれで！{n}ネオジオランドで遊びましょう！{n}パーッと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……でもいいの？あたしみたいに、{n}女の子らしくない奴と……デート{n}とか……ごにょごにょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000A44",
+   "addr": "0x000A44",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ア、アハハ！じゃ、待ち合わせ！{n}あ、おかわりも、残さず食べてね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L09@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "押忍！{H}",
+   "en": ""
+  }
+ ]
+}

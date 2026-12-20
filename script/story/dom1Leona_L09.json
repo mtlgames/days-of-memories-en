@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom1Leona_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（誰だろう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ、どうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "誕生日だって聞いたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか。それで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "イリュージョンで、一緒に祝おうと{n}思って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000160_0",
+   "addr": "0x000160",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "一緒に行く",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000160_1",
+   "addr": "0x000160",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "断る",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お祝いしてくれんのか！？{n}サンキュー、行こう行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君。{n}お父さんもお待ちかねだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お父さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あなたは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "おお、来たか、{P11}君。{n}さあ、座りたまえ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふたりきり、ってわけじゃないん{n}だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ごめんなさい。父が、あなたのこと{n}を気に入ったようなの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そう……光栄だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちょっと残念だったけど、ふたり{n}のおかげで楽しい誕生日を過ごすこ{n}とができた……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L09@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（悪いことしたな……）{H}",
+   "en": ""
+  }
+ ]
+}

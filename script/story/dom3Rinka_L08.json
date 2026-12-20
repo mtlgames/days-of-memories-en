@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom3Rinka_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_L08@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おっ、凛花も今からごはんかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うん、おなか減っちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ねぇ{P22}、何かおごってよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、なんでそうなるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "いいじゃん！{n}{P22}にご褒美もらったって{n}いいだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご褒美？それって、この前の試合の{n}ことか？はは、子どもみたいに{n}喜んで、かわいいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "も、もぉ！からかうなよ！{n}男ならだまってごちそうしろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……こんなに浮かれてる凛花、{n}はじめて見るなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000240_0",
+   "addr": "0x000240",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "おごる",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000240_1",
+   "addr": "0x000240",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "おごらない",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "がんばったもんな。よし、なんでも{n}好きなの頼んでいいぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "やったぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい、鉄之介にもね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ちょっと、おねぇさ～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "はいはい、お決まり？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "このお店のおすすめは？{n}今日は{P22}のおごりなのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あら、ずいぶんと気前がいいのね。{n}だったら、これね！むささび屋の{n}究極奥義『豪華絢爛うどん』よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "じゃ、それ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、俺も……、{n}って一番高い料理じゃないか！{n}くぅ、やられた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "厳選素材たっぷりの、至高の{n}おうどんよ。凛花ちゃん、{n}味わって食べてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、女って……。{n}ま、いいか。凛花も嬉しそうだし）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お金、厳しいんだよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "普通は良いことのあった方が{n}おごるってもんだぞ？凛花{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……ケチ！もぉいいよ、フンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L08@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あちゃ、いつもの機嫌に{n}戻っちゃったよ。{n}でも、お金は大事だしなぁ……）{H}",
+   "en": ""
+  }
+ ]
+}

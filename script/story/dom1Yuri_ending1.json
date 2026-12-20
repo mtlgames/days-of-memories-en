@@ -1,0 +1,626 @@
+{
+ "file": "Script/dom1Yuri_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_ending1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{P22}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ、ユリさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "よかった！{P22}くん……助けてく{n}れてありがとう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……？あ、ビッグが倒れてる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂！おまえ、大丈夫かよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ、このザマだけどな、オマエの{n}ケガよりマシだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺……？あ、イテテ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "動かないで{P22}くん！{n}ひどいケガなんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん…………ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、助けるって言ったのに、{n}ぜったいに助けるって言ったのに、{H}けっきょくあいつを倒すことが{n}できなかった……。",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またユリさんに助けられちゃっ{n}た……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……こんな情けない男、ユリさん{n}嫌いですよね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あ、あたしこそ……やっぱりダメ{n}だったっチ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "女の子らしくしようと思って{n}がんばったのに、今度の今度こそ{H}ちゃんと女らしくしないといけない{n}って思ったのに、けっきょく自分で{n}倒しちゃって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……プッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "なっ……笑うなんてヒドイッチ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめんなさい！{n}だって、変なこと考えてるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "変なこと！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だってそうでしょ？俺はいつも{n}元気なユリさんが好きだから{n}デートを申し込んだんです{H}おとなしいユリさんなんて{n}魅力ないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女らしくする必要なんてないです{n}よ。いつも十分……その……{n}魅力的なんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "もぉー、照れるッチ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんが必死にあたしのこと{n}助けようとしてくれたから、ビッグ{n}を倒すことができたんだよ！{H}{P22}くんが来なかったら、{n}あたし助かってなかったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うわーん、うわーん、{n}{P22}くんが目覚めて{n}よかったよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000874",
+   "addr": "0x000874",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅうっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イテテ！そ、そんな抱きしめたら{n}痛いですよ！イテテ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}……くやしいけどテメー{n}にはかなわないみたいだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000954",
+   "addr": "0x000954",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして8月……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000998",
+   "addr": "0x000998",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪チリン・チリン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "急がないと、稽古に遅れるッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待って下さいよ、ユリさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ほらほら、早く後ろに乗った！{n}いつまでもデート気分じゃ{n}ダメだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000A5C",
+   "addr": "0x000A5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはユリさんでしょ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "普段は恋人同士でも、道場に着いた{n}ら師範と門下生だからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000ACC",
+   "addr": "0x000ACC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなのはいまだけですよ。{n}俺、すぐにユリさんより強く{n}なりますからっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000B20",
+   "addr": "0x000B20",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "たのもし～！じゃー、それまでは{n}{P22}くんのことはあたしが{n}守ってあげるね！{H}刃向かうヤツは、{n}バビッとやっつけちゃうぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000BA8",
+   "addr": "0x000BA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はあ、俺の負けですよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "よゆうッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000BF0",
+   "addr": "0x000BF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……それより、この自転車どう{n}したんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000C2C",
+   "addr": "0x000C2C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ん？前から使ってる自転車だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000C58",
+   "addr": "0x000C58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "前のって……たしか完璧に壊れてま{n}したよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000C94",
+   "addr": "0x000C94",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000CC0",
+   "addr": "0x000CC0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000CE8",
+   "addr": "0x000CE8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "イテテテ……。またやっちゃった！{n}だいじょうぶ、{P22}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000D30",
+   "addr": "0x000D30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、この痛みが愛なのか……？{n}これが愛の修行なのか！？{n}お、押忍！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000DFC",
+   "addr": "0x000DFC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "全エンディングコンプリート{n}しやがったな！{H}さすがはオレ様のライバルだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_ending1@000E60",
+   "addr": "0x000E60",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "おめでとー！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "file": "Script/dom1Jenny_O0729_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0729_1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ンーッ、ここは風があってキモチ{n}イーわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どうしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ウン？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "学校に行かずにこんなところ歩い{n}て、今日は練習しないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……あのね、じつは練習の前に{n}{P22}にはなしたいことが{n}あるの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "話したいこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}、アタシのことナニも知ら{n}ないでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あぁ、考えたら知り合ってひと{n}月も経ってないんですよね、俺達{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "どーしてアタシが日本で教育実習し{n}てるかなんて知らないわよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だって、教えてくれないから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシね……イギリスで生まれた{n}の。けっこー大きな家に生まれて、{n}自由で満たされた生活をしてたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "金持ちの家ですか。いいですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "でもずっと考えてた。……アタシ、{n}なんで生きてるんだろう。なんのた{n}めに生まれてきたんだろうって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大きな疑問ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "不満なんてなかった。イヤなコトな{n}んてナニひとつなかったけど、楽し{n}いコトもなかったの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "楽しいこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "だから家を飛び出して、日本に来た{n}のよん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？唐突ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "だって、イヤなコトも楽しいコトも{n}ない生活なんて生きてるイミないも{n}の！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そーかもしれないけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ひとりで日本に来て、笑ったり怒っ{n}たり泣いたりの連続だったわ！{n}毎日ナニが起こるかわからない{H}アタシ、はじめて生きてる実感が{n}湧いたの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "スリリングでエキサイト、ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーよん！音楽に出会って、仲間{n}に出会って、イキガイを見つけた！{n}いまは毎日が楽しいわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、楽しそうなのは伝わってき{n}ますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシにしかできないコトをやっ{n}て、みんなをおどろかせたい！{H}あたらしいコトをドンドンやって{n}いきたいの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ……ジェニーの夢は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イッパイあるわよん！{n}バンドでデビューして{n}世界ツアーやりたいし、{H}それからハリウッド女優に転向{n}ってゆーのもすてがたいし、{H}チャント教師になって{n}{P22}みたいな子をビシバシ{n}きたえたいしね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それが昨日言ってた秘密ですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーよん！世界はひろいんだから、{n}やれるコトぜーんぶやらないと{n}もったいないじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なるほど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "だから、{P22}をみてると、むかしの{n}アタシみたいに思えたの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "むかしのジェニー？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "不自由も不満もない生活で、イキガ{n}イをみつけてなかったでしょ？{n}だから気になったよん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000978",
+   "addr": "0x000978",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだったんですか……。そんな風{n}に気にかけてくれてたなんてわから{n}なかったです。{n}ただ、はしゃぐことが好きなんだと{n}ばっかり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "なんですってぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000A34",
+   "addr": "0x000A34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやその……。じゃあ、俺まんまと{n}ジェニーの誘いにかかって、バンド{n}にハマっちゃったんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000AAC",
+   "addr": "0x000AAC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}、いま楽しい？{n}イキガイ感じてる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000AE0",
+   "addr": "0x000AE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！もっともっとベース上手く{n}なって、はやく大会に出たいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000B3C",
+   "addr": "0x000B3C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフ～！じゃー今日も猛トックン{n}よーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_1@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  }
+ ]
+}

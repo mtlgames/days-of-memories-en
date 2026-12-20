@@ -1,0 +1,593 @@
+{
+ "file": "Script/dom2Orochi_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_S04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっぱり、ほたるはいないか……{n}いや、ほたるだけじゃないな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさんも、キサラも、{n}フィオも、巳沢さんも……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あら、誰かお探しかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……秘書ズのおふたり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "難しい顔をしてるわねぇ。{n}悩んで、傷ついて、走り回って{n}疲れて、それでも報われない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……ああ、かわいそうな自分！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なにを言ってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "お前は余計なことに首を突っ込んで{n}、無駄なことをしているんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……おふたりは、{n}なにか知っているんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、お姉さんたちはなんでも{n}知っているのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なら、教えてください。{n}今回のこと、どうすれば{n}終わるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ウフフ……まだ始まったばかり{n}じゃない。せっかちな子ねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "当てもなくさまよって、{n}ヒーローにでもなったつもりか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "お前にはなにも止められないし、{n}なにも護れやしない。自己満足が{n}終わったらさっさと帰るんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……僕は、たしかに誰も{n}護れなかった。{n}弱くて、臆病で、ダメな奴です{H}でも、みんなを助けることが{n}できるんだったら、{n}なんだってやります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "きれいごとはよしなさい。じゃあね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……待ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あら、また来たの？{n}悪いけど、あなたと話すことは{n}もうないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私たちは……あなたの側の人間では{n}ないのだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……オロチの末裔{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "フ……やはり余計なことに{n}首を突っ込み過ぎているようだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "よしみだ、今のは聞かなかったこと{n}にしてやる。力なき者は去れ{H}それが私たちのお前への{n}最大の譲歩だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あなたは自分のことだけ考えて、{n}なにも知らない顔で今まで通りの{n}生活を続ければいいのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぼ、僕は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "さようなら、{P11}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "{P11}……お前、何度言ったら{n}わかるんだ？{n}手を引けと言ってるだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000884",
+   "addr": "0x000884",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "引けません……！{n}みんな、僕の大切な人たちなんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "一番大切なのは誰なの？{n}その子だけ助けてあげましょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000918",
+   "addr": "0x000918",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "一番なんて……決められません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そう？それじゃあ、恋人とあなた{n}の妹。どちらか一方だけ助けてあげ{n}ると言ったら、どちらを選ぶ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0009B0_0",
+   "addr": "0x0009B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "恋人",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0009B0_1",
+   "addr": "0x0009B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "妹",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0009B0_2",
+   "addr": "0x0009B0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "両方",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "恋人……かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "アハハ！やっぱり優劣がつくのね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "しかも、家族より自分の恋心を{n}優先するなんて……{n}ずいぶん傲慢だこと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そんなものよ。{n}誰もが一番なんてありえない。{n}やっと本音が出たじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000B0C",
+   "addr": "0x000B0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "妹……かな。家族だし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000B40",
+   "addr": "0x000B40",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "ハハハ、{n}ようやく本音が出たようだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "しかも、優先するのは自分の身内か{n}。わかりやすいことこの上ない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000BC0",
+   "addr": "0x000BC0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "いくら善人を気取ろうが、{n}人は等しく並び立ちはしないんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000C38",
+   "addr": "0x000C38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕の、本音……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000C54",
+   "addr": "0x000C54",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そうよ、それがあなたの本音{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000C7C",
+   "addr": "0x000C7C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "誰かのために誰かを捨てられるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000CAC",
+   "addr": "0x000CAC",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "だが、それが人間というものだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000CD8",
+   "addr": "0x000CD8",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "理想を語るだけの愚か者よりは、{n}よほど美しく見える{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000D18",
+   "addr": "0x000D18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……僕は、僕は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、じゃあね、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000D5C",
+   "addr": "0x000D5C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "なかなか楽しかったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000D98",
+   "addr": "0x000D98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（僕は、無力なのか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000DCC",
+   "addr": "0x000DCC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そんなの、選べませんよ。{n}両方とも助けたいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000E18",
+   "addr": "0x000E18",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……どこまでもきれいごとを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000E40",
+   "addr": "0x000E40",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "お前と私たちは、とことん{n}相容れない存在のようだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000E80",
+   "addr": "0x000E80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だって、誰も見捨てられるわけ{n}ないじゃないですか……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000EC4",
+   "addr": "0x000EC4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "黙りなさい！誰ひとり護れない{n}弱者が、誰も捨てないなどと口に{n}するものじゃないわ。不愉快よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "お前は結局、語る理想に見合う{n}力など持たない愚か者だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000F70",
+   "addr": "0x000F70",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "私たちは愚か者と話す舌は持たん。{n}さっさと消えろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_S04@000FB0",
+   "addr": "0x000FB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  }
+ ]
+}

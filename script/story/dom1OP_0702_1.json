@@ -1,0 +1,636 @@
+{
+ "file": "Script/dom1OP_0702_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1OP_0702_1@000024",
+   "addr": "0x000024",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……………………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……んんー。あー、{n}もう朝かぁ……。げ、俺、{n}制服のまま寝てるじゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰だこんな時間に。またアテナか？{n}はいはい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "おはよう、{P22}君！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あー……、えーっと、昨日の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "舞よ、もう忘れたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえいえ、そんなことは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そっか。昨日から、壁1枚向こう{n}にこの人が住んでるんだった{H}もう、ひとりでマンガ読んで大笑い{n}とかできねーなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君、昨日はありがとう。{n}これ、引っ越しのあいさつと感謝の{n}気持ち。受け取って？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、なんですかこれ。扇子？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ええ！これからどんどん暑くなる{n}から、それで暑さをしのいでね{H}じゃあ、学校に気をつけて{n}いってらっしゃい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（朝から元気な人だなぁ……。{n}しかし、引っ越しの挨拶に「扇子」{n}とは、ちょっと変わってる……{H}まぁ、夏だしなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じろじろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うーん、けっこう高そうな扇子{n}だな。光沢があって、紙も{n}上質っぽいし{H}……ん？{n}この柄の部分の模様、どこかで{n}見たことがあるような……{H}なんの模様だったかな、これ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ってしまった！{n}こんなことしてる場合じゃない！{n}また遅刻する！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャリ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダダダ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんとか今日も間に合ったぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "よかったわね、間に合って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、なんとかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あー、{P22}。{n}昨日から着替えてないでしょー？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……。相変わらずめざといな、{n}アテナは。しかたないんだ、{n}昨日は大変だったんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "大変って、なにが？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "気が向いたら話すよ。{n}思いだすだけでめまいがする{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}ったら、もう夏バテ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、似たようなもんだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もぅ、だらしないんだから。{n}あ、もう先生来るね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000898",
+   "addr": "0x000898",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0008C4",
+   "addr": "0x0008C4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "グンモーニン☆{n}みんな、ちゃんと起きてるーん？{H}ねむそうな子は、ジェニーの{n}パンチでバッチリ目覚めさせて{n}あげるわよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@00094C",
+   "addr": "0x00094C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "今日から担任のセンセイに{n}代わって、ジェニーが朝のＨＲを{n}つとめることになりました！{H}みんな、ちゃんと{n}ついてきてねーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こいつ、このクラスをのっとる{n}気かよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "さ・ら・に、今日はもうひとつ{n}うれしいニュースがあるわよん！{H}みんなに、かわいい転校生を{n}ショウカイしちゃうわねー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（転校生？こんな時期に？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000AD8",
+   "addr": "0x000AD8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "はいってきてー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000AF8",
+   "addr": "0x000AF8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000B1C",
+   "addr": "0x000B1C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000B64",
+   "addr": "0x000B64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000B80",
+   "addr": "0x000B80",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "さぁ、みんなにアイサツしてねっ！{n}元気よくぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000BBC",
+   "addr": "0x000BBC",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000BE4",
+   "addr": "0x000BE4",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "レオナ・ハイデルンです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000C08",
+   "addr": "0x000C08",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "みんな、聞いた？{n}新しいお友達のレオナよ！{n}なかよくしてねーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000C58",
+   "addr": "0x000C58",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000C70",
+   "addr": "0x000C70",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ジャ、ＨＲをはじめるわん。{n}レオナの席は、あのうしろの{n}空いてる席ね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000CC4",
+   "addr": "0x000CC4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000CF0",
+   "addr": "0x000CF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000D0C",
+   "addr": "0x000D0C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "（ずいぶんおとなしい子だったね）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000D3C",
+   "addr": "0x000D3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000D58",
+   "addr": "0x000D58",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "（{P22}？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000D70",
+   "addr": "0x000D70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、いや。なんでもない……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000D9C",
+   "addr": "0x000D9C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_1@000DB8",
+   "addr": "0x000DB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あの子……）{H}",
+   "en": ""
+  }
+ ]
+}

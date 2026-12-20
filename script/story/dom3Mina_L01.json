@@ -1,0 +1,364 @@
+{
+ "file": "Script/dom3Mina_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガヤガヤ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ？妙に騒がしいようだけど{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 131,
+   "speaker": "町人１",
+   "box": "dialogue",
+   "jp": "おい見ろよ、ありゃ異国者じゃ{n}ねぇか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 132,
+   "speaker": "町人２",
+   "box": "dialogue",
+   "jp": "おう、間違いねぇ。なんだって{n}こんなとこにいやがるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 133,
+   "speaker": "町人３",
+   "box": "dialogue",
+   "jp": "しっしっ、とっとと消えやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ミナとチャンプルじゃないか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そうか……異国の人間だから、{n}奇異なものを見る視線にさらされて{n}いるんだな。かわいそうに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0001F8_0",
+   "addr": "0x0001F8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ミナに話しかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0001F8_1",
+   "addr": "0x0001F8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "町人をいさめる",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おーい、ミナ、チャンプルー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はふたりで買い物か？{n}よかったら俺も連れていって{n}くれないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……わたしに、近寄らないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁそう言わずに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "きらい、キライ、みんな大ッ嫌い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ミナー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ～行ってしまった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 131,
+   "speaker": "町人１",
+   "box": "dialogue",
+   "jp": "おい、この野郎、あの女の仲間じゃ{n}ねぇのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 132,
+   "speaker": "町人２",
+   "box": "dialogue",
+   "jp": "ああ。ここらじゃ見ねぇ面だしな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あれ、もしかして俺まで{n}奇異な目で見られてる？{n}参ったな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そのへんにしておくんだな。{n}大の大人が若いおなごを相手に、{n}ほめられたものじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 131,
+   "speaker": "町人１",
+   "box": "dialogue",
+   "jp": "あぁん！？なんだてめぇ！{n}てめぇもこの女の仲間か！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 132,
+   "speaker": "町人２",
+   "box": "dialogue",
+   "jp": "ここらじゃ見ねぇ面だな。{n}余計な口出ししやがると{n}ただじゃすまねぇぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はただ、見苦しいまねはやめて{n}おいたほうがいいと言ってるだけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 131,
+   "speaker": "町人１",
+   "box": "dialogue",
+   "jp": "言わせておけばこの野郎！{n}やっちまえ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 132,
+   "speaker": "町人２",
+   "box": "dialogue",
+   "jp": "おう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ、",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 131,
+   "speaker": "町人１",
+   "box": "dialogue",
+   "jp": "うわー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 132,
+   "speaker": "町人２",
+   "box": "dialogue",
+   "jp": "て、てめぇ、覚えてやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やれやれ、困った人たちだ。{n}……あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L01@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナとチャンプルがいない……{n}どこかへ行ってしまったかな？{n}働き損ってやつか……ふぅ{H}",
+   "en": ""
+  }
+ ]
+}

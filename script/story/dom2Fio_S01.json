@@ -1,0 +1,376 @@
+{
+ "file": "Script/dom2Fio_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_S01@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ、神楽神社で何してるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "夏祭りの準備です！{n}もうすぐですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大変だな。{n}僕に手伝えること、ある？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんな！{P22}さんのお手をわずら{n}わせるなんて、申し訳ないです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしてだよ。{n}友達なんだから当然だろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "でも、でも、はわわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はううう……メガネ、メガネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、何やってんだよ。はい。{n}もう、準備がんばれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はいぃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう、平気です！大丈夫です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夏祭りの準備、{n}がんばってるみたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "もちろんです！{n}フィオさん、{n}やる気まんまんですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、ひとりじゃ大変だろう？{n}手伝うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "はかどってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "雫さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くん、お手伝い？{n}優しいんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん……なんか怖くない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうして？{n}みんなでやればはかどるじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい！フィオさん大助かりです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なな、なんだぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう……ゲホゲホッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ！何したんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、{P22}さん！{n}お祭りの準備をしていたら、{n}ちょっと手違いで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "手違いで爆発させるなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "大丈夫です！{n}吹っ飛んだのはわたしの{n}道具だけですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "神社と周りは無傷です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはよかった……のかな？{n}とにかく、気をつけろよ。{n}フィオは心配だから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんなぁ！{n}わたしの心配なんて悪いです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何がどう悪いんだ？{n}道具なくなって、大丈夫なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "平気です！なれっこですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S01@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なれてるんだ……{H}",
+   "en": ""
+  }
+ ]
+}

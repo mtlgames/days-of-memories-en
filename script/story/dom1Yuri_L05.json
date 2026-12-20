@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom1Yuri_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_L05@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{n}稽古を受けに来てくれたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日は稽古じゃなくて……。{n}その、終業式だったんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "へー。明日から夏休みかー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなんです。{n}だから、どっか遊びに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ユリさんって、いつも道場と{n}バイトで、ぜんぜん遊びに{n}行ってないじゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから、夏休みなら俺いつでも空い{n}てるから、ユリさんの休みの日に、{n}いっしょに遊びたいなって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "ちょっと待てぇー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ま、またか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ユリ師範になれなれしくするんじゃ{n}ねぇよ！{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂……。おまえに関係ねぇだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ユリ師範がどれほど大変な日々を{n}過ごしてるかは、{H}優秀な門下生であるこのオレ様の{n}ほうがよく知ってるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったらなんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "部外者が口出すなって言ってんだ。{n}テメェはただ、デートがしてぇだけ{n}なんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00042C_0",
+   "addr": "0x00042C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "だまってろ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00042C_1",
+   "addr": "0x00042C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そんなんじゃねぇよ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うるせぇな、だまってろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハン、図星かよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やんのかよ、海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オゥ、望むところだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "コラーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "道場内でケンカは厳禁！{n}するなら外でしなさーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（せっかくユリさんを誘いに来たの{n}に、なんでこんなことになるん{n}だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなんじゃねぇよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……。{n}じゃあ、ほんとに純粋に、{n}遊びに誘ってくれたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ありがとー。じゃあ、夏休みに3人{n}で遊びに行くッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "えー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L05@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんで海堂といっしょに遊ばない{n}といけないんだよ！）{H}",
+   "en": ""
+  }
+ ]
+}

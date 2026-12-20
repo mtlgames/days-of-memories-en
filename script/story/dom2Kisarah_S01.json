@@ -1,0 +1,356 @@
+{
+ "file": "Script/dom2Kisarah_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_S01@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ナニボンヤリしてんのヨ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いったー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……って、キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハッ。{P22}クン、{n}暗い顔でどうしたの～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別に暗くないよ！{n}それに、{P22}クンじゃなくて{n}「先生」だろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "今は学校じゃないでしょ？{n}{P22}クンは昔から{P22}クンだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "てて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく、カバンで殴るなよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "かよわいレディが素手で{n}殴れるはずないでしょ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何もしてないのに……{n}乱暴なやつだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？あそこにいるのは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "やれやれ、困ったちゃんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ボクとお茶しようなんて{n}10年早いのヨ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アラ？{P22}クンじゃないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……キサラ、{n}またハデなことしてるなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ハデなコトってなぁに？{n}ボクは強引なナンパに{n}困ってただけだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこがだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あんまり手荒に断ってると、{n}いつか痛い目にあうぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハッ、そしたら{P22}クンが{n}助けてくれるんでしょう？{n}期待、してるからね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{n}あそこで大声でどなってるのは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ちゃんと約束したじゃない！{n}どーゆーことよ！{n}しんじらんない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アラ？{P22}クン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたんだよ。ケータイで{n}ケンカしてたみたいだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ケンカじゃないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "生徒会の会合があったんだけど、{n}来れなくなったって電話{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それであんなに怒ってたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "だって約束してたのよ！？{n}守れないなんてサイテーだワ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラは、ヘンなとこで{n}マジメだからなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクはいつだってマジメだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンだって、約束は{n}守るべきだって思うでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃそうだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_S01@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "だよね？{n}{P22}クンはマジメだって、ボク、{n}ちゃんと知ってるモンっ{H}",
+   "en": ""
+  }
+ ]
+}

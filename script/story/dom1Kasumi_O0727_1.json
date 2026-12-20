@@ -1,0 +1,1204 @@
+{
+ "file": "Script/dom1Kasumi_O0727_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_O0727_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて、何か知ってそうな人といえ{n}ば……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000098_0",
+   "addr": "0x000098",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "舞さんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000098_1",
+   "addr": "0x000098",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "キングさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000098_2",
+   "addr": "0x000098",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ユリさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00013C_0",
+   "addr": "0x00013C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "キングさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00013C_1",
+   "addr": "0x00013C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ユリさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0001B4_0",
+   "addr": "0x0001B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "舞さんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0001B4_1",
+   "addr": "0x0001B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ユリさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000228_0",
+   "addr": "0x000228",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ユリさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00026C_0",
+   "addr": "0x00026C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "舞さんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00026C_1",
+   "addr": "0x00026C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "キングさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0002E0_0",
+   "addr": "0x0002E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "キングさんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000328_0",
+   "addr": "0x000328",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "舞さんかな",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君、どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さんの実家って、華道の家元です{n}よね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そうだけど？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "華道の極意ってなんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "極意？う～ん……急に言われても{n}難しいわね。流派によっても違う{n}だろうし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "あ、でも昔お祖父さまが、“どの道{n}も、たどり着く場所はすべて無であ{n}る”って言ってたことがあったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無……ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "どうしてそんなこと聞くの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今度の武道天覧会で、どうしても{n}負けられない奴がいるからです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そっか、いよいよ{P22}君も本気に{n}なったのね。がんばって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩、どうしてあのようなことを{n}聞いたんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "華道も武道も同じ道だろ。何か{n}ヒントになることがあるんじゃ{n}ないかと思ってさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そんなものですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さあ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！そんないい加減な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな怒るなよ。{n}次、次行ってみよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ども、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ん、どうしたんだ？あらたまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさんに聞きたいことがあるん{n}ですが、藤堂竜白って人、{n}知ってますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000884",
+   "addr": "0x000884",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……藤堂って、香澄の？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい、わたしの父さまです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "まだ見つからないのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000934",
+   "addr": "0x000934",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いえ……見つかるには見つかったの{n}ですが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そう、訳ありか。それで、何が聞き{n}たいんだい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0009AC",
+   "addr": "0x0009AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄の親父さん、イリュージョンに{n}来たことってないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "本当ですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000A30",
+   "addr": "0x000A30",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ。でもけっこう前の話だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000A5C",
+   "addr": "0x000A5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よく覚えてますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000A88",
+   "addr": "0x000A88",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "印象的な人だったからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000AAC",
+   "addr": "0x000AAC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "と、言いますと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000ACC",
+   "addr": "0x000ACC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "夜にフラッとやってきて、最初は豪{n}快に笑いながら飲んでたんだけど、{n}だんだん無口になってね{H}どうしたのかなと思って声をかけた{n}ら、涙ながらに語り始めたんだ。{n}うん、最後は大泣きだったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000BA0",
+   "addr": "0x000BA0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さま……はしたない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000BD0",
+   "addr": "0x000BD0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そう言うなよ、香澄。お父さん、{n}香澄のことをずっと話してたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000C28",
+   "addr": "0x000C28",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたしのこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000C44",
+   "addr": "0x000C44",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あの子は誰よりも負けず嫌いで、{n}きっと強くなるって。ただ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000C90",
+   "addr": "0x000C90",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ただ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000CA4",
+   "addr": "0x000CA4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "優しすぎて最後の最後で人に気を{n}遣うところがあるのが心配だ、{n}って言ってたな{H}勝ちに徹しきれないって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000D18",
+   "addr": "0x000D18",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そ、そんなこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いや、いいんだよ、それで。その{n}優しさが、誰にも負けない強さに{n}変わることもある{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000D98",
+   "addr": "0x000D98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、俺も今のままの香澄でいいと{n}思う{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000DD8",
+   "addr": "0x000DD8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000DF0",
+   "addr": "0x000DF0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……それで、ふたりはお父さんの{n}思い出話を聞きに来たのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000E48",
+   "addr": "0x000E48",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、いえ、そうではなくて、{n}超重ね当てのことを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000E88",
+   "addr": "0x000E88",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "超重ね当て？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、藤堂流の奥義らしいんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000ED0",
+   "addr": "0x000ED0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そういえば……あの技さえ完成して{n}いれば、極限流などに遅れは取らな{n}かった、ってこぼしてたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000F3C",
+   "addr": "0x000F3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もっと詳しく技について話してま{n}せんでしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000F78",
+   "addr": "0x000F78",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いや、そこまでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000F9C",
+   "addr": "0x000F9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000FB8",
+   "addr": "0x000FB8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "すまないな、役に立てなくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@000FE0",
+   "addr": "0x000FE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、とんでもない！興味深い話が{n}聞けましたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00101C",
+   "addr": "0x00101C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうかい？それならいいけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001098",
+   "addr": "0x001098",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！こんなところに来て、{n}どういうつもりですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0010D8",
+   "addr": "0x0010D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、だって、俺の知り合いの中で{n}一番強いのってユリさんだし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001128",
+   "addr": "0x001128",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だからといって、極限流などに{n}助力を願うというのですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001170",
+   "addr": "0x001170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさんなら、香澄の親父さんの{n}果し合いを見てるかもしれない{n}だろ{H}何かヒントがもらえるんじゃ{n}ねえか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0011E8",
+   "addr": "0x0011E8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だからといって……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001230",
+   "addr": "0x001230",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "何を騒いでるの～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001250",
+   "addr": "0x001250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001268",
+   "addr": "0x001268",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "うむむ……極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001288",
+   "addr": "0x001288",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あれ、{P22}くんじゃない。{n}そっちの子は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0012C0",
+   "addr": "0x0012C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "藤堂香澄です！覚悟、よろしいか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0012F0",
+   "addr": "0x0012F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待て！ケンカ売って{n}どうするんだよ{H}今は打倒海堂が先だろ。{n}あいつの嫁さんになりたいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001368",
+   "addr": "0x001368",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "絶対にお断りです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001388",
+   "addr": "0x001388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ少し落ち着け{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0013B4",
+   "addr": "0x0013B4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0013CC",
+   "addr": "0x0013CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すみません、ユリさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0013F0",
+   "addr": "0x0013F0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ん、気にしてないよ！それより、{n}今日はどうしたの？ふたりでうち{n}に出稽古？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001448",
+   "addr": "0x001448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、似たようなもんなんです{n}けど、ちょっと聞きたいことが{n}ありまして{H}ユリさん、超重ね当てって{n}知ってます？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0014C4",
+   "addr": "0x0014C4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん、知ってるッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0014E8",
+   "addr": "0x0014E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～っ！！ほんとですか！？そ、{n}それで、どんな技だったんです！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001538",
+   "addr": "0x001538",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "わかんないッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001564",
+   "addr": "0x001564",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "極限流！{n}わたしたちを馬鹿にするな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001598",
+   "addr": "0x001598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、落ち着けって香澄。ユリさん、{n}どういうことです？さっき知って{n}るって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0015F4",
+   "addr": "0x0015F4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん、名前だけはね。その子のお父{n}さん、“超重ね当てー！”って叫ん{n}だまま止まっちゃったの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00165C",
+   "addr": "0x00165C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "どういうことです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00167C",
+   "addr": "0x00167C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "“うぬぬ、しまった。この技はまだ{n}未完成であったわ……”って言って{n}たよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0016E0",
+   "addr": "0x0016E0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さま……真剣勝負の場でなんと{n}いう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001718",
+   "addr": "0x001718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どんだけうかつだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001738",
+   "addr": "0x001738",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "すっごい気合いだったから、技が{n}完成してたらものすごいことに{n}なってたんだろうね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001798",
+   "addr": "0x001798",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0017B0",
+   "addr": "0x0017B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0017C4",
+   "addr": "0x0017C4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いくら極限流に馬鹿にされても、{n}わたしにはもう父さまを援護する{n}ことはできません……。無念です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001830",
+   "addr": "0x001830",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無念ですって……。俺もフォロー{n}できねえよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001868",
+   "addr": "0x001868",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001884",
+   "addr": "0x001884",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、こっちの話です。それより、{n}俺たち今、超重ね当てを体得するた{n}めのヒントを探してるんですけど、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0018F8",
+   "addr": "0x0018F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "果し合いを見てて何か気づいたこと{n}ってありませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@00193C",
+   "addr": "0x00193C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "気づいたことねぇ。なんか空気が{n}違ったよ{H}足元から風がまき起こるような……{n}相手の技を全部巻き込んじゃいそう{n}な、怖い風だったよぉ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@0019CC",
+   "addr": "0x0019CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさんが怖がるって……よっぽど{n}ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001A04",
+   "addr": "0x001A04",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "相手の気の流れを、自分の気で巻き{n}込んでいく感じで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001A48",
+   "addr": "0x001A48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "相手の気を巻き込む、か。ありがと{n}うございます、ユリさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001A90",
+   "addr": "0x001A90",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どういたしまして！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001AB0",
+   "addr": "0x001AB0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……ありがとう、ございました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001AE8",
+   "addr": "0x001AE8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001B68",
+   "addr": "0x001B68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんとなく、ヒントが見えたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001B94",
+   "addr": "0x001B94",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "気の流れ、ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001BB4",
+   "addr": "0x001BB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。相手の気を巻き込むっての{n}が、大きなヒントになりそうな{n}気がする{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001C08",
+   "addr": "0x001C08",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そうですね。では、すぐにでも修行{n}を始めましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001C48",
+   "addr": "0x001C48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "修行か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001C60",
+   "addr": "0x001C60",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001C74",
+   "addr": "0x001C74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "修行といえば、やっぱり山だよな。{n}よし、いい場所があるから、そこへ{n}行こう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001CD0",
+   "addr": "0x001CD0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0727_1@001CFC",
+   "addr": "0x001CFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こうして一日かけて情報を集めた{n}俺たちは、修行に集中するため、{n}街を離れることにした）{H}",
+   "en": ""
+  }
+ ]
+}

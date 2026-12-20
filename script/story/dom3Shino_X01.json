@@ -1,0 +1,1054 @@
+{
+ "file": "Script/dom3Shino_X01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_X01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、今日もよい天気だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おはようございます、旦那様。{n}朝ごはんの用意ができてますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、ありがとう、いろは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……じーっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ど、どうされたんですか？{n}私の顔に何か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……いろはにもふたつの顔が{n}あるのかなと思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "は、はい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女は化けるって本当だよなぁ。{n}最近、ちょっと驚くことがあってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはにも、俺に隠してるもう{n}ひとつの姿があるんじゃないかと{n}……ははは、そんなわけないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "うふふ！そんなことあるわけ{n}ないじゃないですか、旦那様。{n}ご冗談が過ぎますわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はは、そうだよなぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いまの間はいったい……女って{n}怖いな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（詩乃さん……。この時間は、{n}あっちの姿だよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "はいはい！おソバ三人前お待ち！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ、忙しそう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "なんだ、{P22}さんも来たの？{n}注文は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺は詩乃さんと話を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんなお昼時に話なんか{n}してらんないよ！{n}食べないんなら帰っとくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（昨日の態度とえらい違い。{n}やっぱり女って……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "注文は決まったの？{n}忙しいんだから、手間のかからない{n}料理にしてよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんて言い草……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、え～っと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0005F4_0",
+   "addr": "0x0005F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "豪華絢爛うどん",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0005F4_1",
+   "addr": "0x0005F4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "お茶",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "豪華絢爛うどんをひとつ、{n}お願いするよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "えぇー！一番時間のかかる料理！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どんなに時間がかかってもかまわ{n}ないよ。詩乃さんの愛情こもった{n}手料理が食べたくて来たんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "だったら{P22}さんのは一番最後だ！{n}手が空いてから、{n}たーっぷり作ったげるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、じゃあお茶を一杯……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "えぇ！？お茶ぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さんが入れてくれるお茶だけで{n}、俺は胸いっぱいだよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000884",
+   "addr": "0x000884",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "お茶だけ頼むなんて{n}どーゆーつもりよ！嫌がらせ？{H}あたいの料理が食べたくないなら{n}帰りなさいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00091C",
+   "addr": "0x00091C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……やっぱりそうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000988",
+   "addr": "0x000988",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よかったの？お店抜け出して……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "うん。お昼時は過ぎたし、{n}おじいちゃんに任せて{n}きたから大丈夫！{H}せっかく{P22}さんが{n}来てくれたんだから、{n}ちょっとだけなら、ね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000A50",
+   "addr": "0x000A50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000A74",
+   "addr": "0x000A74",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ううん、あたいこそ。{n}来てくれてありがとう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんだ。詩乃さん、俺が{n}来たのちゃんと喜んでたんだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "おうどん、{n}三杯も食べてくれるなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……無理やり食べさせたくせに…{n}…ウップ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "で、こんなところで話って何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000BA8",
+   "addr": "0x000BA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、その、ただ詩乃さんのことが{n}気になって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000BF4",
+   "addr": "0x000BF4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ヤダ、率直に言われると{n}照れちゃうわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000C28",
+   "addr": "0x000C28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（どうして昼と夜でふたつの顔を{n}使い分けてるのか知りたいけど、）{H}（秘密だって言われたし、{n}きかない方がいいよな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000CB4",
+   "addr": "0x000CB4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっとの間でも、{n}精イッパイ遊びましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000CF0",
+   "addr": "0x000CF0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "今日は、阿沙宮あてなって歌手が{n}この町に歌いに来てるらしいわよ。{n}いっしょに聴きに行かない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000D5C",
+   "addr": "0x000D5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えー、そんなお金は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000D8C",
+   "addr": "0x000D8C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "何よ、嫌なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000DA8",
+   "addr": "0x000DA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……こうやって歩いて話すだけ{n}でもいいじゃないか。楽しいだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000DF8",
+   "addr": "0x000DF8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さんと話すのは{n}楽しいけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000E28",
+   "addr": "0x000E28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "けど？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000E54",
+   "addr": "0x000E54",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたい……小さい頃からずっと{n}店で働いてたから、そういう遊びを{n}したことがないんだ{H}だからちょっと憧れてたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000ED0",
+   "addr": "0x000ED0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "店に来る同い年くらいのお客さんが{n}騒いでたから、行ってみたくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000F20",
+   "addr": "0x000F20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000F40",
+   "addr": "0x000F40",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "でも、ぜいたくだよね。{n}ごめん、言ってみただけよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000F80",
+   "addr": "0x000F80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ！いっしょに見よう！{n}俺も詩乃さんと見たいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@000FCC",
+   "addr": "0x000FCC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ありがとう、{P22}さん。{n}でも、おじいちゃんひとりに{n}店をまかせて、{H}あたいだけ遊ぶなんてできないよ。{n}だからいいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001050",
+   "addr": "0x001050",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001074",
+   "addr": "0x001074",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こうやって、{P22}さんとゆっくり{n}話せただけでもありがたいよ！{H}さ、帰っらないと。{n}可愛いお客さんがあたいを{n}待ってるからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001100",
+   "addr": "0x001100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00116C",
+   "addr": "0x00116C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0011A0",
+   "addr": "0x0011A0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ちょいと、今は詩乃さんじゃないよ{n}。千夜さんとお呼び{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0011E4",
+   "addr": "0x0011E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001208",
+   "addr": "0x001208",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "そんな、さみしそうな顔を{n}するんじゃないよぉ{H}旦那が会ってくれたおかげで、{n}またやる気も出たんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00127C",
+   "addr": "0x00127C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ありがとうね、旦那{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00129C",
+   "addr": "0x00129C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺の方こそ、忙しいのに{n}会ってくれてありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0012E4",
+   "addr": "0x0012E4",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "さ、もう帰んな。あまり遅いと{n}家の人も心配するんだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001328",
+   "addr": "0x001328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかし、もう少しぐらい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00135C",
+   "addr": "0x00135C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "男は退き際が肝心だよ。{n}無理を言うもんじゃないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00139C",
+   "addr": "0x00139C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ……ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0013D0",
+   "addr": "0x0013D0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あら、色さん。お早いね。{n}今日もよろしく頼むよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00140C",
+   "addr": "0x00140C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001420",
+   "addr": "0x001420",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "色さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001438",
+   "addr": "0x001438",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00145C",
+   "addr": "0x00145C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？いつもに輪をかけてボーっ{n}としてるな、色さん）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0014A0",
+   "addr": "0x0014A0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "さ、旦那は早く帰った帰った。{n}懐の寒い人はお断りだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0014E4",
+   "addr": "0x0014E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、ひどい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001530",
+   "addr": "0x001530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（詩乃さん……やはり生活のために{n}、昼と夜の顔を使い分けて{n}いるんだろうか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00158C",
+   "addr": "0x00158C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（早くに両親を亡くし、友達とも{n}遊べず働き通し……なんと{n}大変なんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0015E0",
+   "addr": "0x0015E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それに比べ、俺は不自由のない{n}家庭でぬくぬく育ち、{n}それすらも飛び出して……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001640",
+   "addr": "0x001640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんと情けないんだ！）{H}（こんな俺じゃ、詩乃さんに{n}一人前の男として見てもらうなんて{n}ぜったい無理だ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0016B8",
+   "addr": "0x0016B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ああ、もっとたくましい男になら{n}ないと、いつまでも子ども扱いの{n}ままだぞ。俺、年上なのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001758",
+   "addr": "0x001758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……うう、また来てしまった。{n}どうせ追い返されるだけなのに）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0017A4",
+   "addr": "0x0017A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺ってば、いつのまにこんな{n}詩乃さんが気になるように{n}なったんだろうか）{H}（振り回されるうちに、{n}すっかり夢中にされちゃったかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001838",
+   "addr": "0x001838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いやいや、そりゃ気になるじゃ{n}ないか。ふたつの顔でまんまと{n}騙されたんだ）{H}（そうだよ、これは好きとか{n}そういう問題じゃ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0018C8",
+   "addr": "0x0018C8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "何ブツブツ言ってるんだい、旦那{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@00190C",
+   "addr": "0x00190C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、し……千夜さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001930",
+   "addr": "0x001930",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "まだ帰ってなかったのかい？{n}しつこい男は嫌いだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001970",
+   "addr": "0x001970",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの、でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001994",
+   "addr": "0x001994",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あちきは仕事なんだ。{n}旦那にばかり、{n}かまってられないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@0019E0",
+   "addr": "0x0019E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待ってよ、千夜さん！{n}仕事って……蜜蜂屋は？{H}どうして外に？{n}どこに行くんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001A40",
+   "addr": "0x001A40",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……子どもは知らなくていいこと{n}ってのが、世の中にはあるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001AA4",
+   "addr": "0x001AA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001AB8",
+   "addr": "0x001AB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと、千夜さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001AE0",
+   "addr": "0x001AE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（子どもは知らなくていいって……{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001B14",
+   "addr": "0x001B14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まさか詩乃さん、お金のために{n}肌を……。ウソだろ？{n}そんなわけないよな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_X01@001B6C",
+   "addr": "0x001B6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（詩乃さんに限って、{n}そんなこと……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,2106 @@
+{
+ "file": "Script/dom3Nakoruru_X01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_X01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おはようございます、旦那様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよう、いろは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうしたんだ、いろは。{n}いきなり三つ指ついて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様、どうかご無事で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？いきなり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "これから旦那様がなされようと{n}していることを、{n}いろはは応援しています{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "どうか、私を助けてくださった{n}ように、この世界を救ってください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん、ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（世界……？{n}なんだかえらく話が大きく{n}なってしまってるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "大丈夫、{n}旦那様なら必ず成し遂げられます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう、いろは。{n}行ってくるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（木の葉のこすれ合う音もしない…{n}…静かだ。山全体が何かを恐れて{n}いるような……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサガサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}兄様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "リムルルじゃないか。{n}迎えに来てくれたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "姉様が最後のみそぎをしてるから、{n}{P22}兄様がのぞかないように{n}見張りに来たんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見張りって……俺って{n}信用ないんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "そんなことはないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "姉様！みそぎは終わったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ええ。準備は整ったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "準備って？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "闘いの準備です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "山の異変の原因がわかったのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "はい。どうやら異界の門が{n}開きかけているようなんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "姉様、異界の門って？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "この世界と異界をつなぐ門のことよ{n}{H}その門を開いた者は、大きな力を{n}得ることができると言われてるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大きな力？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "門を開いた者のどんな望みも{n}叶える力です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どんな願いも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ええ。悪しき心の持ち主が門を{n}開けば、世界を破滅させることさえ{n}可能でしょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "せ、世界を破滅！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いろはの言ってたことが現実味を{n}帯びてきたな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "じゃあ、山が怖がってるのは、{n}悪い人が門を開こうと{n}しているから？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ええ……。{n}早く門を閉じないと、{n}大変なことになる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "門の場所はわかってないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "はい、残念ながら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。{n}じゃあ、まずは門を探すところから{n}始めないといけないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "この町へ来てまだ日の浅いわたした{n}ちではわからないことも、町の人に{n}聞けば何かわかるかもしれません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00096C",
+   "addr": "0x00096C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、とにかく町へ降りよう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000998",
+   "addr": "0x000998",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000B80",
+   "addr": "0x000B80",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あら、旦那様。どうしたんです？{n}おなかが空いたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そうじゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ！もしかしてサボりですか？{n}ダメですよ。ごはんはお仕事が{n}終わってからです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000C58",
+   "addr": "0x000C58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやいや、だからそうじゃなくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000C84",
+   "addr": "0x000C84",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ほら、早く行ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000CAC",
+   "addr": "0x000CAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、押すなよ、わかったから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000D5C",
+   "addr": "0x000D5C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ＯＨ！ナコルル！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000D94",
+   "addr": "0x000D94",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ……ガルフォードさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000DB8",
+   "addr": "0x000DB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ま、またこの派手な忍者か……！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000DEC",
+   "addr": "0x000DEC",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "ＳＨＩＴ！……ナコルル、キミは{n}ここで何をしてるんだい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000E34",
+   "addr": "0x000E34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん、俺とでぇとだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000E64",
+   "addr": "0x000E64",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000E80",
+   "addr": "0x000E80",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "Ｎｏォォォ！！そんなバカな！？{n}キミは純潔の巫女だったはすじゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000EDC",
+   "addr": "0x000EDC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ、あの、ガルフォードさん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000F08",
+   "addr": "0x000F08",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "ＯＨ　ＭＹ　ＧＯＤ……。{n}オレは身を退くしかないのか{H}くっそぉ、あの地平線に向かって{n}走るぞ、パピィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000F7C",
+   "addr": "0x000F7C",
+   "op": 0,
+   "speaker_id": 128,
+   "speaker": "パピィ",
+   "box": "dialogue",
+   "jp": "ワンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000F94",
+   "addr": "0x000F94",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000FB4",
+   "addr": "0x000FB4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000FCC",
+   "addr": "0x000FCC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行っちゃったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@000FF4",
+   "addr": "0x000FF4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "もう、どうしてあんなこと{n}言ったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00102C",
+   "addr": "0x00102C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは……俺がナコルルのことを…{n}…ゴニョゴニョ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001078",
+   "addr": "0x001078",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001094",
+   "addr": "0x001094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さ、さあ、{n}他の人にも話を聞きに行こう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00115C",
+   "addr": "0x00115C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "いらっしゃい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001178",
+   "addr": "0x001178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さんに、{n}ちょっと聞きたいことがあるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0011B4",
+   "addr": "0x0011B4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "聞きたいこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0011D0",
+   "addr": "0x0011D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。最近、この町で変わった{n}ことってないかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001210",
+   "addr": "0x001210",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "変わったこと？{n}{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001230",
+   "addr": "0x001230",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "きゅうりが値上がりしたこととか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001260",
+   "addr": "0x001260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そんなことじゃなくて、{n}もっと大きな変化が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0012B0",
+   "addr": "0x0012B0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "そんなこと？{n}こっちは死活問題なんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0012E8",
+   "addr": "0x0012E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、悪かったよ。{n}特にないならいいんだ。{n}お邪魔したね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001338",
+   "addr": "0x001338",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あ……ちょっと待って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00135C",
+   "addr": "0x00135C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001370",
+   "addr": "0x001370",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "変わったことといえば、ここの{n}ところ色さんの姿を見かけないよ{H}蜜蜂屋の方にも顔を出してないみた{n}いだし、どうしたんだろうねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0013FC",
+   "addr": "0x0013FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんが？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001414",
+   "addr": "0x001414",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "タチの悪い連中といっしょにいる{n}ところを見たって話も聞くし、{n}ちょっと心配だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001470",
+   "addr": "0x001470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……どうしたんだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001540",
+   "addr": "0x001540",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、{P22}ちゃんじゃないの。{n}カワイイ子を連れて何してるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00158C",
+   "addr": "0x00158C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっとこの町に詳しい人に、{n}話を聞いて回ってるんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0015E0",
+   "addr": "0x0015E0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "夜景のきれいなデートスポットでも{n}探してるのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001624",
+   "addr": "0x001624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違いますよ！{n}最近この近くで何か{n}変わったことがなかったかと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001674",
+   "addr": "0x001674",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……異変……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00169C",
+   "addr": "0x00169C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん、何か知ってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0016CC",
+   "addr": "0x0016CC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "悪しき気が……満ちている……う、{n}ゴホゴホ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001710",
+   "addr": "0x001710",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん、悪いけど、{n}今日はこのへんで……ネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00174C",
+   "addr": "0x00174C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……はい。{n}右京さん、お大事に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00181C",
+   "addr": "0x00181C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "今日こそ、決着をつけてやる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001848",
+   "addr": "0x001848",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "上等じゃねぇか！{n}ガキだからって容赦しねぇぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001884",
+   "addr": "0x001884",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……とても話を聞けるような{n}状況じゃないな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001970",
+   "addr": "0x001970",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おう、{P22}じゃねぇか。{n}神妙な顔してどうした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0019AC",
+   "addr": "0x0019AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっとお聞きしたいことが{n}あって……。最近、この町で何か{n}変わったことはないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001A10",
+   "addr": "0x001A10",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "変わったこと……。{n}うーむ……この町じゃ普通のことの{n}方が少ねぇからなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001A68",
+   "addr": "0x001A68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（た、確かに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001A88",
+   "addr": "0x001A88",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "命、何か耳にしたことはないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001AC0",
+   "addr": "0x001AC0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "いえ……わたくしはあまり外を{n}出歩くこともないので……{n}ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001B14",
+   "addr": "0x001B14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな謝らないでください。{n}何もないのが一番なんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001B58",
+   "addr": "0x001B58",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "何か厄介ごとを抱えてんのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001B84",
+   "addr": "0x001B84",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001B9C",
+   "addr": "0x001B9C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001BB8",
+   "addr": "0x001BB8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "……まぁいい。{n}男なら、しっかり胸に秘めて語らぬ{n}想いってのがあってもいい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001C14",
+   "addr": "0x001C14",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "だがな、{P22}。{n}もし力を貸してほしいことがあれば{n}、いつでも遠慮なく言ってこい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001C70",
+   "addr": "0x001C70",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "俺も命も、お前の頼みなら喜んで{n}協力するからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001CB8",
+   "addr": "0x001CB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい……ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001D74",
+   "addr": "0x001D74",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "あれ、どうしたの？{n}お仕事はもう終わり？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001DAC",
+   "addr": "0x001DAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、まだだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001DE0",
+   "addr": "0x001DE0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん、今こうしている間にも{n}異界への門は少しずつ{n}開いているんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001E34",
+   "addr": "0x001E34",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "手遅れになる前に、{n}見つけ出さないと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001E68",
+   "addr": "0x001E68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだったな。ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001F20",
+   "addr": "0x001F20",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001F34",
+   "addr": "0x001F34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ、ちょっといいかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001F5C",
+   "addr": "0x001F5C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001F74",
+   "addr": "0x001F74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "最近、{n}この辺で変わったことはないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001FA8",
+   "addr": "0x001FA8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……変わったこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001FC8",
+   "addr": "0x001FC8",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ミナー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@001FDC",
+   "addr": "0x001FDC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "そう……そうね、チャンプル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002004",
+   "addr": "0x002004",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002024",
+   "addr": "0x002024",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "山の奥……あの方向から、{n}かすかな邪気を感じるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00207C",
+   "addr": "0x00207C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "私たちが暮らしてるところの{n}反対側ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0020B4",
+   "addr": "0x0020B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "町の正反対か……えらい山奥だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0020E0",
+   "addr": "0x0020E0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "ひどく不安定で……かすかな邪気{n}だけど、少しずつ大きなものに{n}なっている……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002148",
+   "addr": "0x002148",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002160",
+   "addr": "0x002160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、急ごう。手遅れになる前に。{n}ミナ、ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0021A0",
+   "addr": "0x0021A0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002214",
+   "addr": "0x002214",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん、もうここには何も{n}ありませんよ。{n}早く他のところへ行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00226C",
+   "addr": "0x00226C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0022D0",
+   "addr": "0x0022D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、手がかりがつかめないなぁ{n}。しんどくなってきた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00232C",
+   "addr": "0x00232C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……ごめんなさい、{P22}さん。{n}わたしのせいで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002368",
+   "addr": "0x002368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？そんなことないよ！{n}まだまだ平気だって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0023A4",
+   "addr": "0x0023A4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "これ以上は、もうわたしひとりで{n}結構です。{P22}さんは、{n}帰って休んでください……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00241C",
+   "addr": "0x00241C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002430",
+   "addr": "0x002430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！そんな、ナコルル！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0024B4",
+   "addr": "0x0024B4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "貴重な手がかりが得られましたね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0024E0",
+   "addr": "0x0024E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、そうだな。{n}あとは門を見つけて、{n}封印するだけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002524",
+   "addr": "0x002524",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "それにしても、誰があんな危険な{n}門を開こうとしてるのかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00256C",
+   "addr": "0x00256C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん……ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002588",
+   "addr": "0x002588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あそこにいるのは……色さん？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0025D0",
+   "addr": "0x0025D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、どこへ行ってたんですか？{n}最近見かけないって、詩乃さんが{n}心配してましたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00263C",
+   "addr": "0x00263C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……私を連れて行って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002664",
+   "addr": "0x002664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん？よくわからないけど、{n}いっしょにむささび屋に{n}行きましょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0026B8",
+   "addr": "0x0026B8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……待て{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0026F4",
+   "addr": "0x0026F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、誰だ、お前は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002714",
+   "addr": "0x002714",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "その女は我のもの……我の鍵……{n}貴様ごときが触れることは許さぬ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002760",
+   "addr": "0x002760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何を言ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002784",
+   "addr": "0x002784",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "さあ、色。我の元へ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0027A8",
+   "addr": "0x0027A8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "うっ……。{n}はい……ユガ様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0027D0",
+   "addr": "0x0027D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0027F8",
+   "addr": "0x0027F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002810",
+   "addr": "0x002810",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いったい、なんなんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002850",
+   "addr": "0x002850",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "何か様子がおかしかったですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002880",
+   "addr": "0x002880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0028A4",
+   "addr": "0x0028A4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "どうしますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0028C0",
+   "addr": "0x0028C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0028D4",
+   "addr": "0x0028D4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あの人のことが心配なんでしょ、{n}{P22}さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00290C",
+   "addr": "0x00290C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん……でも、{n}今は門を封印するのが先だし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002944",
+   "addr": "0x002944",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "門……そういえば、{n}今の人が気になることを{n}言ってました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00298C",
+   "addr": "0x00298C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。色さんが自分の鍵だとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0029D0",
+   "addr": "0x0029D0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "まさか、あの人が門を開こうと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0029FC",
+   "addr": "0x0029FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "気になるな……。{n}とにかく、早く門を見つけないと{H}明日の朝から山の奥を{n}探索してみよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002A6C",
+   "addr": "0x002A6C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そうですね。それではまた、明日{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002A98",
+   "addr": "0x002A98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ナコルル……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002AB8",
+   "addr": "0x002AB8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002AD8",
+   "addr": "0x002AD8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002B10",
+   "addr": "0x002B10",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "！　{P22}さん……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002B30",
+   "addr": "0x002B30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん。その、俺はナコルルの{n}ことが大事で、できれば危険な目に{n}遭わせたくないと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002BA0",
+   "addr": "0x002BA0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002BC8",
+   "addr": "0x002BC8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002BDC",
+   "addr": "0x002BDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……ナコルル？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002BFC",
+   "addr": "0x002BFC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……ダメです。{n}わたしは……巫女として生きること{n}を宿命づけられている身{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002C54",
+   "addr": "0x002C54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002C70",
+   "addr": "0x002C70",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……また、明日{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002CA4",
+   "addr": "0x002CA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002CB8",
+   "addr": "0x002CB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巫女の宿命……か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002D24",
+   "addr": "0x002D24",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……なんだか元気がないよう{n}ですけど、何かあったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002D74",
+   "addr": "0x002D74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、なんでもないんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002DA4",
+   "addr": "0x002DA4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "隠してもダメです！{H}旦那様は思っていることが顔に{n}出るから、すぐにわかっちゃうん{n}ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002E0C",
+   "addr": "0x002E0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺ってそんなにわかりやすいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002E48",
+   "addr": "0x002E48",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "それはもう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002E60",
+   "addr": "0x002E60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002E7C",
+   "addr": "0x002E7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺のいろんな想いは、{n}全部ナコルルにバレてしまって{n}るのかな……）{H}（でも俺も普通の男だ。{n}仕方ないじゃないか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002F00",
+   "addr": "0x002F00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002F14",
+   "addr": "0x002F14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002F30",
+   "addr": "0x002F30",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "誰か来たんでしょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002F54",
+   "addr": "0x002F54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと見てくるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002F80",
+   "addr": "0x002F80",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002F94",
+   "addr": "0x002F94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002FC4",
+   "addr": "0x002FC4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@002FD8",
+   "addr": "0x002FD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん！{n}どうしたんですか、こんな時間に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003014",
+   "addr": "0x003014",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あ、ああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003034",
+   "addr": "0x003034",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "傷だらけで……。{n}あのユガという男から逃げて{n}きたんですね！？いったい何が！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003090",
+   "addr": "0x003090",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……わ、私は……あの男に記憶を{n}消され、鍵として操られ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0030D8",
+   "addr": "0x0030D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "記憶を？鍵って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0030F8",
+   "addr": "0x0030F8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "異界の門を、開く、鍵……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003120",
+   "addr": "0x003120",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私の体に封印を解く鍵を刻んで、{n}来るべき日に備えていた……{H}私が逃げ出さないよう、{n}記憶まで消して……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003194",
+   "addr": "0x003194",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ああああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0031B0",
+   "addr": "0x0031B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "落ち着いて、色さん！{n}来るべき日とは、どういう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0031F0",
+   "addr": "0x0031F0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "日輪が隠され、{n}陽と陰が覆される日が来る……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00322C",
+   "addr": "0x00322C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そのとき、異界への門は完全に{n}姿を現し、鍵穴が現れる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003274",
+   "addr": "0x003274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "陽と陰が……。{n}じゃあ、まだ門は完全には現れて{n}いないんですね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0032C4",
+   "addr": "0x0032C4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そのはず……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0032E0",
+   "addr": "0x0032E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました。{n}明日、俺がナコルルとふたりで、{n}門を完全に封印します！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003334",
+   "addr": "0x003334",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……無理よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00334C",
+   "addr": "0x00334C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、大丈夫ですよ！{n}絶対に、ふたりでなんとか{n}しますから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003394",
+   "addr": "0x003394",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ふたりで……。{n}私は、もう、何もできない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@0033E8",
+   "addr": "0x0033E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003408",
+   "addr": "0x003408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@00342C",
+   "addr": "0x00342C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "逃げてくるのに必死だったの{n}ですね……。{n}私が休ませておきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_X01@003478",
+   "addr": "0x003478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……必ず、門を封印しなくては！{n}）{H}",
+   "en": ""
+  }
+ ]
+}

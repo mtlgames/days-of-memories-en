@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom1Athena_O0728_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_O0728_3@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 22,
+   "speaker": "クラスメイト１",
+   "box": "dialogue",
+   "jp": "アテナちゃん！感動した！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 23,
+   "speaker": "クラスメイト２",
+   "box": "dialogue",
+   "jp": "素晴らしいライブだったでヤンス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "みんなも、最後まで残ってくれてあ{n}りがとう。ささやかだけど、このま{n}ま打ち上げも楽しんでいってね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カンパーイ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "キャホー！のむわよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生、あまり飲みすぎない{n}でくださいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ダイジョブ、ダイジョブ！{n}それより{P22}、アテナと{n}おはなししないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、なんで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "はなしたそうな顔してるわよーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 22,
+   "speaker": "クラスメイト１",
+   "box": "dialogue",
+   "jp": "アテナちゃん、どんなに有名になっ{n}ても俺達のこと忘れないでくれぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 23,
+   "speaker": "クラスメイト２",
+   "box": "dialogue",
+   "jp": "アテナちゃんはアッシらだけで{n}なく、この町の女神なんで{n}ヤンス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もちろん忘れたりしないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……でも、アテナはみんなとの{n}おはなしでイソガシーみたいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "みたいですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0003B4_0",
+   "addr": "0x0003B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "帰る",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0003B4_1",
+   "addr": "0x0003B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ジェニーと話す",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "みんなと話すこともいっぱいあるで{n}しょう。俺、もう帰ります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アラン、そぉ。……イイノ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺とアテナはいつでも話せますから{n}……たぶん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "フフ、そうねん。気をつけてねーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナはみんなのマドンナです{n}から、いいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アイドルの幼馴染を持つと、{n}たいへんね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どーゆー意味ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アラ{P22}、怒ってるの？{n}ホラ、のんでのんで☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ってジェニー先生、飲みすぎですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そんなコトないわよぉ～。{n}ウィ～、ヒック{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁもうホラ、俺が送ってってあげ{n}ますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あぁん、もっとのむ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0006C0",
+   "addr": "0x0006C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、しっかり歩いてくださいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "しっかりするのはアンタれしょ～。{n}オトコらしくしなさいよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0728_3@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんなんだこの酔っ払い教師{n}は……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Mikoto_M04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_M04@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……あっ。{n}なんでしょう、{P11}様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何を見ていたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "いえ、{n}少しぼんやりしていただけですわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……どうかされました？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さんの瞳って、{n}色さんと同じ色だな、と思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "色さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、この前、町で会った……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……ああ。{n}でも、あの方は違います。{n}わたくしは、すべて真っ赤……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……この赤い目は、{n}悪魔の印なんです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "他の誰とも違う、呪われた印……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@00026C_0",
+   "addr": "0x00026C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そんなにきれいな色なのに？",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@00026C_1",
+   "addr": "0x00026C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "悪魔の印なんかじゃない！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなにきれいな色なのに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "キレイな色なんかではありません。{n}……この血のような凶々しい色！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……嫌いです。{n}この瞳のせいでわたくしは、どこへ{n}行っても奇異の目で見られ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "なくしてしまえるものなら、{n}なくしてしまいたい……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪魔の印なんかじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{P11}様？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに美しい瞳が、{n}悪魔の印の訳がないですよ。{n}それに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さんは悪魔なんかじゃない。{n}必ず治ります。必ず……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M04@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{P11}様がそうおっしゃって{n}くださるのなら、わたくし……！{H}",
+   "en": ""
+  }
+ ]
+}

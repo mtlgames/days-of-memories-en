@@ -1,0 +1,256 @@
+{
+ "file": "Script/dom2Orochi_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L02@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、やっぱり我が家が{n}一番落ち着くなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる、{n}まだ帰ってきてないのか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ファ～……眠い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃあね、ほたる。{n}遅くなっちゃったけど、{n}ひとりでヘーキ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん、近道して帰るから、{n}だいじょうぶだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "バイバイ、キサラちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "また明日ね。バイバイ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "さてと。遅くなっちゃったな。{n}早く帰らないと、{n}お兄ちゃんに怒られちゃう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うーん、ちょっと怖いな……でも、{n}早く帰らなきゃね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "（なにか落ちてる……めがねかな？{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "（ふちの大きなめがねだな。{n}誰のだろう？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あらあら、困った子ねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "まったくだ。{n}こんなところへ入ってきて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "誰！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、悪いけど、{n}おとなしくしていてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お、お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "そう……おとなしくだ。{n}痛みはない、一瞬だから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L02@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフフ、ごめんなさい。{n}せめていい夢を見てね……{H}",
+   "en": ""
+  }
+ ]
+}

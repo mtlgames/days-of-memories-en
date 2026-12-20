@@ -1,0 +1,454 @@
+{
+ "file": "Script/dom1Yuri_S05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_S05@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P22}くん！{n}おなかすいてる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いきなり何ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "今ね、みんなでおソバを{n}食べてたトコなの。{n}よかったら{P22}くんもどう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ソバ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "遠慮しないで食べて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ……。じゃあ、いただきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "そうこなくっちゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "ずるずる……オマエ、部外者のくせ{n}にずうずうしいな……ずるずる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ソバ食べながら登場するなよ、{n}海堂{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "師匠が魂を込めて打ったソバを、{n}テメーなんかに食べる資格はない。{n}帰れ！……ずるずる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "師匠が打った？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん、あたしのお父さんが打った{n}ソバなんだ。ソバ打ちが趣味の{n}父でね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさんのお父さんが打った{n}ソバ……心していただきます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずるずる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、おいしいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ホント！？まだまだあるから、{n}いっぱい食べてね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "道場の人間は、もう父のソバには{n}うんざりしてるんだ～。{n}{P22}くん、助かるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ゲップ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん、いいトコロに！今ね、{n}小学生に指導してるトコなんだけ{n}ど、練習相手になってくれない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "小学生のですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0005A8_0",
+   "addr": "0x0005A8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "やります",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0005A8_1",
+   "addr": "0x0005A8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "それよりユリさんと組みたい",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました、やります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ありがとー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（相手は小学生だからな、{n}手加減してやらないと……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "隙だらけだ{P11}！そんなモンで{n}指導とは、笑わせるぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふいうちなんて卑怯だぞ、海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000784",
+   "addr": "0x000784",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それよりユリさんと組みたいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "よし、あたしと組み手してからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ひょいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズッテーン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "じゃあ、よろしくッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "簡単にフッ飛ばされてしまった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！この前は指導を{n}手伝ってくれてありがとう。{n}お礼ッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000998",
+   "addr": "0x000998",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいにおい……。かす汁ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@0009D8",
+   "addr": "0x0009D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またお父さんが作ったんですね？{n}わかりました、{n}しかたなく食べますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000A38",
+   "addr": "0x000A38",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "失礼ね！あたしが作ったのよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S05@000A64",
+   "addr": "0x000A64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！？ご、ごめんなさい……{H}",
+   "en": ""
+  }
+ ]
+}

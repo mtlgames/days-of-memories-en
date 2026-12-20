@@ -1,0 +1,264 @@
+{
+ "file": "Script/dom2Fio_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_M02@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "おはよう、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふわ……あ、おはよう巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ところで{P11}くん、{n}昨日フィオから連絡なかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ？{n}いや、ないけど、どうして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "昨日の夜、工作部の先輩と{n}イリュージョンで会う約束してた{n}らしいんだけど、来なかったの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "その人が帰った後、私も電話して{n}みたんだけど、ケータイも{n}つながらなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオが約束をすっぽかすなんて、{n}めずらしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうなの。だからちょっと心配で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000254_0",
+   "addr": "0x000254",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "誘拐かな？",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000254_1",
+   "addr": "0x000254",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "研究かな？",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさか、誘拐……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……フィオ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "何の話だったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もう……あなたの話よ。{n}昨日はどこにいたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "神社のレポートですよ？{n}夢中になっていたらいつの間にか{n}居眠りしちゃったみたいで……{H}バイスさんが見つけて{n}車で送ってくれたんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。{n}めずらしく連絡がないから、{n}先輩が探してたぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわわ、いっけなーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あいつのことだから、{n}また発明に没頭して研究室に{n}閉じこもってるんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうね。そうかもしれないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕たちも集中してレポートに{n}取り掛かろう。{n}ゲーニッツ先生、厳しいからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうね。{n}アクビなんかしてる場合じゃ{n}ないわよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……見てたのかい？{n}いじわるだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_M02@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフッ、いっしょにがんばろうね？{H}",
+   "en": ""
+  }
+ ]
+}

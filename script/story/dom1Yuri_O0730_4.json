@@ -1,0 +1,256 @@
+{
+ "file": "Script/dom1Yuri_O0730_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0730_4@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000044",
+   "addr": "0x000044",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大変だ！誰かいないか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 48,
+   "speaker": "門下生",
+   "box": "dialogue",
+   "jp": "あれ、{P11}さんと海堂先輩{n}じゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "道場に残ってるのは君だけか？{n}ユリさんのお兄さんは！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 48,
+   "speaker": "門下生",
+   "box": "dialogue",
+   "jp": "お兄さんは師匠といっしょに{n}サウスタウンですよ。{n}どうかしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ヤベェな……こんなときに師匠も{n}師範もいないなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさんが何者かにさらわれたん{n}だ！何か、変な電話がかかってこな{n}かったか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 48,
+   "speaker": "門下生",
+   "box": "dialogue",
+   "jp": "いえ、僕は掃除当番で残ってただけ{n}で……。でも、そういえば白い封筒{n}が扉の下にはさまってました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだとぉ！？どれだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサガサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "娘はあずかった。返してほしくば明{n}日の朝、道場の権利書を持って北の{n}廃工場に来い。　　　Mr.ビッグ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どういうことだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ビッグ……この町の裏のボス。{n}地上げ屋だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "地上げ屋！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ユリ師範が前に言ってたぜ。道場が{n}はやらないから、地上げ屋に立ち退{n}きを迫られてるって{H}ここまでヒドイやつとは{n}思わなかったが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "いま、道場はもぬけの空だ。{n}どうしたらいーんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………決まってるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "エ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺達でユリさんを助けるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ナニ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "当たり前だろ！相手がどんなやつ{n}であろうと、闘うしかないぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……{P11}、たまにはイイこと{n}言うじゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "師匠に代わって、俺達でユリさんを{n}救い出そう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_4@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オォ！{H}",
+   "en": ""
+  }
+ ]
+}

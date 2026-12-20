@@ -1,0 +1,596 @@
+{
+ "file": "Script/dom3Shino_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_ending1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……消えた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "倒したのか？あのユガを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "すごーい！{P22}さん、さっすが！{n}あたいが惚れただけあるわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ！そんな、いきなり{n}抱きつかなくても{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ありがとう……これって、愛の{n}成せるワザよね？あたいたちの愛が{n}勝利へ導いたのよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、こっぱずかしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "違うの！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おっしゃるとおりです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "これで、この町もこの国も{n}安泰だわ……。{n}{P22}さんが救ったのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、俺は少し助太刀を{n}しただけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 162,
+   "speaker": "祖父",
+   "box": "dialogue",
+   "jp": "いやいや、おぬしのおかげじゃ。{n}立派なもんじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、おじいさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 162,
+   "speaker": "祖父",
+   "box": "dialogue",
+   "jp": "まさかここまでの力の持ち主とは{n}思わなんだ。さすが、わしらが忍で{n}あることを見破っただけある{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえいえ、それほどでは……って、{n}俺、そんなの見破ったっけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "とにかく、無事倒したんだから、{n}早く町に帰りましょう！店を開け{n}ないと、お客さんが待ってるわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ホホホ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "今回は、ちゃんと任務を果たした{n}みたいね。少しは成長したのかしら{n}？詩乃ちゃんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、誰！？またハデな忍者が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "麻衣おねえちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おねぇちゃん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたいの従姉だよ……。{n}里で一番腕の立つ、くノ一なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 177,
+   "speaker": "謎のくノ一",
+   "box": "dialogue",
+   "jp": "ホホホ！くやしかったら、つべこべ{n}いわずにかかってらっしゃい！{n}いつでも待ってるわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 177,
+   "speaker": "謎のくノ一",
+   "box": "dialogue",
+   "jp": "じゃあね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "従姉……。ハデな服装は家系か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こうしちゃいられない！{n}{P22}さん、町へ帰らず山で{n}修行よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ、なんで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたいは日本一のくノ一になるのが{n}夢なんだから！{n}{P22}さんも付き合ってよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 162,
+   "speaker": "祖父",
+   "box": "dialogue",
+   "jp": "ふぉっふぉっふぉ。{n}頼もしい忍者かっぷるの誕生じゃあ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして――{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん！{n}早く洗い物かたづけてよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……朝の修行で、{n}腕が筋肉痛……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "情けないわね！そんなんじゃ、{n}明日の日本を支える立派な忍には{n}なれないわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は忍になるなんてひと言も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "何言ってんの！{n}これだけあたいの秘密を{n}知っちゃったら、{H}忍になるか死ぬかしか道は{n}残ってないんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@00094C",
+   "addr": "0x00094C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "んなムチャクチャな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@00096C",
+   "addr": "0x00096C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたいのはじめての唇を奪っておき{n}ながら、逃げようって言うの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれは自分からしてきたんだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ふふっ、照れちゃって。{n}そんな{P22}さんも、{n}かわいいわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ほら、これが終わったら、{n}次は蜜蜂屋の掃除よ。{n}明日は朝からまた修行！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げぇ～。{n}体が三つあっても足りないよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000AC8",
+   "addr": "0x000AC8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "大丈夫！{P22}さんのことは、{n}あたいがちゃーんと守って{n}あげるから！ね？",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000B28",
+   "addr": "0x000B28",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あ・",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000B44",
+   "addr": "0x000B44",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "な・",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000B60",
+   "addr": "0x000B60",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "たっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぅ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000B94",
+   "addr": "0x000B94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺はこのまま店で働き、{n}忍になる運命なのか……{n}。一生、尻に敷かれそうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000BF4",
+   "addr": "0x000BF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まぁ、いいか。{n}詩乃さんを守り、詩乃さんと共に{n}闘えるのは俺だけだ）{H}（けっして遅れを取らないように、{n}頑張らないとな！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000C80",
+   "addr": "0x000C80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（父さん、母さん、いつか家に帰る{n}ときは、天井裏から現れるかもしれ{n}ないけれど……勘弁してくれよ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000D6C",
+   "addr": "0x000D6C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000DA0",
+   "addr": "0x000DA0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000DE8",
+   "addr": "0x000DE8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000E18",
+   "addr": "0x000E18",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000E88",
+   "addr": "0x000E88",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_ending1@000EA0",
+   "addr": "0x000EA0",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "file": "Script/dom2Athena_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_L03@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わぁ、変わってないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あれ？キングさんは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今はイギリスに買い出しに行ってる{n}みたいだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうなんだ。残念{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "はじめまして。{n}{P11}くんのお友達？{n}ここで働いてるんだぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。清嶺大学で同じゼミの{n}巳沢雫さんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こちらは麻宮アテナさん……って、{n}もうわかっちゃってるよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "高校生のとき、{n}同じクラスだったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうなんだ……すごぉい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アハハ、なんだか照れるな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮、何飲む？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだなぁ。{n}何か甘いカクテルが飲みたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、アルコール？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうか、もう高校生じゃない{n}もんな。今はバー営業の時間だし、{n}普通だよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "アハハ！{P11}くんだって、もう{n}高校生じゃないでしょー？{n}おっかしぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "久しぶりに会うと、変な感じだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん、{n}じゃあ僕もジン・ライムを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "かしこまりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフフッ、{P11}くん、{n}変わってないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、麻宮はそんなに知らない{n}だろう？僕のこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことないよ。生徒会だって{n}一緒にやってたじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、麻宮が書記で、{n}僕が副会長だったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、麻宮はあの頃から仕事が{n}忙しくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだね。あまり出れなかった{n}もんね。ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いまさら謝るなよ。{n}むしろ、クラスメイトがアイドル{n}として活動してることが、{H}僕たちは嬉しかったし{n}頼もしかったよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "昔から無理にがんばろうとする{n}ところがあったからな。{n}今でもそうなんだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ううん……わたし、{n}けっこう変わっちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんは……麻宮アテナは{n}変わらない方がよかった？{n}変わったらダメ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000870_0",
+   "addr": "0x000870",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "変わってもかまわない",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000870_1",
+   "addr": "0x000870",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "変わってなんかない",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "変わってもかまわないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれからもう3年も経ってるん{n}だよ？変わるのがあたりまえ{n}じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@00093C",
+   "addr": "0x00093C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……フフッ、{P11}くんが変わった{n}トコも、わたし発見しちゃった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000988",
+   "addr": "0x000988",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？どこ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0009AC",
+   "addr": "0x0009AC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "すっごく大人になった……。{n}{P11}くんは人を和ませる力が{n}あるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@0009F8",
+   "addr": "0x0009F8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "それとも、あの頃からあったの{n}かな？わたしが気づかなかった{n}だけかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000A4C",
+   "addr": "0x000A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000A74",
+   "addr": "0x000A74",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ねぇ、また、わたしと会ってくれる{n}かな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000AAC",
+   "addr": "0x000AAC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あの頃、こんな風にふたりっきりで{n}話すことなかったよね？{H}もっと、{P11}くんと{n}仲良くなっておけばよかった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000B28",
+   "addr": "0x000B28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん、僕でいいなら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000B58",
+   "addr": "0x000B58",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとう！そうだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000B80",
+   "addr": "0x000B80",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パラパラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000B98",
+   "addr": "0x000B98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、ブ厚いスケジュール帳{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000BC0",
+   "addr": "0x000BC0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "えっとね、10日の夕方でいいかな？{n}それなら空いてるから！繁華街の{n}駅前で待ってるからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000C4C",
+   "addr": "0x000C4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮は変わってなんかないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000C74",
+   "addr": "0x000C74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの頃から輝いてたし、オーラが{n}あった。何を落ち込んでるのか{n}知らないけど、大丈夫だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000CE4",
+   "addr": "0x000CE4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "がんばれよ。僕たちはいつでも{n}テレビの麻宮アテナを{n}応援してるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L03@000D50",
+   "addr": "0x000D50",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。ごめんね？{n}変な弱音はいちゃって。{n}{P11}くんのおかげで元気出たよ{H}",
+   "en": ""
+  }
+ ]
+}

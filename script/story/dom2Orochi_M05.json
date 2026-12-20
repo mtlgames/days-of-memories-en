@@ -1,0 +1,236 @@
+{
+ "file": "Script/dom2Orochi_M05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_M05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君……まだ決断できないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっと、その……{n}心の準備がなかなか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そう。わかりました。{n}もう時間がありません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私ひとりで行きます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？そんな、{n}ひとりなんて無茶ですって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったら僕も行きます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そんな中途半端な気持ちで{n}来られても迷惑よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "元々あなたには関係のなかった話。{n}このことは、忘れてちょうだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それでは、私は失礼するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（行っちゃった……どうしよう、{n}後を追いかけないと……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……くそ、足がすくんで{n}動けない……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……闇に飲まれて、誰も迎えに{n}来てくれなくて、ひとりで{n}うずくまって……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うぅ……そんなのはイヤだよ！{n}でも、みんなが僕を待ってる……{n}行かなくちゃ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何時間くらい経ったのかな……{n}神楽先輩、帰ってこないな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（も、もしかして、もう解決し{n}ちゃったかな。だったら僕が行か{n}なくてもだいじょうぶだよな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……どうせ、誰も僕のことなんて{n}待っちゃいないよな。こんな情け{n}ない奴のことなんて……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "帰ろう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……逃げてきちゃった。{n}でも、しょうがないよな）{H}（オロチだなんて、そんなものに{n}僕みたいなのが立ち向かえるわけ{n}ないじゃないか……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あー！もう考えるのはやめた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガバッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こうして布団にくるまって朝を{n}待ってれば、きっと全部{n}夢だったってことになってるさ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M05@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うん、きっとそうさ……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,2050 @@
+{
+ "file": "Script/dom3Birthday.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Birthday@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たまには何かおいしいものでも{n}買って帰るかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おおっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ケッ、{P22}じゃねぇか！{n}めでてぇ日に縁起が悪ぃぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門……めでたい日って、{n}何かあるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ナニもクソも、今日はオレ様が{n}この世に生をあずかった{n}記念すべき日でぃ！{H}なんだったらオマエも{n}祝っていいぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自分の生まれた日かよ！{n}めでたい日というか、{n}頭のめでたい奴だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まてよ。{n}今日は七月二十四日……。あ！{n}俺も生まれた日じゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なんだとォ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "喧嘩ですか？いけませんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "あぁ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……ナコルル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000480_0",
+   "addr": "0x000480",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いや、違うよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000480_1",
+   "addr": "0x000480",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "狂エ門に売られたんだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、違うよ。{n}今日は俺たちの生まれた日だから、{n}ふたりで祝ってたところさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ハァ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そうだったんですか。{n}おめでとうございます！大自然から{n}も祝福の声が聞こえますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピィー！ピィー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そいつは豪快な祝福だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "フフ、そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ナニを言ってんだ？こいつら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺はそんなつもりはないんだ{n}けど、狂エ門に売られちゃってさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "言い訳は聞きたくありません。{n}喧嘩両成敗ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "何ィ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "大自然の折檻です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "いってぇ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うう、ナコルル……怖い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "こんなとこで、何大声出してるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ふたりの生まれた日？なら、{n}むささび屋でお祝いしてあげるよ！{n}ほら、ふたりともおいで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "マジかよ。そいつぁありがてェな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "じゃ、貸切料金として金一両を{n}先払いしてもらおうかね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ナ、なんだよそのデタラメな値は！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00092C",
+   "addr": "0x00092C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことだろうと思ったよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000964",
+   "addr": "0x000964",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "こんな往来で、大の男が何を言い{n}争ってるんだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0009E0",
+   "addr": "0x0009E0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ヒュゥッ！{n}こりゃまた極上の女だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000A1C",
+   "addr": "0x000A1C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ふたりの生まれた日たぁ、めでたい{n}ねぇ。ふたりとも祝おうかい？{n}それともひとりだけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000A80",
+   "addr": "0x000A80",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "オレ様だけでいいんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000AA8",
+   "addr": "0x000AA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000ABC_0",
+   "addr": "0x000ABC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ふたりとも",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000ABC_1",
+   "addr": "0x000ABC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ひとりだけ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな……{n}ふたりとも祝ってもらいたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000B28",
+   "addr": "0x000B28",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "チッ！このさい仕方ねぇなァ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000B5C",
+   "addr": "0x000B5C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あちきの舞はそんなに安く{n}ないんだよ。ふたりともなんて{n}欲張りは、聞けないネェ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "アッ、なんだよ、オイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000BF8",
+   "addr": "0x000BF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000C14",
+   "addr": "0x000C14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……昨日のこと、{n}聞けなかったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000C54",
+   "addr": "0x000C54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "祝ってくれるのは、ひとりでいい。{n}ひとりだけで十分だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000CB0",
+   "addr": "0x000CB0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェ、オレ様と勝負すんのかァ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000CEC",
+   "addr": "0x000CEC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "じゃ……あちきだけで{n}いいんですかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000D20",
+   "addr": "0x000D20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、あなただけで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000D4C",
+   "addr": "0x000D4C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待てよ！{n}オレか{P22}かって話じゃ{n}ねーのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000DC8",
+   "addr": "0x000DC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今夜はだまって、千夜さんの舞を{n}楽しもう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000E04",
+   "addr": "0x000E04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（昨日は、何も見なかったことに{n}して……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000E54",
+   "addr": "0x000E54",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……何をやってるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000E78",
+   "addr": "0x000E78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……ミナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000EA8",
+   "addr": "0x000EA8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "そこ……通して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000EC4_0",
+   "addr": "0x000EC4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "あぁ、ごめん",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000EC4_1",
+   "addr": "0x000EC4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ちょっと待って",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000F00",
+   "addr": "0x000F00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000F1C",
+   "addr": "0x000F1C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000F30",
+   "addr": "0x000F30",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000F44",
+   "addr": "0x000F44",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000F70",
+   "addr": "0x000F70",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なんだぁ？かわいげのないヤツだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000FA0",
+   "addr": "0x000FA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺たちには興味がないらしいな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@000FDC",
+   "addr": "0x000FDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001000",
+   "addr": "0x001000",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001018",
+   "addr": "0x001018",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じつは、今日は俺が生まれた{n}日なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00104C",
+   "addr": "0x00104C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "オレが、生まれた日だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001074",
+   "addr": "0x001074",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……だから？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001090",
+   "addr": "0x001090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いっしょに祝ってくれないか？{n}誰も祝ってくれる人がいなくてさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0010DC",
+   "addr": "0x0010DC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "いいけど……そっちの人は、イヤ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001108",
+   "addr": "0x001108",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なっ……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001124",
+   "addr": "0x001124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫大丈夫、こいつは関係ない{n}から。よし、そうと決まったら{n}さっそく行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001180",
+   "addr": "0x001180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪いな、狂エ門。じゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0011C0",
+   "addr": "0x0011C0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ク、クソッ！なんだってんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001204",
+   "addr": "0x001204",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "何を道の真ん中で騒いでいるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00124C",
+   "addr": "0x00124C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "チビじゃねぇか、まったく本当に{n}縁起が悪いぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001288",
+   "addr": "0x001288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門と俺の生まれた日が、{n}今日だったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0012C0",
+   "addr": "0x0012C0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "へぇー。{n}じゃあさ、今から一稽古つけてよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0012F8",
+   "addr": "0x0012F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今からぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001310_0",
+   "addr": "0x001310",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いやだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001310_1",
+   "addr": "0x001310",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "仕方ないな",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001340",
+   "addr": "0x001340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでそうなるんだよ。{n}いろはも待ってるし、{n}俺はもう帰るよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0013A4",
+   "addr": "0x0013A4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "そう。……じゃあね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0013C4",
+   "addr": "0x0013C4",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0013F0",
+   "addr": "0x0013F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001404",
+   "addr": "0x001404",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "おう、オレ様ももう行くぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001438",
+   "addr": "0x001438",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00144C",
+   "addr": "0x00144C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あれ？ひとりになってしまった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001488",
+   "addr": "0x001488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "仕方ないなあ。少しだけだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0014C8",
+   "addr": "0x0014C8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0014DC",
+   "addr": "0x0014DC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "フン、やってらんねぇぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00150C",
+   "addr": "0x00150C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001544",
+   "addr": "0x001544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でもなぜこんな時間から、{n}稽古なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001584",
+   "addr": "0x001584",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "だって……あたしが{P22}と一緒に{n}できることって言ったら、{n}これぐらいしかないから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0015E8",
+   "addr": "0x0015E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないよ。{n}今度はいっしょに遊びに行こう。{n}な？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001630",
+   "addr": "0x001630",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001660",
+   "addr": "0x001660",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "アラ、二人とも今日がバースディ{n}なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0016AC",
+   "addr": "0x0016AC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ほんとに仲良しさんなんだからッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0016D8",
+   "addr": "0x0016D8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "誰が！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0016EC",
+   "addr": "0x0016EC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そんな二人を、このワタシ自らが{n}お祝いしてあげるワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001744",
+   "addr": "0x001744",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "飲みに行くわヨォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001764_0",
+   "addr": "0x001764",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "喜んで！",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001764_1",
+   "addr": "0x001764",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "できればふたりで",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00179C",
+   "addr": "0x00179C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0017B0",
+   "addr": "0x0017B0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0017C4",
+   "addr": "0x0017C4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ホラ、狂エ門クンも行くわヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001810",
+   "addr": "0x001810",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "では、ふたりの友情にカンパ～イ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001840",
+   "addr": "0x001840",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "友情なんかないですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001864",
+   "addr": "0x001864",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "そうだぜ、こいつとは友達でも{n}何でも……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0018A8",
+   "addr": "0x0018A8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "まあまあ、ここでプレゼント☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0018D4",
+   "addr": "0x0018D4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "えっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0018E8",
+   "addr": "0x0018E8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "天使の祝福よ。目を閉じて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00191C",
+   "addr": "0x00191C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チュッ、",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001948",
+   "addr": "0x001948",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001968",
+   "addr": "0x001968",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "うわっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00198C",
+   "addr": "0x00198C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "最高のプレゼント、でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0019B4",
+   "addr": "0x0019B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（狂エ門と同じ……{n}まぁ、いいか！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001A00",
+   "addr": "0x001A00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "できれば、サヤさんとふたりっきり{n}で行きたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001A48",
+   "addr": "0x001A48",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん、気持ちはわかるけど{n}独り占めはイケナイわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001A8C",
+   "addr": "0x001A8C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "そうだぜ。サヤさん、こんなヤツ{n}ほっといて、オレと行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001AE4",
+   "addr": "0x001AE4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "狂エ門クンもよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001B1C",
+   "addr": "0x001B1C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パンッ、",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001B54",
+   "addr": "0x001B54",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001B68",
+   "addr": "0x001B68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001B80",
+   "addr": "0x001B80",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "いてっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001B98",
+   "addr": "0x001B98",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そこで反省してなさいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001BC8",
+   "addr": "0x001BC8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}様、今のお話は本当ですの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001C0C",
+   "addr": "0x001C0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん。ええ、まあ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001C2C",
+   "addr": "0x001C2C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "それでしたら、{n}わたくし渡したいものが……。{n}少し待っていてくださいますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001C88_0",
+   "addr": "0x001C88",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "待つ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001C88_1",
+   "addr": "0x001C88",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いっしょに行く",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001CBC",
+   "addr": "0x001CBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001CE0",
+   "addr": "0x001CE0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "では、すぐに戻って参りますので{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001D24",
+   "addr": "0x001D24",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001D38",
+   "addr": "0x001D38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああっ、そんな走らなくても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001D64",
+   "addr": "0x001D64",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "すってーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001D80",
+   "addr": "0x001D80",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "きゃあ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001D98",
+   "addr": "0x001D98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫ですか、命さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001DD8",
+   "addr": "0x001DD8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "わたくしったら恥ずかしい。{n}すいません、コホコホ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001E1C",
+   "addr": "0x001E1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こりゃ、自分の生まれた日なんか{n}祝ってる場合じゃないな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001E70",
+   "addr": "0x001E70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったらいっしょに行きますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001E9C",
+   "addr": "0x001E9C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "オイ！オレはほったらかしかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001EF8",
+   "addr": "0x001EF8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "これを{P11}様に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001F18",
+   "addr": "0x001F18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これはお守り？ありがとう、命さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001F54",
+   "addr": "0x001F54",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "いえ、覇王丸おじ様のように、{n}またいつか{P11}様も旅に{n}出られるのだろうと思って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@001FB4",
+   "addr": "0x001FB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺は、またこの町を離れ、{n}旅を続けるのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00200C",
+   "addr": "0x00200C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "いいわね……生まれた日を覚えてい{n}るなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00205C",
+   "addr": "0x00205C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、色さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002074",
+   "addr": "0x002074",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なんだよ、記念日の記憶がほしい{n}のか？だったら、今からオレと{n}思い出を作りにいこうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0020D8",
+   "addr": "0x0020D8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そうね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0020F0",
+   "addr": "0x0020F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002104_0",
+   "addr": "0x002104",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ちょっと待った！",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002104_1",
+   "addr": "0x002104",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺も行く！",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002140",
+   "addr": "0x002140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと待った！そういうことなら{n}俺と行きましょう、色さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00218C",
+   "addr": "0x00218C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェ、横から口を出すんじゃ{n}ねぇよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0021C0",
+   "addr": "0x0021C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえに色さんは取らせないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0021F8",
+   "addr": "0x0021F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002218",
+   "addr": "0x002218",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00222C",
+   "addr": "0x00222C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですか？その、俺と……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002260",
+   "addr": "0x002260",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……いいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002278",
+   "addr": "0x002278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪いな、狂エ門。そういうことだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0022BC",
+   "addr": "0x0022BC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "くっそォォォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0022F0",
+   "addr": "0x0022F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も行く！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002308",
+   "addr": "0x002308",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ハァ？あとから何言ってやがる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002334",
+   "addr": "0x002334",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "どっちが私を必要としているの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002360",
+   "addr": "0x002360",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "オレです、オレ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002398",
+   "addr": "0x002398",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0023AC",
+   "addr": "0x0023AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ちょっと！{n}くぅ～、ひとりぼっちかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0023F0",
+   "addr": "0x0023F0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "何事ですか？旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002438",
+   "addr": "0x002438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……。{n}いや、たいしたことではないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002470",
+   "addr": "0x002470",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな乱暴な方とお話して……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00249C",
+   "addr": "0x00249C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "誰が乱暴モンだよ！{n}めでてぇ日に失礼なヤツだぜッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0024E8",
+   "addr": "0x0024E8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんなこと知りません！{n}私は旦那様にしかお仕えしない{n}身です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002534_0",
+   "addr": "0x002534",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "まぁまぁ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002534_1",
+   "addr": "0x002534",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "その通りだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002568",
+   "addr": "0x002568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁまぁ、そんなこと言わないで。{n}これも何かの縁だし、仲良くしよう{n}よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0025C8",
+   "addr": "0x0025C8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……。旦那様が望むのならそ{n}う致しますが、私がお祝いしたいの{n}は、旦那様だけなのですよ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002638",
+   "addr": "0x002638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00265C",
+   "addr": "0x00265C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……ケッ！勝手にやってろよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002694",
+   "addr": "0x002694",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0026A8",
+   "addr": "0x0026A8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……涙ぐんでましたね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0026CC",
+   "addr": "0x0026CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "むむ……許せ、狂エ門{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0026FC",
+   "addr": "0x0026FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ。いろはには俺のお祝いだけ{n}をしてもらおう。家でゆっくりな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002758",
+   "addr": "0x002758",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様ぁ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002780",
+   "addr": "0x002780",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ケッ！{n}いちいち見せ付けてんじゃねーよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0027C4",
+   "addr": "0x0027C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0027D8",
+   "addr": "0x0027D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すまん……狂エ門{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002804",
+   "addr": "0x002804",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "では、今夜は旦那様のために、たく{n}さんのたにしを取ってきますね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002854",
+   "addr": "0x002854",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、たにし！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002888",
+   "addr": "0x002888",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "生まれた日がいっしょとは……{n}奇遇だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0028C0",
+   "addr": "0x0028C0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "気持ちわりぃぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0028E0",
+   "addr": "0x0028E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと言うなよ。これも何かの{n}縁だ。今夜はふたりで飲まないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002930",
+   "addr": "0x002930",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "な、なんだとォ！？そんな誘いに、{n}このオレ様が乗ると思うかァ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@00297C",
+   "addr": "0x00297C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やはり嫌か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002994",
+   "addr": "0x002994",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "す……少しくらいなら、付き合って{n}やってもイイぜ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@0029D8",
+   "addr": "0x0029D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002A28",
+   "addr": "0x002A28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はっぴば～すでぃ狂エ門～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002A50",
+   "addr": "0x002A50",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "は、はっぴば～すでぃ、{P22}～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002A7C",
+   "addr": "0x002A7C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチパチパチ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002A98",
+   "addr": "0x002A98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ははは、たまにはこんなのも{n}楽しいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002ACC",
+   "addr": "0x002ACC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "オレ様は楽しくないぞ！ぜんぜん{n}うれしくなんかないからなっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Birthday@002B18",
+   "addr": "0x002B18",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  }
+ ]
+}

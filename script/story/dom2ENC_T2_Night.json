@@ -1,0 +1,56 @@
+{
+ "file": "Script/dom2ENC_T2_Night.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2ENC_T2_Night@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるもイトカツも、{n}もう寝てるみたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Night@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕ももう寝よう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Night@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Night@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……何も夢を見ないくらい、{n}深く寝たいな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Night@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……スウ……スウ……）{H}",
+   "en": ""
+  }
+ ]
+}

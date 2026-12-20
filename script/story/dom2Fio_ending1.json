@@ -1,0 +1,616 @@
+{
+ "file": "Script/dom2Fio_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_ending1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……フィオがいなくなったら{n}、誰がこんな物騒なマシン、{n}あつかうんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえがいないと意味ないんだ！{n}なにも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……もう、イタリアに向かう{n}飛行機の中か？{H}俺の気持ちも知らないで、{n}勝手にいなくなりやがって！{n}見てろよ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ、ガチャ、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーーーン！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……これが僕の今の気持ちだよ。{n}フィオ、届いたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、こんなことしても、{n}フィオに会えない悲しさは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……キラーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ああ、青い空が輝いてる。{n}僕、泣いてるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうやら、そうとうフィオに{n}惚れちゃってたみたいだな{H}いなくなってから気づくなんて、{n}愚かすぎる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{P22}さーーーん！……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……今度はフィオの幻聴か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなことじゃ、{n}忘れられそうにもないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ、こうなったらイタリアまで{n}追いかけに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さーーーん！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "幻聴が、だんだんはっきりと……。{n}僕、本当におかしくなって{n}しまったのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さーーーん！！！{n}受け止めてくださーーーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？……わぁっ、フィオ！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "きゃあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーン！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……す、すごいです{P22}さん！{n}ナイスキャッチですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんて無茶なことを……{n}どーゆーことだよ、これは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし、イタリア行きの便に{n}乗ったんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "窓からこの街を見納めしていたら、{n}神楽神社の方から光が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさか、さっきの僕の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんのメッセージ、{n}受け取りました！{H}フィオさん、{n}降りてきちゃいましたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "勝手に降りれるのかよ！{n}旅客機から！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "フィオさんにかかれば、{n}おちゃのこサイサイですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でもパラシュートなんて……{n}無茶すぎるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう……迷惑でしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "迷惑とかそういう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0007E8",
+   "addr": "0x0007E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、そんなのどうでもいいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よかった。{n}もう、2度と会えないかと思った{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……{n}僕の前から消えたりするなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ご、ごめんなさい！{n}だって、{P22}さんはわたしの{n}気持ちなんて迷惑かと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000918",
+   "addr": "0x000918",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "勝手に決めるなよ！{n}こんなにも、フィオのことが{n}好きなのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000964",
+   "addr": "0x000964",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "えええええ！{n}そそそそそそんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000994",
+   "addr": "0x000994",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、{n}好きになったらいけないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@0009CC",
+   "addr": "0x0009CC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんなぁ！フィオさん、{n}うれしくて……ううっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000A08",
+   "addr": "0x000A08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……もう、どこにも行くなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000A38",
+   "addr": "0x000A38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、もうぜったいに離さないから{n}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000A6C",
+   "addr": "0x000A6C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう！わたしも、わたしも、{n}もう{P22}さんのそばから{n}離れません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000ABC",
+   "addr": "0x000ABC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……あの、{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000AE0",
+   "addr": "0x000AE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000AF8",
+   "addr": "0x000AF8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "その、あの、あぅぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000B1C",
+   "addr": "0x000B1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はっきり言えよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000B3C",
+   "addr": "0x000B3C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はううっ！……あのですね、{n}こーゆーときって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あー……では、お言葉に甘えて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000BA8",
+   "addr": "0x000BA8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "きゃああ！やっぱりいいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああもう、暴れるなよ。{n}……はい、目を閉じて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000C34",
+   "addr": "0x000C34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000C48",
+   "addr": "0x000C48",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうううう～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000C64",
+   "addr": "0x000C64",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ミッションコンプリート……{n}ですぅ！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000D08",
+   "addr": "0x000D08",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すごい、シナリオをぜんぶ{n}読んでくれたんだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000D44",
+   "addr": "0x000D44",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "これは私たちからのささやかな{n}プレゼントです。{n}受け取ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000DA4",
+   "addr": "0x000DA4",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "おめでとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending1@000DC8",
+   "addr": "0x000DC8",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "私たちを見つけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

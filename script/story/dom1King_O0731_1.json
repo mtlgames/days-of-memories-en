@@ -1,0 +1,272 @@
+{
+ "file": "Script/dom1King_O0731_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_O0731_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザワザワ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ～すごい人の数だな。こんな{n}に注目されてる大会なのか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 33,
+   "speaker": "男の声",
+   "box": "dialogue",
+   "jp": "来たか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……Mr.ビッグ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フ、元気だけはあるようだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大きなお世話だ。なんか用かよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "お前のような素人は、どうせ大会の{n}ルールもよくわかっていないだろう{n}と思ってな{H}教えてやらんこともないぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0001AC_0",
+   "addr": "0x0001AC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "大きなお世話だ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0001AC_1",
+   "addr": "0x0001AC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "教えてくれ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前に教わらなくても、それくらい{n}知ってるっつーの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フン、まあいい。一切の手加減は{n}せんから、そのつもりでな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "当たり前だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フフフ、お前の作るカクテル、{n}楽しみにしているぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだあいつ？あんなこと言う{n}ためにわざわざ来たのかよ。じつは{n}寂しがり屋か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういえば、キングさんから聞いて{n}なかったな。教えてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "いいだろう。まず、今回の大会で{n}は出場選手がそれぞれ得意の{n}カクテルを制限時間内に{H}ひとつだけ作ることができる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "それを10人の審査員がそれぞれ10点{n}満点で採点し、最高得点を得た者が{n}チャンピオンとなる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "制限時間をオーバーすれば即負けと{n}なるので、せいぜい気をつけること{n}だな。わかったか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0004E8_0",
+   "addr": "0x0004E8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もう1回頼む",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0004E8_1",
+   "addr": "0x0004E8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ああ、わかった",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なるほどな……けっこうシビアな{n}ルールなんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "そういうことだ。せいぜい足元をす{n}くわれんようにしろ。つまらん戦い{n}はしたくないのでな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "当たり前だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フフフ、お前の作るカクテル、{n}楽しみにしているぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_1@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだあいつ？あんなこと言う{n}ためにわざわざ来たのかよ{H}じつは、けっこうイイやつだったり{n}して……）{H}",
+   "en": ""
+  }
+ ]
+}

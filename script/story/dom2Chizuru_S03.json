@@ -1,0 +1,374 @@
+{
+ "file": "Script/dom2Chizuru_S03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_S03@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩、こんにちは。{n}また図書館で詩集を{n}借りてたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "まぁな。{n}『詩集・フリーマンの慟愧』{n}……ヘヘ、やっと読めるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんかまた変なのを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "言ったな？{n}よし、ひとつ読んでやろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、遠慮します{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "遠慮すんなって！行くぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "今日をこえる明日がどこにある？{n}この瞬間！この瞬間にだけ俺は{n}生きているのさ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "騒がしいわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "いったい何事かしら、草薙京{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "神楽か……ちっ、{n}べつになんでもねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000318_0",
+   "addr": "0x000318",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "見送る",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000318_1",
+   "addr": "0x000318",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "追いかける",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、行っちゃった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君、あなた草薙と{n}お知り合い？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、はい。ゼミの先輩だったんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩は、{n}草薙先輩のお友だちですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "お友だち……いえ、違うわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだろ、{n}複雑な関係なのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待ってくださいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あなたは間違っているわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "俺に意見をするな。俺は誰の指図も{n}受けん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれは……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "八神先輩、神楽先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "{P11}か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ごめんなさい、{P11}君。{n}今は下がっていてもらえるかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだ？{n}殺気のようなものを感じる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "八神、あなたは過去に囚われ過ぎよ{n}。自分の成すべきことを{n}見誤っている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "今さら御三家が仲良くする{n}必要もなかろう{H}過去から逃れられないのは{n}俺ではなく貴様の方ではないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、おふたりとも、{n}穏便にいきましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "貴様は引っ込んでろ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（や、八神先輩怖すぎる！！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふぅ……もういいわ。{n}今はあなたが草薙を追い続けるのも{n}いいのかもしれない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S03@00086C",
+   "addr": "0x00086C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、このふたりも複雑な関係が{n}ありそうだな……）{H}",
+   "en": ""
+  }
+ ]
+}

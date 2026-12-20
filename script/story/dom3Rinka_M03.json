@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom3Rinka_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_M03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん、お客さん？はいはいっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どうしたの、凛花ちゃん。{n}こんな時間に{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……これ、サヤが持って行けって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わっ、すごいごちそう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "まぁ、かわいいお客さんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは、見て。{n}すごいごちそう戴いちゃったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……じゃあ、帰るね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待って。こんなにたくさんじゃ食べ{n}切れないよ。凛花ちゃんもいっしょ{n}に食べて行きなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そうしましょう！{n}三人で晩ごはんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？よく見ると、いびつな{n}形をしてるなぁ。このおかず）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（サヤさんが作ったって言ってた{n}けど、ひょっとして……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "では、いただきましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……ど、どう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0003A4_0",
+   "addr": "0x0003A4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "まずくはない",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0003A4_1",
+   "addr": "0x0003A4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "うまいよ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、まずくはないけど、{n}もうちょいってとこかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "そう……。{n}あたし、サヤが待ってるから帰るね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ……{n}やっぱり凛花が作ったんだ。{n}でも、なんでそんなことを……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、うまいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ほんと！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ははっ、やっぱり凛花が{n}作ったんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わざわざこんなことしなくても、{n}素直に礼を言えばいいのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "な、何言ってんだ？これはサヤが{n}作ったんだ！頼まれたから持って{n}きただけだからな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M03@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい、そういうことにしといて{n}やるよ{H}",
+   "en": ""
+  }
+ ]
+}

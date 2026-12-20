@@ -1,0 +1,356 @@
+{
+ "file": "Script/dom2Orochi_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_M02@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、またこないだの子どもだ……{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "おや、また会いましたね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "まだこの街にいたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どういう意味だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "この街はすでに、我々の支配下に{n}置かれました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "あなた……さっさと消えてください{n}。さもないと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さもないと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "死にますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　……どういう意味だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "あはは、頭の悪い人だなぁ。{n}言ったままの意味ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "君も、オロチ一族なのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "違いますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "僕はオロチそのものです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どういうことだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "くすっ、警告はしたよ。{n}早くこの街を去るのが身のためです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 94,
+   "speaker": "クリス",
+   "box": "dialogue",
+   "jp": "それじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あの子ども、何者だ？{n}オロチって……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "PLLLL……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？　電話だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 95,
+   "speaker": "事務員",
+   "box": "dialogue",
+   "jp": "清嶺大学事務局です。{n}3回生の{P11}{P22}さんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、そうですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 95,
+   "speaker": "事務員",
+   "box": "dialogue",
+   "jp": "夏休み中、大学は立ち入り禁止に{n}なりました。レポートの提出は{n}来学期で結構です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？なにかあったんでしょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 95,
+   "speaker": "事務員",
+   "box": "dialogue",
+   "jp": "はい。{n}学長室で爆発事故がありまして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "爆発！？{n}が、学長は無事なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 95,
+   "speaker": "事務員",
+   "box": "dialogue",
+   "jp": "……意識不明の重体です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 95,
+   "speaker": "事務員",
+   "box": "dialogue",
+   "jp": "これでわかったでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（この街はすでに、{n}我々の支配下に置かれました）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M02@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさか……{H}",
+   "en": ""
+  }
+ ]
+}

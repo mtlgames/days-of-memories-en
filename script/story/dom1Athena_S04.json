@@ -1,0 +1,246 @@
+{
+ "file": "Script/dom1Athena_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_S04@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あー。{P22}も息抜き？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はそんな忙しくねーよ。アテナは{n}忙しいだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。コンサートまであと半月{n}だからね。たまに休憩をもらうと、{n}こっちに戻って来ちゃうんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか。花火大会のときも、休憩も{n}らえたらいいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "花火大会？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "17日。毎年やってるだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そっかぁ。すっかり忘れてたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、今年は無理か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ううん、見る！見たいよ花火！{n}今年も{P22}といっしょに見たい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん、頼んでみる！{n}だから{P22}、今年もいっしょに{n}見ようね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ。また息抜きか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}。ヘヘ、別にサボってる{n}わけじゃないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってるよ。アテナはそんなこと{n}しねーだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん……。ほんとうはみんなと{n}遊びたいけど、ちゃんと休みが{n}取れないから、{H}たまに時間ができると{n}ひとりでいるしかないんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大変だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、ゴメン。別に不満があるんじゃ{n}なくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってるよ。俺にまで気を遣う{n}なって。あまり無理すんなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "花火、楽しもうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S04@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  }
+ ]
+}

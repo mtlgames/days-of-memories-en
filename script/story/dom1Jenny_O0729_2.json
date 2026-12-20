@@ -1,0 +1,202 @@
+{
+ "file": "Script/dom1Jenny_O0729_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0729_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "準備オーケー？アタシが歌うから、{n}まちがえずに弾いてねん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヨーシ、“ローリングサンダー”！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@0000C8_0",
+   "addr": "0x0000C8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "C#m7 A#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@0000C8_1",
+   "addr": "0x0000C8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "F#m7 G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ダメダメじゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すいません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ベリーグ～！その調子よん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "“クレイジーイワン”！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000208_0",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "G#m7 C#m7 A#m7-5",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000208_1",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "F#m7 G#m7 A#m7-5",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ベリーグ～！その調子よん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ダメダメじゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_2@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すいません……{H}",
+   "en": ""
+  }
+ ]
+}

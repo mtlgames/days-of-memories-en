@@ -1,0 +1,436 @@
+{
+ "file": "Script/dom2Chizuru_S05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_S05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "またいつでもご相談に乗らせて{n}いただきますよ。{n}ご遠慮なくどうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ありがとうございました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ……お客さんかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君、どうしたの、{n}そんなところに隠れて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……神楽先輩。{n}いや、お客さんだった{n}みたいだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今の人は……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "神社には様々な迷いや悩みを{n}抱えた人が訪れるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そうした人たちのお話を聞くのも、{n}私の仕事なのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神社に相談って……{n}心霊現象とかですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、そういうものもあるわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "でも、ほとんどはごくありふれた{n}相談事よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……神楽先輩には、{n}相談事はないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私？さあ、どうかしら。{n}人生の多くのことは、自身の{n}意思と努力で解決できるものよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……先輩は強いな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミーンミーンミーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（暑いな……ちょっと木陰で{n}休ませてもらおうかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ……神楽先輩）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……泣いてる？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あ、{P11}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩、どうかしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "え、なにがかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先輩……つらいときはつらいって{n}言ってください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕じゃ頼りにはならないかも{n}しれないけど、背中を貸す{n}くらいならできます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、遠慮しないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ありがとう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "少しだけ、もたれさせてね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちづる先輩、だいじょうぶかな。{n}こないだは結局、なにがあったのか{n}教えてくれなかったもんな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "こんにちは、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "どうしたの、暗い顔をして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶですか、神楽先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0007D4",
+   "addr": "0x0007D4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私はだいじょうぶよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そんな顔をしないで。{n}強がっているわけじゃないのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000848",
+   "addr": "0x000848",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君が背中を貸して{n}くれたから、私はまたひとりで{n}立つことができたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……いえ、違うわね。{n}私はひとりじゃない{H}そう思えたから、{n}こうして笑っていられるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……。{n}僕は、少しは役に立てましたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00094C",
+   "addr": "0x00094C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ、とても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_S05@00096C",
+   "addr": "0x00096C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よかった{H}",
+   "en": ""
+  }
+ ]
+}

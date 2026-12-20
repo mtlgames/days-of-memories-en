@@ -1,0 +1,726 @@
+{
+ "file": "Script/dom1Mai_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_ending1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "お帰り、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前、ここで何やってんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}が帰ってくるのを待ってたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさか、お前もこの勝負に……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん、これを渡すように頼まれ{n}たんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、これはお見合い写真じゃねえか{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "きれいだね、舞さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ、そうだな。{n}でもこれって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "これが宝物だよ。{n}{P22}にとって、{n}一番大切な人なんでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。今の俺にとって、かけがえの{n}ない人だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "この勝負は、{P22}の勝ちだよ！{n}さあ、早く舞さんのところに{n}行ってあげて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう！行ってくる！{n}ありがとう、アテナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ～あ、うれしそうに{n}飛び出して行っちゃった。{n}うらやましいな、舞さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！俺が勝ったんだ！{n}舞さん、待っててください！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっと着いた……ここに舞さん{n}が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 42,
+   "speaker": "使用人",
+   "box": "dialogue",
+   "jp": "ようこそいらっしゃいました、{n}{P11}さま。こちらで、{n}舞お嬢さまがお待ちでございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（い、いよいよか……緊張するな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "失礼します！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ～舞さん、きれいだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ふつつか者ですが、よろしく{n}お願いいたします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな。こちらこそ、よろしく{n}お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 43,
+   "speaker": "半蔵",
+   "box": "dialogue",
+   "jp": "うむ、なかなか良い面構えの男では{n}ないか。これで我が不知火流も安泰{n}じゃな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、あなたはまさか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 43,
+   "speaker": "半蔵",
+   "box": "dialogue",
+   "jp": "そう、わしが不知火半蔵。{n}舞の祖父じゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、この人が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 43,
+   "speaker": "半蔵",
+   "box": "dialogue",
+   "jp": "そう硬くならんでもよい。{n}さあ、こっちへ来て座りなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……ダメよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000710",
+   "addr": "0x000710",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "もうダメ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "もう我慢できない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと舞さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "私はウェディングドレスが{n}着たいって言ったのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 43,
+   "speaker": "半蔵",
+   "box": "dialogue",
+   "jp": "馬鹿もーん！不知火流の正装は{n}和服に決まっとろうが！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そんなこと知らないわよ！{n}{P22}君、行くわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと、舞さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さ、最後の最後まで引っ張り回さ{n}れるのかよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "やっと帰ってこれたわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、まあ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "何よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@00094C",
+   "addr": "0x00094C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、なんでもありません。{n}お帰りなさい、舞さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000998",
+   "addr": "0x000998",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "うん、ただいま。{P22}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、約束守りましたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@0009E0",
+   "addr": "0x0009E0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "うん……信じてた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000A00",
+   "addr": "0x000A00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これで、ずっと一緒にいられるんで{n}すね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000A34",
+   "addr": "0x000A34",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そうだね。これからもよろしくね、{n}おとなりさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おとなりさん？それじゃ今ま{n}でと変わってないじゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000AC0",
+   "addr": "0x000AC0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ううん、そんなことないよ。{n}これ、お礼の気持ち{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000B10",
+   "addr": "0x000B10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　ま、舞さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ヘヘ、ほっぺでごめんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000B54",
+   "addr": "0x000B54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、とんでもない……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000B80",
+   "addr": "0x000B80",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "これからもよろしくね、{P22}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こちらこそ、舞さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000BCC",
+   "addr": "0x000BCC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "もうその舞さんっていうのやめてよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000C18",
+   "addr": "0x000C18",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "舞、でいいわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000C34",
+   "addr": "0x000C34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、舞……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000C50",
+   "addr": "0x000C50",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "グ～キュルルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000C70",
+   "addr": "0x000C70",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000C84",
+   "addr": "0x000C84",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000CA4",
+   "addr": "0x000CA4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "もう！ムード台無し！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000CC8",
+   "addr": "0x000CC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000CF4",
+   "addr": "0x000CF4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ほんとにもう……待ってて、すぐに{n}おせち料理作るから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000D4C",
+   "addr": "0x000D4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっぱり、当分は「舞さん」{n}だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000DF8",
+   "addr": "0x000DF8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "全エンディングコンプリートしや{n}がったな！{H}さすがはオレ様のライバルだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_ending1@000E5C",
+   "addr": "0x000E5C",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "おめでとー！{H}",
+   "en": ""
+  }
+ ]
+}

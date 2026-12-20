@@ -1,0 +1,94 @@
+{
+ "file": "Script/dom1King_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_L03@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "なんだい、日曜日だってのにひとり{n}かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、まあ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "しょうがない。店が終わるまで待っ{n}てなさい。いいところへ連れて行っ{n}てあげるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@000148_0",
+   "addr": "0x000148",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "遠慮しときます",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@000148_1",
+   "addr": "0x000148",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ありがとうございます",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今はちょっと遠慮しときます。{n}すみません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうかい？それならべつにかまわ{n}ないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L03@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！キングさんとデートだ）{H}",
+   "en": ""
+  }
+ ]
+}

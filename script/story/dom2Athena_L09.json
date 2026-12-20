@@ -1,0 +1,514 @@
+{
+ "file": "Script/dom2Athena_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_L09@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ、こんにちは。{n}今日は妹さんは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "買い物に行ってるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "へー……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、なんだよその顔。{n}違うぞ、麻宮が来るから追い出した{n}なんてわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "誰もそんなこと言ってないじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんが、わざとふたりっきり{n}にしてくれたのなら、嬉しいなって{n}考えただけなのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、麻宮……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、{n}サイフ忘れちゃって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……はじめまして。{n}わたし、お兄さんと同じ学校{n}だった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "知ってます。麻宮アテナさんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "昔、お兄ちゃんのクラスに{n}アテナさんがいるのスゴイねって{n}よく言ってたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、今もお友達？{n}それとも友達以上なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "東京に行ったアテナさんとまだ交流{n}があるなんて、ほたる知らなかった{n}な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00048C_0",
+   "addr": "0x00048C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "友達",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00048C_1",
+   "addr": "0x00048C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "友達以上",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バカ、何言ってんだよ。{n}友達に決まってるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ふーん。そっか。そうだよね、{n}アテナさんはアイドルだもんね{H}あ、ほたる買い物に行ってくるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "妹さん、とってもお兄さん想い{n}だね。悪いから、わたしも{n}帰ろうかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、来たばかりなのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "いいの。{P11}くんとこうやって{n}会えただけで満足だし、{n}仕事もあるからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "友達……以上、かな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……そっかぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ほたる、買い物に行ってくる！{n}じゃあねっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……よかったの？{n}あんなこと言って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……っていうか、ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "迷惑だよな、僕にこんなこと{n}言われても{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたし嬉しい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "嬉しくないわけないじゃない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんがそんなに優し{n}かったら、わたし、わたし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あっ、とりあえず上がれよ、{n}麻宮{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何か食べるだろ？何がいい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なんでもいい！大地の好きなもの{n}ならなんでも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大地？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "！　……ご、ごめんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いま、大地って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0009B0",
+   "addr": "0x0009B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ごめん、{P11}くん、{n}ごめんなさいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000A04",
+   "addr": "0x000A04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっ、麻宮っ！？{n}待てよ、おいっ――{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000A38",
+   "addr": "0x000A38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……大地？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L09@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……そういえば……同級生で{n}そんな名前の奴がいたような……）{H}",
+   "en": ""
+  }
+ ]
+}

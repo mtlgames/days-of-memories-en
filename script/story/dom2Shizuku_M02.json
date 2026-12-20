@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom2Shizuku_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_M02@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もうすぐ夏祭りだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんはもういっしょに行く人{n}決まったのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピピピ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、ごめんね、電話だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もしもし……あ、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え、今からですか？{n}……わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめんなさい、イリュージョンの{n}ヘルプに入ることになっちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなの？大変だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕のことは気にしなくていいから、{n}がんばってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、ちょっと待って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あの、夏祭り……私といっしょに{n}行かない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000334_0",
+   "addr": "0x000334",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "うん、いいよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000334_1",
+   "addr": "0x000334",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ごめん",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、いいよ。僕でよかったら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ありがとう！楽しみにしてるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。それじゃ、{n}バイトがんばってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（夏祭りか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、{n}いっしょに行くのは無理なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんと、ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ううん、いいの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それじゃ、私、バイトがあるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M02@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（悪いことしたな……）{H}",
+   "en": ""
+  }
+ ]
+}

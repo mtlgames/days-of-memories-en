@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom3Saya_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（サヤさん、いるかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、すいませ……って、あぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェは、{P22}！{n}なんでこンなトコに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはこっちの台詞だ！{n}何か悪さしに来たのかぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ンだとォ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ケンカはやめて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ふたりとも……{n}ワタシのために争うのはヤメて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "争う気持ちはよくわかるけど……{n}ケンカはダメ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "お願い、ワタシを想うなら、{n}どうか仲良くして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000290_0",
+   "addr": "0x000290",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わかった",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000290_1",
+   "addr": "0x000290",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "無理だ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何か勘違いしてるようだけど……{n}サヤさんがそう言うのなら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "けっ、誰が友達だよ。{n}オレ様は嫌だからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "モォ、そんなこと言わないノ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "世の中には、ケンカしたまま別れて{n}、もう二度と会えなくなること{n}だってあるんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……わかったよ。{n}ケンカしなきゃいいんだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "よかった！{n}理解してくれてうれしいワ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシはひとりだけのものじゃない{n}……ミンナのものだから安心してね{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ハイ、三人で握手っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ウワッ、やめろぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……うう、{n}なんで狂エ門なんかと握手を……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "けっ、誰が友達だよ、こんなヤツ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん、俺も無理ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "モォ、そんなにワタシを{n}奪い合いたいの！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "世の中には、ケンカしたまま別れて{n}、もう二度と会えなくなることだっ{n}てあるんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L04@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……どういうことだろう……？）{H}",
+   "en": ""
+  }
+ ]
+}

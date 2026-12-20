@@ -1,0 +1,236 @@
+{
+ "file": "Script/dom2Chizuru_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_M02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ……神楽先輩、{n}なにをやってるんだろ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、こんにちは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あなたは……{P11}君、でしたね。{n}こんにちは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、気づきましたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩じゃない、のですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "そう、私は神楽ちづるの{n}双子の姉……神楽マキです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お姉さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 82,
+   "speaker": "マキ",
+   "box": "dialogue",
+   "jp": "ええ。よろしくね、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうして僕の名前を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 82,
+   "speaker": "マキ",
+   "box": "dialogue",
+   "jp": "ちづるから聞いているわ、{n}面白い後輩がいると{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか。ところで、{n}マキさんはなにをしてるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 82,
+   "speaker": "マキ",
+   "box": "dialogue",
+   "jp": "バイクのメンテナンスよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マキさんもバイクが好きなんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですね、{n}姉妹そろって趣味が同じなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それにしてもよく似てるな……{n}仕草までそっくりだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 82,
+   "speaker": "マキ",
+   "box": "dialogue",
+   "jp": "{P11}君は素直ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "すぐ人の言うことを信じちゃうのね{n}……でも、それっていいことよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？やっぱりちづるさん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あら、どうかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちづるさん？マキさん？{n}見た目は同じだけど双子だし、）{H}（でも、そもそも本当に双子の{n}姉なんているのか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M02@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うう、混乱してきたぞ）{H}",
+   "en": ""
+  }
+ ]
+}

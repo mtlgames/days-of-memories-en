@@ -1,0 +1,1576 @@
+{
+ "file": "Script/dom1Mai_O0727_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_O0727_4@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ダメだ……どこにもいない。{n}しょうがない、今日はあきらめて{n}部屋に帰るか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（舞さん……どこに行っちゃったん{n}だよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ！……とハイデルンさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "お邪魔するよ、{P11}君。{n}事情はレオナから聞いた{H}君が探していた不知火舞さんだが、{n}私の調べた情報によると、今日の午{n}後の電車で街を離れたようだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……落ち着きなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "安心したまえ。彼女の行き先も調べ{n}がついている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、本当ですか！{n}舞さんはどこに！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "彼女は、実家に帰ったようだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そんな。もう帰っちゃったんで{n}すか。それじゃあもう心の整理がつ{n}いたってことかよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "だったら、どうなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "彼女が心の整理をつけて帰った{n}から、君はそれであきらめる{n}のか？と聞いてるのだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、そんなことは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "だったら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "どうして今すぐにでも飛び出してい{n}かないんだ？と言っている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "今日はもう遅い。明日の朝一番の電{n}車で行くしかないだろう{H}君が本当に彼女のことを{n}思うのであれば、迷うことは{n}ないはずだ、と言っている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……言ってないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "そ、そうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ……ありがとう。{n}俺、行ってみるよ{H}もうダメなのかもしれないけど、{n}間に合わないかもしれないけど、{n}やれるだけのことはやってみる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "それでこそ男だ。{n}愛する女のために全力で{n}行動できなくてどうする{H}若いうちは、勢いだけで{n}ぶつかっていけばいい{H}中途半端にかしこくなってしまった{n}大人にはできないことだ{H}もしダメだったとしても、君には{n}まだまだ後悔してやり直せる時間が{n}あるじゃないか、と言っている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……父もこう言ってるわ。{n}がんばって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0007DC",
+   "addr": "0x0007DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう。ハイデルンさん、{n}ありがとうございました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "う、うむ。がんばりなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よし、明日の始発の電車で{n}行くぞー！待っててください、{n}舞さん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0008E8",
+   "addr": "0x0008E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "なんだ、えらく残念そうな顔だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000930",
+   "addr": "0x000930",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そんなことは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000954",
+   "addr": "0x000954",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いいよ、無理しなくて。それより、{n}舞の行き先がわかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00099C",
+   "addr": "0x00099C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "本当ですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ。お客さんにそれとなく聞いて{n}回ってたら、会って少し話したって{n}人がいてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それで、舞さんはどこに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "うん。……実家に帰ったらしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000A6C",
+   "addr": "0x000A6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "実家、ですか……。もう心の整理を{n}つけて帰ったんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "何を言ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000AD0",
+   "addr": "0x000AD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000AE4",
+   "addr": "0x000AE4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君はそれで納得なのか？{n}もうこれで舞に会えないとしても、{n}それでいいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000B40",
+   "addr": "0x000B40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことは、ないですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000B78",
+   "addr": "0x000B78",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "男だったら、もっとビシッとしなさ{n}い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "舞は、好きで実家に帰ったわけじゃ{n}ないんだろう？{H}{P11}君に迷惑をかけたく{n}ないから、自分にウソをついて{n}心を整理したんじゃないのか？{H}そんな舞を放っておくつもりかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000C78",
+   "addr": "0x000C78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ！舞さんは必ず連れ戻します！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000CB4",
+   "addr": "0x000CB4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし、それでいい。私に舞のことを{n}教えてくれた人は、舞がひどく悲し{n}そうだったと言ってたよ{H}あの子は、きっと{P11}君を{n}待ってる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000D40",
+   "addr": "0x000D40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000D68",
+   "addr": "0x000D68",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "行ってきなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000D88",
+   "addr": "0x000D88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！行ってきます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000DAC",
+   "addr": "0x000DAC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "はい、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000DC4",
+   "addr": "0x000DC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これは……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000DE0",
+   "addr": "0x000DE0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "舞の実家までの切符だよ。今日はも{n}う遅いから、明日の始発になって{n}しまうけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000E3C",
+   "addr": "0x000E3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ありがとうございます。{n}俺、なんて言っていいのか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000E90",
+   "addr": "0x000E90",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "礼ならいらないよ。舞を連れ戻した{n}時に、ふたりで店に来てくれればい{n}い。待ってるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000EFC",
+   "addr": "0x000EFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっぱりキングさんは大人だな…{n}…。よし、俺もキングさんの気持ち{n}を無駄にしないためにも頑張ろう！{H}待っててください、舞さん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000FB0",
+   "addr": "0x000FB0",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "夜分遅くに失礼するよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@000FD4",
+   "addr": "0x000FD4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あんたは……なんの用だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001000",
+   "addr": "0x001000",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "そんな親の仇を見るような目で見な{n}いでくれ。君に舞の行方を教えてあ{n}げようと思って来たんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00106C",
+   "addr": "0x00106C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん、見つかったのか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001094",
+   "addr": "0x001094",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "ああ。{n}さっき舞の実家に電話したんだが、{n}もう実家に帰っているそうだ{H}僕とは行き違いになったらしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001108",
+   "addr": "0x001108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんで実家に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00112C",
+   "addr": "0x00112C",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "もちろん、僕と結婚するためだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001158",
+   "addr": "0x001158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00116C",
+   "addr": "0x00116C",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "舞からそう聞いたと、{n}お祖父さまもおっしゃっていた{H}短い婚約者レースだったが、{n}僕の勝ちのようだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0011DC",
+   "addr": "0x0011DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まだだ。まだレースは終わって{n}ない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001214",
+   "addr": "0x001214",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "案外見苦しい男だね、君は。{n}あまり何かに執着するような{n}人間には見えなかったけど{H}これは舞自身が決めたことなんだ{H}もう遊びの時間は終わったんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0012B4",
+   "addr": "0x0012B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さんが心から望んだことじゃ{n}ない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0012E8",
+   "addr": "0x0012E8",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "{P11}君、みっともない真似は{n}よさないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00131C",
+   "addr": "0x00131C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "みっともなくてもなんでもいい！{n}俺は舞さんに会いに行く！{H}こんな……こんな結果{n}納得がいくかよ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00138C",
+   "addr": "0x00138C",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "フゥ……まぁ好きにすればいいさ。{n}僕はこれから車で舞の実家へ{n}向かうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0013E0",
+   "addr": "0x0013E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も乗せていけ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001400",
+   "addr": "0x001400",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "おいおい、礼儀知らずもそこまで{n}いくと笑えないよ{H}僕のどこにそんなことを{n}してあげる義理があるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001470",
+   "addr": "0x001470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イヤだってんなら、{n}力づくでも……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0014A4",
+   "addr": "0x0014A4",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "うぬぼれるな！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0014DC",
+   "addr": "0x0014DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001500",
+   "addr": "0x001500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001518",
+   "addr": "0x001518",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "あまりなめてもらっては困るよ。{n}まだまだ君のような礼儀知らずに{n}負ける僕じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001578",
+   "addr": "0x001578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く、くそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001594",
+   "addr": "0x001594",
+   "op": 0,
+   "speaker_id": 16,
+   "speaker": "アンディ",
+   "box": "dialogue",
+   "jp": "それじゃ、僕はこれで失礼するよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0015CC",
+   "addr": "0x0015CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あいつ……こんなに強かった{n}のかよ。まったく拳が{n}見えなかった{H}でも……これで負けじゃない！{n}俺は絶対舞さんを連れ戻して{n}みせる！{H}待っててください、舞さん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0016B0",
+   "addr": "0x0016B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんだ、海堂か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0016DC",
+   "addr": "0x0016DC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだとはなんだテメェ。{n}人がせっかく貴重な情報を{n}持ってきてやったってのによぉ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00173C",
+   "addr": "0x00173C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "貴重な情報って……まさか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001764",
+   "addr": "0x001764",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん。舞さんがどこに行ったのかわ{n}かったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0017A0",
+   "addr": "0x0017A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんとですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0017CC",
+   "addr": "0x0017CC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん。それでね……。舞さん、実家{n}に帰っちゃったらしいの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001814",
+   "addr": "0x001814",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00183C",
+   "addr": "0x00183C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハッ、情けねぇテメェに愛想尽かせ{n}て帰っちまったんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00188C",
+   "addr": "0x00188C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "海堂くん、そんな言い方はないで{n}しょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0018CC",
+   "addr": "0x0018CC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "いいえ、言わせてもらいます。{n}オイ、{P11}！{H}テメェがもっとしっかりしてれば{n}舞さんは帰らないで済んだんじゃ{n}ねぇのか？{H}テメェがふぬけてなかったら、{n}舞さんはここにいられたんじゃ{n}ねぇのか？{H}テメェがぐずぐずしてなかっ{n}たら、舞さんが帰る前に見つける{n}ことができたんじゃねぇのか？{H}全部テメェのせいなんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001A10",
+   "addr": "0x001A10",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "海堂くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001A28",
+   "addr": "0x001A28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、いいんですユリさん。{n}ほんと、海堂の言うとおりですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001A80",
+   "addr": "0x001A80",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001A9C",
+   "addr": "0x001A9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんと、俺がもっとしっかりしてれ{n}ば……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001AD4",
+   "addr": "0x001AD4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "バカヤロー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001B08",
+   "addr": "0x001B08",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001B38",
+   "addr": "0x001B38",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "海堂くん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001B54",
+   "addr": "0x001B54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐ……何を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001B6C",
+   "addr": "0x001B6C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "いつまでテメェはそうなんだよ！{n}からっぽの頭でグダグダ悩みや{n}がって！{H}惚れた女ひとり取り返すことも{n}できねぇのか、テメェは！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001BFC",
+   "addr": "0x001BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001C14",
+   "addr": "0x001C14",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハッ、これがたとえまぐれでもオレ{n}に勝ったヤツかと思うと、情けなく{n}なるぜ！{H}テメェも男なら、今すぐ走ってでも{n}舞さんのところまでぶっ飛んで行き{n}やがれ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001CC0",
+   "addr": "0x001CC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001CE0",
+   "addr": "0x001CE0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あたしも、そう思う{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001D00",
+   "addr": "0x001D00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001D1C",
+   "addr": "0x001D1C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "悩んでてもしょうがないでしょ！{H}男の子だったら、わき目もふらずに{n}好きな子のところまでダッシュ{n}しなきゃ！{H}ほら、すぐに用意する！{H}もう電車がないから明日になっちゃ{n}うけど、今できることは今すぐ{n}やる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001DF4",
+   "addr": "0x001DF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001E0C",
+   "addr": "0x001E0C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ったく、世話の焼けるヤローだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001E38",
+   "addr": "0x001E38",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "それじゃ、あたしたちは帰るね。{n}ぜったい舞さんを連れて帰って{n}くるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001E90",
+   "addr": "0x001E90",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、ひとりで帰ってきやがった{n}ら、今度こそ足腰立たなくしてやる{n}からな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001EE8",
+   "addr": "0x001EE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん、海堂……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001F20",
+   "addr": "0x001F20",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "がんばるッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001F3C",
+   "addr": "0x001F3C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ヘッ、気持ち悪いこと言ってねぇ{n}で、さっさと支度しやがれ。{n}じゃあな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@001FA8",
+   "addr": "0x001FA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（海堂にまで心配されて……俺って{n}ほんと情けないな。{n}でもおかげで心は決まった！{H}絶対に舞さんを取り返して{n}みせるぞ！待っててください、{n}舞さん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002064",
+   "addr": "0x002064",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002078",
+   "addr": "0x002078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、アテナか。{n}どうしたんだよ、怖い顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0020B4",
+   "addr": "0x0020B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "どうしたじゃないでしょ！{n}なんで{P22}はこんなとこに{n}いるのよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002100",
+   "addr": "0x002100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、だってここ俺の家だし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002138",
+   "addr": "0x002138",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ハァ……ほんとに昔から変わらない{n}ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00216C",
+   "addr": "0x00216C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何がだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002190",
+   "addr": "0x002190",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ほしいものがあっても、がんばって{n}まで手に入れようとしないところ！{n}さっきキングさんに聞いたよ{H}舞さん、いなくなったんでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00221C",
+   "addr": "0x00221C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんでキングさんがその{n}ことを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002250",
+   "addr": "0x002250",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "この街のことで、キングさんが知ら{n}ないことなんてないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002294",
+   "addr": "0x002294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことはないだろ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0022BC",
+   "addr": "0x0022BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "舞さん、この街を出る前にイリュー{n}ジョンに寄ったらしいの。とっても{n}悲しそうな顔をしてたらしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00232C",
+   "addr": "0x00232C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002344",
+   "addr": "0x002344",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "それでね、舞さんは実家に帰っ{n}ちゃったらしいの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002380",
+   "addr": "0x002380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "実家に！？そっか……心の整理が{n}ついたのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0023B8",
+   "addr": "0x0023B8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "バカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0023CC",
+   "addr": "0x0023CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよいきなり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0023F0",
+   "addr": "0x0023F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "どうしてそう物わかりがいいのよ！{n}どうしてほしいものをほしいって{n}言わないの！{H}どうしてすぐに{n}あきらめちゃうのよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002474",
+   "addr": "0x002474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、だってさ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002494",
+   "addr": "0x002494",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "舞さんがほんとに会いたかったの{n}は、{P22}に決まってるでしょ！{H}そうじゃなかったら、あんなに{n}悲しい顔でうつむかないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002518",
+   "addr": "0x002518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002538",
+   "addr": "0x002538",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたしはアイドルになってから{n}いろんなこと我慢しなくちゃ{n}ならなかったし、{H}寂しい思いをしたこともあるけど、{n}いつも{P22}がいてくれたから{n}がんばってこれたの{H}{P22}だけはいつもわたしのこと、{n}ちゃんと見てくれてたから。{n}応援してくれてたから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002634",
+   "addr": "0x002634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002658",
+   "addr": "0x002658",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "だから今度はわたしが{P22}を{n}応援する番だよ{H}がんばってよ！舞さん、絶対{n}{P22}のこと待ってるから{H}きっと今も、心の中で{P22}の{n}こと呼んでるから……だから、{n}がんばってよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002710",
+   "addr": "0x002710",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ア、アテナ……お前が泣くことない{n}だろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002744",
+   "addr": "0x002744",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたしも、舞さんの気持ちがわかる{n}から。すごくつらい時に、{H}{P22}を呼んだことがある{n}から……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0027B0",
+   "addr": "0x0027B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0027D4",
+   "addr": "0x0027D4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ヘヘ、ゴメンね。なんか思い出した{n}ら泣けてきちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002818",
+   "addr": "0x002818",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002844",
+   "addr": "0x002844",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@00285C",
+   "addr": "0x00285C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、がんばってみるよ！ダメかも{n}しれないけど、最後までがんばって{n}みるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0028C0",
+   "addr": "0x0028C0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0028D4",
+   "addr": "0x0028D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめんな、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0028F8",
+   "addr": "0x0028F8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ううん、いいの。{P22}には、{n}今までいっぱい応援して{n}もらったから{H}それじゃ、わたしはこれで帰るね。{n}アイドルは忙しいのです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@002980",
+   "addr": "0x002980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。仕事、がんばってな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0029A8",
+   "addr": "0x0029A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}もね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0029C0",
+   "addr": "0x0029C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_O0727_4@0029E0",
+   "addr": "0x0029E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アテナ……ほんとにありがとう{H}俺、やってみるよ。こんな気持ちに{n}なったのは生まれて初めてだから{H}必ず、舞さんを連れ戻してみせる！{H}待っててください、舞さん！）{H}",
+   "en": ""
+  }
+ ]
+}

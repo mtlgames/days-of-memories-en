@@ -1,0 +1,1416 @@
+{
+ "file": "Script/dom3HZR.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3HZR@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、君は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "ナコルル姉様は忙しいんだから！{n}おぽんちな人とはつきあわない{n}よっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おぽんち？{n}俺のどこがおぽんちだと言うんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "自然を愛でる気持ちを教わって{n}から、出直しだよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "乱暴者は、姉様に近づいたらいけ{n}ないんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "乱暴者って、俺のことか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "好きで刀を振るう人なんて、{n}姉様は嫌いだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "風が、空気が心地良い。{n}一句詠みたくなるな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "いっくって、お歌のこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、びっくりした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "詠んでよ。姉様は、自然を愛でる{n}お歌が大好きだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "うう、イヤなにおいがする～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "失礼だな。{n}これでも風呂には入ってるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "ちがうよ。悪い気持ちがこびりつい{n}てるんだよ。おっかない人には、{n}近づいちゃダメなんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっと、どいたどいた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたんだい、詩乃さん。{n}そんな大荷物で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたいは忙しいんだよ！{n}ジャマだからおのき！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "邪魔だなんて……。{n}俺でよければ手伝うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、重いっっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あはは！男は強くないとねっ。{n}さ、坊やは帰った、帰った！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "聞いたよ、{P22}さん。{n}道場で覇王丸さんに{n}しごかれたんだって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "武者修行に励んでると言ってくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ふふ、これからも頑張りなよ。{n}稽古に疲れたら、いつでも{n}お茶を飲みに来ていいからさ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、詩乃さん。{n}これ、そこで咲いていた花{n}なんだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたいにくれるの？ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "でも、{P22}さんが花なんて{n}似合わないわねぇ。ガラじゃ{n}ないことはするもんじゃないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひどいな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっと{P22}さん、この町を{n}あんまり汚さないでくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000A28",
+   "addr": "0x000A28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺がいつ汚したと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000A48",
+   "addr": "0x000A48",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "通りで幻十郎さんに斬られたってい{n}うじゃない。無駄にばらまくほど、{n}血が余ってるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000AAC",
+   "addr": "0x000AAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういうわけじゃないけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ミーナー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000B2C",
+   "addr": "0x000B2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おや、ミナのお供のチャンプル{n}じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000B64",
+   "addr": "0x000B64",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "う～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000B78",
+   "addr": "0x000B78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悲しい顔をしてどうしたんだ{H}……あの子の抱えている悲しさを{n}思って、いっしょに{n}悲しんでいるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000C24",
+   "addr": "0x000C24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やぁ、良かったらいっしょに{n}散歩でもしないかい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000C6C",
+   "addr": "0x000C6C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "刀を振るう手で触れないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000C94",
+   "addr": "0x000C94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、ミナだって弓矢を持って{n}いるじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000CDC",
+   "addr": "0x000CDC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "わたしは、あやかしを滅ぼすのが{n}使命……。あなたとは違う{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000D24",
+   "addr": "0x000D24",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000D44",
+   "addr": "0x000D44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000DA0",
+   "addr": "0x000DA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナも少しは他人と親しくしたらど{n}うだ。そうだ、寺子屋なら優しい人{n}もいっぱいいるし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000E14",
+   "addr": "0x000E14",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "みんな、大っキライ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000E38",
+   "addr": "0x000E38",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000E58",
+   "addr": "0x000E58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "むむ、難しい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000EB4",
+   "addr": "0x000EB4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000ECC",
+   "addr": "0x000ECC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？ああ、ちょいと幻十郎さんに{n}斬られただけだよ。もう治ってるか{n}ら大丈夫だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000F34",
+   "addr": "0x000F34",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……あなたも、心に傷を負ってるん{n}だね。……悲しい、ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000F78",
+   "addr": "0x000F78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、ひょっとして稽古中かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001010",
+   "addr": "0x001010",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "見たらわかるだろ！{n}あたしはあんたみたいに遊んで{n}ばかりじゃないんだよ！{H}くやしかったら、少しは体を{n}鍛えたらどうだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0010A0",
+   "addr": "0x0010A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0010B4",
+   "addr": "0x0010B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はくやしいなんてひと言も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00111C",
+   "addr": "0x00111C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "朝から道場で稽古しているらしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00114C",
+   "addr": "0x00114C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、どんどん強くなるぞ。{n}俺が道場の指南役になったら{n}喜ぶか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0011A8",
+   "addr": "0x0011A8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "バカ！よ、喜ぶわけないだろっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00121C",
+   "addr": "0x00121C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "また木刀を持って……。少しは、{n}しおらしいことをしたらどうだ？{H}サヤさんを見習って{n}寺子屋に行くとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00129C",
+   "addr": "0x00129C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うるさい！あたしは本なんかじゃ{n}生きていけないんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00131C",
+   "addr": "0x00131C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "聞いたよ。朝から人斬りに遭ったら{n}しいじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00135C",
+   "addr": "0x00135C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……、どうしてそのことを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001390",
+   "addr": "0x001390",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "情けない！強い男に振れないなら、{n}その腰の飾りははずしたらどうだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001428",
+   "addr": "0x001428",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、{P22}ちゃん。{n}ワタシ、これから授業なの。{n}{P22}ちゃんもいっしょにどう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001484",
+   "addr": "0x001484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、またの機会に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0014B4",
+   "addr": "0x0014B4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ダメよ？{n}男だって学ぶものは学ばないと！{H}女はあつかいひとつで変わるん{n}だから、ナニゴトも勉強よォ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001528",
+   "addr": "0x001528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いかがわしい勉強じゃなければ{n}いいですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00159C",
+   "addr": "0x00159C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん、寺子屋より道場の{n}方が楽しいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0015D8",
+   "addr": "0x0015D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別に楽しいというわけでは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00160C",
+   "addr": "0x00160C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "悲しいわ。ワタシの教えより、{n}覇王丸さんの方が魅力的と{n}いうことね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0016A4",
+   "addr": "0x0016A4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "まじめに右京先生の授業を{n}受けてるみたいね。{n}スゴイわ、{P22}ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0016F4",
+   "addr": "0x0016F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺なんてまだまだですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001724",
+   "addr": "0x001724",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんも、オトナの{n}仲間入りかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001798",
+   "addr": "0x001798",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん、袖がやぶけてる{n}じゃないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0017CC",
+   "addr": "0x0017CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これくらい平気ですよ。{n}ちょっと斬られただけで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001808",
+   "addr": "0x001808",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ヤンチャなのはいいけど、親が悲し{n}むようなことになっちゃダメよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0018A0",
+   "addr": "0x0018A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、何をみつめてるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0018D0",
+   "addr": "0x0018D0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そこに咲いている草花が、生き生き{n}と美しくて……。わたくしにも、{n}あのような力強さがあれば……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00193C",
+   "addr": "0x00193C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001984",
+   "addr": "0x001984",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、命さん。俺、朝に覇王丸さんの{n}稽古を受けてるんです。{n}命さんも元気になったら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0019F4",
+   "addr": "0x0019F4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホホホホホ！{n}ソナタ、強くなってワラワを{n}追い出すつもりか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001A40",
+   "addr": "0x001A40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は命さんに良くなって{n}ほしいだけで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001A78",
+   "addr": "0x001A78",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ソナタがいくら強くなろうと、{n}ワラワにかなうものか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001B04",
+   "addr": "0x001B04",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{P11}様、その手に持っている{n}ものは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001B3C",
+   "addr": "0x001B3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだ習いたてですけど、句を作って{n}きました。聞いてくれますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001B94",
+   "addr": "0x001B94",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "まぁ、素敵。{n}わたくし、歌は大好きです。{n}是非、聞かせてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001C20",
+   "addr": "0x001C20",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様、この傷……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001C40",
+   "addr": "0x001C40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何、たいしたことはないですよ。{n}町に乱暴者がいてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001C8C",
+   "addr": "0x001C8C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "危ないことはなさらないで{n}ください。{P11}様まで床に{n}ふせられたら、わたくし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001D30",
+   "addr": "0x001D30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、どこに行くんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001D5C",
+   "addr": "0x001D5C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あなたには、関係のないところ{n}よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001D90",
+   "addr": "0x001D90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何か、俺で助けられることが{n}あれば……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001DC4",
+   "addr": "0x001DC4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなたじゃない……。{n}私の求める男の声は、{n}もっと力強い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001E10",
+   "addr": "0x001E10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも俺、色さんに命を助けて{n}もらったし何かしたいんです{H}どうして見ず知らずの俺を{n}助けてくれたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001E94",
+   "addr": "0x001E94",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……わからないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001EF0",
+   "addr": "0x001EF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、フラフラと歩いて……。{n}困ってることがあったら俺に言って{n}くださいよ。力になりますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001F5C",
+   "addr": "0x001F5C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……無理よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001F74",
+   "addr": "0x001F74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないです！{n}今朝だって、道場で腕を鍛えて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001FB8",
+   "addr": "0x001FB8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……そう。{n}無力な男に、価値はないものね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@001FF0",
+   "addr": "0x001FF0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "でも、力だけじゃ足りない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00201C",
+   "addr": "0x00201C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002078",
+   "addr": "0x002078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんは芸事をしてるから歌が{n}好きですよね。俺、句を習って{n}るんです。聞いてくれますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0020EC",
+   "addr": "0x0020EC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなたの歌など私には必要{n}ない……。聞くに値しないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00213C",
+   "addr": "0x00213C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひどい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002190",
+   "addr": "0x002190",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……血{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0021A4",
+   "addr": "0x0021A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、これは今朝、町で斬られたとき{n}のもので……お恥ずかしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0021EC",
+   "addr": "0x0021EC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あなたも、闇を抱えているのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00221C",
+   "addr": "0x00221C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "でも、それだけじゃ足りない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002248",
+   "addr": "0x002248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0022A4",
+   "addr": "0x0022A4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "私、買い物してきますね、旦那様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0022D0",
+   "addr": "0x0022D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "買い物か。メシだったら{n}俺が何か獲ってこようか。{n}山で動物とか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00232C",
+   "addr": "0x00232C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "いけません！そんなこと。{n}生き物を傷つけてはいけません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0023B0",
+   "addr": "0x0023B0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様。剣術道場などに通われて、{n}どうされるのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0023F4",
+   "addr": "0x0023F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん、強い男になるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002420",
+   "addr": "0x002420",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様はそのままで十分素敵です。{n}刀など、どうか振るわないでくださ{n}い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0024C0",
+   "addr": "0x0024C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは、右京さんから習った句を{n}聞いてくれるか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00250C",
+   "addr": "0x00250C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな！{n}私に歌のことなどわかりません！{n}どうか許してくださいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002568",
+   "addr": "0x002568",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぴゅうっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002580",
+   "addr": "0x002580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何も逃げなくても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0025E0",
+   "addr": "0x0025E0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様、傷が……。{n}町でいじめられているのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002620",
+   "addr": "0x002620",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いじめられているどころでは{n}ないかなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002660",
+   "addr": "0x002660",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "でも、安心してください！{n}いろはがいつでも看病いたします{n}から！{H}旦那様は私がお守りいたし{n}ますね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00271C",
+   "addr": "0x00271C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……フラフラしてるとこを見る{n}と、ヒマなのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002760",
+   "addr": "0x002760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グサッ。{n}俺は千夜さんに会いたくて来てるの{n}に、ひどいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0027A8",
+   "addr": "0x0027A8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "だったら蜜蜂屋の用心棒でもやるか{n}い？毎日あちきと会えますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0027F4",
+   "addr": "0x0027F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなおっかない仕事できないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@00282C",
+   "addr": "0x00282C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "やれやれ、情けないねぇ。{n}弱っちぃ男は嫌いですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0028A8",
+   "addr": "0x0028A8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……フラフラしてるとこを見る{n}と、ヒマなのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0028EC",
+   "addr": "0x0028EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グサッ。{n}俺は千夜さんに会いたくて来てるの{n}に、ひどいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002934",
+   "addr": "0x002934",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "だったら蜜蜂屋の用心棒でもやるか{n}い？毎日あちきと会えますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002980",
+   "addr": "0x002980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなおっかない仕事できないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@0029B8",
+   "addr": "0x0029B8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "やれやれ、情けないねぇ。{n}弱っちぃ男は嫌いですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002A28",
+   "addr": "0x002A28",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……フラフラしてるとこを見る{n}と、ヒマなのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002A6C",
+   "addr": "0x002A6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グサッ。{n}そんなことないよ。朝は道場で稽古{n}したり、これでも忙しいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002ACC",
+   "addr": "0x002ACC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "それは、けっこう！{n}蜜蜂屋の用心棒になるため、努力し{n}てるんだねぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002B20",
+   "addr": "0x002B20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "用心棒にはならないよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002B84",
+   "addr": "0x002B84",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰もいないか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002BB0",
+   "addr": "0x002BB0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "こんなところに何の用だ、テメェ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002BE0",
+   "addr": "0x002BE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002BF8",
+   "addr": "0x002BF8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェには他にすることねぇのか？{n}さっさとどっかに行きやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002C44",
+   "addr": "0x002C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえはすることないのかよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002C94",
+   "addr": "0x002C94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろははお出かけか。{n}変なかっこうで出歩いてなければ{n}いいけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3HZR@002CF0",
+   "addr": "0x002CF0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "不明{H}",
+   "en": ""
+  }
+ ]
+}

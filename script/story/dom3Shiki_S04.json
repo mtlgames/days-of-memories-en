@@ -1,0 +1,486 @@
+{
+ "file": "Script/dom3Shiki_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_S04@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 143,
+   "speaker": "やくざ１",
+   "box": "dialogue",
+   "jp": "おい、いやがったぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 144,
+   "speaker": "やくざ２",
+   "box": "dialogue",
+   "jp": "よし、そっちへ回れ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ、物々しい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……色さん。何です、この騒ぎは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなたには……関係ない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 143,
+   "speaker": "やくざ１",
+   "box": "dialogue",
+   "jp": "色！てめぇ、こんなとこに隠れて{n}やがったか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……離れて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……死になさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 143,
+   "speaker": "やくざ１",
+   "box": "dialogue",
+   "jp": "ぐえぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 144,
+   "speaker": "やくざ２",
+   "box": "dialogue",
+   "jp": "て、てめぇ！やりやがったな！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 144,
+   "speaker": "やくざ２",
+   "box": "dialogue",
+   "jp": "待ちやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何だったんだ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さん……危ないことに首をつっ{n}こんでるのか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめんくださーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、誰もいないのかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "チッ。しけたとこやのぉ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うおっ。な、何だお前は！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "んん～？{n}おめぇ、色って女と{n}知り合いらしーなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（誰だ、この大きな木槌を持った{n}男は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 145,
+   "speaker": "暴漢",
+   "box": "dialogue",
+   "jp": "聞いてんのか、こらぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんに何の用だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 145,
+   "speaker": "暴漢",
+   "box": "dialogue",
+   "jp": "おめぇには関係ねぇ！{n}聞かれたことにだけ答えやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お前のようなやくざ者に答える{n}口は持ち合わせておらん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 145,
+   "speaker": "暴漢",
+   "box": "dialogue",
+   "jp": "なんだとぉ……？{n}い～い度胸じゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……私に何か用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……色さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 145,
+   "speaker": "暴漢",
+   "box": "dialogue",
+   "jp": "クハァーッ！たまんねぇなぁ！{n}こいつは高く売れる女だぜぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く！色さん、下がって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……死になさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 145,
+   "speaker": "暴漢",
+   "box": "dialogue",
+   "jp": "ぐえぇぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん！？{n}いきなり斬りつけるなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "醜い男に……{n}私と交わる資格はないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなたなら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "何でもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 145,
+   "speaker": "暴漢",
+   "box": "dialogue",
+   "jp": "よ、よくもこのオレ様をぉぉ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_S04@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前も、これにこりたら色さんには{n}手を出さないことだな{H}",
+   "en": ""
+  }
+ ]
+}

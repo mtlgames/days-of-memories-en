@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom1Mai_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_L10@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "さあ、今日は腕によりをかけて{n}ごちそうを作るわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "気合い入ってますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君は適当に休んでていいわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いつもこれくらい優しかったら{n}最高なんだけどなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いいにおいがしてきた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "………………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、腹減った～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "できた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待ってました！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "さ、座って座って。不知火舞の豪華{n}おせちフルコースよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すげえ……プロ級だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君、お誕生日おめでと～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "それじゃ、食べようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！いただきます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん！これは！！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "どう？おいしい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "めちゃくちゃうまいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "よかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さんって、いいお嫁さんになりま{n}すね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "バ、バカ……何言ってるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、ほんとですって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君も、いい旦那さんになると{n}思うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞さんにそう言われると、{n}自信つくな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "うん。きっと楽しい結婚生活になる{n}だろうね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L10@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（この日はやけに女らしい舞さん{n}と、最高の誕生日を過ごすことが{n}できた）{H}",
+   "en": ""
+  }
+ ]
+}

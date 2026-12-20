@@ -1,0 +1,406 @@
+{
+ "file": "Script/dom1King_O0731_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_O0731_3@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん！ジャン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おお、ジャン。手術直後だって{n}のに、元気だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "まあね。それより{P22}兄ちゃん、{n}大会はどうなったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジャ～ン！見てください、しっか{n}り優勝してきましたよ、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "す、すごいや{P22}兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "おめでとう！{P11}君！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "あ～、抱き合っちゃって。熱い熱い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん……俺、約束ちゃんと守{n}りましたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "うん、うん。ありがとう。本当に{n}ありがとう、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これで、少しは頼りにしてくれます{n}よね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ、もちろんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やったー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっと……やっとキングさんに一{n}人前として認められたぞ！大会優勝{n}より何倍もうれしいよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、キングさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "何も、言わなくていいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……俺、悔しいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃん、元気出してよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう……って、そうだ……！{n}ジャンの手術は成功したのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "うん、僕の方はばっちりだよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君のおかげで勇気が出た{n}って、ジャンは言ってたよ{H}私も、{P11}君のおかげで{n}ジャンのそばにいてやることが{n}できた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "君には、感謝してる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "ありがとう、{P22}兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……く{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ほら、泣くんじゃない。男の子だろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃん……また来年{n}がんばればいいじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そ、そうだぞ、{P11}君。{n}君にはまだまだ未来が{n}あるじゃないか{H}ここで終わりってわけじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺にとっては……ここがすべてだっ{n}たんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、情けないですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（結局、俺はキングさんに頼りにし{n}てもらえるような男にはなれな{n}かった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_3@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それどころか、小さな男の子になぐ{n}さめられるような情けないところを{n}見せてしまった……）{H}",
+   "en": ""
+  }
+ ]
+}

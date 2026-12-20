@@ -1,0 +1,384 @@
+{
+ "file": "Script/dom2Mary_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_L08@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザワザワ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日も人が多いな……{n}問題起こしてばっかりなのに、）{H}（八神先輩のライブってやっぱり{n}人気あるんだなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ？マリーさんだ。{n}もしかしてマリーさんも{n}八神先輩のファン？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ……行っちゃった。{n}なんだろ、急用でもできたのかな？{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000194_0",
+   "addr": "0x000194",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "後をつけてみる",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000194_1",
+   "addr": "0x000194",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ライブを見る",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（気になるな……{n}ついて行ってみよう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えらく険しい顔だな……ん？{n}あれは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ゲーニッツ先生……？{n}マリーさんの様子、もしかして{n}先生をつけてるのか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふ、ふたりとも足速いな……{n}見失っちゃうよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ハァ……なんとか見失わずに{n}ついて来れた）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ？{n}ゲーニッツ先生がいない……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "アントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うわ！アントン、やめろ、{n}ズボンを噛むなって！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……なにをしているの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……マ、マリーさん。{n}いや、これは、その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "無用な好奇心は身を滅ぼすわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は……マリーさんが{n}気になって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "女のマリーとしては、{n}嬉しく受け取っておくわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "でも、ブルー·マリーとしては{n}迷惑よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フゥ……もういいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "イリュージョンへ行きましょう。{n}おわびに1杯付き合ってちょうだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それにしても……なんで{n}ゲーニッツ先生を{n}尾行してたのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もうすぐライブが始まるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（す、すごい歓声だ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000810",
+   "addr": "0x000810",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "永遠に見上げ続けろ、{n}あの月と俺とをな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000848",
+   "addr": "0x000848",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L08@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（クールで格好いいな、八神先輩{n}……草薙先輩さえいなければ）{H}",
+   "en": ""
+  }
+ ]
+}

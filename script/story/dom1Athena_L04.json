@@ -1,0 +1,384 @@
+{
+ "file": "Script/dom1Athena_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん、朝メシがない。{n}何か買いに行くか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、アテナ。こんな時間に仕事？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どんどん忙しくなっていってる{n}なぁ。学校、大丈夫かよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "平気だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、両立するのは難しいだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……うん。親にもマネージャー{n}にも、アイドル活動に専念しなさい{n}って言われてるんだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "でも、仕事も大事だけど、学生の{n}時間だって大事だし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無理しないで、アテナの好きなよう{n}にがんばれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。ありがとう、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あそこを歩いてるの、レオナじゃ{n}ないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00034C_0",
+   "addr": "0x00034C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "呼び止める",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00034C_1",
+   "addr": "0x00034C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "呼び止めない",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おーい、レオナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよ。何してんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "おはよう、レオナさん。{n}何か探しものしてたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "困ってることがあったら、なんでも{n}言ってね。クラスメイトでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……いいのよ。じゃあ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……行っちゃったな。相変わらず{n}愛想のないやつだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……彼女、やっぱり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……レオナさん、大事な何かを探し{n}てるわ。誰にも知られないように、{n}顔に出さないようにしてるけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大事な何かって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P22}なら、それを探して{n}あげることができるかも{n}しれないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？なんで俺なんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なんとなく、そう思うだけなん{n}だけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何してんのかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "何か探しものかしら？{n}あ、もうマネージャーが来る。{n}じゃあね、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L04@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ{H}",
+   "en": ""
+  }
+ ]
+}

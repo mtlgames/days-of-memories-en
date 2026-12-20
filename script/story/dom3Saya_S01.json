@@ -1,0 +1,486 @@
+{
+ "file": "Script/dom3Saya_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_S01@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え～っと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "マァ！本当に来てくれたのネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どわっ！{n}……サヤさん、驚かさないで{n}くださいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アハハ、ごめんね！{P22}ちゃんが{n}来てくれて、うれしくて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "授業まではまだ時間があるから、{n}今の間に基本を教えちゃうわっ{H}いい？ワタシの唇をよくみて発音{n}するのよ。ディスィズ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、俺は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ？授業に来たんじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。{n}俺にはとてもエゲレス語は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "じゃあ、ワタシにひと目会いたくて{n}訪ねてくれたのね……{H}アナタをそんなに悩ませるなんて、{n}ワタシも罪な女……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……エゲレス人のノリには{n}ついていけん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわっ、授業の真っ最中に{n}入ってしまった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "Ｈｅｌｌｏ！{P22}ちゃん。{n}空いているところに座ってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……けっこういろんな人が{n}来ているんだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……じゃあ、今言った言葉を正しく{n}発音してもらおうかしら。{n}そうねぇ……花ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 150,
+   "speaker": "花ちゃん",
+   "box": "dialogue",
+   "jp": "なっ、それがしがでござるか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あのおじさん、{n}花ちゃんっていうんだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "エエ、ゆっくりでいいから、{n}チャーント言うのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 150,
+   "speaker": "花ちゃん",
+   "box": "dialogue",
+   "jp": "……あ、あい　ららぶ　ゆー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アァン、あわてちゃダメ☆{n}おちついて、舌を軽やかに{n}動かすの。ホラ、こうして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 150,
+   "speaker": "花ちゃん",
+   "box": "dialogue",
+   "jp": "ふがふが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アナタ、顔がとってもこわばってる{n}わ。やわらかくしないと、立派な{n}国際人にはなれないわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシがほぐしてあげる……{n}チュッ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 150,
+   "speaker": "花ちゃん",
+   "box": "dialogue",
+   "jp": "はっ……はうっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "どう？これで発音しやすくなった{n}でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 150,
+   "speaker": "花ちゃん",
+   "box": "dialogue",
+   "jp": "はう～～、",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 150,
+   "speaker": "花ちゃん",
+   "box": "dialogue",
+   "jp": "がくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ちょっと、花ちゃん！{n}血を吹き出してどうしたの！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんて恐ろしい授業だ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000874",
+   "addr": "0x000874",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（また授業に来てしまった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……ハイ、じゃあ何か例文を出して{n}みて。そこの銀髪のお兄さんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 151,
+   "speaker": "銀髪の男",
+   "box": "dialogue",
+   "jp": "……ウットオシインダヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（おいおい、やばいんじゃ{n}ないか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "あまりイイ例文じゃないわねぇ。{n}もっと他にないかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0009A0",
+   "addr": "0x0009A0",
+   "op": 0,
+   "speaker_id": 151,
+   "speaker": "銀髪の男",
+   "box": "dialogue",
+   "jp": "ムカツクンダヨ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0009CC",
+   "addr": "0x0009CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブチッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@0009EC",
+   "addr": "0x0009EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？何の音だ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000A18",
+   "addr": "0x000A18",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ダメねぇ、そんな態度じゃ。アナタ{n}には異国の血が流れてるんだから、{n}ミンナを率先してもらわないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000A88",
+   "addr": "0x000A88",
+   "op": 0,
+   "speaker_id": 151,
+   "speaker": "銀髪の男",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000AA8",
+   "addr": "0x000AA8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブチッブチッブチッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000AD8",
+   "addr": "0x000AD8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アナタねぇ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000B00",
+   "addr": "0x000B00",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "もっと素直にならなきゃ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ダ・",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "メ・",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000B68",
+   "addr": "0x000B68",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ヨ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 151,
+   "speaker": "銀髪の男",
+   "box": "dialogue",
+   "jp": "ワ、ワカッタカラ、{n}ソンナニカオヲチカヅケルナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000BBC",
+   "addr": "0x000BBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あんなに凶暴そうな男を{n}手玉に……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_S01@000BF0",
+   "addr": "0x000BF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（狂エ門もここで勉強したら{n}大人しくなるかもな）{H}",
+   "en": ""
+  }
+ ]
+}

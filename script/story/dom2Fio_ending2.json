@@ -1,0 +1,306 @@
+{
+ "file": "Script/dom2Fio_ending2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_ending2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……巳沢さん、どうしてここに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……工作部に研究室に行ってみたの{n}。そしたらこれが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……これは、くまのぬいぐるみ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……フィオが置いていったのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか、これがペッピーノか……。{n}ハハッ、本当にボロボロだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……でも、どうして研究室に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そのぬいぐるみと一緒に、{n}この手紙が置いてあったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、手紙！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサガサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "「――{P22}さん、雫さん、{n}清嶺大学のみなさん、黙って{n}帰ってしまってごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしは留学生、いずれ国へ{n}帰らなければならない身でした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "でも、みなさんがとても優しすぎて{n}、別れるのがとてもつらくなって{n}しまったのです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "迷惑をかけないために、{n}黙って帰ることを選びました。{n}本当にごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あなたに会えて、本当に{n}良かったです。フィオは一生、{n}{P22}さんのことを忘れません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "短い間だけど一緒にいてくれて、{n}ありがとうございました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしの大事な大事な友達、{n}ペッピーノを置いてゆきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうか、わたしの代わりに{n}かわいがってください{H}{P22}さんなら、きっと{n}優しくしてくれると信じてます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしにはもう、{n}{P22}さんとの思い出があるから{n}さみしくありません{H}さようなら――」{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう、巳沢さん。……{n}少しひとりに、{n}させてくれないかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ……くっ……フィオ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_ending2@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなにお酒がほしいのは、{n}初めてだ……{H}",
+   "en": ""
+  }
+ ]
+}

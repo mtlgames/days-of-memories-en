@@ -1,0 +1,384 @@
+{
+ "file": "Script/dom3Mina_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_L04@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？あれは……{n}狂エ門じゃないか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何を見てるんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれはミナ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（狂エ門の奴、{n}のぞきをやってるのか！{n}けしからん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000164_0",
+   "addr": "0x000164",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声を荒げる",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000164_1",
+   "addr": "0x000164",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "優しく諭す",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こら、狂エ門！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前という奴は……見下げ果てた{n}奴だな。こそこそ女人をのぞく{n}とは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ば、馬鹿野郎！静かにしろ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ほら見ろ！{n}見つかっちまったじゃねぇか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ、安心しろ。こいつは俺が{n}止めておくから……って、ミナ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キリキリ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "お、おい！あいつ弓を構えてるぞ！{n}まさか、俺たちを撃つつもりか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺たち、じゃない。{n}撃たれるのはお前だけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "じゃあ、なんで矢が二本つがえて{n}あるんだよ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ミ、ミナ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……いいかげんにしてよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシュバシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "うわっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブスッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……ど、どうして俺まで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……狂エ門、生きてるか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なんとか……な。{n}あんな女、野放しにしててイイ{n}のかよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……わからん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここはミナに見つからんよう{n}に……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "！？……テ、テメ……ムググ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しーっ！文句やいいわけがある{n}なら向こうで聞いてやる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……ちっ、上等じゃねぇか。{n}どこへでも行ってやらぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L04@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やれやれ、血の気の多い奴だ{n}な……）{H}",
+   "en": ""
+  }
+ ]
+}

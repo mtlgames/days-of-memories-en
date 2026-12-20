@@ -1,0 +1,426 @@
+{
+ "file": "Script/dom2Chizuru_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_L10@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（暇だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "どうしたの、暇そうな顔をして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見事に暇なんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、面白い人ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そんなに暇なら、{n}私といっしょにいらっしゃい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこに行くんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "大学のサーキットで走るのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うちの大学ってサーキットが{n}あるんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あら、知らなかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（大きな学校だとは思ってたけど…{n}…サーキットがあるとは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（清嶺大学、恐るべし！だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "まぁいいわ。行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私はライダースーツに着替えて{n}くるから、ここで待ってて{n}くれるかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、そうだ。見学してるだけじゃ{n}つまらないし、僕も動きやすい{n}かっこうに着替えよう）{n}（たしか、学校備え付けの{n}ジャージがあったはずだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、と、男子更衣室は……ここだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "きゃあ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うわ！神楽先輩！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "な、なにをしてるの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、神楽先輩こそ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私は着替えるって言ったでしょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "き、着替えるって……{n}ここ、男子ロッカーですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "え？えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、驚く前に、服を着てください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あ、ごめんなさい。って、{n}あなたが出て行けばいいでしょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうでした！失礼しました！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "び、びっくりした……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あれ、神楽先輩、{n}着替えるんじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "きょ、今日はやめておくわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、すみませんでした……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "い、いいのよ。{n}私の不注意だったんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "でも……内緒にしておいて、ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L10@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ま、まいったな……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "file": "Script/dom2Orochi_X02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_X02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……ちゃん。{n}……お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "起きて、お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "も～、イトカツ、いくよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガブッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "おはよう、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もう、何度起こしても起きない{n}お兄ちゃんが悪いんでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ほらほら、この時計が何時を{n}指してるか、よーく見て！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……え？制服？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "なに言ってるの、{n}今日から新学期だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あのときの彼女は、一種のトランス{n}状態だったのでしょう。ゲーニッツ{n}にそそのかされて、我を失って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "実際のところ、自分では何も{n}指示を出してないし、{n}重大な犯罪もしてなかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "もう誰も彼女を責めたりしないのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……そう。罪悪感からってだけじゃ{n}ないのね。それなら、{n}それもいいのかもしれない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "え？いいのよ。穏便に収めた方が{n}、私にとっても都合がよかったし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、私はただの巫女。それだけよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "巳沢さんによろしくね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクを閉じ込めてくれてアリガトウ{n}って言っといてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……フフッ、ジョーダンだよ！{n}『{P22}クンをヨロシク』って{n}伝えといて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、それから、約束のこと聞いた{n}けど……絶対に破っちゃダメだヨ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ、今はあのときの傷が治るまで{n}お休み中なの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "しかし、今回は不覚をとったわ。{n}まだまだ未熟な証拠ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう……彼女もなの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "え？ええ。私のこの街での{n}仕事は終わったから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そんな顔しないで。{n}……また遊びに来るわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ど、どいてくださ～い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000884",
+   "addr": "0x000884",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "いたたた…{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0008C4",
+   "addr": "0x0008C4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "雫さんに会ったら、次は笑顔で会い{n}たいです、って伝えてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうだったんですか……{n}寂しくなりますぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんはどうするんですか？{n}え、断られた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうでしたか、妹さんのことが{n}あるから……雫さんらしいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "で、ほたるさんが卒業したら{n}どうするんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "アハハ、{P22}さん顔が{n}赤くなってますよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000AD4",
+   "addr": "0x000AD4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "{P11}……京はどこにいる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "彼女と後輩を連れて避暑地か……{n}わかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "用だと？今度こそ決着をつけに{n}行く以外にあるまい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "貴様も己の決着をきっちりと{n}つけるんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000C08",
+   "addr": "0x000C08",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "風が呼ぶ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000C24",
+   "addr": "0x000C24",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "月が笑う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000C40",
+   "addr": "0x000C40",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "俺のハートに炎がともる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000C68",
+   "addr": "0x000C68",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ああ、飛べない鳥が凍えて{n}落ちる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000CA8",
+   "addr": "0x000CA8",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "俺のこの手が真っ赤に燃え……って{n}これは違うな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000CE4",
+   "addr": "0x000CE4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ん？{P22}じゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000D04",
+   "addr": "0x000D04",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ああ、旅行ね。{n}ユキが夏バテでダウンしちまってな{n}。中止だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000D4C",
+   "addr": "0x000D4C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "なんだよ、青い顔しやがって。{n}なんかまずかったか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000DB0",
+   "addr": "0x000DB0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "そんなことより、{n}さっさと行ってやれよ{H}待ってんだろ、お前のことを。{n}女を待たせるもんじゃねぇぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000E20",
+   "addr": "0x000E20",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "いろいろあったんだ。またこの街に{n}戻って来られるように、{n}ちゃんとフォローしてやれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000E90",
+   "addr": "0x000E90",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "なんだよ。……悪いキノコでも{n}食べたんですか、だと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000EEC",
+   "addr": "0x000EEC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000F04",
+   "addr": "0x000F04",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "バカヤロー、つまんねぇこと{n}言ってないで、さっさと行け！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000F94",
+   "addr": "0x000F94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（草薙先輩がまともなこと{n}言うなんて……明日は雨だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ヤバイ！{n}ギリギリの時間になっちゃったよ！{n}え～っと、何番ホームだ……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001034",
+   "addr": "0x001034",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プルルルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001050",
+   "addr": "0x001050",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まずいぞ……！電車が出ちゃう！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001084",
+   "addr": "0x001084",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}ー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00109C",
+   "addr": "0x00109C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0010C8",
+   "addr": "0x0010C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "雫！遅くなってごめん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0010EC",
+   "addr": "0x0010EC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もう……ゆっくり話す時間も{n}なかったじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001128",
+   "addr": "0x001128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "また電話する。{n}今度の休みにはそっちにも{n}遊びに行くから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001170",
+   "addr": "0x001170",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私、もっと強くなるから。{n}誰も傷つけなくていいくらい、{n}強くなるから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0011C8",
+   "addr": "0x0011C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "がんばれ！雫！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0011E4",
+   "addr": "0x0011E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私はだいじょうぶ。{n}それより、約束、忘れないでね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001224",
+   "addr": "0x001224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。その指輪に誓うよ……{n}かならず迎えに行く{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001260",
+   "addr": "0x001260",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001278",
+   "addr": "0x001278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "雫……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00128C",
+   "addr": "0x00128C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プシュー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0012B4",
+   "addr": "0x0012B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行ってらっしゃい、雫{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0012D8",
+   "addr": "0x0012D8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "行ってきます……{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001338",
+   "addr": "0x001338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（行っちゃった……がんばれ、雫）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001368",
+   "addr": "0x001368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（僕も、君を護り抜ける男になれる{n}ようにがんばるよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0013AC",
+   "addr": "0x0013AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（僕の一番大切な君を……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00144C",
+   "addr": "0x00144C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すごい、シナリオをぜんぶ{n}読んでくれたんだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@001488",
+   "addr": "0x001488",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "これは私たちからのささやかな{n}プレゼントです。{n}受け取ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@0014E8",
+   "addr": "0x0014E8",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "おめでとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_X02@00150C",
+   "addr": "0x00150C",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "私たちを見つけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

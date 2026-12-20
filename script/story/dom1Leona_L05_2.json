@@ -1,0 +1,264 @@
+{
+ "file": "Script/dom1Leona_L05_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L05_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう始まってるみたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "コラ、そこのふたり！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェ、ジェニー先生！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やべ～もしかして見回りか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アラン。{P}とレオナじゃない。{n}いっしょに観ることにしたのね。{n}仲が良くってよろしー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P}、がんばってるじゃない！{n}レオナをちゃんとエスコート{n}しないさいよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなんじゃないですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "それじゃ、センセイはもっと近くに{n}行ってくるわーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（行っちゃったよ……。ジェニー先{n}生もひとりだったのかな。3人で見{n}ればよかったかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "きれい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんかレオナ、いつもと違う{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000334_0",
+   "addr": "0x000334",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "手を握る",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000334_1",
+   "addr": "0x000334",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そばに寄る",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、怒るかと思ったけ{n}ど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（心なしか、赤くなってるよう{n}な……気のせいか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめん！そんな怖い顔でにら{n}むなよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……失敗だったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、よけられないな。てっきり{n}怒るかと思ったけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……きれいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05_2@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  }
+ ]
+}

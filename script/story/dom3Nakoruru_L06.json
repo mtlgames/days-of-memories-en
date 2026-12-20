@@ -1,0 +1,214 @@
+{
+ "file": "Script/dom3Nakoruru_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_L06@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、今日は誰もいないな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パシャ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（水音？こっちか……。{n}{W}あ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ナ、ナコルルが水浴びを{n}している……！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000114_0",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "その場を立ち去る",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000114_1",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "しばらく見ている",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ただの水浴びにしては、{n}神聖な雰囲気を感じるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巫女の儀式なのかもしれない。{n}ここは邪魔をせずに立ち去った方が{n}よさそうだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ちょっと、惜しいけど）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（水浴び……にしては厳かな様子だ{n}。……キレイだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポン、ポン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今いいところなんだ、{n}後にしてくれ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドン、",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "痛いな！誰だよ……あっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "{P22}兄様、何してるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、何でもないんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "ウソばっかり！{n}姉様に代わって、おしおきだぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L06@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁ！つ、つめたいっ！{H}",
+   "en": ""
+  }
+ ]
+}

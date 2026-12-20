@@ -1,0 +1,174 @@
+{
+ "file": "Script/dom3Mina_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_M01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やあ、ミナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……わたしに用なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、話を聞いてくれそうだ！{n}ここは重苦しさをなくすため{n}にも……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0000D8_0",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "自分の話をする",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0000D8_1",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ミナのことを聞く",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナはこの国の人間ではないのだろ{n}う？実は俺も旅を続ける身の上で、{n}ここいらの人間ではないんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……だから？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、だから流れ者同士、{n}仲良くしたいな……と{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "わたしにはチャンプルがいる。{n}他は……いらない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ミナ……。{n}だったら……どうしてそんな寂しい{n}目をしているんだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナは俺と同じくここいらの人間{n}ではないのだろう？{n}どこから来たのか教えてくれないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……ルーチュー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ル、ルーチューって{n}琉球のことか！？{n}遥か海の向こうじゃないか！{H}どうしてまたそんなところから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "あなたには……関係ない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_M01@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（琉球か……美しいところだと聞く{n}。一度は行ってみたいものだな）{H}",
+   "en": ""
+  }
+ ]
+}

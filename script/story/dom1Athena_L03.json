@@ -1,0 +1,372 @@
+{
+ "file": "Script/dom1Athena_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと休憩でもするか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}、もうきもだめしした？{n}わたしまだなんだ。{n}仕事してたから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大変だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "今からいっしょに行こ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000128_0",
+   "addr": "0x000128",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いいぜ",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000128_1",
+   "addr": "0x000128",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "行っても面白くないぜ",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "手、つなごうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？なんで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}は昔っから怖がりでしょ？{n}遠慮しなくていいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0001FC_0",
+   "addr": "0x0001FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "バカにするな！",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0001FC_1",
+   "addr": "0x0001FC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "怖いのはアテナだろ",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バカにするなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、そんなに怒らなくてもいい{n}じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいからさっさと行こうぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "はーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "怖いのはアテナの方だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことないわよー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうだかな。さっさと行こうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロドロドロ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "うらめしや～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……へぇ。けっこう怖かったね。{n}驚いちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんとうに怖がってたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか、驚き方が演技っぽかったぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……バレた？{n}エヘ。どうも、人が出てくる{n}きもだめしって、驚かそうとする{n}気持ちがわかって、{n}ちゃんと楽しめないのよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……アテナはアイドルだけじゃ{n}なく、女優にもなれるかも{n}しれねぇな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "きもだめしなんて、{n}行っても面白くないぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……そんなこと言って、{n}他の女の子と見るんでしょう！{n}わかったよ、じゃーね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L03@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ……！{n}なんだよ、勝手に人の心を{n}察知しやがって……{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "file": "Script/dom1Kasumi_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L04@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}、ちゃんと宿題やらなきゃ{n}ダメだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってるって。だいじょうぶだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "心配だな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよ香澄{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "もうすぐ稽古が始まりますよ！{n}早く道場へ来てください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前、それを言うためにわざわざ{n}来たわけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "迎えに来ないと先輩帰っちゃうじゃ{n}ないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はこどもか……って、何うなずい{n}てんだよアテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "アテナ先輩！先輩からもひと言{n}ガツンと言ってあげてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え、わたし？あぁ、え～っと……{n}{P22}、ちゃんと部活に出ないと{n}ダメじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ほら、聞きましたか先輩！アテナ{n}先輩もこうおっしゃってるんです。{n}今すぐ道場へ来てください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わ、わたしは仕事があるからこのへ{n}んで……。がんばってね、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おいアテナ、逃げんなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さぁ、行きますよ先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あぁ……俺の夏休みの先行きが思{n}いやられるよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さーて、次はどこに行こうかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君、こっちこっち{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お待たせしました。で、今日はどう{n}して誘ってくれたんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "うん……一昨日、迷惑かけちゃった{n}から、そのおわび{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですよ、気にしてないですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "はい、お待たせ。今日は特別{n}サービスの特製ディナーセットだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～すげえ、うまそ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ありがとう、キングさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……ゆっくりしていきな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君、こないだのあの男ね、{n}私の婚約者だったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぶほっ！の、のどに詰まった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ちょっと、汚いなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、だって突然とんでもないこと{n}言い出すから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000898",
+   "addr": "0x000898",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "と言っても、お祖父さまが勝手に{n}決めた縁談で、私はぜんぜん{n}その気はなかったの{H}きっぱり断ったんだけどね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "向こうはそう思ってない、と{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、今度も俺が守って{n}みせますから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L04@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "{P22}君……ありがとう{H}",
+   "en": ""
+  }
+ ]
+}

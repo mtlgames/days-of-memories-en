@@ -1,0 +1,424 @@
+{
+ "file": "Script/dom3Shiki_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L10@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さんだ……あんな格好で、{n}どこに行くんだ？蜜蜂屋は{n}追い出されたはずなのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（むむ……あの様子、ただごと{n}じゃない！追いかけないと！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんな町はずれに来て、{n}何をするつもりだ……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴソゴソ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ……あれは！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……私に、何か用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！その手に持っているのは{n}……ご禁制の薬じゃないのか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あなたもこれがほしいの？{n}私といっしょに堕ちるというのなら{n}、吸わせてあげる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000338_0",
+   "addr": "0x000338",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "力づくで止める",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000338_1",
+   "addr": "0x000338",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "怒鳴りつける",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "と、とにかくそんなもの{n}早く捨てるんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "なぜ？……あなたには関係ないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "もう、どうでもいいの。{n}どこまで堕ちても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うむむ……口で言ってわからない{n}なら、力づくでも……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあああぁぁぁ～！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う、うぅ、しまった……{n}色さんって、強いんだった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "馬鹿者っ！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いい加減にしないか！{n}いつまで自分から逃げ続ければ{n}気が済むんだ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうやってあなたを大切に思う{n}人間の気持ちまで裏切って、{H}悪魔に魂を売って六道魔界へ{n}でも堕ちるつもりか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……わ、私は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんな物に逃げて……一度も闘おう{n}とせず、すべてを捨てるのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なぜ、どうしてひとりで{n}行こうとする！？{H}どうして俺を……俺を{n}信じて頼らない！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "う……うぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この世界に意味があろうと{n}なかろうと、今こうして{n}生きている俺たちは{H}このぬくもりを信じて生きれば{n}いいじゃないか！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@000830",
+   "addr": "0x000830",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "信じて……いいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "当たり前だ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さぁ、もう行こう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0008E8",
+   "addr": "0x0008E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コクン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L10@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……色さんは、俺が守る！）{H}",
+   "en": ""
+  }
+ ]
+}

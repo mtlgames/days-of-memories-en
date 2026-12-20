@@ -1,0 +1,664 @@
+{
+ "file": "Script/dom1Jenny_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちは。……あれ？{n}今日はいつもと雰囲気が{n}違いますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "今日は七夕だからな。{n}知り合いのバンドを呼んで{n}ライブをしているんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へぇ。七夕イベントですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "{P22}～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ。ジェニー先生がなぜここに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ライブがあるっていったら行くっ{n}きゃないっショ！た～のし～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……酔っ払ってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ブリティッシュビールばかり注文{n}されてな……。{P11}君のクラスの{n}教育実習生だって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "じゃあ、しっかり面倒みてくれよ。{n}男なんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}ものもうよ～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "未成年に酒勧めてどうするんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ンじゃ、ライブみようよ～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イヤ～ン☆サイコ～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さっきから飲んで騒ぎまくり{n}だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "もう……ガマンできな～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシも、うたう～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと、なに勝手にマイク{n}持ってるんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イイの！　うたうのん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "んなワガママな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "いくわよーん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフー！{P22}、アタシの歌は{n}どうだった～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000698_0",
+   "addr": "0x000698",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "何言ってるのかわからなかったです",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000698_1",
+   "addr": "0x000698",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "スゴイですね……",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、何言ってるのかわからなかっ{n}たですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モオ！{n}悲しいラブソングなのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（でも、英語で歌われても{n}なぁ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "スゴイですね……。うまいじゃない{n}ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ホント！？サンキュ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見直しましたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "見直したって、どーゆーイミよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しまった、口がすべって……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヘロー、{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000910",
+   "addr": "0x000910",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ、ジェニー先生……。{n}酔っ払ってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}も飲もうよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@00096C",
+   "addr": "0x00096C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何やってるんですか、レオナひとり{n}に短冊をかざらせて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "エッ……。レオナ、まだガッコウに{n}いるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、それはわからないですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "なんでレオナひとりにしてくるの！{n}クラスメイトとしてサイテーよ！{n}{P22}、ガッコウに戻るわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺に怒られても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "{P11}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000B08",
+   "addr": "0x000B08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ！よかった、まだいたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000B58",
+   "addr": "0x000B58",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "レオナ、短冊かざってくれて{n}アリガト～。{n}コレはアタシからのお礼よーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000BB0",
+   "addr": "0x000BB0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ワタシは別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000BDC",
+   "addr": "0x000BDC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "コドモが遠慮しないの！{n}ホラ、飲んで飲んで☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000C18",
+   "addr": "0x000C18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと！未成年に何ビール飲ま{n}せようとしてるんですか！{H}それ、イリュージョンから持って{n}きたんですね！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000C90",
+   "addr": "0x000C90",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モゥ、{P22}はかたいわね～。{n}ホラ、ちゃんとノンアルコール{n}よ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000CDC",
+   "addr": "0x000CDC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000CF4",
+   "addr": "0x000CF4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃ、ジュースにする？レオナは{n}何が好きなのん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000D34",
+   "addr": "0x000D34",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "なんでもいいわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000D54",
+   "addr": "0x000D54",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヨーシ、今夜は親睦会よ！{n}とことん飲んでフレンドリーに{n}なりましょ～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000DAC",
+   "addr": "0x000DAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "んな勝手に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02@000DC8",
+   "addr": "0x000DC8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom1Yuri_O0728_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0728_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ヨシ、いまから休憩！{n}ふたりともおつかれ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、やっと休憩かぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "アハハ、{P22}くんはだいぶ疲れ{n}たようだね。しっかりお昼ごはん{n}食べて、また稽古しよーね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お昼か……ユリさんはどうするんで{n}すか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あたしはお手製のカレーだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "カレーか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000178_0",
+   "addr": "0x000178",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "俺も食べさせてください",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000178_1",
+   "addr": "0x000178",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "外でいっしょに食べませんか？",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も、ユリさんのカレー食べさせて{n}ください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え？お子様用のカレーだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "食べたいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "キャー、うれしいッチ！{n}はい、どーぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、いただきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……メチャクチャ甘い……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ン～、あたしのカレーはいつ{n}食べてもおいし～。{n}カレーは甘口にかぎるよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、押忍！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よかったら外でいっしょに食べ{n}ませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "が、がいしょくっ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？　はい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "そんなぜいたくする余裕ないよ～。{n}気を使わないで、おいしーもの食べ{n}てきなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_2@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうですか{H}",
+   "en": ""
+  }
+ ]
+}

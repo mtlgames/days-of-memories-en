@@ -1,0 +1,46 @@
+{
+ "file": "Script/dom1DefScn_School.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1DefScn_School@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんとなく教室まで来ちゃった{n}けど、誰もいないな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_School@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "窓の外を眺めながらひと息つくと、{n}セミの鳴き声が耳に飛び込んで{n}くる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_School@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夏がきている。かけがえのない、{n}高校生活最後の夏が{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_School@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "帰るか……{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "file": "Script/dom3Nakoruru_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_L08@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "だ、大丈夫ですか、旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごほっ、ごほっ！{n}うぅ、頭が痛い。{n}完全に風邪にやられたようだ{H}昨日のあれが原因か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "うう、旦那様、私のせいで……！{n}今、病を治せるという人を呼びまし{n}たから、もうしばらくの辛抱です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、病を治せる人？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "どうか旦那様をお願いします……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナ、ナコルル？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "もう大丈夫ですよ、{P22}さん。{n}わたしのお祓いで、{n}風邪を吹き飛ばしますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、お祓い？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000270_0",
+   "addr": "0x000270",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "それより薬湯を……",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000270_1",
+   "addr": "0x000270",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "お願いします……",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、お祓いよりも、{n}薬湯か何かを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "いきますよ！{n}カシケキッ……やあぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサッ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、待って、風が寒いから！{n}タクサがぴしぴし当たって痛いから{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様！我慢ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "カシケキッ　カシケキク　ハルアレ{n}……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサッ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、やめてくれぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "どうですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうって、これで治るはず……{n}{W}！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、治った……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "よかった……旦那様ぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "チェムライの神々のご加護ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それで治るなら、{n}お願いします……ごほっごほっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ……！{n}タクサを持ってくるのを忘れました{n}！ちょっと取ってきますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ビュンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……へ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そ、そんなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "こうなったら、いろはが責任を{n}持って旦那様を完治させます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おお、頼んだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "いろは特製、しょうが湯です！{n}ハイィッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L08@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ううっ、からい～。{n}でも効きそう……{H}",
+   "en": ""
+  }
+ ]
+}

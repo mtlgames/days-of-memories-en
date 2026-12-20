@@ -1,0 +1,322 @@
+{
+ "file": "Script/dom1Yuri_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_L02@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日は普通に稽古してるのかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あら、{P22}くん。よく来たね。{n}今日はね、小学生の部の子が、{n}笹の葉に短冊をかざってるの{H}{P22}くんも仲間に入ってくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000114_0",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "入る",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000114_1",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "入らない",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お邪魔してもいいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "もっちろん！{P22}くんもお願い{n}ゴトしてよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そーだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0001C4_0",
+   "addr": "0x0001C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "お金持ちになりたい",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0001C4_1",
+   "addr": "0x0001C4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "強くなりたい",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お金持ちになりたいって書こうかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え～。つまらない夢だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか？普通だと思うけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "しょせんその程度か、{P11}～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "チッ。やっぱりいたのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "そんな器じゃ、到底オレ様に勝つこ{n}とは無理だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういう意味だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレの短冊は『世界征服』だ！{n}スケールが違うだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえは子供か！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "まぁまぁ。どんな夢でもいいから、{n}ホラ、短冊かざるの手伝って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "はーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "強くなりたいって書こうかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ホント！？みんなと同じだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "みんな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "子供達の短冊、ぜんぶ{n}『つよくなりたい』だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "小学生と同じレベルか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うれしいよ、あたし。{n}{P22}くんもいっしょで{H}それだけ、真剣に空手を{n}身につけようと考えてるって{n}コトだよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんが道場に来てくれる{n}ようになって、とっても楽しいし。{n}これからもよろしくッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、押忍！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、イベントしてるんだったら、{n}今日は遠慮しときます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "そう？じゃ、また今度ね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L02@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さすがに小学生の相手は{n}なあ……）{H}",
+   "en": ""
+  }
+ ]
+}

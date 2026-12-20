@@ -1,0 +1,472 @@
+{
+ "file": "Script/dom1Kasumi_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L06@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？なんか人だかりができ{n}てるぞ。なんだろう？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0000AC_0",
+   "addr": "0x0000AC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "見に行く",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0000AC_1",
+   "addr": "0x0000AC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "見に行かない",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 19,
+   "speaker": "女の声",
+   "box": "dialogue",
+   "jp": "極限流、覚悟よろしいか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、この声はまさか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "なんです、先輩！邪魔をしないで{n}ください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "邪魔をって……ユリさんまでその気{n}になっちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、俺には関係ないか。{n}さっさと帰ろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00025C_0",
+   "addr": "0x00025C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "止める",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00025C_1",
+   "addr": "0x00025C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "止めない",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっとふたりとも！こんな{n}とこで果し合いなんてやめろって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！　止めないでください！{n}長きにわたる因縁に、ここで決着を{n}つけるんです！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういうわけにいかねえだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もうすぐ大会も迫ってるのに、こん{n}なとこでケンカしてるのがバレたら{n}出場できなくなるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "むむ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何か！？極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ごめ～ん、用事思い出しちゃった。{n}この続きはまた今度やろうね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、待て、極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～ユリさん帰っちゃったよ。{n}さすがの香澄も、ユリさんには{n}かなわないみたいだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "だいじょうぶだよ、{P22}くん。{n}余裕ッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何を！極限流！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユ、ユリさん……火に油を注ぐよう{n}なこと言わないでくださいよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "極限流の師範として、ここは引けな{n}いでしょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "師範ならこんなとこでストリート{n}ファイトしないで、道場でちゃんと{n}やりましょうよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "う～ん、そうだなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何をごちゃごちゃと！{n}覚悟、よろしいか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何か！？極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ごめ～ん、用事思い出しちゃった。{n}この続きはまた今度やろうね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、待て、極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～ユリさん帰っちゃったよ。{n}さすがの香澄も、ユリさんには{n}かなわないみたいだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000830",
+   "addr": "0x000830",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、これはもはや俺に止められる{n}レベルの問題じゃないな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "覚悟！竜巻槍打！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "甘いッチ！砕波！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガガッ、バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "今度はこっちから行くよー！{n}虎煌拳！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "なんの！白山桃！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000954",
+   "addr": "0x000954",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズカッ、バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うお～なんてレベルの高い{n}攻防だよ！{H}……でも、ユリさんのほうは{n}なんかまだまだ余力を残してるって{n}感じだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000A00",
+   "addr": "0x000A00",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "こうなったら奥義、重ね当てを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000A30",
+   "addr": "0x000A30",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000A44",
+   "addr": "0x000A44",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何か！？　極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000A64",
+   "addr": "0x000A64",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ごめ～ん、用事思い出しちゃった。{n}この続きはまた今度やろうね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000AD4",
+   "addr": "0x000AD4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、待て、極限流！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L06@000AF4",
+   "addr": "0x000AF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～ユリさん帰っちゃったよ{H}さすがの香澄も、ユリさんにはかな{n}わないみたいだな）{H}",
+   "en": ""
+  }
+ ]
+}

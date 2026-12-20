@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom1Athena_O0731_0.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_O0731_0@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アテナ……アテナの声が{n}聞こえる！{H}アテナに俺の声が届いたんだ！{n}アテナが、俺に声を送ってくれて{n}る！！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナどこだ！どこにいるんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（（……{P22}））{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（（……{P22}……タスケテ））{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "助けて？どうしたんだ、誰かに{n}つかまってるのか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（（……クライ……））{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "暗い？閉じ込められてるのか？{n}助けに行くから、どこなんだ、{n}教えろよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（（……ダレモイナイ……））{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "周りに人がいないんだな？{n}人気のない場所か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（（……{P22}……チカクニカンジル{n}……））{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "遠くはないんだな。この町にいるん{n}だな！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（（……チャイムガ……））{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "チャイム？チャイムが聞こえる{n}場所……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちがう……。アテナの声がしない。{n}ここじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "声が近い……そうか、校舎か！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ、どこだ！ここにいるんだ{n}ろ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 22,
+   "speaker": "クラスメイト１",
+   "box": "dialogue",
+   "jp": "む、{P11}！おまえ何故ここに！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 23,
+   "speaker": "クラスメイト２",
+   "box": "dialogue",
+   "jp": "とんだ邪魔者が現れたでヤンス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おまえら……！おまえらの{n}仕業だったのか！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "声が近い……そうか、校舎か！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ、どこだ！ここにいるんだ{n}ろ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 22,
+   "speaker": "クラスメイト１",
+   "box": "dialogue",
+   "jp": "{P11}！いまさらノコノコ現れ{n}おって、遅いわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": 23,
+   "speaker": "クラスメイト２",
+   "box": "dialogue",
+   "jp": "おまえなんかの出る幕じゃないで{n}ヤンス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0731_0@0008E4",
+   "addr": "0x0008E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おまえら……！おまえらの{n}仕業だったのか！！{H}",
+   "en": ""
+  }
+ ]
+}

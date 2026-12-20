@@ -1,0 +1,978 @@
+{
+ "file": "Script/dom3ED_HaoUkyo.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3ED_HaoUkyo@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……せめて、死ぬ前に父さんに{n}会って、謝りたかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ふわっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あたたかい。この背中は、{n}父さんの背中か……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おいおい、そんなにしがみつくなよ{n}。苦しいだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いて！え……ここは……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "気づいたか。{n}よく無事だったなぁ、おめぇ。{n}丈夫な体してるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さん！？{n}ここはいったい……俺は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "てめぇはよく頑張ったよ。見直した{n}。てめぇの進む道こそ、武士道だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ、それでここは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "今から船に乗るのよ！{n}てめぇと俺とで、{n}世界中を武者修行だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00037C_0",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "了承",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00037C_1",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "拒否",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いやです！{n}そんなこと、ぜったいに御免ですっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ああ、おいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？{n}どうして俺はこんなところに……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "{P22}殿……そなたはよく{n}頑張った……もう、十分だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな！俺はまだまだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "これを、そなたに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、花？なんと美しい花だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "これは……究極の華……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "究極の華？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "そなたには……女性より、{n}その華が、似合う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0005C0_0",
+   "addr": "0x0005C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "了承",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0005C0_1",
+   "addr": "0x0005C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "拒否",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやです！{n}俺は花などでは満足しないっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "う……{P22}殿……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "強いヤツが現れるのは{n}うれしぃねぇ{H}ゾクゾクするぜ。{n}どうせなら、もっともっと強くして{n}やらねぇとな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと！{n}俺にはその、やり残したことが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ほら、出発の時間だ！{n}日本にしばしさよならだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんでこんなことに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ガハハ{n}{P22}、強くなるならとことん{n}高みを目指せ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "日本一じゃねぇ、世界一！{n}いや、目指す高みは天下一だ！{n}ハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ムチャクチャな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、これが俺の夏……{n}俺の武士道……。{n}日本が、遠くなってゆく……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……せめて、死ぬ前にひと目、{n}母さんの顔を見たかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000920",
+   "addr": "0x000920",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ふわっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんとよいかおり。{n}これは、母さんの好きだった花の{n}かおり……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}殿……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0009A4",
+   "addr": "0x0009A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ……ここは……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "拙者の寺子屋……。{n}動いては、いかん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000A44",
+   "addr": "0x000A44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……じゃ、この手当ては、{n}右京さんが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000A7C",
+   "addr": "0x000A7C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "{P22}殿……そなたはよく{n}頑張った……もう、十分だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000AC0",
+   "addr": "0x000AC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな！俺はまだまだ……いてて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "これを、そなたに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000B10",
+   "addr": "0x000B10",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000B24",
+   "addr": "0x000B24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、花？なんと美しい花だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "これは……究極の華……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000B70",
+   "addr": "0x000B70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "究極の華？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000B88",
+   "addr": "0x000B88",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "そなたには……女性より、{n}その華が、似合う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000BD0_0",
+   "addr": "0x000BD0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "了承",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000BD0_1",
+   "addr": "0x000BD0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "拒否",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000BF8",
+   "addr": "0x000BF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやです！{n}俺は花などでは満足しないっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000C30",
+   "addr": "0x000C30",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "う……{P22}殿……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000C5C",
+   "addr": "0x000C5C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000C94",
+   "addr": "0x000C94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？どうして俺はこんな{n}ところに……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000CCC",
+   "addr": "0x000CCC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "てめぇはよく頑張ったよ。見直した{n}。てめぇの進む道こそ、武士道だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000D1C",
+   "addr": "0x000D1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ、それでここは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000D40",
+   "addr": "0x000D40",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "今から船に乗るのよ！てめぇと{n}俺とで、世界中を武者修行だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000D88",
+   "addr": "0x000D88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000DA0_0",
+   "addr": "0x000DA0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "了承",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000DA0_1",
+   "addr": "0x000DA0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "拒否",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000DE0",
+   "addr": "0x000DE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いやです！そんなこと、{n}ぜったいに御免ですっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000E20",
+   "addr": "0x000E20",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ああ、おいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000E48",
+   "addr": "0x000E48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女性より花……って、{n}慰めてくれてるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000E84",
+   "addr": "0x000E84",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "恋の痛手はじきに癒える……。{n}華は、そなたを裏切らぬ……",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000EE0",
+   "addr": "0x000EE0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ゴホ、",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000F0C",
+   "addr": "0x000F0C",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ゴホッ、",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000F44",
+   "addr": "0x000F44",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ガハァッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000F68",
+   "addr": "0x000F68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000F80",
+   "addr": "0x000F80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（右京さん、命がけでこれを……！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@000FB4",
+   "addr": "0x000FB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（かたじけない！{n}こうなったら一から出直しだ。{n}あきらめたりしないぞ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001084",
+   "addr": "0x001084",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0010B8",
+   "addr": "0x0010B8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001100",
+   "addr": "0x001100",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001130",
+   "addr": "0x001130",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0011A0",
+   "addr": "0x0011A0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0011B8",
+   "addr": "0x0011B8",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00122C",
+   "addr": "0x00122C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001270",
+   "addr": "0x001270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001288",
+   "addr": "0x001288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（このような不甲斐ない結果を導い{n}たのは、すべて未熟な己の責！{n}他人のほどこしはもう受けぬ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0012F4",
+   "addr": "0x0012F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（己の身の処し方は……{n}心得ているつもりだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001348",
+   "addr": "0x001348",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00136C",
+   "addr": "0x00136C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "武士道トハ 死ヌコトト見ツケタリ{n}{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00139C",
+   "addr": "0x00139C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "修羅道トハ 倒スコトト見ツケタリ{n}{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0013CC",
+   "addr": "0x0013CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我、悪鬼羅刹トナリテ{n}{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0013F0",
+   "addr": "0x0013F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コノ未熟ナ己ヲ……{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001410",
+   "addr": "0x001410",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "斬ル！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@00143C",
+   "addr": "0x00143C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぐさぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001460",
+   "addr": "0x001460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐ、う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@001484",
+   "addr": "0x001484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（父さん、母さん……すまない……{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0014C4",
+   "addr": "0x0014C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタリッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_HaoUkyo@0014E8",
+   "addr": "0x0014E8",
+   "op": 0,
+   "speaker_id": 180,
+   "speaker": "通りすがりの男",
+   "box": "dialogue",
+   "jp": "……泣かせるのぅ{H}",
+   "en": ""
+  }
+ ]
+}

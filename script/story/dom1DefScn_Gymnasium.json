@@ -1,0 +1,36 @@
+{
+ "file": "Script/dom1DefScn_Gymnasium.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1DefScn_Gymnasium@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～っす……ってあれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Gymnasium@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰もいない。部活は休みだろうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Gymnasium@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "走りこみにでも行ってんのかな？{n}まあいいや、出直そう{H}",
+   "en": ""
+  }
+ ]
+}

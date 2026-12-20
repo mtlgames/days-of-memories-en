@@ -1,0 +1,316 @@
+{
+ "file": "Script/dom2ENC_T4_Afternoon.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2ENC_T4_Afternoon@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちは、バイスさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "……{P11}か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこ行くんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "スポーツジムだ。お前も行くか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、いや、僕は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "よし、来い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルズルズル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たーすーけーてー……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、アントンじゃないか。{n}マリーさんは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、ワンじゃわからないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "グルルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、もしかして怒ってる？{n}わ、悪かったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "よお{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩。と……あそこで待ってる{n}の、彼女さんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ああ。おまえはひとりか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先輩と違って、デートしてくれる{n}彼女もいませんから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ハハ、おまえけっこう{n}モテてんのにな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？それって誰にです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "この鈍感野郎！じゃーなっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……からかわれた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……さて、どうしようかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "そんなスケジュール無理ですって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだ？この大きな声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "今は貴重なオフでっせ？ウチの子{n}に無茶なスケジュール組ません{n}とってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……ビジネスマンか。{n}暑い中、大変だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……さて、どうしようかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……僕はあきらめないぞ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T4_Afternoon@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……何か手がかりがあるはずだ……{H}",
+   "en": ""
+  }
+ ]
+}

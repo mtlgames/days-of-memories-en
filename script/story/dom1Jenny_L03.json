@@ -1,0 +1,282 @@
+{
+ "file": "Script/dom1Jenny_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L03@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まだ誰か教室に残ってる{n}かな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}～☆{n}ひとりでナニしてるのーん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生。別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ンじゃ、センセイといっしょに{n}キモダメシ行かない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000114_0",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "行く",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000114_1",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "行かない",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先生はまだ見てないんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーなのよん。ひとりっきりじゃ{n}こわくて……。だから{P22}、{n}つきあってくれない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アリガト……{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ジェニー先生にも、意外とかわい{n}らしい部分があるんだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロドロドロ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "うらめしや～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ハハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ありがとう{P22}！{n}とってもおもしろかったわん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000368_0",
+   "addr": "0x000368",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "笑ってどうするんですか！",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000368_1",
+   "addr": "0x000368",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺も面白かったです……",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "笑ってどうするんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ン？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（日本の夏の風物詩も台無し{n}だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も面白かったです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そうよねん？サイコーだったわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（この人を、一瞬でもかわいらしい{n}と思った俺がバカだった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生だったら、ひとりでも{n}大丈夫ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ちょっと！それってど－ゆー{n}イミよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L03@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そのまんまの意味だけど……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "file": "Script/dom2Kisarah_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_L10@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、キサラ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アァッ！{P22}クン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、そんなに驚いて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "しまったな～。{n}先に見つけられちゃうなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？僕に何か用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "何って、今日は{P22}クンの{n}誕生日じゃない。{n}21歳、オメデト～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、お祝いに来るつもりだったのか{n}……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "でも、困ったコトにまだプレゼント{n}が用意できてないんだ。さっきから{n}ずっと考えてるんだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ、プレゼントなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "そうはいかないわヨ。幼馴染として{n}恥ずかしくない、サイコーの品を{n}プレゼントしないと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ずいぶんオーバーだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "それで聞きたいんだけど、{n}{P22}クンはキスと抱擁と膝枕{n}だったら、どれがいーい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アッ、ダメだよ～。{n}全部なんて答えは。{n}どれかひとつだからネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんなんだよその選択は！{n}プレゼントでもなんでもないだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アレ？おかしいナァ{H}ボクが{P22}クンにされたら{n}うれしいコトを{n}考えたんだけどなぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "しかたない。{n}じゃー『ボクと1日デート券』を{n}プレゼントしよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "結局それがプレゼント！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "イヤ？ぜんぜん欲しくない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "嫌ってわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ヨカッタ！{n}キミが喜んでくれると{n}ボクも嬉しいヨ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃ、行こう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L10@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ま、いいか……{H}",
+   "en": ""
+  }
+ ]
+}

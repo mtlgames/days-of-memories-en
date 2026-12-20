@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom1Leona_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L06@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、レオナと一緒にいるのは{n}……こないだのおっさんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@00009C_0",
+   "addr": "0x00009C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@00009C_1",
+   "addr": "0x00009C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "声をかけない",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～い、レオナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "レオナ、彼は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "クラスメイトよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "そうか。初めまして、レオナの父{n}だ。娘が世話になっているよう{n}だな。感謝する{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうも{P}です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだ？{n}すごい威圧感が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……何か用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、用ってわけじゃないんだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "それじゃあレオナ、私はそろそろ行{n}かなくては。{P11}君、レオナを頼む{n}よ。無口だけど、根はいい子だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……余計なことは言わないでいいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "ハハハ、そうだな。{n}それじゃ、私はここで失礼する{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……な、なんかすごい親父さんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ワタシも行くわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか。じゃあ俺も行くかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（親子そろって、なんか妙な威圧感{n}だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L06@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ま、俺には関係ないか）{H}",
+   "en": ""
+  }
+ ]
+}

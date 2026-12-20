@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Mikoto_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L07@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、命さん。{n}どこかにお出かけですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ええ、おじい様に荷物を届けに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パラ、パラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……雨ですよ。{n}なんと頃合いの悪い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "まぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000130_0",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "休んだ方がいい",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000130_1",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "お供します",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "雨の中をお使いなんて、体に{n}さわります。出かけるのは{n}やめたほうがいいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でも、おじい様が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "荷物なら俺が届けます。{n}命さんはちゃんと寝ていてください{n}。これですね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんな、悪いです。{n}ああ、{P11}様……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシャバシャバシャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うう、つめたいなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……っと、しまった。これ、どこに{n}届けたらいいんだろう。{n}聞くのを忘れてしまった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……それなら、俺もお供しましょう{n}。どちらまでですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんな、悪いです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかし、傘と荷物をひとりで持つの{n}は大変です。ほら、早くしないと{n}ぬれてしまいますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しとしと、しとしと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……命さん、大丈夫ですか？{n}ぬれてないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……大丈夫ですわ。{n}ありがとうございます。{n}{P11}様こそ、寒くはないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、ぜんぜん……はくしょん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ああ、袖がぬれてしまっています{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……これで、大丈夫ですわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……くっつかれてしまった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L07@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（命さん、{n}か細くてもあたたかい……）{H}",
+   "en": ""
+  }
+ ]
+}

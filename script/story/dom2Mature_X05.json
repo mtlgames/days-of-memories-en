@@ -1,0 +1,724 @@
+{
+ "file": "Script/dom2Mature_X05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_X05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザワザワ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだこの人だかりは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん！これ、どういうこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "わからない。突然マスコミが{n}一斉に押し寄せて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、この人だかり、{n}全部マスコミの人たちなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ええ、たぶん。{n}どうも、ゲーニッツ先生が{n}呼んだらしいのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、まさか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうしたの、{P11}くん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、僕行かなくちゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダダダッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、待って、{P11}くーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ……{n}ゲ、ゲーニッツ先生……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "おや、{P11}君ではありませんか。{n}どうしたんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あのマスコミの人たち……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "ああ、私が呼んだのですよ。{n}これから、重大な発表を{n}しようと思いましてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゅ、重要な発表って、{n}その手に持ってるディスクに{n}関することですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチャ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "おやおや、なにか知っている{n}ようですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それ、どうするつもりですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "これからセキュリティを解除して、{n}中身を大々的に公開するんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことをしてどうするんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "学長に、表舞台から{n}消えていただくのですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それで先生が次の学長に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "フフ、いろいろ知っているようだ。{n}その通り{H}私と、私の優秀な部下による、{n}新たな体制での清嶺大学が{n}誕生するのです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やめてもらうわけには……{n}いきませんか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "戯言を。そんなわけにいくと{n}思ってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000630_0",
+   "addr": "0x000630",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "力づくで止める",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000630_1",
+   "addr": "0x000630",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "説得する",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、だったら、力づくで止めて{n}見せます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "ははは、私に挑むとは、{n}なかなか勇敢だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "しかし、マスコミの前でそんな{n}ことをすれば、退学どころか{n}刑事事件は免れませんよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先生のやろうとしていることは、{n}本当に正しいことなのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "正しいこととは何です？{n}この世はすべて虚像{H}正義などこの世には微塵も{n}存在しないのです。{n}あるのは、吹き荒ぶ風だけ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "善悪で人を裁くなど、{n}無意味なことです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、でも……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "ふふ、それでいいのです。{n}無駄なことはせずともよいのです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0008E8",
+   "addr": "0x0008E8",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "さて、それではそろそろ時間も{n}なくなってきましたし、ディスクの{n}中身を拝見しましょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000958",
+   "addr": "0x000958",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチャカチャ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000978",
+   "addr": "0x000978",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピピピ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0009B0",
+   "addr": "0x0009B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "さぁ、セキュリティが解除され{n}ましたよ……いったいなにが{n}入って……こ、これは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだ？……あぁ！！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000A5C",
+   "addr": "0x000A5C",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "こ、これはなんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさんとバイスさんの……{n}写真集？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000ABC",
+   "addr": "0x000ABC",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "な、なんだと……そんなバカな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000AE8",
+   "addr": "0x000AE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すごい！大胆ショット連発だ！{n}よかったですね、ゲーニッツ先生{H}これなら呼んだマスコミの人たちも{n}ムダにならずに済みますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "そ、そんなことがあるわけが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000BA0",
+   "addr": "0x000BA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あのふたりがディスクをすり替え{n}たんだな……すごいや！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000C48",
+   "addr": "0x000C48",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "乾杯！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000C60",
+   "addr": "0x000C60",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "乾杯！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000C74",
+   "addr": "0x000C74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "乾杯！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000C8C",
+   "addr": "0x000C8C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000CA0",
+   "addr": "0x000CA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やりましたね！まさかおふたりの{n}写真集が出てくるなんて、{n}予想してませんでしたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、素敵な写真ばっかり{n}だったでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "ハハハ、ゲーニッツの驚いた顔が{n}見たかったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000D74",
+   "addr": "0x000D74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういえば、おふたりは{n}どこに行ってたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000DB4",
+   "addr": "0x000DB4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私たちは、ディスクを{n}学長に返しに行ってたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000DF0",
+   "addr": "0x000DF0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そのときの学長のあわてぶりも{n}なかなか見ものだったわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000E34",
+   "addr": "0x000E34",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "中を見たのか！？{n}を連発していたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000E64",
+   "addr": "0x000E64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、それで、結局おふたりは{n}スキャンダルの中身を見たんですか{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000ECC",
+   "addr": "0x000ECC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000EE0",
+   "addr": "0x000EE0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000EF4",
+   "addr": "0x000EF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000F0C",
+   "addr": "0x000F0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もしかして……触れちゃ{n}いけないところだったのかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000F54",
+   "addr": "0x000F54",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "……私たちも中を見ていないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000F84",
+   "addr": "0x000F84",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ええ。まったくね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_X05@000FA4",
+   "addr": "0x000FA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなんですか{H}",
+   "en": ""
+  }
+ ]
+}

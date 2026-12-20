@@ -1,0 +1,424 @@
+{
+ "file": "Script/dom3Rinka_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_L01@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "剣術道場は、と……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、なんか人が集まってるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "ええから飛んでみいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 141,
+   "speaker": "舎弟",
+   "box": "dialogue",
+   "jp": "おまえ、{n}兄貴の言うことが聞けないのか。{n}といいたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわっ、ヤバそうな人たちが{n}ケンカを売ってるぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "オラ、はようせえや、コラァ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "弱い者いじめはよしなっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの子は凛花ちゃん。無茶だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "あ～ん、なんやおまえは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "よってたかって、卑怯なマネは{n}やめなって言ってるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "なんやと、このクソガキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@00026C_0",
+   "addr": "0x00026C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "様子を見る",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@00026C_1",
+   "addr": "0x00026C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "止めに入る",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ふん！なめるんじゃないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "居合い！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "ぐはっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 141,
+   "speaker": "舎弟",
+   "box": "dialogue",
+   "jp": "あ、兄貴！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "まだ傷つきたいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 141,
+   "speaker": "舎弟",
+   "box": "dialogue",
+   "jp": "ク、クソッ。{n}今日のところは引き上げてやる。{n}覚えてろっ。といいたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、{n}一時はどうなることかと思ったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あんた、まだこの町にいたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "相手が大したことなくて{n}よかったけど、{n}もう危ないことはよすんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うるさい！{n}あんたたち侍もあいつらと一緒だ。{n}弱い者をいじめる卑怯者だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ,行ってしまった。{n}でも、正義感の強い子なんだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その子の言うとおりだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "な、なんだ、おめえは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ま、またあんた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "手を引けと言っているんだ。{n}さもないと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 140,
+   "speaker": "ゴロツキ",
+   "box": "dialogue",
+   "jp": "うっ……。{n}今日のところはこれぐらいで勘弁し{n}てやらあ。引き上げるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 141,
+   "speaker": "舎弟",
+   "box": "dialogue",
+   "jp": "ま、待ってくれ、兄貴～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふう。やれやれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "どうして邪魔するんだ。{n}あたしひとりでも闘えたのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あんたなんか、嫌いだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0007B4",
+   "addr": "0x0007B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L01@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱり怒らしてしまった。{n}助けないほうが{n}よかったのかな……？{H}",
+   "en": ""
+  }
+ ]
+}

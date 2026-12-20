@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom2Mary_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_L01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、暑い……さっさと帰って、{n}冷たいシャワーでも浴びよう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "Ｈｉ、ボーイ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "暑苦しい顔してるわね。{n}見てるこっちまで暑くなるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほっといてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フフ、悪かったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ねぇ、これから海に行かない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "どうせ暇なんでしょ？{n}街を案内がてら、付き合ってよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぼ、僕はナビじゃないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "男が細かいこと言わないの。{n}アントンに噛み付かせるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "グルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000270_0",
+   "addr": "0x000270",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わ、わかりましたよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000270_1",
+   "addr": "0x000270",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ご、ごめんなさい！",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかりましたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（結局、海に案内させられて、{n}一緒に潜らされる羽目になって{n}しまった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……これってけっこう役得かも）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさん、きれいだなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "なにを見てるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "人魚です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "マーメイド？どこにいるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕の目の前に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "私？フフ、ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "でも、私は最後に泡になって{n}消えてしまう、悲しい人魚姫{n}かもしれないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "姫って……自分で言うかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "アントーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "グルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめんなさい！マリーさんは{n}最後に王子様と結ばれる、{n}幸せな人魚姫になれます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "幸せに……か。{n}フフ、王子様を探さなきゃ{n}いけないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はごめんなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L01@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あ、コラ！待ちなさい！{H}",
+   "en": ""
+  }
+ ]
+}

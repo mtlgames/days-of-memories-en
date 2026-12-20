@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Yuri_O0728_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0728_3@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はっ、はっ、はっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日2度目のランニングか……。{n}不思議と朝ほどしんどくないな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おい、{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、走りながら話しかけてく{n}るなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オマエとふたりで外周なんて、{n}しゃべらないとやってらんねーぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "まさかホントに極限流に入っちまう{n}とはな……。意外だったぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自分でもそう思うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オマエ、どうせユリ師範が目当てで{n}入ったんだろ？{H}そういうよこしまな気持ちじゃ、{n}ぜってー強くなれねぇぜ。{n}あきらめたらどうだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000284_0",
+   "addr": "0x000284",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そんなんじゃないよ",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000284_1",
+   "addr": "0x000284",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そうかもなぁ",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなんじゃないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "しらばっくれんなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……体をきたえなおしたいっていう{n}のは本当だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "フーン。まぁ、いまのままじゃ、{n}オマエをライバルと見込んで修行を{n}積んできたオレ様が{H}かわいそうだからな。せいぜい{n}がんばれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "言われなくてもがんばるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうかもなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "やっぱりそうか！{n}見上げた度胸だなテメー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも強くなりたいのは本当だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハッ。そんな魂胆じゃムリだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どーかな。そうやって見くびってる{n}とケガするぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "どっから出てくるんだよ、{n}その自信はよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "コラ～！しゃべってないでちゃん{n}と走りなさ～い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ヤベ、ユリ師範が追っかけてきたぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0728_3@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから話しかけるなって言ったのに{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "file": "Script/dom2Mary_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_M01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、マリーさん、こんばんは。{n}今日はお仕事じゃないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ、今回の仕事は一段落着いたわ{n}。でも、どうして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、いつもと着てる服が{n}違うから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "目ざといわね。{n}意外にプレイボーイ君なのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな、とんでもないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フフ、そう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "でも、そうやって細かい変化に{n}気づいてもらえると嬉しいものよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（めずらしくマリーさんが{n}笑ってくれた！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（どうしよう、仕事のことも気{n}になるけど、このままの流れで話を{n}続けたほうがいいかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0002C4_0",
+   "addr": "0x0002C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "仕事のことを聞く",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0002C4_1",
+   "addr": "0x0002C4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "このままの流れで",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういえば、マリーさんって仕事で{n}この街に来てたんですよね？{H}それが終わったってことは、{n}もう街から離れるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……そのつもりだったんだけど、{n}この街にはまだ調べなきゃ{n}いけないことが残ってるわ{H}だから、もうしばらく、{n}ここにいるつもりよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（調べなきゃいけないこと……{n}なんだろ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……とっても、似合ってますよ{n}、その服{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "久しぶりにそんなことを言われた{n}気がするわ。ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M01@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（喜んでくれたみたいだな。{n}よかった）{H}",
+   "en": ""
+  }
+ ]
+}

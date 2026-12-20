@@ -1,0 +1,114 @@
+{
+ "file": "Script/dom1Leona_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L05@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よう、レオナ。今晩の花火大会、{n}見に行くのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……花火？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おいおい、まさか花火を知らないっ{n}てことはないよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "聞いたことはあるわ。でも、実際に{n}見たことはない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@000164_0",
+   "addr": "0x000164",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "一緒に見る",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@000164_1",
+   "addr": "0x000164",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "わかれる",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、一緒に見に行くか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、興味ない人にはないよな。{n}じゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L05@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ええ{H}",
+   "en": ""
+  }
+ ]
+}

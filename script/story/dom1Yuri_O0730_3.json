@@ -1,0 +1,416 @@
+{
+ "file": "Script/dom1Yuri_O0730_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0730_3@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺はいつも元気なユリさんが好き{n}だから、自転車で俺のことハネ{n}たり、簡単に男をブッ飛ばし{H}ちゃうユリさんが好きだから{n}デートを申し込んだのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それをうまく言葉にできない{n}まま、ふたりきりの時間も{n}終わろうとしている……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あぁ、もぅこんな時間。夕ごはんの{n}支度しなきゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですね。道場まで送りますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "{P11}～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "道場にも来ないでナニやってんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、海堂……。今日おまえは師匠の{n}稽古じゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "師匠なら、さっき急に「用事が{n}できた」ってサウスタウンの道場へ{n}飛んで行っちまったぜ{H}夜の稽古はおあずけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "そういうオマエは女連れでサボリ{n}じゃねーか。{n}ユリ師範に言いつけんぞぉ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……やっぱりわかんねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハァ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "お父さん、あたしに何も言わないで{n}サウスタウンに行っちゃったの？{n}もぉ、勝手なんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……その声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "海堂くん、稽古お疲れさま！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ユリ師範？そ、そのカッコウは？{n}なぜ{P11}と？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁそーゆーことだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テ、テメェ～、極限流の風上にも{n}置けんヤツめ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "？　{P22}くんと海堂くんはいつも{n}仲良いね！じゃ、あたしはひとりで{n}帰るから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "送りますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメーはオレと話があんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ひとりで帰れるから、{n}だいじょうぶッチ！ふたりとも、{n}明日道場でね！バイバイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ユリさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "コラ、テメー！やっぱりユリ師範狙{n}いで極限流に入りやがったなぁ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あまり否定はできないが……稽古は{n}まじめにやる。だから許せ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ンなふざけたヤツが道場にいると{n}目ざわりなんだよォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "って言われても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "キャーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだ？あの黒い車……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0007E8",
+   "addr": "0x0007E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブロロロロ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おい！あの車に押し込まれて{n}たの、ユリさんじゃなかったか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ、一瞬しか見えなかったがユリ{n}師範だ！追うぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダダダ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ダメだ。追いつくわけねぇ。{n}見失っちまった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@0008EC",
+   "addr": "0x0008EC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "クソッ。いったいどーなってんだ…{n}…なんでユリ師範が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000934",
+   "addr": "0x000934",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく一度、道場に行こう！{n}このことをみんなに知らせないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_3@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ！！{H}",
+   "en": ""
+  }
+ ]
+}

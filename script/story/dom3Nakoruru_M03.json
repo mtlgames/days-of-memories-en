@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom3Nakoruru_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_M03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ちょっと、キミ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、俺？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ＹＥＳ！キミだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、いつかのド派手な忍者……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "キミに聞きたいことがあるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何です？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "キミと、ナコルルの関係についてだ{n}。キミはナコルルのことを{n}どう思ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いきなりだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000180_0",
+   "addr": "0x000180",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "かわいい女の子",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000180_1",
+   "addr": "0x000180",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "どうって言われても",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、かわいい女の子、かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "ＮＯォォ！やっぱりそうか、{n}キミもナコルルのことを{n}想ってるんだな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "そうなんだヨ！{n}彼女はビューティフル{n}やまとなでしこなんだ！{H}ナコルルの魅力に気づいてるなんて{n}、やるじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "キミとはいつか闘う運命に{n}あるかもしれないね！{n}その日まで、ＢＹＥ！{H}行くぜ、パピィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 128,
+   "speaker": "パピィ",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、何故闘うことに……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうって言われても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 127,
+   "speaker": "ガルフォード",
+   "box": "dialogue",
+   "jp": "ＯＨ！キミにはナコルルの魅力が{n}わからないのかい！？{H}まったく、あきれたブシドーだな！{n}行こう、パピィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 128,
+   "speaker": "パピィ",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M03@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ナコルルの魅力とブシドーに{n}何の関係が……？）{H}",
+   "en": ""
+  }
+ ]
+}

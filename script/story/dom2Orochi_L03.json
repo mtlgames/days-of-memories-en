@@ -1,0 +1,566 @@
+{
+ "file": "Script/dom2Orochi_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L03@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる、帰ってきてないな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラの連絡を待つか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ファ～……眠い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "いろいろ探したけど、{n}心当たりはもうあそこしかないね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ほたる、{n}近道するって言ってたし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あれ？なに、この場所？{n}まさかこの中に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ちな。この先は立ち入り禁止だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "誰！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "俺が誰かなんてのは、{n}どうでもいいんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "それより、部外者がこんなとこに{n}足を踏み入れちゃいけねぇな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "そういうこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ここまで来ちゃったからには、{n}タダで帰すわけには{n}いかないわねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "まさか……アンタたちがほたるを？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ほたる？{n}あのリボンの女の子かしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "お友だちがのこのこ探しに{n}来たってわけか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "お前もあいつの横に並べてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "クッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダダッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "逃がすかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ハア、ハア……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガシッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "ヘッ、つかまえたぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シューッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "ぐわっ！目、目が見えねぇ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "チカン撃退スプレーだよ！{n}レディーの扱いはもっと{n}デリケートなんだから！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "それじゃ、女同士で{n}話し合いましょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "お断りだね！エーイッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ぐ……！カ、カバンで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "バイバイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ、早く{P22}クンに{n}知らせないと……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アレ、おかしいな。いないのかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コンコン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドン",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドン",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンってば！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "（そうだ、{n}合鍵もらってたんだった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0008B4",
+   "addr": "0x0008B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチャカチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000930",
+   "addr": "0x000930",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "う……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000984",
+   "addr": "0x000984",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0009B0",
+   "addr": "0x0009B0",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "……手間取らせやがって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0009D4",
+   "addr": "0x0009D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルズル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@0009FC",
+   "addr": "0x0009FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000A1C",
+   "addr": "0x000A1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん……う～ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L03@000A3C",
+   "addr": "0x000A3C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴロン{H}",
+   "en": ""
+  }
+ ]
+}

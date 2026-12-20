@@ -1,0 +1,46 @@
+{
+ "file": "Script/dom2ENC_T2_Morning.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2ENC_T2_Morning@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピピピピ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Morning@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "おはよう、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Morning@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよう、ほたる。いい天気だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2ENC_T2_Morning@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん！今日もがんばろうね！{H}",
+   "en": ""
+  }
+ ]
+}

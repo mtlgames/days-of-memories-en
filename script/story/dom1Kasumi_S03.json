@@ -1,0 +1,546 @@
+{
+ "file": "Script/dom1Kasumi_S03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_S03@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？なんだあの怪しいおっさん{n}は。こんな街中で武道着なんて着て{n}きょろきょろして……{W}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、行っちまった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、香澄{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここにも道着の怪しい人間が{n}ひとり、か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "なんです、じろじろと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、さっきお前と同じようなかっ{n}こうをした怪しいおっさんを見かけ{n}てな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "その人の特徴は！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え～……長髪で、ハチマキをしてて{n}……けっこう立派な口ひげがあった{n}な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さまだわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さま……この街に帰ってらしたん{n}ですね{H}私、今後はこれくらいの時間に{n}繁華街を探し回ることにします{H}先輩もまたその人を見かけたら、{n}教えてください。{n}必ず捕らえてみせます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "捕らえるって……父さまじゃねえの{n}かよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（親子そろって変、だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、香澄の親父さんだ！香澄に{n}連絡を……{W}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ってあいつ携帯持ってねえよ！{W}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、行っちまった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とりあえず香澄を探すか……{n}たぶん、あそこにいるはず）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっぱりいた！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄。……何を食ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "モグ……い、いえ、これは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "コロッケ食ってる場合じゃねえよ。{n}さっきまた親父さんを見かけたぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "モグ……ほ、本当ですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "食うのやめて驚けよな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "モグ……それで、父さまはどこ{n}に！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それが見失っちまったんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "モグ……チッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……お前、今舌打ちしなかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "まさか。そんなわけないじゃないで{n}すか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まぁいいか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれは香澄の親父さん！香澄は{n}いねえし、しょうがない、俺が捕ま{n}えるか！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、こんな時に{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000890",
+   "addr": "0x000890",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "何をあわててやがんだぁ？ママの{n}形見でも落としたかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ちょっと待って……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、オレのことを{n}無視してんじゃねえよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どけっ！今はお前の相手をしてる{n}暇はないんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000984",
+   "addr": "0x000984",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おもしれぇ、力づくか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ、バキッ、ドーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "へっ、なんだよ{P11}。{n}テメェも落ちぶれたもんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000A4C",
+   "addr": "0x000A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お前……この技は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000A8C",
+   "addr": "0x000A8C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……先輩、先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000AD0",
+   "addr": "0x000AD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いてて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000AE8",
+   "addr": "0x000AE8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩、気がつかれましたか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄？なんで俺こんなところに寝{n}転んで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "驚きましたよ、人だかりの中で先輩{n}が倒れてるんですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000B90",
+   "addr": "0x000B90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか、俺は重ね当てで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "重ね当て！？まさか、父さまにや{n}られたのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000C04",
+   "addr": "0x000C04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そうじゃない。けど……あの{n}技は間違いなく重ね当てだった。{n}なんで海堂が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000C70",
+   "addr": "0x000C70",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "重ね当ては我が流派の奥義。門外漢{n}が使えるはずはないのですが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S03@000CC0",
+   "addr": "0x000CC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄、お前の親父さん、これからは{n}俺も一緒に探すよ。どうも他人事{n}じゃなくなってきたみたいだ{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom2Kisarah_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_L01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おや、ふたりで遊んでるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "これから買い物しに行くトコ～。{n}{P22}クンもどう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕も？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ほたるがエッチな下着を{n}買いたいって言うからさぁー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "キサラちゃんっ！{n}ほたる、そんなこと言ってないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハ、Ｊ・Ｏ・Ｄ・Ａ・Ｎ！{n}ジョーダンだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "でも、兄として妹の身だしなみは{n}気になるんじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるは大丈夫だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラにそそのかされたり{n}しなければ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、大丈夫だよ。{n}ほたる、……エッチ……な服なんて{n}買わないから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "当然だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "かたいなぁ、{P22}クンは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃあ、代わりにボクの服を{n}見立ててくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000328_0",
+   "addr": "0x000328",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "清楚な服",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000328_1",
+   "addr": "0x000328",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ハデな服",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだなぁ。キサラも、たまには{n}清楚で女らしい服を着て、{n}おとなしくなったらどうだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "やだなぁ。{n}ボクはいつだって女らしいのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "キサラちゃんは優しくって{n}女らしいよ？{H}生徒会だってがんばってるし、{n}男の子にも女の子にも{n}人気あるんだもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フゥ。{P22}クンはまだまだ、{n}ボクの魅力がわからない{n}みたいだネ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラはいつもどーり、{n}ミニスカートとかのハデな服が{n}似合ってるんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "やっぱりそう思う？{n}{P22}クンも好きだね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別に僕の好みじゃないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "でも、シックな服だって{n}着こなせるんだヨ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L01@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクはただのかわいい{n}女の子じゃないんだから！{H}",
+   "en": ""
+  }
+ ]
+}

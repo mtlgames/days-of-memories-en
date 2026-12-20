@@ -1,0 +1,286 @@
+{
+ "file": "Script/dom3ED_Genjuro.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3ED_Genjuro@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと、どこに行くのですか、{n}幻十郎さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "いいからついて来い。騒ぐな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（おっかない……。ここは、{n}おとなしく従うべきか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "どうした。俺の酒が飲めぬと言うか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえいえ！{n}大変おいしゅうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "フッ、俺の刀を飛ばしたかと{n}思ったら、急に萎縮する。{n}面白いやつよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、ははぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "金ならある。好きなだけ飲め。{n}今日は気分がいい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あの牙神幻十郎が、{n}心なしか微笑んでいる！{n}だまってつきあっていよう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うぅ～ん、{n}もう飲めませんってば～{n}むにゃむにゃ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はうっ！い、痛い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、ここは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はうっ！{n}か、体の一部分が強烈に痛い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "起きたか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "さっきは度を外しすぎた……{n}休んでおけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、この状況は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "初めてにしては上出来だ。{n}……なに、じきに痛みは退く{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うあああああああ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "フッ、今頃我に戻ったか。{n}哀れなやつよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんな、こんなことって……{n}俺の大事な夏が、{n}ひと夏の思い出が……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ぎゃあああーーーっ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Genjuro@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

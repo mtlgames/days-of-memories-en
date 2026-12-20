@@ -1,0 +1,276 @@
+{
+ "file": "Script/dom2Shizuku_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_L03@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まいったな……遅刻しちゃったよ{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ゲーニッツ先生、{n}それはおかしいんじゃないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "なにがおかしいのですか、巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "レポートの課題にあったのは、{n}この街の伝統文化を調べること{n}ですよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "いかにも、そうです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それなら、テーマを宗教に{n}しぼるのはおかしいんじゃ{n}ないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "なぜです？人類が築き上げた{n}文化の中で、もっとも崇高なる{n}ものが宗教でしょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "人の心を集め、支配し、{n}世界を動かしてきたのは、{n}宗教という求心力です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "それをメインテーマとして調べる{n}ことと、伝統文化を調べることは、{n}矛盾することですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "文化とは、哲学、芸術、科学、宗教{n}などの要素を含んだ、有形・無形の{n}成果の総称のはずです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それらの要素に、優劣はありません{n}{H}宗教を崇高なものとして{n}押し付けるのは、先生のエゴでは{n}ないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんか難しい話をしてる{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "私のゼミで、私のエゴを通すことが{n}それほど問題だとは思いませんが？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "このゼミは民俗学のゼミのはずです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "先生の個人的な思想を学ぶ場では{n}ありません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（み、巳沢さん、冷静な顔して、{n}すごい迫力だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とりあえず拍手をしておこう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチパチパチ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 74,
+   "speaker": "学生",
+   "box": "dialogue",
+   "jp": "いいぞ、巳沢―！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 74,
+   "speaker": "学生",
+   "box": "dialogue",
+   "jp": "もっと言ってやれー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ワァー！　ワァー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、おぉ、なんだかわからない{n}けど、みんな巳沢さんを{n}応援してるぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "困りましたねぇ。{n}みなさんがそういうお気持ちなら、{n}仕方ありません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "今回の課題のテーマは、伝統文化{n}全般ということにしましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 72,
+   "speaker": "ゲーニッツ",
+   "box": "dialogue",
+   "jp": "巳沢さん、それでよろしいですかな{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L03@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……巳沢さんと口論するのは{n}やめとこう）{H}",
+   "en": ""
+  }
+ ]
+}

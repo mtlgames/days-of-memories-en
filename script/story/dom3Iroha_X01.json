@@ -1,0 +1,1330 @@
+{
+ "file": "Script/dom3Iroha_X01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_X01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、むにゃむにゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おはようございます、旦那様！{n}朝ごはんができてますよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん……ああ、ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぱくぱく、もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "どうしたんですか、旦那様。{n}さっきからどこを見てるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……なんでもないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おかしな旦那様ですねぇ！ふふ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……この町に来て、{n}もう少しで一ヶ月か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（考えたら、すごいことをしてるよ{n}なぁ。見ず知らずの女性とふたりっ{n}きりで生活なんて……）{H}（なんでこんなことになったのか、{n}いまだに謎だ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いろははどう思ってるんだろう、{n}俺との暮らし）{H}（何の疑問もないのか？{n}そもそも、いろはの家族は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なぁ、いろは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "なんですか、旦那様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはのご両親は、どちらに住んで{n}るんだ？聞いたことないけど。{n}この町にはいないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "え！わ、私の両親ですか……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（聞いてはいけないことだった{n}かな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな、親にあいさつなんて{n}けっこうですよ！{H}そんなことされなくても、{n}私はいつでも旦那様のもの{n}ですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……いや、{n}そういうことじゃなくて）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……っと、いかん、いかん。{n}風が心地いいから、少しうとうと{n}してしまったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おーい、いろはー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……しーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "出かけてるのか……。{n}なら、俺も少し散歩でもしにいくか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、たまにぶっそうなところもあ{n}るけれど、暮らしやすい、いい町だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はて、俺はいつまでここに滞在する{n}のだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あてがないとはいえ、いつまでも{n}いられるものでもない……）{H}（あの家から逃げ続けるように{n}旅を続けるのは、{n}もうやめないと……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ、キィ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？なんだ、鳥か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは、どうした。{n}人なつっこい鶴だな。ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんだ、おまえ足に包帯を巻い{n}てるじゃないか。{n}ケガをしてるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000834_0",
+   "addr": "0x000834",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "包帯をほどいてやる",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000834_1",
+   "addr": "0x000834",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "頭をなでてやる",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000874",
+   "addr": "0x000874",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これでは邪魔だろう。{n}どれ、俺が取ってやる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ！　キィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0008E0",
+   "addr": "0x0008E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした。{n}そんなに暴れなくていいぞ。{n}楽にしてやるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "不思議なやつだな。{n}悲しそうな顔をして。じゃ、{n}そのままにしておいてやるか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0009D4",
+   "addr": "0x0009D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……この町には動物もたくさん{n}いるな。人に限らず住みよい場所{n}なのだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000A4C",
+   "addr": "0x000A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "痛いのか？よしよし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000A6C",
+   "addr": "0x000A6C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なでなで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000AA4",
+   "addr": "0x000AA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "かわいいのぅ、おまえは。{n}そんなに人なつっこくては、{n}すぐに人に捕らえられてしまうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000B58",
+   "addr": "0x000B58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ、そうだ。早く逃げろ。{n}人は鳥を狩る生き物だからな。{n}あまり近づいてはいけないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ～……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000BE0",
+   "addr": "0x000BE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いつまでも俺の上を飛び続け{n}て……。なんだか、はじめて会った{n}気がしない鶴だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000C88",
+   "addr": "0x000C88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただいま……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000CBC",
+   "addr": "0x000CBC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おかえりなさいませ、旦那様。{n}今、お茶を入れますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000CFC",
+   "addr": "0x000CFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう。いろは、戻ってたのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい。機を織っていたところです！{n}ご覧ください、きれいでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000D88",
+   "addr": "0x000D88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うむ。見事なものだ。{n}見かけによらず器用だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000DD0",
+   "addr": "0x000DD0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "もぉ！どういう意味ですか？{n}旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000E04",
+   "addr": "0x000E04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……。で、これを今から売りに{n}いくのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000E4C",
+   "addr": "0x000E4C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そうです。{n}ついでに買い物もしておきますね！{n}今晩は何を食べたいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……俺と暮らすために無理を{n}してないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000EEC",
+   "addr": "0x000EEC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "え？どういうことですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000F14",
+   "addr": "0x000F14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "機を織って、{n}そのお金で食べ物を……。{n}そうなのだろう{H}どうしてそんなことをする？{n}メシぐらい、俺がどこからでも{n}調達する{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@000F9C",
+   "addr": "0x000F9C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "いえ！いろはは旦那様のお役にた{n}ちたいのです！どうか、私のことは{n}気にしないでください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001004",
+   "addr": "0x001004",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何故そこまで？{n}それでは俺が申し訳なくなる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00103C",
+   "addr": "0x00103C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様にご恩をお返ししたいの{n}です……。{n}いろはは、そのために……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00108C",
+   "addr": "0x00108C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご恩ってなんなんだよ！{n}俺にはわからない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0010C4",
+   "addr": "0x0010C4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "！　だ、旦那様……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0010E8",
+   "addr": "0x0010E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あっ。{n}俺は何を怒鳴っているんだ。{n}いろはは、何も悪くないのに）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00113C",
+   "addr": "0x00113C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめん、ただ、いろはがそんな{n}に尽くしてくれるのに、自分が情け{n}なくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001198",
+   "addr": "0x001198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は、いろはに世話をしてもらうよ{n}うな人間じゃないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0011E0",
+   "addr": "0x0011E0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんなことありません！{n}旦那様ほど素晴らしい方は{n}いません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00122C",
+   "addr": "0x00122C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぜんぜん素晴らしくなんか{n}ないんだ！逃げてばかりで、{n}意気地なしで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001280",
+   "addr": "0x001280",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0012D4",
+   "addr": "0x0012D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……俺はなんてみっともない{n}男だ。自分が不甲斐ないからって、{n}いろはにあたったりして）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00133C",
+   "addr": "0x00133C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いろはと過ごすのは心地良い。{n}とても楽だ）{H}（その分、自分がどんどん駄目に{n}なっていくような気がする……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0013B8",
+   "addr": "0x0013B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やはり、もうそろそろこの{n}町は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001404",
+   "addr": "0x001404",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00141C",
+   "addr": "0x00141C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだい、いろは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001448",
+   "addr": "0x001448",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "少し、出かけませんか。{n}旦那様とふたりで歩きたいです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001490",
+   "addr": "0x001490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0014C8",
+   "addr": "0x0014C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう申の刻とはいえ、暑いな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001500",
+   "addr": "0x001500",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい。でも、風は心地良いです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00152C",
+   "addr": "0x00152C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。……いろは、反物はもう{n}売りに行ったのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001570",
+   "addr": "0x001570",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい。先ほど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001590",
+   "addr": "0x001590",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いつも、すまない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0015C0",
+   "addr": "0x0015C0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな、すまなくなどありません！{n}私が勝手にやっているだけです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001610",
+   "addr": "0x001610",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはは、俺にしてほしいことはな{n}いのか？これだけ世話になったの{n}だ、なんでもするよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001674",
+   "addr": "0x001674",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "いろははただ、旦那様のそばに置い{n}ていただけるだけで……。{n}それだけで十分です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0016D4",
+   "addr": "0x0016D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかし、それでは……。{n}いろはは最近……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001718",
+   "addr": "0x001718",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "え、なんですか？{n}何が気になるのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001750_0",
+   "addr": "0x001750",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "やせてきた",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001750_1",
+   "addr": "0x001750",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "太ってきた",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001784",
+   "addr": "0x001784",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "少し、やせてきたんじゃないか？{n}無理をしてるのだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0017D4",
+   "addr": "0x0017D4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "や、やせてなどいません！いつも{n}どおり、元気いっぱいですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001820",
+   "addr": "0x001820",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか？機をたくさん織って、{n}疲れてるんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001870",
+   "addr": "0x001870",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "平気ですってば！いろははそんな{n}ことでへこたれません！{H}これからもどんどん働きますから、{n}何でも言いつけてくださいね、{n}旦那様っ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001900",
+   "addr": "0x001900",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うう、なんとかいがいしい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001930",
+   "addr": "0x001930",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんなに世話になりっぱなしで、{n}いいのか俺は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00198C",
+   "addr": "0x00198C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "少し、太ってきたんじゃないか？{n}服がパンパンだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0019CC",
+   "addr": "0x0019CC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "なな、何を言ってるんですか、{n}旦那様っ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001A04",
+   "addr": "0x001A04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺もいろはみたいに丈夫に{n}ならないといけないな。{n}たっぷり脂肪をたくわえて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001A68",
+   "addr": "0x001A68",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "もぉ！どこ見て行ってるんですか！{n}そんなことおっしゃる旦那様、{n}知りませんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001ADC",
+   "addr": "0x001ADC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001AF0",
+   "addr": "0x001AF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いろは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001B0C",
+   "addr": "0x001B0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……健康的でいいことだと{n}思うけどなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001B94",
+   "addr": "0x001B94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さて、もう寝るか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001BD0",
+   "addr": "0x001BD0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おやすみなさいませ、旦那様。{n}お風邪を召されないように、布団を{n}ちゃんとかけて寝てくださいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001C3C",
+   "addr": "0x001C3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってるよ。{n}まるで母親みたいだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001C7C",
+   "addr": "0x001C7C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様の跳ね飛ばした布団を直して{n}るのは、いつも私なのですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001CC8",
+   "addr": "0x001CC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001CEC",
+   "addr": "0x001CEC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……旦那様は、やっぱりお優しい人{n}です。私、人に優しくされたのは{n}旦那様がはじめてです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001D50",
+   "addr": "0x001D50",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "この町での日々は、毎日が夢のよう{n}です……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001D88",
+   "addr": "0x001D88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001DA8",
+   "addr": "0x001DA8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "おやすみなさいませ、旦那様。{n}いろはは明日も精一杯{n}お世話させていただきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001E04",
+   "addr": "0x001E04",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "では……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001E34",
+   "addr": "0x001E34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001E48",
+   "addr": "0x001E48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、待っていろは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001E80",
+   "addr": "0x001E80",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "なんでございますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001EA4",
+   "addr": "0x001EA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001EBC_0",
+   "addr": "0x001EBC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そっちに行ってもいい？",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001EBC_1",
+   "addr": "0x001EBC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "おやすみなさい",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001F00",
+   "addr": "0x001F00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっちの部屋に行ってもいいかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001F3C",
+   "addr": "0x001F3C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001F50",
+   "addr": "0x001F50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、離れて寝るのは{n}さみしいし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001F84",
+   "addr": "0x001F84",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001F9C",
+   "addr": "0x001F9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@001FC0",
+   "addr": "0x001FC0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "もう！そんなことダメです！{n}けっして、こっちの部屋に入っちゃ{n}いけませんからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@002038",
+   "addr": "0x002038",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピシャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@002050",
+   "addr": "0x002050",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐ……やはり駄目か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@002070",
+   "addr": "0x002070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（毎晩毎晩、この生殺し状態にも、{n}そろそろ限界な気が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0020C4",
+   "addr": "0x0020C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……なんでもない。おやすみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0020FC",
+   "addr": "0x0020FC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……はい、おやすみなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@00213C",
+   "addr": "0x00213C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@002154",
+   "addr": "0x002154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いろは……。{n}俺の方こそはじめてだよ。{n}ここまで優しくされたのは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X01@0021AC",
+   "addr": "0x0021AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺は、どうすればいろはに恩を{n}返せるのだろうか……）{H}",
+   "en": ""
+  }
+ ]
+}

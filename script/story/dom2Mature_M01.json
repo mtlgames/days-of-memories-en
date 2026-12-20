@@ -1,0 +1,414 @@
+{
+ "file": "Script/dom2Mature_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_M01@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えらく遅くなっちゃったな……{n}もうほたる寝ちゃったかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ちなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "{P11}君、こんな時間になにを{n}してるのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、マチュアさん。{n}今から家に帰るところです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ゲーニッツ先生のゼミの課題は{n}終わったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えっと、まだです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そんなことでどうするの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "まぁいいわ、早く帰りなさい。{n}こんな時間まで外にいると、{n}怖～い人に襲われるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それってマチュアさんのこと{n}なんじゃ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、じゃあ僕はこれで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "えぇ、気をつけてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだろう、いつもと雰囲気が{n}違うな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えらく遅くなっちゃったな……{n}もうほたる寝ちゃったかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ちなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "{P11}君、こんな時間になにを{n}してるのかしら？{n}ゼミの課題は進んでるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、はい……ぼちぼちです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あら、そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ところで、最近なにか{n}変わったことはなかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いえ、あえて言うなら、{n}ちょっと友達を探していて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ふぅん。なら、これ以上あの場所に{n}ついて調べるのはやめなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "聞こえなかったのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……マチュアさん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "お前たちは首を突っ込みすぎた{H}でも……今なら間に合うかも{n}しれない。手を引きなさい。{n}自分の命が惜しければね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000634_0",
+   "addr": "0x000634",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "はい",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000634_1",
+   "addr": "0x000634",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いいえ",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は……はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ゼミのレポート、早めにね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだったんだろ？{n}妙な迫力があったな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ！どこにいたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "神社のレポートですよ？{n}夢中になっていたらいつの間にか{n}居眠りしちゃったみたいで……{H}バイスさんが見つけて{n}車で送ってくれたんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。めずらしく連絡がないから{n}、先輩が探してたぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわわ、いっけなーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何の話かわかりませんけど、{n}笑えない冗談はやめてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000918",
+   "addr": "0x000918",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M01@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんなんだ、いったい……）{H}",
+   "en": ""
+  }
+ ]
+}

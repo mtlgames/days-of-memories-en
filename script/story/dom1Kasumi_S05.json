@@ -1,0 +1,476 @@
+{
+ "file": "Script/dom1Kasumi_S05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_S05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩。大会も近づいて参りました{n}し、今後はみっちり修行に明け{n}暮れましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "今日は藤堂流の奥義、重ね当てを{n}伝授します{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、奥義か……緊張するな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ただ、一朝一夕で覚えられるほど甘{n}いものではないので、ひとつずつ順{n}を追って極めていってもらいます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、押忍！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（香澄からただならぬ気を感じる{n}……。気を抜いたら死ぬ、かも）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "では、まずは丹田に力を込めて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "丹田に力を！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "込めました？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おぉう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（腹がねじ切れそうだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐほっ！な、なんでボディー{n}ブローを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "この程度の力の入れ具合では、まだ{n}まだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、殴る前に言えよ、な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、女の打つパンチじゃ{n}ねえ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "行きますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いてて。相変わらずすさまじい{n}威力だな。でも香澄のパンチに耐え{n}られるようになったぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さすがです、先輩。では、次の段階{n}にまいりましょう。まずは丹田に{n}力を入れ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "丹田に力を……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "されど体は、流れにたゆたう落ち{n}葉のように{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、たゆたう落ち葉？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわっ！こ、今度は当て身……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！この程度の打撃は柳のよう{n}に流してくださらないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、落ち葉じゃなかったのかよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ダメだ、やっぱ俺、死ぬ{n}かも……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さぁ先輩！今日で重ね当てを覚え{n}てもらいますからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もうこうなりゃヤケだ！なんでも{n}来い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "その意気やよし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（丹田に力を込め……されど体は流{n}れにたゆたう落ち葉のように……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "お見事です、先輩！そしてそこで{n}相手の攻撃を受け流しつつ、{n}気を開放する……とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000918",
+   "addr": "0x000918",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズンッ！バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000988",
+   "addr": "0x000988",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！何をやってるんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@0009B4",
+   "addr": "0x0009B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、何をやってるんですかって…{n}…何をやったらいいんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だから気の開放ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000A30",
+   "addr": "0x000A30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、その方法を教えろって、{n}言ってんだよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_S05@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あぁ……意識が……）{H}",
+   "en": ""
+  }
+ ]
+}

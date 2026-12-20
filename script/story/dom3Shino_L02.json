@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom3Shino_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_L02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ちょいと！{n}うちのお客さんにケンカ売る{n}なんて、ただじゃおかないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "さっさと謝りなさいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "んだとぉ？何もしてねーだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、詩乃さんが、あのおっかな{n}そうな男にえらく怒ってるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "むこうからイチャモンつけて{n}きたんだよ！{n}オレ様は悪くねーよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あはは！{n}いつもハデなことばかりしてるから{n}反感買っちゃうのよ！{H}あたいみたいに、誰からも慕われる{n}人気者にならないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ケッ、冗談じゃねーよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "とにかく、あたいの店でケンカは{n}ご法度だからネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "はいはい、わかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごい……。{n}あの男を言い負かせちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あら、{P22}さんじゃない。{n}お店によってく？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@00037C_0",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "あぶないなぁ",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@00037C_1",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "すごいなぁ",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぶないなぁ。{n}あんな言い方してたら、{n}いつケガするかわからないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "へっちゃらよぉ。{n}あんなのに恐がってたら、{n}お店なんてできないわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうかもしれないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さんは心配性ねぇ。{n}そんなことじゃ世の中渡って{n}いけないわよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……逆に説教されてしまった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごいなぁ。{n}あんな言い方して、恐くないのかい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "へっちゃらよぉ。{n}お客さんは誰よりも大事だもの。{n}守るのが当然だわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは感心だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ふふっ。{n}しびれちゃった？{n}あたいに惚れたらケガするわよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L02@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰もそこまで言ってないけど……{H}",
+   "en": ""
+  }
+ ]
+}

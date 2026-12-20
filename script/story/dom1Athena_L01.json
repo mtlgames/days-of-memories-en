@@ -1,0 +1,292 @@
+{
+ "file": "Script/dom1Athena_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーっと、たしか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！わたしがこの店に来るって{n}言ったの、覚えてたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "偶然だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフ。まぁいいや。ねぇ{P22}、{n}どっちの服がいいと思う？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000130_0",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ミニスカート",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000130_1",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "チャイナ服",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱミニスカかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "えー{P22}、オジサンくさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、悪かったなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナはチャイナが似合うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ほんとう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。昔っからよく着てたろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、同じクラスの子だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ、アテナファンの野郎じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0002D8_0",
+   "addr": "0x0002D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "アテナから離れる",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0002D8_1",
+   "addr": "0x0002D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "アテナのそばにいる",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しーっ。話しかけるなよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぅ。なんとか通り過ぎたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、隠れなくたっていいじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とやかく言われるよりいいだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 22,
+   "speaker": "クラスメイト１",
+   "box": "dialogue",
+   "jp": "あぁ、そこにおられるのは{n}アテナちゃん！{n}そして……なぜに{P11}！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 23,
+   "speaker": "クラスメイト２",
+   "box": "dialogue",
+   "jp": "アテナちゃんに付きまとうのも、{n}いい加減にするでヤンス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いちいちうるせーな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "3人とも仲良いわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L01@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（仲良いのか？これ……）{H}",
+   "en": ""
+  }
+ ]
+}

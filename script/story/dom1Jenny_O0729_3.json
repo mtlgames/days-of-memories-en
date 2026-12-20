@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom1Jenny_O0729_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0729_3@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イイ感じよん。{n}“メニメニトーピードゥ”の{n}コードは覚えた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "‘ＡＭ７ Ｃ＃ｍ７ Ｂ Ｃ＃ｍ７’{n}ですね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "“アンニュイ・マドモアゼル”は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "‘ＡＭ７ Ｃ＃ｍ７ Ｆ＃ｍ７ Ｂ{n}Ｇ＃ｍ７’！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "その調子よん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！……はぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "つかれたみたいね。{n}そろそろキューケーしましょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000210_0",
+   "addr": "0x000210",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "まだまだ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000210_1",
+   "addr": "0x000210",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そうですね",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだまだいけますよ！もっと練習{n}しましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ランチも食べないで練習してるのよ{n}ん！モォおなかすきすぎて死ん{n}じゃうわん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんじゃそりゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃ、アタシはイリュージョンで{n}ステーキでも食べてくるから、{n}{P22}はガンバッテ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？俺の休憩じゃないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "時間もないのにナニ言ってるの！{n}寝るとき以外はひたすら弾いて{n}なさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0729_3@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、鬼……{H}",
+   "en": ""
+  }
+ ]
+}

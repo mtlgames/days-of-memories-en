@@ -1,0 +1,454 @@
+{
+ "file": "Script/dom1Yuri_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_L01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そういえば、ユリさんが師範して{n}る道場って、ここだったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちはー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキンッ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわ！！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "ごめ～～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、あ、ユリさん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！だいじょうぶ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イテテ……いったい何が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "飛んできた瓦割りの瓦に{n}ぶつかったんだよ。{n}すごいタイミングッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなタイミングいらない……って{n}ゆーか、どんだけ激しい瓦割り{n}ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "来てくれたんだね。ありがと～。{n}じゃあ、さっそく稽古しよう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、今ケガしたばっかりなんです{n}けど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "若いんだからだいじょうぶッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00034C_0",
+   "addr": "0x00034C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "やりましょう！",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00034C_1",
+   "addr": "0x00034C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "休憩させてください",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりましたよ、やりましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "さすが！それでこそ男の子！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "ほぅ。威勢だけはイイじゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、この声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだ？オレ様がいると知ってて{n}戦いに来たんじゃねーのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あれ？ふたりとも、お友達？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違います！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "誰がこんなフヌケと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "それならいーや。{n}海堂くん、{P22}くんの{n}相手してあげてよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから違うって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "よーし！コテンパンにしてやるぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁもう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "と思ったけど、{P22}くんタンコブ{n}大きくなってきたからまた今度ね。{n}待ってるから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "休憩させてくださいよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "それくらいのケガで、情けないな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自分がケガさせといて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "みっともないぜ、{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……こ、この声は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだ？オレ様がいると知ってて{n}来たんじゃねーのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あれ？ふたりとも、お友達？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@0007E8",
+   "addr": "0x0007E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違います！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "誰がこんなフヌケと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000824",
+   "addr": "0x000824",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "まぁいーや。{P22}くん、{n}今日はそこで寝ながら見学して{n}いってね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000874",
+   "addr": "0x000874",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L01@000890",
+   "addr": "0x000890",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とんでもない所に来ちゃった{n}な……）{H}",
+   "en": ""
+  }
+ ]
+}

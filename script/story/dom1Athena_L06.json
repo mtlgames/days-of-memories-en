@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom1Athena_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L06@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪・♪・♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、俺のケータイが鳴るなんて{n}めずらしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もしもし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}……今、大丈夫？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナか。どうした？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ゴメン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "今夜の花火大会、急に仕事が入って{n}行けなくなっちゃったの{H}絶対に{P22}と見るって{n}約束したのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0001D0_0",
+   "addr": "0x0001D0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "仕事じゃしかたないよ",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0001D0_1",
+   "addr": "0x0001D0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いっしょに見たかったのに",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "仕事じゃしかたないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん……。ほんとうにゴメンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに謝るなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "でも、毎年いっしょに見てたの{n}に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いつまでもいっしょってわけには{n}いかないだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "花火くらいで落ち込むなよ。{n}また来年あるし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "来年か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、仕事がんばれよ。アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いっしょに見たかったのにな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたしだっていっしょに見たかった{n}よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだな。アテナの方が悔しい{n}よな、毎年、楽しみにしてたのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "来年、いっしょに見ようぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "来年……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうかしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ううん。そうだね、来年、いっしょ{n}に見ようね、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、約束だ。仕事、がんばれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L06@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  }
+ ]
+}

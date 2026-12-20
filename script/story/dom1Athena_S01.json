@@ -1,0 +1,286 @@
+{
+ "file": "Script/dom1Athena_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_S01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "メシでも食うか。もぐもぐ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "お昼ごはん食べてるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、コンビニのおにぎりだけどな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、ほっぺたにお弁当ついてる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、バカ、取るなよ。{n}恥ずかしいだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、いつまでたっても子供みたい{n}なんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うるせぇなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ねぇ、もうすぐ七夕だよ！{n}{P22}の部屋に笹の葉かざろうよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はあ？いきなり何言ってんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "いいじゃない。子供みたいな遊びが{n}許されるのもきっと今年までだよ。{n}ね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、アテナが用意するんならいい{n}けど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん！ちゃんと短冊も持っていく{n}から！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あれ、どうしたの？そのお弁当{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ……。同じアパートの人がくれ{n}たんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ……。たまには、な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ふーん……。わたしもお弁当{n}だから、いっしょに食べましょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もぐもぐ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P22}、遅刻しなくなったのは{n}いいけど、今日も授業中寝てた{n}でしょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぎく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことじゃ卒業できないよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫だって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、前みたいにわたしが勉強教え{n}てあげることもできないし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういや、中学の頃はよく、アテナ{n}に宿題教えてもらってたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "今は自分で勉強しないとダメだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S01@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい{H}",
+   "en": ""
+  }
+ ]
+}

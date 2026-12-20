@@ -1,0 +1,304 @@
+{
+ "file": "Script/dom3Nakoruru_M05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_M05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この前は大変だったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ええ……これから、もっと恐ろしい{n}ことが起こるような……{n}そんな気がします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひとりで……立ち向かうのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000114_0",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いっしょに闘わせてくれ",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000114_1",
+   "addr": "0x000114",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "無茶はしないでくれ",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル、{n}俺もいっしょに闘わせてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルルの使命を代わって{n}やることは、俺にはできない{H}でも……いっしょに闘うことは{n}できると思うんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は……ナコルルを守りたい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "頼む！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "本当に、いいんですか？{n}容易ならざる道ですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もとより、覚悟のうえ……！{n}この手は、死んでも離さない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……ありがとう、{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルルを守るためなら、{n}この命惜しくなどない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……でも、一度もナコルルと{n}逢瀬できなかったのは、{n}ちょっと心残りかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いや、ふたりっきりで遊んだ{n}ことがないから……。{n}ごめん、不謹慎だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……わたしも、同じ気持ちです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "でも、カムイコタンの巫女に、{n}遊ぶ時間は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、明日迎えに来るよ！{n}明日だけは、ふたりで……{n}いいだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……くれぐれも、{n}無茶はしないでくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "大丈夫、わたしにはママハハが{n}ついていますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M05@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだな{H}",
+   "en": ""
+  }
+ ]
+}

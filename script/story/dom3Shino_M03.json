@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom3Shino_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_M03@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "きゃあ！そいつをつかまえてー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 172,
+   "speaker": "巨漢",
+   "box": "dialogue",
+   "jp": "ＧＦＦぅ～。このままトンズラだ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なな、なんだぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "食い逃げよ！逃がしちゃダメぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よ、よし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000170_0",
+   "addr": "0x000170",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "足をひっかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000170_1",
+   "addr": "0x000170",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "体当たりする",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 172,
+   "speaker": "巨漢",
+   "box": "dialogue",
+   "jp": "グエエエ～ッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "やったぁ！{n}すごいじゃない、{P22}さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へへっ。{n}悪は許しちゃおけないからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "よーし、ギッタギタに{n}こらしめてやるわよ！{n}この食い逃げ常習犯！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 172,
+   "speaker": "巨漢",
+   "box": "dialogue",
+   "jp": "ブヒー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "食い逃げ犯より、{n}詩乃さんの方がよっぽど恐いや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ボヨ～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 172,
+   "speaker": "巨漢",
+   "box": "dialogue",
+   "jp": "グヒヒッ！{n}オイラの肉にかなうもんかァ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドドドッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ああもう、{n}逃げられちゃったじゃない！{n}どうしてくれるのよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M03@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇっ、俺のせい……？{H}",
+   "en": ""
+  }
+ ]
+}

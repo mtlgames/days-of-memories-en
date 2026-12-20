@@ -1,0 +1,322 @@
+{
+ "file": "Script/dom1Kula_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_L06@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、クーラ！？なんでこんなとこ{n}ろにいるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "べつにいーでしょ。ナニか用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0000B0_0",
+   "addr": "0x0000B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "花火大会に誘う",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0000B0_1",
+   "addr": "0x0000B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "花火大会に誘わない",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あのさ、今日、花火大会があるって{n}知ってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もし、誰とも見る約束してないなら{n}俺と……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "オレ様と約束してんだよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ、海堂{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "邪魔者はとっとと消えろよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "いーじゃん。3人で見ようよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "花火なんて、クーラもともと興味な{n}いし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "花火、嫌いなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "クーラは人込みが嫌いなんだよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "火も人込みもダイキライ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっかぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000314_0",
+   "addr": "0x000314",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "人の少ないところで見よう",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000314_1",
+   "addr": "0x000314",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "でも、近い方がキレイだぜ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、人の少ないところで見よう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "そんなトコあるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あるよ。探せば{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "じゃーイクー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、近い方がキレイだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "エー。ウルサイのも暑いのもヤダー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "うるせぇなぁ、クーラが嫌いって言{n}ってんだからしかたねーだろ！{n}行くぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラはこういうところに興味ない{n}と思ってたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "そんなのクーラの勝手でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（トゲのある言い方……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L06@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ユリさんは稽古中なのかな……）{H}",
+   "en": ""
+  }
+ ]
+}

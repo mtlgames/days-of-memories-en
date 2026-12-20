@@ -1,0 +1,354 @@
+{
+ "file": "Script/dom2Athena_L05_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_L05_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "アテナさんっておもしろーい！{n}いがーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "雫さんだって、ひとりで働いて{n}エライわーっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あれ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（気づいたら家中の酒が次々と{n}開けられ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いつのまに飲み会になって{n}しまったんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ちょっと{P11}{P22}～！さっきか{n}ら飲んでないじゃないの～！{n}なによ、わたしジャマなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんはどっちが大事なの？{n}はっきり言ってよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はいぃ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@00020C_0",
+   "addr": "0x00020C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "とりあえず雫",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@00020C_1",
+   "addr": "0x00020C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "とりあえずアテナ",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ……どっちも大事だよー。{n}でも強いて言えば巳沢さんかなー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "わーい！じゃあ、夏祭りも私と{n}一緒だね？決まりーっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ううっ、ひどいわ、そんなはっきり{n}言うなんて……こうなったら飲むし{n}かないわ……グビグビ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あまり飲みすぎないで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、もう、どうでもいいです……{n}トホホ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ……どっちも大事だよー。{n}でも強いて言えば巳沢さんかなー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "わーい！{n}聞きましたかアテナさーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ううっ、ひどいわ、そんなはっきり{n}言うなんて……こうなったら飲むし{n}かないわ……グビグビ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あまり飲みすぎないで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、もう、どうでもいいです……{n}トホホ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ……どっちも大事だよー。{n}でもどっちかと言えば麻宮かなー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "やったぁ、グゥ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "じゃ、夏祭りもわたしと一緒に{n}行ってくれる？うれしー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……へぇ、そうなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……そりゃそうだよね、アテナさん{n}と比べたら私なんて……フフフ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、あの、巳沢さん、{n}目がすわってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああもう、誰か助けて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ……どっちも大事だよー。{n}でもどっちかと言えば麻宮かなー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "やったぁ、グゥ～！{n}ごめんね雫さーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……へぇ、そうなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……そりゃそうだよね、アテナさん{n}と比べたら私なんて……フフフ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@000890",
+   "addr": "0x000890",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、あの、巳沢さん、{n}目がすわってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L05_2@0008C4",
+   "addr": "0x0008C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああもう、誰か助けて……{H}",
+   "en": ""
+  }
+ ]
+}

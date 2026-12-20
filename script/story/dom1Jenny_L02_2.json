@@ -1,0 +1,36 @@
+{
+ "file": "Script/dom1Jenny_L02_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L02_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……レオナ、ひとりでいるところ{n}ムリヤリ押しかけちゃったけど、{n}迷惑だったか？{H}こういうの苦手だよな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02_2@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そんなこと……ないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L02_2@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか、良かった……{H}",
+   "en": ""
+  }
+ ]
+}

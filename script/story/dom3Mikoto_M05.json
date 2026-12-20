@@ -1,0 +1,264 @@
+{
+ "file": "Script/dom3Mikoto_M05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_M05@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、散歩に行きませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "風が気持ちいいから、少しだけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ね、いい気分だろう。お寺も、{n}にぎやかな人たちで楽しいと{n}思うけど、たまには外に出ないと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そうですね。{n}……ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お寺の住職さんは……{n}命さんのお祖父さん？{n}両親はいっしょに住んでないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……わたくしは、赤子の時に預けら{n}れた身だと聞いております。おじい{n}様とも、血はつながっていません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、命さんは親の顔を{n}知らないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0002E4_0",
+   "addr": "0x0002E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "両親のこと、恨んでる？",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0002E4_1",
+   "addr": "0x0002E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ひどい親だな！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったら、{n}両親のこと恨んでますよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "いえ。……会いたくないと言えば{n}嘘になりますが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さんは知っているんじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "おじ様は何もおっしゃいません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でもよいのです。わたくしには{n}優しいおじ様もおじい様も{n}いるのですから。それに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……こうしてお話を聞いてくださる{n}{P11}様もいらっしゃいます{H}それだけで充分。{n}さみしくなどありません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんてひどい親なんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんなことないですわ。{n}きっと事情があって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……わたくしがこんな体だから。{n}赤い目の子は不吉だと言って{n}捨てられてしまったのですわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、そんなこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……でもよいのです。{n}わたくしには、おじ様もおじい様も{n}いるのですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "十分にしあわせですわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M05@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……{H}",
+   "en": ""
+  }
+ ]
+}

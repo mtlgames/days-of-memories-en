@@ -1,0 +1,354 @@
+{
+ "file": "Script/dom3Iroha_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_L04@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "あ……{P11}様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "体の調子はどうだい、命さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "はい……相変わらずです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日は天気がいいし、たまには{n}散歩に出たらどうですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でも、わたくしは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ダメです！そんな消極的では病に{n}勝てません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは？なんでここに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんなことより、こんな暗いお部屋{n}で寝てたのでは気分が滅入る{n}ばかり！ミコトさんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "待っててください、{n}今お部屋の掃除をしますから！{H}あと、あったかいおかゆを作り{n}ますから召し上がってくださいね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "とにかく元気を出さないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタバタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トントントントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ったく、強引なやつだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……くすっ、素敵な方ですね。{n}{P11}様の大事なお人ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大事だなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ちょっと、うらやましいです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000440_0",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そうかな",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000440_1",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "それはおかしい",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ふふ、{P11}様、顔が赤いですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いやだな、命さんが{n}からかうから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "わたくしだって、たまには{n}それくらい言いますよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "お待たせしました！{n}いろは特製の梅おかゆです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "まぁ、美味しそう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ただの世話好きなのかな、{n}いろはは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはおかしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さんだって、いつも心配して{n}くれる覇王丸さんたちが{n}いるじゃないか{H}うらやましく思うなんて、{n}おかしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……そうですね。{n}わたくしは幸せ者です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガシャーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "きゃー！お皿が！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L04@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……な？{n}うらやましくなんかないだろう？{H}",
+   "en": ""
+  }
+ ]
+}

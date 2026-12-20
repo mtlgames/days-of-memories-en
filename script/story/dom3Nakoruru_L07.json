@@ -1,0 +1,264 @@
+{
+ "file": "Script/dom3Nakoruru_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_L07@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ、{P22}さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（髪が濡れてる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル、{n}また水浴びをしていたのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……またって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまった！どうしよう、{n}この前水浴びしているところを{n}見たと正直に言うべきか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000150_0",
+   "addr": "0x000150",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ごまかす",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000150_1",
+   "addr": "0x000150",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "正直に言う",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、何でもない{H}ナコルルはきれい好きそうだから、{n}いつも水浴びをしてるんじゃないか{n}なーって思っただけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "変な{P22}さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（苦しい言い訳だったな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……すまん。この前、ナコルルが{n}泉で水浴びしているところを{n}偶然見かけてしまったんだ{H}でも、すぐに立ち去ったから{n}けっして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そ、そうですか……。{n}見てたんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、そんなつもりじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "でも、水浴びをしていたわけじゃ{n}ないんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あれは水浴びじゃなくて、{n}みそぎです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "みそぎって、{n}体の穢れを落とすための？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そうです。{n}神事を行う前に、{n}身を清めていたんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "前から気になってたんだけど、{n}ナコルルの仕事っていったい{n}何なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "仕事ではなく、使命です{H}大自然を守るために、{n}世界から邪悪なものを{n}取り払うのが、わたしの使命{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その小さな体で、そんな使命を……{n}大変なことだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "大丈夫です！{n}わたしにはママハハが{n}いてくれますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。{n}もし俺に手伝えることがあれば、{n}遠慮なく言ってくれ{H}あまり頼りにはならないかも{n}しれないが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "でも、{n}もうみそぎを見ては駄目ですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L07@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん……{H}",
+   "en": ""
+  }
+ ]
+}

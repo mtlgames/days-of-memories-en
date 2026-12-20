@@ -1,0 +1,364 @@
+{
+ "file": "Script/dom3Saya_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L09@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？なんだか騒がしいな……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}ちゃ～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どわっ！ど、どうしたんですか？{n}サヤさん、その格好は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ヨカッタ、迎えに行こうと{n}思っていたのヨ。{n}どう？似合うでショ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ええ、絵から抜け出てきた{n}貴夫人みたいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "クスッ。アリガト☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それって、エゲレスの衣ですよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ええ、そうよ。{n}こっちに来る時に持ってきた{n}ものなの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それにしても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00021C_0",
+   "addr": "0x00021C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "歩きにくくないんですか？",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00021C_1",
+   "addr": "0x00021C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "みんなそんな格好なんですか？",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "歩きにくそうな格好ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ソウ？ワタシにしてみれば、{n}日本の着物の方がよっぽど{n}歩きにくいと思うけど？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それを言われると……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ねぇ、このままいっしょに遊びに{n}行きましょう？{n}せっかくですもの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、その格好でですかぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……なによ。{n}{P22}ちゃんったら、ヤッパリ{n}着物の方が好きなのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういうわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんに見せるために{n}着たのに……もういいわ。{n}誰か他の人を誘うからッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ササッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、サヤさん！……しまったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "エゲレスの女性はみんなそんな{n}格好しているんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "外を歩くときは大体そうヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……エゲレス人は、{n}みんなあんなに腰が細いのか？）{H}（というか、{n}あのおしりのところには何が{n}入っているんだ？？？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……ウフッ。{n}さっきからジロジロ見て、{n}興味があるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？まあ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "なんだったら、ひとつひとつ脱いで{n}見せてあげましょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ええっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "フフッ、そんなに興奮しないで、{n}カワイイわね。ジョーダンよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……な、なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……異文化交流はこれぐらいにして{n}、せっかくだから遊びに{n}行きましょッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、よろこんで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ノンノン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そういうときは、『はい、お嬢様』{n}……デショ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L09@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……は、はい、オジョウサマ……？{H}",
+   "en": ""
+  }
+ ]
+}

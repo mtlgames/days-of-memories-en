@@ -1,0 +1,396 @@
+{
+ "file": "Script/dom1King_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_L07@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよう、ジャン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "あ、{P22}兄ちゃん。{n}また来てくれたんだね。{n}あれ、お姉ちゃんは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、今日は俺ひとりだ。{n}なあ、ジャン{H}なんで手術を受けないんだ？{n}ずっとここに寝たきりでいいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "それは、イヤだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "男の子だろ？いつまでも{n}お姉ちゃんを困らせちゃいけないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "僕だって、お姉ちゃんと外で遊び{n}たいよ。お姉ちゃんのお手伝いだっ{n}てしたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なら、手術を受けよう。それで、{n}治ったら3人で遊びに行こう。{n}ジャン、どこに行きたい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "……あのね、僕、ネオジオランド{n}に行きたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よーし、ネオジオランドに行こう。{n}そのためには手術だ。受けるな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃんは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん、俺？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "そうだよ。{P22}兄ちゃんも同じく{n}らいすごいことをしてくれなくちゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……。例えば？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "お姉ちゃんが出るカクテルの大会{n}に{P22}兄ちゃんも出て、{n}優勝したら僕も手術を受けるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "カクテル大会？{n}そんなのに俺が出ても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "{P22}兄ちゃん、男じゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……わかった。出るよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "約束だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、男と男の約束だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "あ、お姉ちゃんには内緒だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よーし、わかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "じゃあ、それまでお姉ちゃんの{n}こと、お願いね。{P22}兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？お願いって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "フフ……。お姉ちゃんが誰かを連{n}れてお見舞いにきたの、{n}昨日がはじめてだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "あ、このことも、{n}お姉ちゃんには内緒だからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ああ、男と男の約束だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふぅ。{n}えらい約束しちゃったな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君、一体どんな魔法を使っ{n}たんだい？さっき病院に行ったら、{n}ジャンが手術を受けるって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "男同士の秘密ってやつです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そう。でもありがとう。本当に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですよ、そんな。それより、{n}海に行って泳ぎましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ、そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（キングさんの水着……大人の魅力{n}たっぷりだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "どうした、{P11}君。{n}泳がないのか？{n}絶好の海水浴びよりじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0008A4",
+   "addr": "0x0008A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさんの水着姿を見たら胸が{n}いっぱいで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@0008E0",
+   "addr": "0x0008E0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "コラコラ、からかうんじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@00090C",
+   "addr": "0x00090C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L07@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだかんだで、いつの間にか帰{n}る時間になってしまった{H}あっという間の二日間だったけど、{n}楽しかったな……）{H}",
+   "en": ""
+  }
+ ]
+}

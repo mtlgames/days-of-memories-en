@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom3Iroha_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_L03@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふあぁ、眠いなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様、お疲れですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだね。ちょっと横になるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "では、私の膝を枕にしてお休み{n}ください。どうぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……私の膝では、寝れませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうじゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "もぉ、私に遠慮なんかしたら、{n}怒っちゃいますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あわわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "――ふふ、こうやって旦那様の{n}耳カキをするの、夢だったんです！{n}うれしいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "どうされました？{n}お体の調子が悪いのですか？{n}お腹が冷えてしまったとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわー！さわるな、さわるな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "もぉ、なんでも言ってくださいよ？{n}旦那様の笑顔を見るのが、いろは{n}の一番の喜びなんですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そ、そうは言っても……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あれ、お顔が真っ赤ですね。{n}やっぱり、お風邪でも召されたん{n}でしょうか……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000410_0",
+   "addr": "0x000410",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もう無理",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000410_1",
+   "addr": "0x000410",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "平気だ",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もうダメだ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "がばっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あっ、ごめんなさい！{n}痛かったんですね？{n}私が至らないせいで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうじゃないって！ただ俺が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……何を怒ってるんですか？{n}言ってくれないと、{n}いろははわかりません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ああもう、{n}どう言えばいいんだよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ……平気だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ふふっ、じゃあ、{n}耳の中ピカピカにしちゃいますね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……よし！{n}では、今度は反対を向いてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はんたい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "左のお耳もお掃除しますから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もう無理だ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ、旦那様、逃げちゃダメですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L03@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、こんな生活が続いたら、{n}死んでしまう……）{H}",
+   "en": ""
+  }
+ ]
+}

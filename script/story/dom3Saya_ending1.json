@@ -1,0 +1,376 @@
+{
+ "file": "Script/dom3Saya_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_ending1@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アリガトウ……{P22}ちゃんの{n}気持ち、しっかりと届いたわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "伝わりましたか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ホラ、急いで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "早く乗らないと、{n}船が出ちゃうじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ウウン、サーシャって呼んで。{n}イギリスに帰るのなら、本当の{n}名前で呼んでもわらないとネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サ、サヤさん……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ボー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "船が……出るわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……サヤさん、その服は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "フフッ、ずっと衣装箱にしまってい{n}た服。もし再び帰ることがあるなら{n}、これを着て帰ろうと決めていたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ママがくれた、大事な服ヨ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とても、似合ってますよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サ、サーシャ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アナタの言葉、嬉しかったワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシ、アナタのような人をずっと{n}待っていたのかもしれない{H}本当のワタシを見つけて、{n}受け入れてくれる人……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も、きっとサーシャのような人を{n}ずっと探してたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシたち、{n}これからずっといっしょなのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。だけど、凛花ちゃんには{n}さみしい思いをさせてしまったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ダイジョウブよ。あの子ももう{n}オトナにならないといけないわ{H}そして、また笑顔で会える日を{n}つくるの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですね……。{n}また、三人で遊びましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "甘物屋巡りとかネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "また胸焼けしそうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "でもその前に、今はアナタとふたり{n}だけで……ふたりっきりの時間が{n}ほしいワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も、ふたりでサーシャの{n}生まれた国を見たい。{n}そして、世界中を旅したいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "エエ。どこに行っても、{n}ふたりはいっしょよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん、ふぉ、ふぉーえばぁに、{n}とぅぎやざぁ～です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "フフ！もっとイギリス語を勉強し{n}ないとダメね。アタシがすべて{n}教えてアゲル……ネ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はいぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000824",
+   "addr": "0x000824",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@00086C",
+   "addr": "0x00086C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@00090C",
+   "addr": "0x00090C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_ending1@000924",
+   "addr": "0x000924",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

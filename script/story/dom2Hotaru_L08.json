@@ -1,0 +1,404 @@
+{
+ "file": "Script/dom2Hotaru_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_L08@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、キレイさっぱり片付いてるな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "昨日お祭りがあったなんて{n}嘘みたいだ。……ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの鳩の群れの中にいるのは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "きゃはは！くすぐったーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あっ、お兄ちゃん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何やってんだ、{n}そんなとこで鳩に襲われて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ、お兄ちゃんったら！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんもいっしょにあげようよ{n}。パン、まだあるよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、僕は動物と相性悪いから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とくに、そこにいるイトカツとはね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あはは！もう、お兄ちゃんは{n}怖がりだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "素直な気持ちで接したら、{n}みんなとってもかわいいのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるは特別、動物と親しく{n}なりやすいんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そうかなぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……なんでだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000374_0",
+   "addr": "0x000374",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "動物っぽいから",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000374_1",
+   "addr": "0x000374",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "やさしいから",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるが動物っぽいからじゃないか{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "それって、どういう意味！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガブッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる、仲良いならそいつの噛み{n}ぐせもなんとかしてくれよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いじわるばっかり言うお兄ちゃんが{n}悪いんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "知ーらない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ううっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるを敵に回すと、すべての{n}動物から襲われそうだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるが優しいからだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え……そんなことないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "素直な気持ちで接さないと、{n}動物は近づかないんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるがいつも素直だから、{n}動物たちも心を許せるんだろうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え、あ、ん……だったら、{n}うれしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ、ほたるはすぐに{n}赤くなるから面白いぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナデナデ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "も、もぉ！{n}また子どもあつかいしてぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L08@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんなことで照れたりして、{n}やっぱり子どもだなぁ）{H}",
+   "en": ""
+  }
+ ]
+}

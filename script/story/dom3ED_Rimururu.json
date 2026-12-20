@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom3ED_Rimururu.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3ED_Rimururu@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして――{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺は……何をやってるんだ。{n}ナコルルの役にも立てないで……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……兄様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "リ、リムルルじゃないか。{n}どうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "どうしたじゃないよ！{n}ほんとに頼りにならないんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういう意味だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "もう{P22}兄様に姉様は{n}任せられないってこと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと待ってくれ、俺にはまだ{n}やり残したことがあるんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "それはあたしが姉様とふたりで{n}なんとかするから、{P22}兄様は{n}もういいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もういい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "うん。もう姉様に近づかないでね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ガーン！{n}{W}そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "あ～あ、{P22}兄様ならって{n}思ってたのになぁ。残念だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もう一度だけ機会を……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "ダーメ！今回のことが終わったら、{n}あたしたちはふたりで{n}カムイコタンへ帰るんだから{H}付いてこないでね、{P22}兄様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナ、ナコルルは？{n}なんて言ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "{P22}兄様になんか、{n}二度と会いたくないって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ガーン！{n}{W}そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "っていうのはウソだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ウソかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "でも、姉様は、ずっと悲しそうに{n}だまってたよ……。{n}{P22}兄様のせいだからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺のせい……なのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "そうだよ！これ以上姉様を悲しま{n}せたら、おしおきなんだから！{n}じゃあね、バイバイッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺には、ナコルルを悲しませる{n}ことしかできなかったのか……。{n}く、無念……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Rimururu@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

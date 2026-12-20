@@ -1,0 +1,314 @@
+{
+ "file": "Script/dom1Yuri_O0730_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0730_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……さて、ゲームもしたしカラオケ{n}にも行ったし、次はどこに行きま{n}しょう、ユリさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "そぅねぇ……静かな喫茶店でお茶で{n}も飲みましょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ユリさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000130_0",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "変なものでも食べたんですか？",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000130_1",
+   "addr": "0x000130",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺といるの楽しくないんですか？",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "変なものでも食べたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……今日のユリさんおかしいです。{n}ずっと上の空です。お腹が痛いんで{n}しょう？正直に言って下さい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "バカー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺といるの楽しくないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……今日のユリさんおかしいです。{n}ずっと上の空です{H}俺がつまんないやつだから{n}ですよね。ごめんなさい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ち、ちがうよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいんですよ、無理しなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "もぉ、ちがうッチーーー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……あたし、あたし、ずっと空手{n}ばかりしてたんだもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "汗くさいお父さんとお兄ちゃんに{n}囲まれて生活してたんだもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ずっと貧乏だったし……オシャレ{n}なんてしたことなかったんだもの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "女らしいことなんて、何ひとつでき{n}なかったもの。デートだってわから{n}なくて……{H}だからこの前も、{P22}くんと{n}ふたりっきりだったのにケンカ腰に{n}なっちゃって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……今度はちゃんと女らしくしない{n}といけないって思ったんだ。おとな{n}しく、おとなしくしないとって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0730_2@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  }
+ ]
+}

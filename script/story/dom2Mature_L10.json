@@ -1,0 +1,286 @@
+{
+ "file": "Script/dom2Mature_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L10@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、今日はなんだか静かだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もしかして、またマチュアさんの{n}貸し切りかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "{P11}か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちは、バイスさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はマチュアさんは{n}いっしょじゃないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "マチュアは大学にいる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、でも大学は{n}夏休み中のはずじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "……お前になら話してもいいかも{n}しれないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "大学は今、ちょっとした変化を{n}起こしつつある{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "その変化は、皆にとってプラスと{n}いうわけではない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、話が見えてきませんが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "マチュアは今、その変化を{n}促進すべきか、現状を維持する{n}べきかで悩んでいるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういうことですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "{P11}。お前、清嶺大学は好きか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バイスさんやマチュアさんは{n}違うんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "私もマチュアも、{n}清嶺大学を愛している{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったら、なにも変えなくていい{n}じゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "やれやれ、お前は単純だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "いや、しかし……今求められている{n}のは、そうした単純さかもしれない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は難しいことはわからないです{n}けど、清嶺大学の学生であることに{n}誇りを持っています{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "誇り、か。私たちの誇りは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "秘書として、学園を守ることじゃ{n}ないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "……そうだな。{n}私はどうも難しく考えすぎて{n}いるようだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "結局は、自分の思いを貫くことが{n}必要だということか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L10@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、考え込んじゃった……。{n}しばらくそっとしとくか）{H}",
+   "en": ""
+  }
+ ]
+}

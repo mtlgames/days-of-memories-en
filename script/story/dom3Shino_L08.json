@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom3Shino_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_L08@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう閉まってるな、むささび屋{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ということは千夜さんが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、いないや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "千夜さんは、さっきお客を送りに{n}外へ出たわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……会いに行かない方がいいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなた、悲しむもの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あっ、千夜さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……知らない男と歩いてる。{n}あんなに仲良さそうに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000264_0",
+   "addr": "0x000264",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "その場を去る",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000264_1",
+   "addr": "0x000264",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大事なお客さんなんだ。{n}俺なんかが千夜さんの仕事の{n}ジャマをしちゃいけない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってるのに、{n}この想いはなんなんだ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……俺みたいな子どもは、{n}千夜さんに近づけないんだ。{n}ここにいても仕方ない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……なんで後をつけてきてるんだい{n}、旦那{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "どうした、千夜。早く来ぬか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだこの男。{n}いかにも悪そうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ハイ、今{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "ゴミは放っておくべし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……とっとと帰っておくれ。{n}そんなことされちゃ迷惑だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "で、でもっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "それ以上来ると、あちきがつらく{n}なるからやめておくれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……旦那には関わりあいのねぇ{n}ことさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L08@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと、千夜さん！千夜さん！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "file": "Script/dom1King_O0731_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_O0731_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "それでは、ただいまから、{n}オリジナル·カクテル大会を{n}始めます！{H}出場選手はご自分のテーブルの{n}前へ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いよいよか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "今大会の制限時間は10分！{n}みなさん、くれぐれも時間{n}オーバーをしないように！{H}それでは、スタートです！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いよいよ始まった！まずベース{n}は……たしかリキュールベースだっ{n}たよな{H}それで、これに何を入れるん{n}だったっけ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0001C0_0",
+   "addr": "0x0001C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ローズシロップ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0001C0_1",
+   "addr": "0x0001C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "グレナデンシロップ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@00027C_0",
+   "addr": "0x00027C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "アプリコットブランデー",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@00027C_1",
+   "addr": "0x00027C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ローズシロップ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0002E4_0",
+   "addr": "0x0002E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ソーダ水",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0002E4_1",
+   "addr": "0x0002E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "氷水",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……何か違うな。{n}これは……失敗だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たぶん最初に選んだシロップは{n}間違ってなかったけど、{H}次にもう一度シロップを{n}入れたのが失敗だったんだな{H}まだ時間はあるし、次は、そこのと{n}ころを変えてみよう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よし！イリュージョン·ダンス{n}は完璧にできたぞ！あとは……{n}これだ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0004A0_0",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "レモンジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0004A0_1",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "オレンジジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これは……イリュージョン·ダンス{n}に少しにてるけど、べつの{n}オリジナル·カクテルだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（キングさんはこれはこれで{n}おいしいって言ってくれてたけど、{n}これじゃ勝てない！{H}問題は最後の素材選びだけの{n}はずだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだ時間はあるし、そこを考え直し{n}てみよう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメだ！これじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そもそも、最初のシロップ選びか{n}ら間違えてたな。慎重にやり直して{n}みよう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（この新鮮なレモンをしぼって{n}ジュースにして、ティースプーンで{n}一杯加える{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これで、甘い口当たりにすっきり{n}さっぱりの後味が加わって、{n}より完璧な味になるはず！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これが、俺とキングさんのふたりの{n}オリジナル·カクテル、“ファント{n}ムストライク”だ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "お～っと、全参加選手中、最年少{n}の{P11}{P22}選手！いよいよ{n}完成したようであります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "これで全選手のカクテルがすべて出{n}そろいました！！これからいよいよ{n}審査です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やれるだけのことはやった。{n}後は結果を待つのみだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@00090C",
+   "addr": "0x00090C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これはこれでうまそうだけど……俺{n}がイメージしてたものとは違うな{H}もっとこう……後味をすっきりさせ{n}るひと味があるはずなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000998",
+   "addr": "0x000998",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もう一度、作り直して……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "そこまで！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0009F8",
+   "addr": "0x0009F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだって！{n}ま、まだ完成してないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000A30",
+   "addr": "0x000A30",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "それでは、完成した作品のみ、{n}審査員のところへ運んでください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000A88",
+   "addr": "0x000A88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんてことだ……審査対象に{n}なるカクテルを作ることができ{n}なかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000B20",
+   "addr": "0x000B20",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "……さあ、ついに審査結果が出た{n}ようです！それでは優勝者の発表{n}です！今大会の優勝者は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000B88",
+   "addr": "0x000B88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……頼む！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000BA0",
+   "addr": "0x000BA0",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "ファントムストライクを作った、{n}{P11}{P22}選手です！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000BE4",
+   "addr": "0x000BE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほんとに……？やったぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチパチパチ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000C44",
+   "addr": "0x000C44",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "見事だ、{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000C60",
+   "addr": "0x000C60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "Mr.ビッグ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000C80",
+   "addr": "0x000C80",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "完敗だ。お前のファントムストライ{n}ク、見事だった{H}さすが、キングが胸を張って{n}送り込んできただけのことはある{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000CFC",
+   "addr": "0x000CFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あんたの“カリフォルニア{n}ロマンス”も、すごかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000D40",
+   "addr": "0x000D40",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フ……お前のようなガキに塩を送ら{n}れるとは、私も落ちたものだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000D8C",
+   "addr": "0x000D8C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あんたは、俺ひとりに負けたわけ{n}じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000DC4",
+   "addr": "0x000DC4",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000DD8",
+   "addr": "0x000DD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺とキングさんのふたりを相手にし{n}たんだ。誰も勝てやしないさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000E24",
+   "addr": "0x000E24",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ハハハ！気に入ったぞ{P11}。{n}俺に初めての敗北を刻むに{n}ふさわしい男だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000E78",
+   "addr": "0x000E78",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "だが来年の大会では、{n}さらなるカクテルを生み出し、{H}今度こそ完膚なきまでに{n}お前たちを叩きのめしてやる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000EF0",
+   "addr": "0x000EF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おお、望むところだ。{n}返り討ちにしてやるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000F4C",
+   "addr": "0x000F4C",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "優勝した{P11}選手には、特製の{n}巨大シェイカーが贈られます！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000F98",
+   "addr": "0x000F98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだこれ。{n}もらえるのってこれだけかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@000FD4",
+   "addr": "0x000FD4",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "それではみなさん、来年もまた、{n}この会場でお会いしましょう！{n}ごきげんよう、さようなら！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@00103C",
+   "addr": "0x00103C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（おいおい、こんなもん持って帰っ{n}てキングさんとジャン喜ぶか{n}な……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0010A0",
+   "addr": "0x0010A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まあいいか。キングさんとの約束{n}は果たしたんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@001104",
+   "addr": "0x001104",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "さあ、ついに審査結果が出たよう{n}です！それでは、優勝者の発表で{n}す！！今大会の優勝者は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@00116C",
+   "addr": "0x00116C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……畜生！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@001190",
+   "addr": "0x001190",
+   "op": 0,
+   "speaker_id": 186,
+   "speaker": "実況",
+   "box": "dialogue",
+   "jp": "“カリフォルニアロマンス”を{n}作った、Mr.ビッグ選手です！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0011E0",
+   "addr": "0x0011E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチパチパチ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@001208",
+   "addr": "0x001208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@001220",
+   "addr": "0x001220",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フ……やはりその程度だったか。{n}これで己の身の程というものが{n}よくわかっただろう{H}キングにも伝えておけ。{n}お前たちではこの私には勝て{n}ないとな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0731_2@0012D4",
+   "addr": "0x0012D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺はMr.ビッグにひと言も言い返{n}せないまま、会場を後にした……）{H}",
+   "en": ""
+  }
+ ]
+}

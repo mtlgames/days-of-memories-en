@@ -1,0 +1,452 @@
+{
+ "file": "Script/dom1Jenny_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、ジェニー先生。{n}イリュージョンの前で何してるん{n}ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "フフンッ。これから時間ある？{n}ちょっとつきあわなーい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00010C_0",
+   "addr": "0x00010C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "付き合う",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00010C_1",
+   "addr": "0x00010C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "付き合わない",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、よろこんで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフ～！じゃ、イリュージョンに{n}入りましょん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パン☆　パン☆　パン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}！ハッピーバースデー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？いつのまにクラッカーを……。{n}俺の誕生日、知ってたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシは副担任だもの！大事な{n}セイトのバースデーくらい、{n}チャントおぼえてるわん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごい……感激しました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフー！大成功！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "オレを忘れるなぁー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "今日はオレ様の誕生日だー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げぇ、海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "さっきバッタリ会ったの！{n}{P22}のトモダチでバースデーが{n}いっしょなんて、すごいわよね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う、うれしくない……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ふたりのために、アタシうたっ{n}ちゃうわよーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "歌う？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーよん！海堂クンはドラム叩い{n}てくれるし、{P22}もベースひいて{n}くれるでしょー？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000584_0",
+   "addr": "0x000584",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "弾く",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000584_1",
+   "addr": "0x000584",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "見るだけにする",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もうヤケです。弾きますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ヨーシ、いくぜ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イヤーン！ちょータノシー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とんでもない誕生日になっちゃっ{n}たな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、俺はふたりの演奏を見てます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "エー！つまんな～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "フヌケ野郎め。じゃあ、そこで指く{n}わえて見てろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（とんでもないプレゼントだ{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すいません、ちょっと時間なくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そう……。じゃあいーわん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L09@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（悪いことしちゃったかな……）{H}",
+   "en": ""
+  }
+ ]
+}

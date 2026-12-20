@@ -1,0 +1,535 @@
+{
+ "file": "orochiendroll.mes",
+ "format": "root",
+ "pad_null": false,
+ "entries": [
+  {
+   "id": "orochiendroll@000",
+   "index": 0,
+   "box": "credits",
+   "jp": "　{n}　{n}NintendoDS版{n}　　　　STAFF",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@001",
+   "index": 1,
+   "box": "credits",
+   "jp": "Planning{n}　{n}　跡治弘基{n}　近藤哲哉",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@002",
+   "index": 2,
+   "box": "credits",
+   "jp": "Program{n}　{n}　前田武史{n}　水野将史{n}　中嶋尚平",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@003",
+   "index": 3,
+   "box": "credits",
+   "jp": "Sound{n}　{n}　大内伸弘",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@004",
+   "index": 4,
+   "box": "credits",
+   "jp": "Graphic design{n}　{n}　近藤哲哉{n}　内田正彦",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@005",
+   "index": 5,
+   "box": "credits",
+   "jp": "　{n}　{n}OriginalSTAFF",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@006",
+   "index": 6,
+   "box": "credits",
+   "jp": "CHARACTER{n}　DESIGNER{n}　{n}　Kagero",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@007",
+   "index": 7,
+   "box": "credits",
+   "jp": "Back ground{n}　{n}　波多野裕典{n}　東利親",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@008",
+   "index": 8,
+   "box": "credits",
+   "jp": "Graphic design{n}　{n}　hiro",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@009",
+   "index": 9,
+   "box": "credits",
+   "jp": "Graphic design{n}　{n}　杉本真利子",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@010",
+   "index": 10,
+   "box": "credits",
+   "jp": "Sound{n}　{n}　やまざきさん",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@011",
+   "index": 11,
+   "box": "credits",
+   "jp": "Scenario{n}　Director{n}　{n}　真弓創",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@012",
+   "index": 12,
+   "box": "credits",
+   "jp": "Scenario{n}　{n}　めめうたこ{n}　北岡雄一朗",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@013",
+   "index": 13,
+   "box": "credits",
+   "jp": "Scripter{n}　{n}　上野亜利佐{n}　福永昌訓",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@014",
+   "index": 14,
+   "box": "credits",
+   "jp": "Scenario{n} Planner{n}　{n}　真弓創",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@015",
+   "index": 15,
+   "box": "credits",
+   "jp": "Scenario{n} Director{n}　{n}　めめうたこ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@016",
+   "index": 16,
+   "box": "credits",
+   "jp": "Scenario{n}　{n}　北岡雄一朗{n}　時尾流之介",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@017",
+   "index": 17,
+   "box": "credits",
+   "jp": "Web program{n}　{n}　kanoe{n}　 karashima",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@018",
+   "index": 18,
+   "box": "credits",
+   "jp": "Main program{n}　{n}　art.",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@019",
+   "index": 19,
+   "box": "credits",
+   "jp": "Main program{n}　& Scenario{n}　　　　Script{n}　{n}　art.",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@020",
+   "index": 20,
+   "box": "credits",
+   "jp": "PRODUCT MANAGER{n}　{n}　M.O",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@021",
+   "index": 21,
+   "box": "credits",
+   "jp": "ASSISTANT{n}　PRODUCT{n}　　MANAGER{n}　{n}　ネオジオ博士{n}　SATOEMON{n}　Keiichi{n}　　Yamamoto",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@022",
+   "index": 22,
+   "box": "credits",
+   "jp": "MARKETING{n}　ASSISTANT{n}　{n}　yuzuko{n}　Yuka Sudo",
+   "en": "",
+   "sep_n": 3
+  },
+  {
+   "id": "orochiendroll@023",
+   "index": 23,
+   "box": "credits",
+   "jp": "Debug{n}　{n}　SNK{n}　　PLAYMORE{n}　　　　　staff",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@024",
+   "index": 24,
+   "box": "credits",
+   "jp": "Debug{n}　{n}　白津孝泰{n}　高谷道治{n}　岡田なつき{n}　越智大典",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@025",
+   "index": 25,
+   "box": "credits",
+   "jp": "Produce{n}　{n}　Masahiko Sawa",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@026",
+   "index": 26,
+   "box": "credits",
+   "jp": "EXECUTIVE{n}　PRODUCER{n}　{n}　soimen",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@027",
+   "index": 27,
+   "box": "credits",
+   "jp": "　{n}　{n}＆Thanks　for{n}　playing　you！",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@028",
+   "index": 28,
+   "box": "credits",
+   "jp": "　{n}　{n}　{n}　{n}　　　　FIN",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@029",
+   "index": 29,
+   "box": "credits",
+   "jp": "　",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@030",
+   "index": 30,
+   "box": "credits",
+   "jp": "　　OriginalSTAFF{n}　{n}　　　CHARACTER DESIGNER{n}　　　　Kagero",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@031",
+   "index": 31,
+   "box": "credits",
+   "jp": "　　　Back ground{n}　　　　波多野裕典{n}　　　　東利親{n}　{n}　　　Graphic design{n}　　　　hiro{n}　{n}　　　Sound{n}　　　　やまざきさん",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@032",
+   "index": 32,
+   "box": "credits",
+   "jp": "　　　Scenario Director{n}　　　　真弓創{n}　{n}　　　Scenario{n}　　　　めめうたこ{n}　　　　北岡雄一朗",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@033",
+   "index": 33,
+   "box": "credits",
+   "jp": "　　　Web program{n}　　　　kanoe　karashima{n}　{n}　　　Main program &{n}　　　　　Scenario Script{n}　　　　art.",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@034",
+   "index": 34,
+   "box": "credits",
+   "jp": "　　　NintendoDS版 STAFF{n}　{n}　　　Planning{n}　　　　跡治弘基{n}　　　　近藤哲哉",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@035",
+   "index": 35,
+   "box": "credits",
+   "jp": "　　　Program{n}　　　　前田武史{n}　　　　水野将史{n}　　　　中嶋尚平{n}　{n}　　　Sound{n}　　　　大内伸弘",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@036",
+   "index": 36,
+   "box": "credits",
+   "jp": "　　　Graphic design{n}　　　　近藤哲哉{n}　　　　内田正彦{n}　{n}　　　Debug{n}　　　　白津孝泰{n}　　　　高谷道治{n}　　　　岡田なつき{n}　　　　越智大典",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@037",
+   "index": 37,
+   "box": "credits",
+   "jp": "　　　PRODUCT MANAGER{n}　　　　M.O{n}　{n}　　　ASSISTANT{n}　　　　PRODUCT MANAGER{n}　　　　ネオジオ博士{n}　　　　SATOEMON{n}　　　　Keiichi　Yamamoto",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@038",
+   "index": 38,
+   "box": "credits",
+   "jp": "　　　MARKETING ASSISTANT{n}　　　　yuzuko{n}　　　　Yuka Sudo{n}　{n}　　　Debug{n}　　　　SNK PLAYMORE staff",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@039",
+   "index": 39,
+   "box": "credits",
+   "jp": "　　　Produce{n}　　　　Masahiko Sawa{n}　{n}　　　EXECUTIVE PRODUCER{n}　　　　soimen",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@040",
+   "index": 40,
+   "box": "credits",
+   "jp": "　　＆Thanks　for{n}　　　　　playing　you！",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@041",
+   "index": 41,
+   "box": "credits",
+   "jp": "てすと・・・・・・",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@042",
+   "index": 42,
+   "box": "credits",
+   "jp": "テスト・・・・",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@043",
+   "index": 43,
+   "box": "credits",
+   "jp": "ああああああ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@044",
+   "index": 44,
+   "box": "credits",
+   "jp": "いいいいいい",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@045",
+   "index": 45,
+   "box": "credits",
+   "jp": "うううううう",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@046",
+   "index": 46,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@047",
+   "index": 47,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@048",
+   "index": 48,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@049",
+   "index": 49,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@050",
+   "index": 50,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@051",
+   "index": 51,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@052",
+   "index": 52,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@053",
+   "index": 53,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@054",
+   "index": 54,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@055",
+   "index": 55,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@056",
+   "index": 56,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@057",
+   "index": 57,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@058",
+   "index": 58,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@059",
+   "index": 59,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@060",
+   "index": 60,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@061",
+   "index": 61,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@062",
+   "index": 62,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@063",
+   "index": 63,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@064",
+   "index": 64,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "orochiendroll@065",
+   "index": 65,
+   "box": "credits",
+   "jp": "ええええええ",
+   "en": "",
+   "sep_n": 2
+  }
+ ]
+}

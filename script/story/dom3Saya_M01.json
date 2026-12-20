@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom3Saya_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_M01@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "じゃあ先に帰っててね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……アラ、{P22}ちゃんじゃない。{n}どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そういや、二人はいっしょに暮ら{n}しているって言ってたっけ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000138_0",
+   "addr": "0x000138",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "凛花みたいな妹がいたらいいな",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000138_1",
+   "addr": "0x000138",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サヤさんは凛花の親代わり？",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "凛花ちゃんみたいな妹がいたら{n}いいですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、{P22}ちゃんは年下の{n}女の子が好みなの？カワイイわネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、そういう意味じゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "でも、アナタがそう言ってくれて{n}安心したわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……サヤさん、優しいんですね。{n}凛花ちゃんもさぞ頼もしく{n}思ってるでしょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アリガト{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……でも、いっしょにいて{n}助けられているのは、{n}ワタシの方かもしれないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんはしっかりしているから、{n}凛花ちゃんの親代わりみたいな{n}ものですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、お姉さんじゃないんだ……。{n}それはワタシが老けてるって{n}ことかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、そういうわけでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "悪いけど、ワタシは凛花の{n}ママじゃないの{H}{P22}ちゃん、まさかワタシに{n}ママになってほしいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M01@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことは……うう、{n}ちょっと怒ってる？{H}",
+   "en": ""
+  }
+ ]
+}

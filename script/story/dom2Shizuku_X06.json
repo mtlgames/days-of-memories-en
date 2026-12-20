@@ -1,0 +1,1286 @@
+{
+ "file": "Script/dom2Shizuku_X06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_X06@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……朝か……今日は{n}見なかったな、夢）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "おはよう、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いよいよだね。{n}何時からどこでやるかわかってるの{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、昨日キングさんに聞いた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お昼から、街の教会でやるらしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "だいじょうぶかな。{n}いっぱい邪魔する人がいたら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは大丈夫だと思うよ。急なこと{n}だし、ごくごく親しい身内だけを{n}集めて行われるみたいだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そっか……じゃあよかった！{n}がんばってね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、ここか……うぅ～いざと{n}なると緊張するな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "真吾！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわー、えらいときに{n}会っちゃったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "なにやってんだよ、暇なのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、死ぬほど忙しいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "じゃあその死ぬほど忙しい合間で{n}いいから、パン買ってきて{n}くれねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あのですね、草薙先輩。{n}今日は、ほんとにダメなんですって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "わ～かってるよ！{n}さらいに行くんだろ、花嫁？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！なぜそれを！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "そんなもん、みんな知ってるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "昨日、お前の妹がそこら中で{n}言い回ってたからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ったく……なにやってんだ{n}あいつは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "おう、{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "悔いだけは残すんじゃねぇぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "邪魔する奴がいたら俺に任せろ。{n}お前は一直線に花嫁を目指せ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く、草薙先輩……僕は今、初めて{n}草薙先輩を尊敬しました……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "バ、バカ、くっつくんじゃねぇよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってぇ！殴らなくても{n}いいじゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "うるせぇ！景気づけだよ！{n}ほら、さっさと行って来い！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダダダッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザワザワ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00080C",
+   "addr": "0x00080C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……なにしに来たの、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "迎えに来た！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私、そんなこと頼んでない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕がそうしたいと思ったから、{n}だから来たんだ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0008BC",
+   "addr": "0x0008BC",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "アハッ♪待って待って……{n}君は神聖な結婚式の場を{n}なんだと心得てるんだい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "このことは不問にしてあげるから、{n}さっさと出て行ってよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000958",
+   "addr": "0x000958",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イヤです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "やれやれ……聞き分けのない{n}お子様はタチが悪いねー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0009B0",
+   "addr": "0x0009B0",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "おーい、警備員さん。{n}この男つまみ出してー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "待て{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0009FC",
+   "addr": "0x0009FC",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "フッフッ、面白い余興だな。{n}その男がどこまでやれるのか、{n}見せてもらおうではないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "それとも、その男に花嫁を奪われる{n}ことを恐れるか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "フゥ……アナタの遊び好きにも{n}困ったもんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "いいよ、チャンスをアゲル。{n}ボクがこんなお子様に負けるわけ{n}ないもの♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000B40",
+   "addr": "0x000B40",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "君、やるだけやって、{n}早々に立ち去ってネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000B78",
+   "addr": "0x000B78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000B9C",
+   "addr": "0x000B9C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000BB0",
+   "addr": "0x000BB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000BDC",
+   "addr": "0x000BDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は、君のことが好きだ！{n}誰よりも、君が必要なんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000C20",
+   "addr": "0x000C20",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "妹さんよりも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000C3C_0",
+   "addr": "0x000C3C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "それはまた別の問題",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000C3C_1",
+   "addr": "0x000C3C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "もちろんだ！",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000C7C",
+   "addr": "0x000C7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "家族愛とはまた別の問題だよ{H}今まで出会った女性の中でも一番の{n}、とても大切な存在なんだ！{n}失いたくないんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000D04",
+   "addr": "0x000D04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろんだ！もう自分の気持ちに{n}嘘はつけない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000D40",
+   "addr": "0x000D40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "君が、君だけがいればそれでいい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000D7C",
+   "addr": "0x000D7C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そんな風に言われても……困る{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000DA8",
+   "addr": "0x000DA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、これが僕の偽りのない{n}気持ちなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000DE0",
+   "addr": "0x000DE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自分でもどうしようもないんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000E10",
+   "addr": "0x000E10",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "けど、それがずっと続く{n}保証なんてないじゃない{H}もしかしたら明日には気持ちが{n}変わっちゃってるかも{n}しれないんだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000E94",
+   "addr": "0x000E94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "変わったりしない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000EB4",
+   "addr": "0x000EB4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私が変わったら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000ED4_0",
+   "addr": "0x000ED4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "変わってもいい",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000ED4_1",
+   "addr": "0x000ED4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "変わったりしない",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000F14",
+   "addr": "0x000F14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "明日変わってもいい……大切なのは{n}今の気持ちじゃないのかな？{H}今こうしてふたりがお互いを{n}必要としてるってことが、{n}一番大事なことじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000FC8",
+   "addr": "0x000FC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "変わったりしない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@000FE8",
+   "addr": "0x000FE8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "絶対なんて、この世にはないんだよ{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00101C",
+   "addr": "0x00101C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "絶対がなくても、僕は誓う！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001044",
+   "addr": "0x001044",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……なにを？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001060",
+   "addr": "0x001060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今度つかんだら、{n}もうその手を離さない！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0010A4",
+   "addr": "0x0010A4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そんなの……ダメだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0010C8",
+   "addr": "0x0010C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうして！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0010E0",
+   "addr": "0x0010E0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私は……不確かなものを信じられ{n}ないから。今、この場で衝動に{n}負けたら、きっと後悔するから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001148",
+   "addr": "0x001148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことない！{n}僕が、きっと幸せにするから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001184",
+   "addr": "0x001184",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "この人よりも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0011A0",
+   "addr": "0x0011A0",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "おっと！それボクのこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0011C8",
+   "addr": "0x0011C8",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "家柄・教養・将来性……何で比べて{n}もらってもいいよ。幸せにできる{n}要素で負ける気はしないな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001234_0",
+   "addr": "0x001234",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もちろんその人よりも！",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001234_1",
+   "addr": "0x001234",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "勝ち負けの問題じゃない",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001280",
+   "addr": "0x001280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろんだよ！たしかに僕には{n}地位も名誉もないけど、{H}そんな社会的ステータスが人を{n}幸せにするんじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0012F8",
+   "addr": "0x0012F8",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "じゃあ何だい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001314",
+   "addr": "0x001314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あなたがさっき項目に{n}挙げなかったものさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00134C",
+   "addr": "0x00134C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いっしょに生きていたいって{n}思えること、ふたりが生きている、{n}それだけでも幸せだと思えること{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0013B8",
+   "addr": "0x0013B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうやって積み上げた思い出を、{n}笑って振り返ることができることが{n}、幸せなんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001418",
+   "addr": "0x001418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は、巳沢さんにそれを{n}約束できる！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001464",
+   "addr": "0x001464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "勝ち負けの問題じゃない{H}そりゃ、僕にないものを{n}たくさん持ってる人を前にして、{n}言い訳になるかもしれないど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0014E0",
+   "addr": "0x0014E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いっしょに生きていたいって思える{n}こと、ふたりが生きている、{n}それだけで満たされるってこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001548",
+   "addr": "0x001548",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうやって積み上げた思い出を、{n}笑って振り返ることができることが{n}、幸せなんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0015A8",
+   "addr": "0x0015A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は、巳沢さんにそれを{n}約束できる！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0015E8",
+   "addr": "0x0015E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001604",
+   "addr": "0x001604",
+   "op": 0,
+   "speaker_id": 92,
+   "speaker": "婚約者",
+   "box": "dialogue",
+   "jp": "フフフ、青臭い精神論だネ♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00162C",
+   "addr": "0x00162C",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "……フン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001644",
+   "addr": "0x001644",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私は、きっとまた手を{n}離されちゃうんだよ{H}{P11}くんには、{n}迎えに来てくれる人が{n}たくさんいるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0016B4",
+   "addr": "0x0016B4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もうあんなつらいのは、悲しいのは{n}、痛いのは……嫌なの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0016F8_0",
+   "addr": "0x0016F8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もう二度と離さない",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0016F8_1",
+   "addr": "0x0016F8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いっしょに帰ればいい",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001740",
+   "addr": "0x001740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう……もう二度と離さないよ。{n}僕が君を護る{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@00177C",
+   "addr": "0x00177C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "つらいのも、悲しいのも、痛いのも{n}、分かち合えば乗り越えられる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0017C8",
+   "addr": "0x0017C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから……僕を信じて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001804",
+   "addr": "0x001804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もしも僕に迎えが来たなら、{n}いっしょに帰ればいい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001844",
+   "addr": "0x001844",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そこはきっと、あたたかいから。{n}どんなときだって、ひとり残して{n}帰ったりしないから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0018A4",
+   "addr": "0x0018A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もし巳沢さんが嫌がったって、{n}無理やり手を引いて連れてくから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0018F0",
+   "addr": "0x0018F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから……僕を信じて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001920",
+   "addr": "0x001920",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "信じたいよ……{P11}くんのこと、{n}信じたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001958",
+   "addr": "0x001958",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だったら……この手を取って、{n}いっしょに行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001994",
+   "addr": "0x001994",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……最後に、ひとつだけ{n}聞かせてくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0019CC",
+   "addr": "0x0019CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@0019E0",
+   "addr": "0x0019E0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もし明日私が死んだら、{n}{P11}くんはどうする？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001A1C_0",
+   "addr": "0x001A1C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いっしょに死ぬ",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001A1C_1",
+   "addr": "0x001A1C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "それでも生きていく",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001A5C",
+   "addr": "0x001A5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そのときは……僕もいっしょに{n}死ぬよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001A90",
+   "addr": "0x001A90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんをひとりにはしない。{n}手を、離さない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001ACC",
+   "addr": "0x001ACC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……ダメだよ。死んじゃダメだよ。{n}悲しむ人、いっぱいいるよ？{n}その人たちのことはいいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001B34",
+   "addr": "0x001B34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "構わない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001B4C",
+   "addr": "0x001B4C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001B7C",
+   "addr": "0x001B7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それでも、僕は生きていくよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001BA4",
+   "addr": "0x001BA4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001BBC",
+   "addr": "0x001BBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。巳沢さんが明日死んだら、{n}きっとたくさん後悔すると思う。{n}その後悔を僕は消していきたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001C28",
+   "addr": "0x001C28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんが生きられなかった未来を{n}、悲しみを背負って生きていく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001C74",
+   "addr": "0x001C74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……時々は、泣くかもしれないけど{n}。それでも、巳沢さんの分まで{n}生きるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_X06@001CCC",
+   "addr": "0x001CCC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そう……{H}",
+   "en": ""
+  }
+ ]
+}

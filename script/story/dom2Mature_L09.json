@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom2Mature_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L09@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんなとこでなに{n}やってるんだろうな、僕は）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "パッとしない顔でどうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "パッとしないって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "21才の誕生日だってのに、{n}ひとりでなにやってんだろう、{n}っていう顔をしてたわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なぜそれを……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、お姉さんはなんでも{n}お見通しよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "さあ、こっちへいらっしゃい。{n}バイスとふたりで{n}お祝いしてあげるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（バイスさんとふたりで……！{n}これはどう考えても{n}オモチャにされるな） {H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、いらっしゃい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "来たようね、本日のいけにえが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "物騒なこと言わないでください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ウフフ……もう逃げられないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "うれしいだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "さあ、こっちに座りなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ダメよ、彼はこっちに座るの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "フッ……{P11}{P22}、{n}お前に選ばせてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0003D0_0",
+   "addr": "0x0003D0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "マチュア",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0003D0_1",
+   "addr": "0x0003D0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "バイス",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お手柔らかに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "バカね。加減したら、{n}本当の快楽は味わえないのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "そういうことだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、やっぱり僕、帰ります……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "今さらなにを言ってるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "夜は長い。{n}じっくり楽しもうじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（天国なのか地獄なのかわからなく{n}なってきた……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お手柔らかに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "わかってるよ。{n}痛くないようにしてあげる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なにがはじまるん{n}でしょうか……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "おやすみなさい。{n}百万回目のごきげんよう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "お前は、今日から新しい{n}{P11}{P22}に生まれ変わるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L09@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（じょ、冗談に聞こえない！{n}誰か助けて！！）{H}",
+   "en": ""
+  }
+ ]
+}

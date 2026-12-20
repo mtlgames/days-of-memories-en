@@ -1,0 +1,524 @@
+{
+ "file": "Script/dom2Orochi_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L06@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たしか、キングさんの話だと{n}この店に……あ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "八神先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "……{P11}か。なんの用だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "鍵を、受け取りに来ました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "貴様、なぜそれを……そうか、{n}神楽……あの女の差し金か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違います{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "なに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕が、{n}自分の意思で受け取りに来ました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします、八神先輩が持って{n}いる鍵を、僕に貸してください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フン……少しはまともな顔が{n}できるようになったか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "こんなかび臭い骨董品、{n}俺にはなんの意味もない。{n}好きにするがいい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パシッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、これが八尺瓊の鍵……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "もう用はないだろう。立ち去れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、八神先輩……先輩の{n}お力を貸してもらえませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "……くだらん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くだらないですって！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "俺の憎しみを癒すのは京の{n}苦痛にゆがむ顔、それだけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "他の些事に関わるつもりはない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、御三家の一人なんですよね、{n}八神先輩も！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "俺には血など関係ないと{n}言ったはずだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと、八神先輩……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ！八神先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "八神先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "黙れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いきなりですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "またくだらん話を{n}持ってきたのだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかっていただけているようで{n}話が早いです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします！{n}八神先輩の力を貸してください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "断る{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そこをなんとか……！{n}ここは僕も引けないんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "{P11}……今回の件、{n}貴様にとっての決着とはなんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "オロチを倒して世に秩序と平和を{n}取り戻すことか？{H}それとも、己の周囲に{n}平穏を取り戻すことか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000798_0",
+   "addr": "0x000798",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "秩序と平和を取り戻す",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000798_1",
+   "addr": "0x000798",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "周囲の平穏を取り戻す",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "できることなら、僕と同じ目に{n}あう人が二度と現れないように、{H}秩序と平和を取り戻すことが{n}できればいいと思っています{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000864",
+   "addr": "0x000864",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "……くだらん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "俺は安いヒロイズムに{n}手を貸すつもりはない。消えろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0008E4",
+   "addr": "0x0008E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぼ、僕には世界の秩序とか平和とか{n}、そんな大それたものを{n}護る力なんてありません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……せめて自分にとって{n}大切だと思えるものだけは、{n}身を張ってでも護りたいんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@0009CC",
+   "addr": "0x0009CC",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フン、小物らしいささやかな{n}願い事だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000A00",
+   "addr": "0x000A00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "貴様が身を焼き尽くすまで意を{n}貫き通すというのなら、{n}それに手を貸してやろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、それって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "燃え尽き、果てる手伝いを{n}してやると言っているのだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L06@000AD0",
+   "addr": "0x000AD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ありがとうございます！{H}",
+   "en": ""
+  }
+ ]
+}

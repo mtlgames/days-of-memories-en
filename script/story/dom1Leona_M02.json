@@ -1,0 +1,174 @@
+{
+ "file": "Script/dom1Leona_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_M02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ、こんなところで何やって{n}るんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……探し物{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか落としたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ええ、サングラスを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@0000E0_0",
+   "addr": "0x0000E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "一緒に探す",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@0000E0_1",
+   "addr": "0x0000E0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "一緒に探さない",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか。よし、一緒に探してやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見つからないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "そうね……さっきは確かに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なあレオナ、サングラスって、{n}その頭の上にあるやつじゃないんだ{n}よな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ、レオナらしくないな。{n}頭の上にあるのに気づかないなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "フフ……そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そういえば、レオナが声を出して{n}笑ってるのって初めて見たな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか、大変だな。がんばれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M02@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  }
+ ]
+}

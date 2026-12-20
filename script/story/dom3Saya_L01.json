@@ -1,0 +1,344 @@
+{
+ "file": "Script/dom3Saya_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おや、表でお茶を楽しんでる{n}あのふたりは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、{P22}ちゃんじゃないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちは。サヤさん、凛花ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ホラ、凛花もちゃんとアイサツ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……フンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "モゥ、困った子ねェ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、ははは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そういえば、{P22}ちゃん。{n}さっきぼんやりこっちを見てたけど{n}、何を見ていたのカシラ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え。いや、親子みたい、{n}じゃなかった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000208_0",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "仲がいいなと思って",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000208_1",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "家族みたいだなと思って",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふたりは仲がいいなぁと思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そりゃそうよ。もう三年もふたりで{n}暮らしてるんだから。ネェ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "そうだよ。{n}何、あたりまえのこと聞いてんの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……。{n}そ、そうだよね。はは、{n}うらやましいなぁ{H}俺も仲間に入れてほしいな{n}……なんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "マァ、ワタシと親密な{n}関係になりたいの？{n}気持ちはわかるけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "誰があんたなんかと。{n}めざわりだから消えな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんなんだ、この対応の違い{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……もう食べ終わったし、{n}行こうよ、サヤ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "待ちなさい、ほら、{n}口の周りが汚れてるわヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふき、ふき{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "う、うんっ……。{n}くすぐったいよ、サヤ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……見てるだけならかわいい{n}のにな、この子）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふたりは家族みたいだな、と思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……そうねぇ、{n}もう家族も同然よねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あんたなんかに関係ないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……見た目も性格も、{n}ずいぶん違う家族だなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂッ、ヂッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ほら凛花、{n}鉄之介がおうどんほしがってるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ごめん、鉄之介！{n}もう食べちゃった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "かわいそうに、ホラ、わたしの{n}あんみつを分けてあげるわッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L01@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……三人家族かな、これは）{H}",
+   "en": ""
+  }
+ ]
+}

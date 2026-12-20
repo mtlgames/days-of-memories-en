@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Leona_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000050",
+   "addr": "0x000050",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ、ジェニー先生{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ちょうどよかったわー！{n}これ、あとお願いねん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おい、なんだよこの大量の短冊は！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 19,
+   "speaker": "女の声",
+   "box": "dialogue",
+   "jp": "……笹に、つけるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レ、レオナ、いたのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "で、なんだって？これ全部、{n}笹の葉につけろってのかよ。{n}クラス全員分じゃねえか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうね……って、{n}あの先生もむちゃくちゃだな。{n}転校生にやらせるなよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "チェッ、わかったよ。{n}やればいいんだろー？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なあ、レオナは短冊になんて{n}書いたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "べつに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0002D4_0",
+   "addr": "0x0002D4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "さらに追及する",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0002D4_1",
+   "addr": "0x0002D4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "自分の願いを話す",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナの願いって何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……人に話すようなことじゃないか{n}ら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おい、どこ行くんだよ！何、{n}あと全部俺ひとりでやれってこと？{n}マジかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺の願いはさ、かっこいい大人にな{n}ることなんだ。あ、これ他の奴には{n}内緒だぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちゃんと夢があってさ、{n}大切な人を守れて、誰かのために{n}体を張れるような、{H}そんな大人になりたいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、今みたいなぐうたらな生活して{n}ちゃ無理なんだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか、俺ばっかりしゃべりすぎ{n}ちゃったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L01@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "そんなことは……ないわ{H}",
+   "en": ""
+  }
+ ]
+}

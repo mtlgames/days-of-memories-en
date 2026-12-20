@@ -1,0 +1,314 @@
+{
+ "file": "Script/dom3Shiki_M05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_M05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、{n}あまり外に出ると危ないですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "何が危ないの……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "何をこそこそとほざいている……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "き、牙神幻十郎！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "今日は逃がさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くそ……どうする！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@00016C_0",
+   "addr": "0x00016C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "色だけでも逃がす",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@00016C_1",
+   "addr": "0x00016C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "色を連れて逃げる",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！あなただけでも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……もういいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "フン、どうあがいても{n}助からんことがわかったようだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何だと……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ついて来い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、待て、行っちゃいけない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くそ、俺には何もできないのか！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なぜ色さんを狙う！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "言ったはずだ。つまらん仕事だと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰からの依頼で？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "さて、な……ユガとか言ったか、{n}あの男{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "だ……駄目……私は、もう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、色さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "逃がすかぁ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、速い……！{n}ちょ、ちょっと待ってくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M05@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ユガ……何者だ？）{H}",
+   "en": ""
+  }
+ ]
+}

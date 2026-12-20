@@ -1,0 +1,354 @@
+{
+ "file": "Script/dom2Mature_L07_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L07_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フゥ、今日もいい夜だったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさん！{n}ど、どうしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ウフフ……少し、{n}飲みすぎたみたいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと、{n}しっかりしてください。{n}今タクシー呼びますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "すまないな、迷惑をかけて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バイスさん。よかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、僕はこれで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "迷惑ついでで申し訳ないが、{n}私は他に用がある。マチュアを{n}送って行ってやってくれないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@00023C_0",
+   "addr": "0x00023C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わ、わかりました",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@00023C_1",
+   "addr": "0x00023C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そんな、無理ですよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "それじゃ、頼んだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まいったな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それにしてもめずらしいな、{n}マチュアさんがここまで{n}酔っ払うなんて）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさん、だいじょうぶですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ん……ここは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、しっかりしてください。{n}タクシーの中ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "アラアラ、密室？{n}強引ねぇ……そういうの{n}嫌いじゃないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに言ってんですか。{n}ほら、いつまでももたれてないで、{n}シャキッとしてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……このままで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "もう少し、{n}このままでいさせてちょうだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……あ、あの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "{P11}君。あなた、思ったより{n}いい体してるわね……素敵よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……マチュアさんの{n}ほうこそ、あの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "なぁに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、素敵……です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、返事がない……{n}もしかしてクサかったかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "スー……スー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（寝てるのかよ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（でも……こうしてると、いつもの{n}マチュアさんが嘘みたいだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "……そうか。わかった。もう頼まん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L07_2@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そ、そんなに怒らなくても……）{H}",
+   "en": ""
+  }
+ ]
+}

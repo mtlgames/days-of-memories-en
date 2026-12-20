@@ -1,0 +1,336 @@
+{
+ "file": "Script/dom1Leona_ending2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_ending2@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "ハッハッハ、やはりその程度か。{n}そんなことではレオナを{n}任せるわけにはいかないな{H}レオナのことはきっぱり{n}あきらめなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く、くそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もう一度だけ挑戦させてくださ{n}い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "往生際の悪いことを言う{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は真剣なんです。{n}本気でレオナを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "気持ちだけで現実を変えられる{n}ほど、世の中は甘くないのだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く……！レオナ、レオナはどう{n}思ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ワタシは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "{P11}君、いい加減にするんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……父を置いて行くことはできない{n}わ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "よく言った、レオナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……レオナはそれでいい{n}のかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "もうあきらめなさい。{n}さあ、レオナ、行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レ、レオナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "サヨナラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……そりゃないだろ……。俺{n}たちが過ごした時間はその程度のも{n}のだったのかよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、これは……レオナの{n}サングラス。あいつ忘れて{n}行ったのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……いや！これはレオナが残し{n}てくれたメッセージだ{H}いつかまた会える日を信じて、{n}俺に託して行ったんだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レ、レオナ！{n}これ、たしかに受け取ったぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……忘れてたわ。返して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ……そりゃないだろー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "全エンディングコンプリート{n}しやがったな！{H}さすがはオレ様のライバルだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_ending2@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "おめでとー！{H}",
+   "en": ""
+  }
+ ]
+}

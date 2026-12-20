@@ -1,0 +1,214 @@
+{
+ "file": "Script/dom1Jenny_O0727_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0727_4@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ～クタクタだ！肩もいてぇー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}オツカレ！{P22}が入って{n}くれてホントに助かったわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、俺もなんだか楽しいです。{n}責任も重大ですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "プレッシャーは忘れて、もっと{n}楽しんで、もっともっとアツーク{n}なろう☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。何かに熱中するの、懐かしい{n}です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……アタシといっぱい熱中してくれ{n}てる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃ、明日も練習がんばろうねん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000224_0",
+   "addr": "0x000224",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もちろんです！",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000224_1",
+   "addr": "0x000224",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "デートもしましょう！",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヒュ～♪たよりにしてるわ！{n}しからばグッバイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。また明日{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（疲れたけど、ぜんぜん眠くない{n}や。……気持ちが高ぶってるのか{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "デートもしましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その……練習が終わったあとに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェ、ジェニー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そんなヨユーどこにあるの！{n}明日も朝から一日中練習よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_4@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、やっぱりそうか……{H}",
+   "en": ""
+  }
+ ]
+}

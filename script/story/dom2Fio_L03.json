@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom2Fio_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_L03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、フィオじゃないか。{n}ネオジオワールドにいるなんて{n}めずらしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんなことないですよ？{H}ここにはいろんなマシンが{n}あるから、フィオさん{n}お気に入りの場所です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだったのか。{n}じゃあ、せっかく会ったんだから{n}遊んでいこうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "えぇ～？{P22}さんとですかぁ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、嫌なのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そそそ、そんなイヤだなんて{n}めっそうもない！はうう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "アレ～？{P22}クンでもデート{n}なんてするんだ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ！ちがうよ。{n}フィオは清嶺大学の留学生で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はじめまして！{P22}さんと同じ{n}ゼミのフィオリーナ・ジェルミです{n}！お会いできて光栄です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "へぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクは{P22}クンのフィアンセ、{n}キサラ・ウェストフィールドだよ。{n}ヨロシク～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただの幼馴染だろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あの、よかったらみなさんで{n}遊びませんか？{n}大勢の方が盛り上がります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだなぁ。ボウリングか、いいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "へぇ～。ボクに勝負を挑もうって{n}言うの？おもしろいじゃない。{n}受けて立つワ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガターン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わーい、またまたストライク！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "へぇ～、けっこうやるわね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あのドジなフィオが{n}がんばってる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて、僕はどっちを応援しよう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000590_0",
+   "addr": "0x000590",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "フィオ",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000590_1",
+   "addr": "0x000590",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "キサラ",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ、いい調子だぞ、がんばれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガターン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わーい！{n}ミッションコンプリートォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごいじゃないか、フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんの応援のおかげですぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フン、見せつけてくれるじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ、がんばれ！{n}おまえは成績優秀でスポーツも{n}万能だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガターン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、ストライク！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "さすがですぅ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L03@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "これくらい、当然ヨ！{H}",
+   "en": ""
+  }
+ ]
+}

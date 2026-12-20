@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom2Mary_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_M02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガヤガヤ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんかにぎやかだな。{n}そりゃそうか、{n}明日は夏祭りだもんな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もう浴衣を着てる人もいる……。{n}前夜祭でもやるのかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ワンワン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アントン！マリーさんも。{n}めずらしいですね、こんなところで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "楽しそうね、サマーフェスティバル{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうです、夏祭りです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いいわね、にぎやかなのは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさん、一緒に行く人{n}いないのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000244_0",
+   "addr": "0x000244",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "誘ってみる",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000244_1",
+   "addr": "0x000244",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "やめておく",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マリーさん、明日の夏祭り、{n}一緒に行きませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "え……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "忙しいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そんなことはないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、行きましょう！{n}楽しいですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ＯＫ！楽しみにしとくわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！{n}マリーさんとお祭りデートだ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（きっと忙しいよな。誘われても{n}困るだろうし、やめとこう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "なんだか動きにくそうな服を{n}着てる人がいるわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、浴衣ですか。マリーさんは{n}着たことないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ。一度着てみたいものね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_M02@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさんの浴衣……{n}似合うだろうな）{H}",
+   "en": ""
+  }
+ ]
+}

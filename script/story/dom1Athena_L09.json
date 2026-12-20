@@ -1,0 +1,312 @@
+{
+ "file": "Script/dom1Athena_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L09@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！お誕生日、おめでとう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ほんとうに来たんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なぁに？嬉しくなさそうな顔{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@00012C_0",
+   "addr": "0x00012C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そ、そうかな……",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@00012C_1",
+   "addr": "0x00012C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "違うよ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか……？そ、そんなこと{n}ないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P22}、いま誰のこと考えた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！？いや、別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "他の人と約束してるならそう言えば{n}いいのに！じゃあね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……。悪いことしたな。アテナに{n}は嘘って通用しないんだよな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違うよ！嬉しくて、どういう顔し{n}ていいのかわからないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフ、変なの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう……。アテナは、毎年俺{n}の誕生日を忘れたことがないよな。{n}すげぇよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あたりまえじゃない。女の子は、{n}友達の誕生日を忘れたりしないん{n}だよ！{H}……まさか{P22}、10年以上の{n}付き合いなのに、わたしの誕生日{n}忘れたりしてないよねぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000460_0",
+   "addr": "0x000460",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "4月13日",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000460_1",
+   "addr": "0x000460",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "3月14日",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覚えてるよ！4月13日だろ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、間違えた！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう！{P22}のバカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覚えてるよ。3月14日だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "良かった！{n}じゃあ来年の誕生日プレゼント、{n}期待してるからね！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おいおい、今は俺の誕生日だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L09@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ{H}",
+   "en": ""
+  }
+ ]
+}

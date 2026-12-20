@@ -1,0 +1,246 @@
+{
+ "file": "Script/dom2Mature_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて、と。やっと授業が終わった{n}。帰ろうかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あら、学長、その書類はもう{n}必要ありませんよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（秘書ズのふたりだ。{n}学長かわいそうに……あのふたりに{n}かかったら、）{H}（誰だってオモチャに{n}されちゃうよな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "しっかりしてくださいよ、学長{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "まったくです。トップに立つ人間が{n}そんなことでは、学生たちに{n}示しがつきません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "む……。しかしこれは今朝{n}受け取った書類のはずだが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "おかしいですわね。{n}そんなはずはないんですが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "いや、しかし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "学長の勘違いです。今朝も銅像を{n}磨くのに没頭して、私たちの話を{n}聞いていなかったのでは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "ん……む。そうだったか。スマン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわぁ、学長に謝らせちゃったよ{n}。これじゃどっちが秘書だか{n}わからないな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "{P11}君、なにを{n}見ているのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまった！{n}ついつい見入ってしまった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "ああ、いつぞやの成績D男か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（す、すでにいじめモードか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あら、バイス。{n}この子は将来有望なのよ。{n}どこかの学長と違って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "フン。{n}私にはどちらも等しく価値がない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（本人を目の前にして{n}なんてことを……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ……あなたにもそのうち{n}わかるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "この子は、きっといい男になるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "どうだか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しゃ、しゃべる隙がない！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L02@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もういいや。抵抗したって{n}ムダだし、ふたりが飽きるのを{n}待とう……）{H}",
+   "en": ""
+  }
+ ]
+}

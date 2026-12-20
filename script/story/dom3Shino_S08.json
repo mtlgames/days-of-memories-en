@@ -1,0 +1,286 @@
+{
+ "file": "Script/dom3Shino_S08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_S08@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん、もう閉店だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さんは、いつもむささび屋を{n}閉めたあとはどうしてるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "突然だね。{n}家に帰るに決まってるじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも二階では蜜蜂屋を{n}やってるんだろ？{n}どうして働かないんだい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "そ、それは……茶屋でくたくた{n}だからに決まってるじゃないっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……わかったぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "えっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "舞も三味線もヘタなんだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さんに習ったらいいのに。{n}ふたりは親戚同士なんだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "な、なんでそう思うの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "厨房のおじいさんは詩乃さんの{n}おじいさんだろ。{n}千夜さんは違うのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……ちょいと、下で何を騒がしく{n}してるんだい。{n}うるさくて踊れないじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、千夜さん？すいません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ほら、さっさと二階に行ったら？{n}あたいは片付けで忙しいんだからっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん、まぁいいか。{n}早く千夜さんの顔を見よう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "アラ旦那、いつのまに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さんは昼間は何をしてるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "いきなり何だい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夕方になれば、このむささび屋の{n}二階で千夜さんと会えるけど、{H}昼間に会うにはどこに{n}行けばいいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……野暮なことを聞くねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、俺は千夜さんに{n}会いたいから聞いてるのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あちきの昼の顔なんか見ようと{n}しちゃいけないよ{H}ここでつかの間、{n}たわむれるだけで十分じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ダメだよ。あちきは夜しか{n}飛べない鳥なんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_S08@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さん……？{H}",
+   "en": ""
+  }
+ ]
+}

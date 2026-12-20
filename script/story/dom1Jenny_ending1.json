@@ -1,0 +1,416 @@
+{
+ "file": "Script/dom1Jenny_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_ending1@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ……終わってみると、ぜんぶ{n}夢だったんじゃないかって思う。{n}不思議だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "むぎゅぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわっ、苦しい、苦しいジェニー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}ダイスキ！アタシ、{P22}の{n}おかげでホントウの自由を手に{n}入れたのよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、どーゆーことですか？{n}……父親の電話はどうなったん{n}ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 183,
+   "speaker": "メンバー",
+   "box": "dialogue",
+   "jp": "でも、無事にコンテストが行われ{n}てるとこを見ると……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……歌いおわって受話器を持っ{n}たら、パパ、ひとことだけ言って{n}切ったわん{H}『ガンバレ』って……。{n}アタシ、パパにガンバレなんて{n}言われたの、はじめて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……よかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 183,
+   "speaker": "メンバー",
+   "box": "dialogue",
+   "jp": "やっと認められたんだ。これで{n}本当に何も気にすることなく{n}歌うことができるわけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}がああ言ってくれなかっ{n}たら、アタシあきらめてた！{n}{P22}のおかげよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニーが俺にあそこまで言わせた{n}んだよ。すっかり夢中にされちゃっ{n}てたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "それってバンドに？{n}それともアタシに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "バンドだけじゃなく、アタシのこと{n}も好きだから言ってくれたん{n}でしょ？ちがうのん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、いや、その～……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モォ、はっきり言ってよ！{n}アタシはこれだけ{P22}のこと{n}スキなのにぃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マ、マジですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 183,
+   "speaker": "メンバー",
+   "box": "dialogue",
+   "jp": "ハハハハ。バンド内恋愛は禁止{n}じゃなかったんですか？{n}リーダー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ムリよん、このアツイきもちを{n}とめるなんて！{n}{P22}だってそーでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "キャー！　サイコ～！　ダイスキ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "むぎゅぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぅ、気持ちいいけどくるしぃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして8月……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "もぉ{P22}！{n}そんなんじゃ午後のデートは{n}オアズケよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "来年の‘Band Of Fighters’{n}ではぜったい優勝するんだから！{n}もう後はないのよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大会、まさか出られなくなると{n}は思わなかったですからね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あったまくるわあのスタッフ！{n}アタシたちのおかげで中止に{n}ならずにすんだのに、{H}『大会妨害で出場取り消し』{n}ですって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（中止になりかけたのも、俺達が{n}原因なんだけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "それで優勝が{n}‘KYO-YA's band’！{H}ぜったいリーリンナイツのほうが{n}よかったのにぃ～。{n}くやしぃ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、あいつらも妨害の手助けをし{n}たってことで、デビューの話はナシ{n}みたいですけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "来年はぜったい優勝をうばいとるわ{n}よん！　そのためには猛トックン！{n}1日たりとも休めないんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、デートは……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000A78",
+   "addr": "0x000A78",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "こーやってアタシとふたりっきりで{n}練習できるだけでしあわせ{n}でしょーん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000AD0",
+   "addr": "0x000AD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "んな勝手な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "愛のムチよん！　ダーリン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（トホホ……幸せとは、かくも過酷{n}なものなのか……。こりゃなにがな{n}んでも優勝しないといけないぜ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000C00",
+   "addr": "0x000C00",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "全エンディングコンプリートしや{n}がったな！{H}さすがはオレ様のライバルだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_ending1@000C64",
+   "addr": "0x000C64",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "おめでとー！{H}",
+   "en": ""
+  }
+ ]
+}

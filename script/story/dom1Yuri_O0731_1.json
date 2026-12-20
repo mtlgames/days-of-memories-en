@@ -1,0 +1,801 @@
+{
+ "file": "Script/dom1Yuri_O0731_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0731_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 50,
+   "speaker": "部下１",
+   "box": "dialogue",
+   "jp": "ガキが、くたばれー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ　ドカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "稽古を思い出して！あたしが道場{n}で見せた技を使って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさんの技を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "拳を思いっきりぶつけるの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "拳を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000190_0",
+   "addr": "0x000190",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "龍煌拳",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000190_1",
+   "addr": "0x000190",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "虎煌拳",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000190_2",
+   "addr": "0x000190",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "虎熾拳",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 50,
+   "speaker": "部下１",
+   "box": "dialogue",
+   "jp": "ぐわぁぁぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんスゴイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 51,
+   "speaker": "部下２",
+   "box": "dialogue",
+   "jp": "なめるなよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！拳を突き上げて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "拳を突き上げる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000398_0",
+   "addr": "0x000398",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "空牙",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000398_1",
+   "addr": "0x000398",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "空刀",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000398_2",
+   "addr": "0x000398",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "雷牙",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 51,
+   "speaker": "部下２",
+   "box": "dialogue",
+   "jp": "ぐわぁぁぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんスゴイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 52,
+   "speaker": "部下３",
+   "box": "dialogue",
+   "jp": "だまってやられてろー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！舞って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、舞う？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00059C_0",
+   "addr": "0x00059C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "飛燕烈孔",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00059C_1",
+   "addr": "0x00059C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "龍虎烈孔",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00059C_2",
+   "addr": "0x00059C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "猛虎烈孔",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 52,
+   "speaker": "部下３",
+   "box": "dialogue",
+   "jp": "ぐわぁぁぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんスゴイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 53,
+   "speaker": "部下４",
+   "box": "dialogue",
+   "jp": "まだやる気かこらぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！連なる打撃！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "連なる打撃？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0007B4_0",
+   "addr": "0x0007B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "飛燕鳳凰脚",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0007B4_1",
+   "addr": "0x0007B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "飛燕鳳来脚",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0007B4_2",
+   "addr": "0x0007B4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "飛燕鳳翼脚",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0007F4",
+   "addr": "0x0007F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000824",
+   "addr": "0x000824",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000848",
+   "addr": "0x000848",
+   "op": 0,
+   "speaker_id": 53,
+   "speaker": "部下４",
+   "box": "dialogue",
+   "jp": "ぐわぁぁぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000884",
+   "addr": "0x000884",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんスゴイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000918",
+   "addr": "0x000918",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@00093C",
+   "addr": "0x00093C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000964",
+   "addr": "0x000964",
+   "op": 0,
+   "speaker_id": 54,
+   "speaker": "部下５",
+   "box": "dialogue",
+   "jp": "いいかげんくたばれー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000994",
+   "addr": "0x000994",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！ヒップアタックッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひ、ひっぷあたっく？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0009E4_0",
+   "addr": "0x0009E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "巴翼",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0009E4_1",
+   "addr": "0x0009E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "鬼翼",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@0009E4_2",
+   "addr": "0x0009E4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "燕翼",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000A64",
+   "addr": "0x000A64",
+   "op": 0,
+   "speaker_id": 54,
+   "speaker": "部下５",
+   "box": "dialogue",
+   "jp": "ぐわぁぁぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000A7C",
+   "addr": "0x000A7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000AA0",
+   "addr": "0x000AA0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんスゴイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000AE4",
+   "addr": "0x000AE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_1@000B58",
+   "addr": "0x000B58",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんっ！{H}",
+   "en": ""
+  }
+ ]
+}

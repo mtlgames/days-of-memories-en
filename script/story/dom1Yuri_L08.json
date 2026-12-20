@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Yuri_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_L08@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うう、昨夜はちゃんと寝れなかっ{n}た……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……。ほら、海だよ。{n}早く泳ごう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ、そうで……すね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ヤダ、そんなにじっと見ないで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ユリさんが、モジモジして{n}る……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "み、水着なんて久しぶり。{n}……変じゃない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、や、その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@00019C_0",
+   "addr": "0x00019C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "色っぽいです",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@00019C_1",
+   "addr": "0x00019C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "可愛いです",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色っぽいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "えぇ！？色っぽい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ヤダ！そんなこと言われると恥ず{n}かしいッチ！{n}やっぱり服に着替える！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな！せっかくの海なんですか{n}ら遊びましょうよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "でも……きゃあ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッテーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたんですか？{n}何もないとこで転んだりして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん……どうしたんだろ？アタシ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（緊張してるんだな、ユリさん。{n}……やっぱり、ユリさんと{n}海に来て良かった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "可愛いですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ヤッダー！かわいいなんて、{n}お姉さんにむかってぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッチーン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ゴ、ゴメンッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（イテテ……。水着姿でも、{n}いつものユリさんだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "なーに？その残念って顔は！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L08@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、なんでもありません！{H}",
+   "en": ""
+  }
+ ]
+}

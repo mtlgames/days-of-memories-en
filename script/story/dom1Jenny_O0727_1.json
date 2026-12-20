@@ -1,0 +1,374 @@
+{
+ "file": "Script/dom1Jenny_O0727_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0727_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……と思いつつのこのこやって{n}来てる俺は、結局ジェニー先生に{n}流される運命ってことなのか、{H}情けない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……しかし、当のジェニー先生は{n}どこだ？教室にも職員室にもいない{n}……人を呼びつけておいて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　な、なんだ？……校内放送？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……爆音でロックが流れてる……。{n}こんなことを学校でしでかすの{n}は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ア・タ・シ、よーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "出た！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "出たとはナニよ、出たとは！{n}シツレイねん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これはいったいなんのマネですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}を歓迎するBGMよ！{H}今日から毎日、{n}‘リーリンナイツ’のベーシスト{n}としてレンシューするんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あのOROCHiでの話は、ほんとう{n}だったんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あたりまえよん！だから{P22}、{n}もうアタシと{P22}はセンセイと{n}生徒じゃないわん{H}同じバンドのメンバーよ！{n}ジェニー先生じゃなく、ジェニーっ{n}て呼びなさーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バンド……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イヤなの？{P22}にとってアタシは{n}センセイ？それともナカマ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000530_0",
+   "addr": "0x000530",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "先生",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000530_1",
+   "addr": "0x000530",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "仲間",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱり、ジェニー先生はジェニー{n}先生ですよ。いきなり同じ仲間とし{n}て接しろって言われても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ソゥ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……俺、冷たいかな？ジェニー{n}先生は上下関係なく俺と接したいっ{n}てことだよな……{H}それはすごくうれしいけど、{n}でもとまどうぜ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……ンじゃ、センセイとしてビシバ{n}シ{P22}にテクをたたきこむわん！{n}口応えしたらゆるさないわよー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……めちゃくちゃ上下関係ある{n}じゃん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃ、ジェニー先生は先生ってい{n}うよりは仲間って感じですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヨカッタ！ンじゃバンドのメンバー{n}として対等にやっていけるわよ{n}ねん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ってゆーか、ぜんぜん先生に見えな{n}いっていうか……。なんで教育実習{n}してるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ナンですってぇっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いや、当然の疑問を言ったまで{n}なんだけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "とにかく！もう後にはひけないわ{n}よん！バンドに入ってコンテスト{n}に出る覚悟、できてるわよねん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……えぇ、もうヤケです！こうなっ{n}たら行くとこまで行きますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@00099C",
+   "addr": "0x00099C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーこなくっちゃ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "練習がんばります！{n}よろしくおねがいします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0727_1@0009F8",
+   "addr": "0x0009F8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシこそヨ・ロ・シ・クねーん☆{H}",
+   "en": ""
+  }
+ ]
+}

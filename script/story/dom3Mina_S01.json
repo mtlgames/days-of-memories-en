@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom3Mina_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_S01@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "暑い……少し涼んでいくか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そう怖い顔をしなくても、{n}ちょっと涼みに寄っただけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日は仲良しのもののけは{n}いないみたいだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひとりじゃつまらなくないかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……む、無視？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、おい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……参ったな、{n}すっかり嫌われているようだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（おや、あれはミナと{n}もののけじゃないか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふたりきりで寂しくないん{n}だろうか？ミナはいつも機嫌が{n}悪そうだし……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ミナー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "おいで、チャンプル。{n}ふふ、くすぐったい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ほう。……あんな顔で{n}笑うこともあるんだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（また機嫌を損ねてもなんだから、{n}今日はそっとしておこうか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やあ、こんにちは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナはこの河原が好きなのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……うぅ、やっぱり無視か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミ、ミナはチャンプルといっしょに{n}ここで泳ぐのが好きなんだね？{H}俺もいっしょに泳ごうかなー……{n}なんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ……まただんまりか。{n}でも、今日は怒らないでいてくれる{n}ようだから、少しうれしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ちょっと……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_S01@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やれやれ、何か気に障ることを{n}言ってしまったかな……{H}",
+   "en": ""
+  }
+ ]
+}

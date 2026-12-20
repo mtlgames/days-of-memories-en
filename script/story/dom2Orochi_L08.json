@@ -1,0 +1,494 @@
+{
+ "file": "Script/dom2Orochi_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L08@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "チッ、嫌な奴に見つかっちまったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします、僕といっしょに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "行かねぇよ。{n}俺は手を貸さないって言っただろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なぜです！？{n}オロチ一族との因縁に決着を{n}つけなくていいんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "俺には関係ねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この街が、いや、もしかしたら{n}この世界が大変なことに{n}なるかもしれなくても？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "じゃあ聞くけどよ、本当にそんな{n}危機が迫ってる証拠でもあんのかよ{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕の妹が、友だちが、大切な人が、{n}いなくなりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "それがオロチの仕業だって{n}言い切れんのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "それに、それが事実だとしたら、{n}そんなことは警察に{n}持ち込む話だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩……{n}本気でそう思ってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "どういう意味だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕には、今の草薙先輩は現実から{n}目を逸らそうとしているだけにしか{n}見えません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "なんだと……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "オロチの遺産が彼らの手に渡って{n}しまったら、取り返しの{n}つかないことになるんですよ！{H}それは、草薙先輩が{n}一番よく知ってるはずです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "取り返しがつかない{n}ことってなんだよ？{n}世界が滅亡でもするのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0004E0_0",
+   "addr": "0x0004E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "大切な人を失うかもしれない",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0004E0_1",
+   "addr": "0x0004E0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "世界が滅亡するかもしれない",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "世界は……わからないですけど、{n}大切な人を失うかもしれないんです{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もしユキさんがいなくなったと{n}しても、草薙先輩は同じことを{n}言うんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "バカヤロー！そんなことさせる{n}わけねぇだろうが！{n}ユキはなにがあっても俺が護る！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕だってそうです！{n}護りたい人がいるんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします、草薙先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕が弱い心をのぞかせたときに、{n}背中を押してくれるだけで{n}いいですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いつもみたいにきつく殴って{n}くれればそれで僕は前に{n}進みますから{H}だから、少しだけ、{n}力を貸してください……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "あーっ、クソッ！わかったよ！{n}手伝ってやるから{n}そんな顔してんじゃねぇよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほんとですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "まったく……これでユキとの約束を{n}破ることになっちまったじゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユキさんとの約束？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000898",
+   "addr": "0x000898",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "危ないことには絶対に首を突っ込む{n}なって言われてたんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0008E0",
+   "addr": "0x0008E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なるほど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ほんとにユキさんには頭が{n}上がらないんだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000940",
+   "addr": "0x000940",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "でもしょうがねぇ。かわいい後輩の{n}ために手を貸すんだ。{n}ユキも大目に見てくれるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0009A0",
+   "addr": "0x0009A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@0009CC",
+   "addr": "0x0009CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった……！これ以上に心強い{n}味方はいないよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですよ。{n}ほんとに世界が滅亡するかも{n}しれないじゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "フゥ……{P22}、お前はもうちょっと{n}頭のいい奴だと思ってたぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000ACC",
+   "addr": "0x000ACC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どういう意味ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "そんな漠然として現実味のない話に{n}、誰が耳を傾けるってんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000B3C",
+   "addr": "0x000B3C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "アホらしくて聞いてられねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000B68",
+   "addr": "0x000B68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、でも、{n}もしかしたら本当に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000B9C",
+   "addr": "0x000B9C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "夢物語は寝てるときにだけ語れよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "じゃあな、俺はもう行くぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ……草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L08@000C1C",
+   "addr": "0x000C1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（世界が滅亡ってのは、{n}いくらなんでも無茶だったか……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "file": "Script/dom1King_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_L06@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お店のほう、よかったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ。ちょうど弟の見舞いにも行{n}こうと思ってたところだからね。{n}温泉の近くなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コンコン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 184,
+   "speaker": "子供の声",
+   "box": "dialogue",
+   "jp": "は～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "お姉ちゃん、来てくれたんだね。{n}……そっちの人は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "こちらは{P11}{P22}君。{n}うちの店の常連さんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちは、ジャン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 185,
+   "speaker": "ジャン",
+   "box": "dialogue",
+   "jp": "こんにちは、{P22}兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それから俺たちは楽しくおしゃべ{n}りをした）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君、今日はありがとう。あんな{n}に楽しそうに笑うジャンを見たのは{n}久しぶりだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジャンの病気、悪いんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "手術をすれば治るんだけどね……怖{n}がって手術を受けようとしないんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか、怖がって……。{n}明日、俺が話してもいいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……そうだな。{P11}君の言うこと{n}なら聞いてくれるかもしれないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "任せてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ありがとう。じゃあ、温泉に行って{n}明日に備えようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それから俺たちは、男湯と女湯に{n}分かれて温泉に入った）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふ～生き返るなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "その声は……{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "か、海堂！こんなとこまでついて{n}来るんじゃねえよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "誰がてめえなんかについて行くか{n}よ。ここからすげえもんが見え{n}るんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよすげえもんって？俺にも{n}見せろ……って、おお！{n}これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おい！さっさと変わりやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "スゲー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（キングさん……。うう、いけない{n}と思いつつ、目が離せない……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "誰だ！？誰かいるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やべっ、見つかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふ～いいもの見せてもらったぁ{n}……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "それじゃ、宿に戻ろうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L06@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（素晴らしい一日だった……）{H}",
+   "en": ""
+  }
+ ]
+}

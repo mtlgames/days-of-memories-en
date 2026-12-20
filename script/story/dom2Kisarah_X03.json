@@ -1,0 +1,1142 @@
+{
+ "file": "Script/dom2Kisarah_X03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_X03@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……お兄ちゃん、お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　……ほたる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "大丈夫？{n}うなされてたみたいだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうか、僕はまたあの夢を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "昨日の夜、キサラちゃんに{n}会えなかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "会えたけど、でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "許してくれなかったんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……しかたないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "今はそっとしておこうよ。{n}キサラちゃんも、いつまでも怒り{n}続けたりしないよ。今だけだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうかな。キサラはきっと、{n}一度許さないと決めたら、死ぬまで{n}許さないやつだと思うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたらいいんだ。こんなにも{n}キサラを傷つけてしまったなんて、{n}僕……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……そんなに動揺するお兄ちゃん、{n}はじめて見た{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そんなに、キサラちゃんのことが{n}好きだったんだね。{n}知らなかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "好きって、{n}そういうんじゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんは、信頼を傷つけた{n}ことを悔やんでるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "それとも、キサラちゃんと会えない{n}ことを悲しんでるの？どっち？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00049C_0",
+   "addr": "0x00049C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "悔やんでる",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00049C_1",
+   "addr": "0x00049C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "悲しんでる",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "信頼を傷つけたこと、かな。{n}約束を軽んじるなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんはマジメだもんね。{n}教師だもんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "教育実習生だけどな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんのマジメな気持ちは、{n}ぜったいキサラちゃんに通じると{n}思うよ。だから、あきらめないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、キサラと会えないかも{n}しれないことかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……やっぱり、キサラちゃんのこと{n}、好きなんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃ10年以上付き合ってるん{n}だから。幼馴染を失うのは{n}悲しいに決まってるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "幼馴染として、だけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……お兄ちゃんの気持ちが、{n}キサラちゃんに通じたらいいのに{n}……ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ダメだ、キサラとのことが{n}気になってしかたない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ああもう、どう謝ったら許して{n}くれるんだよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00086C",
+   "addr": "0x00086C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ、キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ、待てよキサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000920",
+   "addr": "0x000920",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと、待てよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000940",
+   "addr": "0x000940",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000990",
+   "addr": "0x000990",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "完全にシカト……。{n}もう、僕になすすべはないのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "怒った女の子って、{n}なんて恐いんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000AC4",
+   "addr": "0x000AC4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000AE4",
+   "addr": "0x000AE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女の子の気持ちを教えてください、{n}バーテンダーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "えぇ？いきなりどうしたの、{n}{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000B64",
+   "addr": "0x000B64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、僕にはさっぱり……。{n}お手上げだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000BA8",
+   "addr": "0x000BA8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それってひょっとして……{n}この前お店に連れてきてくれた{n}彼女のこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、だからキサラは{n}彼女じゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000C40",
+   "addr": "0x000C40",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "やっぱり、その子のことだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000C68",
+   "addr": "0x000C68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000C8C",
+   "addr": "0x000C8C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "で、ケンカしちゃったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000CB4",
+   "addr": "0x000CB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ケンカっていうか、僕が約束を{n}忘れたせいで、怒らせてしまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "約束？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000D14",
+   "addr": "0x000D14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "10年も前にした約束なんだ。それを{n}思いだせないせいで、カンカンに{n}なっちゃってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000D74",
+   "addr": "0x000D74",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そっかぁ。{n}よっぽど大切な約束だったんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000DAC",
+   "addr": "0x000DAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、子どもの頃の話だよ？{n}それで怒られても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000DF8",
+   "addr": "0x000DF8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "約束を忘れたことだけじゃなくて、{n}そういう軽い考えが原因じゃないの{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000E4C",
+   "addr": "0x000E4C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "『子どもの頃の話だから忘れて{n}当然』っていう気持ちが{n}いけないんじゃない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000EC8",
+   "addr": "0x000EC8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "なんて、わからないけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000EF0",
+   "addr": "0x000EF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ねぇ、巳沢さん。どうしたら{n}いいと思う？同じ女性なら、{n}気持ちわかるでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000F5C",
+   "addr": "0x000F5C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私はキサラさんじゃないから、{n}どうしたら許してくれるかなんて{n}わからないわよ{H}同じ女だからって、そんな単純な{n}ものじゃないんだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@000FEC",
+   "addr": "0x000FEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……やっぱり厳しいな、巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001024",
+   "addr": "0x001024",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あら、私は普通よ？{P11}くんは、{n}女の子なら誰でも自分に優しく{n}接してくれると思ってるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00108C",
+   "addr": "0x00108C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うう……。ただでさえ弱ってるん{n}だから、いじめないでよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0010DC",
+   "addr": "0x0010DC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんが甘えてるからだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001108",
+   "addr": "0x001108",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そんなことじゃ、いつまで経っても{n}彼女の機嫌は直らないわよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001154",
+   "addr": "0x001154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから彼女じゃないって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001188",
+   "addr": "0x001188",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そう？今の{P11}くんは、大好きな{n}恋人とケンカして参ってる、{n}気弱な彼氏に見えるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0011E8",
+   "addr": "0x0011E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そんなことで、私に気軽に相談する{n}なんて、{P11}くんはやっぱり{n}軽薄だと思う。自分で考えたら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001260",
+   "addr": "0x001260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ、巳沢さんまで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001284",
+   "addr": "0x001284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕、どうしたらいいんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0012E8",
+   "addr": "0x0012E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕って本当に、{n}最低なやつかもしれない。{n}もう取り返しがつかないのか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001340",
+   "addr": "0x001340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？あれは……キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00137C",
+   "addr": "0x00137C",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "ねぇ君、さっきから変な男が{n}俺たちの方を見てるんだけど、{n}あれは誰だい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0013D4",
+   "addr": "0x0013D4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "さぁ、知らないわ。{n}ほっときましょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001408",
+   "addr": "0x001408",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "そうだな。俺たちの邪魔は{n}誰にもできないよ、レディ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001448",
+   "addr": "0x001448",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "そうよ。ボク、もっとアナタと{n}親密になれる場所に行きたいワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001490",
+   "addr": "0x001490",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "ヒュゥッ♪大胆だね。{n}君にもやっと俺の良さがわかって、{n}嬉しいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0014E0",
+   "addr": "0x0014E0",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "俺の美しさにしびれちゃったん{n}だろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001514",
+   "addr": "0x001514",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "エェ、たぶんそうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001534",
+   "addr": "0x001534",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "とにかく、早くふたりっきりに{n}なりたいナ～、ボク{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001574",
+   "addr": "0x001574",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "そう急かすなよ、レディ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001598",
+   "addr": "0x001598",
+   "op": 0,
+   "speaker_id": 76,
+   "speaker": "キザ男",
+   "box": "dialogue",
+   "jp": "なんなら俺の屋敷でシューティング{n}を見ないかい？俺のあまりの強さに{n}、ますますしびれちゃうぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001604",
+   "addr": "0x001604",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "エエ、なんでもいいから、{n}そうするワ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001644",
+   "addr": "0x001644",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@00165C",
+   "addr": "0x00165C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……な、なんだあれは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001680",
+   "addr": "0x001680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラのやつ、知らない男と{n}あんなにベタベタと……{n}なんてやつだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0016D0",
+   "addr": "0x0016D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひとがこんなに悩んでるのに……！{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001704_0",
+   "addr": "0x001704",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "帰る",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001704_1",
+   "addr": "0x001704",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "追いかける",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001734",
+   "addr": "0x001734",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう知らない！今日はあいつの{n}ことで悩むのはやめだ！{n}バカバカしい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001794",
+   "addr": "0x001794",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くっそぉ、ふたりっきりで{n}何をするつもりだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0017CC",
+   "addr": "0x0017CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "早く追いかけないと、{n}見失ってしまう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001800",
+   "addr": "0x001800",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001820",
+   "addr": "0x001820",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001834",
+   "addr": "0x001834",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、すいませ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001860",
+   "addr": "0x001860",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "貴様は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001878",
+   "addr": "0x001878",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "八神先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001890",
+   "addr": "0x001890",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "俺の行く手を阻む者は、{n}誰であろうと許さんぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0018CC",
+   "addr": "0x0018CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなつもり微塵もないですよ{n}！ただ僕はキサラを追って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001924",
+   "addr": "0x001924",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "何ッ？女の尻を追い、{n}俺にぶつかったと言うのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001964",
+   "addr": "0x001964",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "そんなふぬけた態度で教師が{n}務まるか、貴様ァァァァァッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@0019AC",
+   "addr": "0x0019AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ヒェェェェェ！{n}かんべんしてください～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001A4C",
+   "addr": "0x001A4C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001A88",
+   "addr": "0x001A88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ほたるはもう寝てるみたいだな{n}。僕も、疲れた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001ACC",
+   "addr": "0x001ACC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よし、僕ももう寝よう！{n}あんな怒りっぽいキサラの{n}ことなんて、もう忘れるんだ！{H}僕は必死で謝ってるのに……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X03@001B4C",
+   "addr": "0x001B4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、あんな勝手なヤツなんて{n}知らないやっ！{H}",
+   "en": ""
+  }
+ ]
+}

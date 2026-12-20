@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom3Saya_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_M02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}ちゃーんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん、どうしたんですか？{n}着物なんて珍しいですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "そうなのよ。日本の文化に精通する{n}ために買ったんだけど、ワタシって{n}着物にあわないわよネー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000154_0",
+   "addr": "0x000154",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "似合ってますよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000154_1",
+   "addr": "0x000154",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いつもの服の方がいいですよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないです。{n}ちゃんと似合ってますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、そう？アリガト☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんは、こういうのが{n}好みなのね。覚えておくワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "でも……胸がとても苦しいの。{n}{P22}ちゃん、さすってくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "イイエ！ガマンするわ。{n}{P22}ちゃんがスキな服だもの。{n}ずっと着ていたいわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アア……恋ってとっても{n}苦しいものなのね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もう、{n}俺にどうしろって言うんだよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですね。{n}いつもの服の方が似合ってますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ヤッパリそうよねぇ。{n}胸元も苦しいし……{H}ワタシみたいなナイスバディに{n}着こなすのはムリね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ねえ、{n}ちょっと緩めてくれないかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっ？こんなところで！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "それもそうね。{n}じゃあ、誰も来ない教室に行く？{n}{P22}ちゃんならイイのよ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_M02@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……俺、{n}ぜったいにからかわれてるよな？）{H}",
+   "en": ""
+  }
+ ]
+}

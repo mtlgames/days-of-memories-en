@@ -1,0 +1,414 @@
+{
+ "file": "Script/dom1Kula_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_L05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ、海堂{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ？いきなり現れて失礼なヤツ{n}だなテメェは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、帰るとするか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "ア、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラもいたのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだよ、とたんに笑顔になり{n}やがって、コイツ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そりゃおまえと会話してるよりは{n}笑顔になるだろ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}の学校も今日が終業式？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ。終業式だからクーラ、{n}うれしそうにしてるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "そーだよ！学校なんか、{n}ダイキライだもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（どーしたもんだか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "じゃー、これから3人でどっか{n}あそびにイコーよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "げぇ、3人で？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、クーラが喜ぶならそれでいい{n}けど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "決まり！ネェ、ドコいく？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000360_0",
+   "addr": "0x000360",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "カラオケに行こう",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000360_1",
+   "addr": "0x000360",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "甘いもの食べようか",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、カラオケに行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "エ～。ヒトが多いトコキラーイ！{n}つまんない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハッ。しょうもねぇヤツだなテメェ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えぇ～？じゃあどこなら気に入{n}るんだよぉ～）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、何か甘いものでも食べようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "食べる食べる！甘いものダイスキ！{n}{P22}のおごりね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ、うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "恩にきるぜ、{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでおまえのまでおごらないとい{n}けないんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪・♪・♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？ケータイ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "あ、クーラのだ。ちょっと待ってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コラ、クーラ！いったいどこで{n}遊んでるのッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "な、なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すげーデカイ声{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ママ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 36,
+   "speaker": "ママ",
+   "box": "dialogue",
+   "jp": "またいつものゲームセンターね？{n}迎えに行くから、待ってなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プッ　ツー　ツー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ママが迎えにって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000784",
+   "addr": "0x000784",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……逃げなきゃ！狂也、{P22}、{n}バイバイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "待てよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L05@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……行っちゃった。{n}いったいクーラの家族って、{n}どーなってんだ？）{H}",
+   "en": ""
+  }
+ ]
+}

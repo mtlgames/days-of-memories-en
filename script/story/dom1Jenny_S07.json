@@ -1,0 +1,366 @@
+{
+ "file": "Script/dom1Jenny_S07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_S07@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？誰だろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヘロ～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "むかえにきたよーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "OROCHiにいこうよ～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またライブですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ザッツライ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "唐突すぎますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モォ、そんなコトいってホントは{n}アタシが来るのまってたんじゃ{n}ないのん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どーゆーことですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ココロのトビラ、たたいてくれるヒ{n}トを待ってるって顔してるわよん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなの待ってませんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "まだまだ自分のコトがわかってない{n}のね～。{P22}はコドモだな～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "いいわん！　今日がムリなら、25日{n}にOROCHiに来なさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、25日？何があるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イーカラ！覚えておいてねん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？誰だろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヘロ～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、また！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "またとはナニよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……。どうしてジェニー先生{n}は、夏休みなのに熱心に俺の部屋{n}に誘いに来たりするんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}を見てるともったいない{n}からよん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もったいない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "満たされた環境なのに、ナニもしよ{n}うとしない。ただ日々をすごして{n}……むかしのアタシみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……むかしのジェニー先生って？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……モォ！　とにかく{P22}は{n}そのままじゃダメなの！{n}変わらないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0006C0",
+   "addr": "0x0006C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "んなムチャクチャな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "少しでも変わりたいって気持ちが{n}あるなら、25日にOROCHiに来る{n}ことねん！ジャーネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_S07@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……むかしのジェニー先生って{n}……。何かが先生を変えたん{n}だろうか？）{H}",
+   "en": ""
+  }
+ ]
+}

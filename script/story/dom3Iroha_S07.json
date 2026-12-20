@@ -1,0 +1,416 @@
+{
+ "file": "Script/dom3Iroha_S07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_S07@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……って、あれ？いないや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こっちの部屋かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "きゃっ！{n}開けちゃダメですよ、旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは、いるなら返事してくれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ごめんなさい、ずっと機を織ってい{n}たので……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "機織りか。{n}ちょっと俺も見てみたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ダメです！{n}旦那様にはお見せできません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしてだよ。{n}見るぐらいいいだろう？{n}邪魔しないから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "でも、でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そんなに見せたくないならいい{n}よ。俺なんかが触れちゃいけない、{n}大事なものなんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そういうわけではありません！{n}……でも、どうしても旦那様には{n}見せられないんです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いろはは隠し事が多いな。{n}家にいないことも多いし、俺って{n}そんなに信用ないかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな！いろはは旦那様を誰より{n}も信じてます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なら隠さなくてもいいじゃないか。{n}俺がこの町にいられるのはいろはの{n}おかげなんだ{H}いろはのこと、{n}もっと知りたいんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "でも、でも、旦那様……ううっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポロポロ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何も泣かなくてもいいだろ？{n}ごめん、俺が悪かったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ごめんなさい、旦那様。{n}ごめんなさい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……いったい何があるって{n}いうんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィー、キィー、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピィーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？やけに騒がしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ、旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……。そんな大きな鳥と{n}たわむれて何してるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ごめんなさい、こちらにママハハが{n}来ませんでしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピィーッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あ、やっぱり。{n}{P22}さんの家で遊んでたんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0007D4",
+   "addr": "0x0007D4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "まぁ、あなたのご主人様ですか。{n}ママハハさん、楽しかったです。{n}また遊びに来てください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ふふ、ママハハと遊んでくれてあり{n}がとう。それでは失礼します。{n}行くよ、ママハハッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いろは、鷹と遊んでたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい？どうかされましたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_S07@00093C",
+   "addr": "0x00093C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……普通、人間が鳥と遊ぶか？{n}でも、ナコルルもママハハと{n}会話するし……）{H}（これがこの町の人間の常識か？）{H}",
+   "en": ""
+  }
+ ]
+}

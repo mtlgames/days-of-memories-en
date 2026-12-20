@@ -1,0 +1,446 @@
+{
+ "file": "Script/dom1Kaido_O0727_0.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kaido_O0727_0@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんか……熱っぽいな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まずい……。{n}起き上がれない……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……キュウ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ……これはやばい……{n}人を呼ぶ気力もないし……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（誰か……助けて……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……氷枕？誰か来てくれたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "熱もすっかり引いている。{n}誰が看病してくれたんだろう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ようやくお目覚めか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？ま、まさかこの声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんてザマだ、まったく。{n}オレ様が様子をみにきてなかったら{n}どうなっていたことか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂。お前が俺の看病を……？{n}信じられん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あ？人をバカにしてんのか？{n}テメーのことは{n}いけ好かねぇけどよ、{H}目の前に死にそうな奴が{n}いたら助けるのが人の道って{n}もんだろうが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂に人の道をさとされた！{n}信じられないことばかりだな、{n}今日は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "もう少し感謝してもらいたいぜ。{n}お前のために5日もムダに{n}しちまったんだからなぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ちょっと待て{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さっき、5日って言ったよな？{n}今日は何日だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "熱でよくわかってねぇみたいだな。{n}今日は31日だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺の貴重な夏休みが5日間も{n}パーに……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}……。ま、まあ元気だせよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "優しいんだな、海堂。{n}俺、今までお前のことを{n}誤解していたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おいおい。やめろよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はこの夏、女の子を追いかけ{n}まわしてばかりだった{H}いつの間にか……大切な何かを{n}見失っていたのかもしれない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂。俺、8月いっぱい使って{n}修行の旅に出るよ{H}心身ともに鍛えなおして、自分の{n}ことを見つめなおしたいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "お、おい。無茶すんな。{n}お前、まだ病み上がりなんだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは。心配するな、もう全快バリバ{n}リだ。ほーらっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0007E4",
+   "addr": "0x0007E4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "待ちやがれ{P11}！ハア、ハア{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした海堂ー！{n}俺を捕まえてみろよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "て、てめえーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハア……ハア……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハア……ハア……待ちやがれー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは。なんだか楽しいな、海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000954",
+   "addr": "0x000954",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ふ、ふざけやがって……！{n}ハア……ハア……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見ろ、夕日が海に沈んでゆく。{n}あの水平線の向こうまで、{n}競走だっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "の……望むところだーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000A04",
+   "addr": "0x000A04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フフ……フフフ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ハハハ……ハハ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000A44",
+   "addr": "0x000A44",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺達の夏は、まだまだこれからだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "全エンディングコンプリート{n}しやがったな！{H}さすがはオレ様のライバルだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kaido_O0727_0@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "おめでとー！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "file": "Script/dom3Mikoto_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L09@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "オゥ！やっと会えたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？お客さんかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ワシはずっとアンタを{n}見とった……。ワシの嫁御に{n}なってくれや、オゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よ、よめご！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホゥ、ワラワを嫁にのぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "オゥ！こう間近で見ると、{n}お月さんのように美しいのう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホォウ、面白いことを言うわえ。{n}だがおしゃべりはここまでじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "オゥ、何かいつもと違うのう……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "男。ワラワが好きなら……。{n}{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "黙って死にや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、危ない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00027C_0",
+   "addr": "0x00027C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "男をかばう",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00027C_1",
+   "addr": "0x00027C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "命を止める",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴウゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "グワッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グゥ……ッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "なんじゃあ、オマエは？{n}突然出て来て、ワシの恋路の{n}邪魔をしに来たか？オゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと言っている場合じゃ{n}ないですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホウ！{n}誰かと思えば{P22}ではないか。{n}わざわざ殺されに来たかえ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ならば、そこの男と共に死ねぃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴウゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわあっ！{n}早く、逃げましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "オゥゥ……俺の花嫁が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "駄目だ！命さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴゥゥ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "クッ……、{P22}、ソナタ、{n}ワラワの邪魔をしに来たのかえ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん！自分を取り戻して！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "小賢しいことを。{n}ならばソナタから先に{n}始末してくれようぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "オゥ、突然出て来て、{n}なんじゃオマエは！？{n}ワシの花嫁から離れんか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと言ってる{n}場合じゃないですよ！{n}早く逃げてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "オゥ！なんだと、若造がっ！{n}オマエこそ去りやがれっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴウゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあああ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "い……いやあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}様……だめ……！{n}や・め・て……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "はやく……逃げて……あああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "……。{n}そういうことかい。ならばワシは{n}身を引くしかなさそうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 156,
+   "speaker": "隻眼の男",
+   "box": "dialogue",
+   "jp": "あばよ、月下の花嫁。{n}いい夢だったぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L09@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……誰だったんだろう、{n}いったい）{H}",
+   "en": ""
+  }
+ ]
+}

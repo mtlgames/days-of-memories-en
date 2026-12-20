@@ -1,0 +1,304 @@
+{
+ "file": "Script/dom1Kula_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日は思いきり遊ぶとするか。{n}ん？あれは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "こんなのいらない！きえちゃえ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……クーラだ。またひとりで{n}ゲームに熱中してるみたいだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ア、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あぁ。楽しそうに遊んでるな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "つまんない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "つまんないから対戦相手になって{n}よ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いきなりかよ……ってまぁいいや。{n}どれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "コレコレ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "格闘ゲームか。よし、やるか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "負けないもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキ　ドカ　ドーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う、けっこう強いな、クーラ。{n}どうしよう……本気出しちゃおう{n}かな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000304_0",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "本気で勝つ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000304_1",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "負ける",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "K.O.!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……女の子相手に本気出す{n}なんて、おとなげなかった{n}かな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "じゃ、次はホンキだすね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（………この子も負けず嫌いだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "K.O.!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや～、クーラは強いなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………。ちゃんとホンキ出さない{n}と怒るよ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんでわざと負けたってわか{n}るんだ？この子……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "おーいクーラ、欲しがってたぬいぐ{n}るみ、やっとゲットできたぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ、この声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……って、なんで{P11}がいんだ！{n}消えろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂もいたのか……。はいはい、{n}消えればいいんだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L01@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "またやろうね、{P22}！{H}",
+   "en": ""
+  }
+ ]
+}

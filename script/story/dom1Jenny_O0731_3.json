@@ -1,0 +1,610 @@
+{
+ "file": "Script/dom1Jenny_O0731_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0731_3@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと、ちょっとすいません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "な、なんだ君は。今は本番前の{n}リハーサル中だ。勝手にステージに{n}上がられたら困るんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その本番自体がなくなるかどーかの{n}大問題なんです！ちょっと演奏さ{n}せてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "はぁ？何を言ってるんだ君は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "おい、{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "何してやがる！勝ち目がない{n}からって血迷ったか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂、いいところに！ちょっと{n}この人たちを抑えておいてくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "アァ？どーゆーことだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "説明してるひまはないんだが、とに{n}かく、いま俺達が演奏しないと大変{n}なことになるんだよ！{H}少しの間だけ手をかしてくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……どーやら錯乱してるってワケ{n}じゃないみてーだな。ヨシ、{n}面白そうだから手伝ってやるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 25,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "ちょっ、君まで何のマネだ。わっぷ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}！やるなら早くやれ！オレ{n}様のきまぐれは長くねーぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 183,
+   "speaker": "メンバー",
+   "box": "dialogue",
+   "jp": "電話がつながったぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、リーダー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "…………パパ、勝手に家を飛び{n}出してゴメンなさい。{n}でも、アタシ後悔してない{H}だって日本に来て音楽に{n}出会えたもの。{n}仲間と出会えたもの{H}アタシやっとイキガイを{n}みつけたのよ{H}……その証拠をいま聴かせて{n}あげる。……いくわよーん、{n}ミンナーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 32,
+   "speaker": "リーリンナイツ",
+   "box": "dialogue",
+   "jp": "オーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "1、",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "2、",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "1、",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "2、",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "3、",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "4、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ビバ、リーリンナーーーイツ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}、“ローリングサンダー”！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000764_0",
+   "addr": "0x000764",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "F#m7 G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000764_1",
+   "addr": "0x000764",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "C#m7 G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000764_2",
+   "addr": "0x000764",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "C#m7 A#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000764_3",
+   "addr": "0x000764",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "F#m7 A#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00080C",
+   "addr": "0x00080C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフー！“クレイジーイワン”！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00084C_0",
+   "addr": "0x00084C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "F#m7 G#m7 A#m7-5",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00084C_1",
+   "addr": "0x00084C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "G#m7 G#m7 G#m7-5",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00084C_2",
+   "addr": "0x00084C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "G#m7 C#m7 A#m7-5",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00084C_3",
+   "addr": "0x00084C",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "G#m7 G#m7 A#m7-5",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00092C",
+   "addr": "0x00092C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000940",
+   "addr": "0x000940",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ハイホ～！おつぎは“メニメニ{n}トーピードゥ”！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00097C_0",
+   "addr": "0x00097C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "AM7 G#m7 B C#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00097C_1",
+   "addr": "0x00097C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "AM7 C#m7 B C#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00097C_2",
+   "addr": "0x00097C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "AM7 C#m7 B G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@00097C_3",
+   "addr": "0x00097C",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "AM7 G#m7 B G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000A20",
+   "addr": "0x000A20",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000A68",
+   "addr": "0x000A68",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ラスト、いっくわよ～ん！{n}“アンニュイ・マドモアゼル”！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000AB0_0",
+   "addr": "0x000AB0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "AM7 G#m7 F#m7 B G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000AB0_1",
+   "addr": "0x000AB0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "AM7 C#m7 C#m7 B G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000AB0_2",
+   "addr": "0x000AB0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "AM7 C#m7 F#m7 B C#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000AB0_3",
+   "addr": "0x000AB0",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "AM7 C#m7 F#m7 B G#m7",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000BA4",
+   "addr": "0x000BA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪～♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}サイコー！アタシいま{n}すっごくキモチイ～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000C00",
+   "addr": "0x000C00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、俺もだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0731_3@000C1C",
+   "addr": "0x000C1C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪♪♪♪……{H}",
+   "en": ""
+  }
+ ]
+}

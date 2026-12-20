@@ -1,0 +1,374 @@
+{
+ "file": "Script/dom2Hotaru_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パン☆",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お誕生日おめでとう、おにーちゃん{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クラッカー……。{n}うわ、すごいごちそうじゃないか{H}これ、ぜんぶほたるがつくったのか{n}？……うれしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "エヘ、がんばったんだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "21歳か……。昨日まではお兄ちゃん{n}と4つしか違わなかったのに、今日{n}からまた5つ離れちゃうんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バカだな。年の差なんて永遠に{n}縮まらないだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そうだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ、お兄ちゃんのドンカン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もういいよ。{n}お兄ちゃん、ケーキ食べよう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。どれどれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000328_0",
+   "addr": "0x000328",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "とってもおいしいよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000328_1",
+   "addr": "0x000328",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ちょっと甘すぎるかな",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "と、とってもおいしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ほんとう？無理してない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなことないよ。ほたるが{n}一生懸命つくってくれたのに、{H}おいしくないわけないだろ？{n}もぐもぐ。もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……うぐっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ！無理しないで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無理なんかじゃないって！{n}僕が好きで食べてるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ、こんな豪勢なプレゼント{n}されたら、僕もお返ししないとな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる、今度の日曜に{n}海にでも行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ほんとう！？いいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。約束だ。{n}でも人がいっぱいかもしれないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "じゃあ、朝から行こうよ！{n}早い時間ならきっと少ないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00064C",
+   "addr": "0x00064C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるがちゃんと起こして{n}くれるなら、朝から行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "やったぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな……。{n}ちょっと甘すぎるかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そっか……。ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやいや、これくらい大丈夫だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、ほたるも食べろよ。{n}僕ひとりじゃ食べきれないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L09@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん！今日は、ふたりっきりで{n}お祝いだもんね？{H}",
+   "en": ""
+  }
+ ]
+}

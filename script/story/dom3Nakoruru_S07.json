@@ -1,0 +1,446 @@
+{
+ "file": "Script/dom3Nakoruru_S07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_S07@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ヤバイ、激ヤバだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "このままでは、{n}妖精さんにキラワレテシマウ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何だ、{n}この肉まんみたいな男は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 130,
+   "speaker": "肉まん男",
+   "box": "dialogue",
+   "jp": "しっ！失敬だぞ、オマエ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル、どうしたの？{n}しまったって顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "えっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 130,
+   "speaker": "肉まん男",
+   "box": "dialogue",
+   "jp": "妖精さん！よかった、やっと{n}見つけた！妖精さんは僕のモノ、{n}僕だけのモノ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……わたしのことを妖精と言って、{n}後をついてくるんです。{n}悪い人ではないんですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "むむ……すとぉかぁというやつか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 130,
+   "speaker": "肉まん男",
+   "box": "dialogue",
+   "jp": "お前、失礼だぞ～！{H}僕は聖なる森の番人なんだ！{n}妖精さんを守るのが仕事なんだぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "残念だな、肉まん君。{n}ナコルルは俺が守るから、{n}あきらめて帰りなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え……{P22}さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 130,
+   "speaker": "肉まん男",
+   "box": "dialogue",
+   "jp": "あ～、なんてこと！{n}お前、妖精さんの肩を離せ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "離した方がいい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "いえ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 130,
+   "speaker": "肉まん男",
+   "box": "dialogue",
+   "jp": "しょ～っく！そんなバカな～！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ……行ったか。{n}何だったんだあいつ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……暑いですからね、最近{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルルの顔が赤いのも、{n}暑いからかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "もう、{P22}さん、いじわるですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……貴様を、殺ス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "面白ぇ、かかってきやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガキーンッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれは、{n}覇王丸さんと牙神幻十郎！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "やめてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あのふたりを{n}止めるつもりか！？無茶だ！！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "貴様……邪魔をするなら、斬る！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、危ないっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ヒュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "えいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ぬ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0007D4",
+   "addr": "0x0007D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（と、止めた？{n}あの牙神幻十郎の剣を……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "女の身で俺の剣を止めるか……{n}面白い。{n}楽しみはとっておくとしよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……ふぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@0008BC",
+   "addr": "0x0008BC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ちっ、{n}いいところを邪魔されちまったなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "もう！{n}争いはいけませんよ、覇王丸さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "わ、わかったわかった。{n}なるべく気をつけるよ。{n}じゃあな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_S07@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（覇王丸さんや牙神幻十郎と対等に{n}渡り合えるなんて……ナコルルって{n}、とんでもない女の子だな）{H}",
+   "en": ""
+  }
+ ]
+}

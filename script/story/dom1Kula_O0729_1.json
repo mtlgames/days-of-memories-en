@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom1Kula_O0729_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0729_1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ワーイ！次はアレ！あのゲーム{n}やろーよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あー、ハイハイ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "キャハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……クーラ、楽しんでるみたいで{n}良かった{H}最近落ち込んでたからな。{n}やっぱりクーラは笑顔がいいや）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "チクショー、やられた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "キャハハ！狂也よわーい！ネェ、{n}{P22}もやろーよぉ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@00019C_0",
+   "addr": "0x00019C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "見てるだけでいい",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@00019C_1",
+   "addr": "0x00019C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ヨーシ、どれだ？",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺は見てるだけでいいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（クーラの笑顔見てるだけで、{n}なんだか落ち着くや）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "エー、{P22}つまんなーい。{n}もぅ帰るー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……こ、このワガママさえ{n}なけりゃ、メチャクチャ{n}可愛いのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ヨーシ、どれだ？負けないぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "コレコレ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "モー、狂也も{P22}もよわーい。{n}つまんなーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0729_1@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……もう少ししとやかさがあれ{n}ば、メチャクチャ可愛いんだけ{n}ど……）{H}",
+   "en": ""
+  }
+ ]
+}

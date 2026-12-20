@@ -1,0 +1,804 @@
+{
+ "file": "Script/dom1Leona_O0730_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_O0730_3@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピピピピ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんで俺、こんな時間に目覚{n}ましセットしたんだろ？{n}もう夜じゃないか{H}まあ夏休みだし、一日くらい{n}こんな日があってもいいか{n}……グゥ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだよ……寝かせてくれ{n}よ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、わかったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ……どうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん……手紙？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "父からよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "父って、レオナの親父さん？{n}読んでもいいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なになに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "（“レオナ、元気でやっているか？{n}{P11}君におかしなことをされて{n}いないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "本当に心配だ”……なんだこれ？{n}“あまり時間がないので、手短に用{n}件だけ伝える{H}私は、レオナの決断を受け止める{n}と言った{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "しかし、{P11}君のことはまた{n}べつの話だ{H}もしお前が彼と共に生きてい{n}きたいと願うのであれば、私はそれ{n}を否定するつもりはない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "しかし、だ。かわいいひとり娘を、{n}そこらの青二才に預けるわけにはい{n}かない{H}よって、明日の夕方、{P11}君に{n}試験を受けてもらおうと思う”）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだそれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……親バカなのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "親バカっていうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "（“試験の方法はいたってシンプル{n}だ。私が出す問題に、彼が答える。{n}それだけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "なるべく、{P11}君がレオナの{n}ことをどれだけ思っているかを{H}量れる問題を用意するつもり{n}だ”）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ごめんなさい……少し、ヘンなとこ{n}ろがある人なの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなんだ……。少し、ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……断ってくれていいのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "迷惑だと、思うから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ、もっと自分に自信を持て{n}よ。それから、俺のことも信じろ。{n}迷惑だなんて思うわけないだろ？{H}この勝負、正々堂々と受けて{n}立ってやる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "{P11}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "けど、親父さんどんな問題を用意す{n}るつもりだろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "さあ……ただ、父の情報収集能力は{n}危険よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000840",
+   "addr": "0x000840",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "き、危険なんだ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000864",
+   "addr": "0x000864",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "おそらく、ワタシたちのことはすべ{n}てわかってると思って間違いない{n}わ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0008BC",
+   "addr": "0x0008BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すべてわかってるなら、試験をする{n}必要ないんじゃないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "少し、ヘンなところがある人なの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000930",
+   "addr": "0x000930",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "少し、ね。まあいいよ。それに合格{n}さえすれば、俺たちのこと認めてく{n}れるってことなんだからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……がんばって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、もう帰るのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ええ、手紙を渡したかっただけだか{n}ら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000A44_0",
+   "addr": "0x000A44",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "見送る",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000A44_1",
+   "addr": "0x000A44",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "引き止める",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000A74",
+   "addr": "0x000A74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、気をつけて帰れよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000A9C",
+   "addr": "0x000A9C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000AC8",
+   "addr": "0x000AC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よーし、俺も明日までがんばって{n}勉強だ！……って言っても、なん{n}の勉強すればいいんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000B48",
+   "addr": "0x000B48",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "それじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000B64",
+   "addr": "0x000B64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待った。せっかく来{n}たんだし、ちょっとしゃべっていか{n}ないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000BCC",
+   "addr": "0x000BCC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……ええ、いいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000BEC",
+   "addr": "0x000BEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "帰りがてら、河川敷でも歩こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000C18",
+   "addr": "0x000C18",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000C6C",
+   "addr": "0x000C6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そろそろ夏も本番だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000C90",
+   "addr": "0x000C90",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000CA8",
+   "addr": "0x000CA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あのさ……なんで俺のシャツ、{n}つまんでるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000CF4",
+   "addr": "0x000CF4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000D08",
+   "addr": "0x000D08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "手つないだらいいじゃん。ほら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000D40",
+   "addr": "0x000D40",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000D58",
+   "addr": "0x000D58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ、顔が赤いぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000D7C",
+   "addr": "0x000D7C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……夕陽のせいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000D9C",
+   "addr": "0x000D9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……もう陽は落ちたけど。{n}まあいいや。あのさ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000DE0",
+   "addr": "0x000DE0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000DF4",
+   "addr": "0x000DF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだ、血を見るのは怖いか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000E28",
+   "addr": "0x000E28",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……どうしてそんなことを聞くの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000E58",
+   "addr": "0x000E58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん。でも、レオナが血を怖がる{n}のは、ひとりぼっちになるのが怖い{n}から……だろ？{H}だったらもう、その心配は{n}しなくてもいいんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000EF0",
+   "addr": "0x000EF0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000F04",
+   "addr": "0x000F04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺が、ずっとそばにいるからさ{n}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000F44",
+   "addr": "0x000F44",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000F5C",
+   "addr": "0x000F5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "河川敷ついたし、ちょっと休憩{n}しよっか。座ろうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@000FCC",
+   "addr": "0x000FCC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……このまま時間が止まればいいっ{n}て思うのって、変かな……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001018",
+   "addr": "0x001018",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ううん……ワタシも、そう思ってた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001048",
+   "addr": "0x001048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、レオナはひとりにはならない{n}から{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@00107C",
+   "addr": "0x00107C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001094",
+   "addr": "0x001094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "このまま時間が止まらなくても、{n}ずっと……そばにいるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0010DC",
+   "addr": "0x0010DC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@0010F4",
+   "addr": "0x0010F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "明日、俺がんばるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001118",
+   "addr": "0x001118",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001130",
+   "addr": "0x001130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001144",
+   "addr": "0x001144",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0730_3@001164",
+   "addr": "0x001164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（絶対に、ハイデルンさんの試験に{n}合格してみせるぞ！）{H}",
+   "en": ""
+  }
+ ]
+}

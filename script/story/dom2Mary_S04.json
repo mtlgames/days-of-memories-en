@@ -1,0 +1,346 @@
+{
+ "file": "Script/dom2Mary_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_S04@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……こんにちは、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あ、{P22}クン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "お友だち？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、はい。友だちっていうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン、その人は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こちらはマリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "{P11}君にはいろいろ{n}お世話になってるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "いろいろ、お世話……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう、いろいろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだ、この緊迫感は？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……フフ、かわいいお友だちで{n}うらやましいわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それじゃ、私はこれで失礼するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、ちょっと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "もう、{P22}クン！{n}なんなのあの人！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、なにって言われてもなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（僕にもよくわからないんだよな、{n}マリーさんって）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさんだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、となり、いいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……Ｈｉ、空いてるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだか元気ないですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう？{n}ちょっと考え事をしてただけよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……じっとカクテルを見つめて、{n}なに考えてたんだろ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そういえば、マリーさんって{n}いつも同じカクテル飲んでますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "よく見てるわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いや、きれいなブルーの{n}カクテルだから、印象的で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "きれい……か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そうね、思い出なら、{n}きれいに笑えるでしょうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……なんでもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S04@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんかまずいこと{n}聞いちゃったのかな……）{H}",
+   "en": ""
+  }
+ ]
+}

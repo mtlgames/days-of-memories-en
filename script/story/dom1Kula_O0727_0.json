@@ -1,0 +1,594 @@
+{
+ "file": "Script/dom1Kula_O0727_0.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0727_0@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふう。……ものすごく早く起きてし{n}まった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "携帯が点滅してる……。留守電？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "アテナです。{P22}、昨日は{n}励ましてくれてありがとう……{H}そうそう、色々なスケジュール、{n}ちょっとだけ延期してもらう{n}ことにしました{H}今月末くらいまで、自分の好きなこ{n}とさせてもらえるみたい。たまには{n}息抜きしないとね。じゃ、また！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "心配かけてごめんね、{P22}君。{n}でも、もう気にしないでほしいの{H}自分で悩んで、自分で決めたことだ{n}から……{H}荷物の整理や何やらで、何週間かは{n}そっちのアパートにいれそうです{H}今度もし顔を合わせるときは、いつ{n}も通りの{P22}君でいてね{H}私も……私も、いつもの、お隣のお{n}姉さんでいるから。約束よ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "こんばんは、ユリです。{n}こないだは楽しかったね～！{H}あれから、帰ったらイタリアから{n}お兄ちゃんのお友達が来ててね。{n}月末までは遊ぶ時間、{n}減っちゃうかも{H}でも、これからも道場には遊びにき{n}てね！おやすみなさ～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "キングです。{P11}くん、昨夜の{n}メール、読ませてもらったよ。{n}……私のことは気にしなくていい{H}君には今、もっと大事なことが{n}あるんだから{H}昨日みせてくれた気合があれば、何{n}があっても大丈夫だと思うよ。また{n}お店にもおいで。じゃあ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "藤堂です。先輩！　会からの手紙{n}が来ておりまして、大会は来月に延{n}期することになったそうです{H}決着が延びてしまうのは口惜しいで{n}すがさらなる鍛錬を積むには絶好の{n}機会ですね{H}これを機に私もさらなる奥義を{n}会得しようと思うので、月末までは{n}個人練習としましょう。では！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ジェニーよん☆……{P22}、{n}ゴメンッ！{H}今度のコンテストはメンバーの{n}人数制限があるのを忘れてたわん{H}ちょ～っとスタートは遅れるけど、{n}{P22}とのセッションは来月から{n}にするね！じゃ～ね～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "レオナです。さっきは思わせぶりな{n}態度で……ごめんなさい{H}父と口論になってしまって……{n}少し、興奮していたの{H}もう大丈夫だから、忘れて。{n}それじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000830",
+   "addr": "0x000830",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……。これでよかったんだよ{n}な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000884",
+   "addr": "0x000884",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、あと、俺に残っている問題{n}は……ひとつだけだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@00092C",
+   "addr": "0x00092C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000954",
+   "addr": "0x000954",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ほんとにそこにクーラがいるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000984",
+   "addr": "0x000984",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "間違いない！北の工場って言って{n}たんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "でも、なんでンなトコに……。{n}そんなにも兄貴が大事なの{n}かよ、アイツ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "兄貴想いなのはいーけど、あのまま{n}じゃクーラまで不良に染まっちまう{n}ぜ……それはぜったい止めないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000A88",
+   "addr": "0x000A88",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ！クーラにそんなコトさせら{n}れねぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000AC0",
+   "addr": "0x000AC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000AD4",
+   "addr": "0x000AD4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "どーせグレるなら、オレのトコに来{n}りゃいーのによ！なんでも教えて{n}やるっつーのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おい、工場ってあれじゃねーか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　そうだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000BF4",
+   "addr": "0x000BF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラ、どこだ！出てこいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000C20",
+   "addr": "0x000C20",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000C38",
+   "addr": "0x000C38",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000C64",
+   "addr": "0x000C64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000C7C",
+   "addr": "0x000C7C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "狂也もいっしょだ。どーしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000CA8",
+   "addr": "0x000CA8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "どーしたじゃねーよ。迎えに来たん{n}だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000CE0",
+   "addr": "0x000CE0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "むかえ？なんで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでって……こんなとこにいたら{n}ダメだろ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000D48",
+   "addr": "0x000D48",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "どーして？楽しいのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000D70",
+   "addr": "0x000D70",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "楽しくねーだろ、こんな工場！{n}こっちに来いよ！もっと楽しいトコ{n}連れてってやるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000DDC",
+   "addr": "0x000DDC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ヤだ。お兄ちゃんといると、{n}クーラどこでもたのしーもん。{n}ココでイイヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000E30",
+   "addr": "0x000E30",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "クーラ……（がっくり）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000E54",
+   "addr": "0x000E54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、ここにいると危ない目にもあ{n}うぞ！いいのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "お兄ちゃんが守ってくれるもん。{n}ダイジョーブだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000EE4_0",
+   "addr": "0x000EE4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そんなに兄貴がいーのかよ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000EE4_1",
+   "addr": "0x000EE4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺だって守れるよ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに兄貴がいーのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000F60",
+   "addr": "0x000F60",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000F70",
+   "addr": "0x000F70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いい加減、兄貴から卒業しろよ！{n}子供じゃねーんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000FC0",
+   "addr": "0x000FC0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@000FF0",
+   "addr": "0x000FF0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001008",
+   "addr": "0x001008",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001024",
+   "addr": "0x001024",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "キライ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001038",
+   "addr": "0x001038",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ガーン！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001060",
+   "addr": "0x001060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺にだってクーラくらい守れるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001090",
+   "addr": "0x001090",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0010A0",
+   "addr": "0x0010A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから……別に兄貴じゃなくてもい{n}いだろ？そんなとこにいないで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0010FC",
+   "addr": "0x0010FC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001114",
+   "addr": "0x001114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001138",
+   "addr": "0x001138",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "バカじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@001158",
+   "addr": "0x001158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@00117C",
+   "addr": "0x00117C",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "んだよ、朝っぱらからうるせぇなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0011AC",
+   "addr": "0x0011AC",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_0@0011E0",
+   "addr": "0x0011E0",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "おまえら……昨日の奴か{H}",
+   "en": ""
+  }
+ ]
+}

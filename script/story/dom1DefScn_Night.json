@@ -1,0 +1,36 @@
+{
+ "file": "Script/dom1DefScn_Night.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1DefScn_Night@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さてと。部屋でひと息ついたら眠く{n}なってきたな……。よし、寝るか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Night@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Night@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……グウ……グウ{H}",
+   "en": ""
+  }
+ ]
+}

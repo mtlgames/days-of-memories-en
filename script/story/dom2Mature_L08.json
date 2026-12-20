@@ -1,0 +1,214 @@
+{
+ "file": "Script/dom2Mature_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L08@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "こんにちは、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マ、マチュアさん。{n}どうしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "無粋なことを聞くのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "デートのお誘いに決まってるでしょ{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "デ、デート！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私じゃ不服かしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@00018C_0",
+   "addr": "0x00018C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "とんでもない、行きます",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@00018C_1",
+   "addr": "0x00018C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "光栄ですが、行けません",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すぐに支度しますから、{n}少しだけ待っててください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ちゃんと海に行く準備をするのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！う、海ですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "夏といえば海。普遍の真理よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すみません、今日はこれから用事が{n}あるんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私の誘いを断るというのね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほんとに用事があるんですよ！{n}申し訳ないと思ってますって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "こんな機会は一生にそう何度も{n}あることじゃないのに……{n}まったく、使えない男ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L08@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（え、えらい言われようだな……）{H}",
+   "en": ""
+  }
+ ]
+}

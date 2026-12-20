@@ -1,0 +1,404 @@
+{
+ "file": "Script/dom2Shizuku_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_L05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ゴホッ！ゴホッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ？急に頭が{n}ぼうっとして……）{H}（ま、まいったな……夜の{n}プールのせいで、{n}風邪ひいちゃったみたいだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0000D8_0",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "家で養生する",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0000D8_1",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "薬を買う",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんな日に限ってほたるは{n}いないし……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うぅ……頭がクラクラする）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（だ、誰だ……こんなときに）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "み、巳沢さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ど、どうしたの{P11}くん、{n}ひどい顔色じゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん……ちょっと、{n}風邪ひいちゃったみた、い……で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと、{P11}くん！{n}しっかりして！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんかいいにおいがする）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、気がついた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん？……なにしてるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "これはね、巳沢雫特製雑炊。{n}元気出るよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいにおいだね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか、そうしてると新婚さん{n}みたいだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "な、なに言ってんの、もう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごくきれいだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……本のさし絵みたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ね、熱がまだ下がってないみたいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ほら、まだ横になってないと{n}ダメだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんと……きれいだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょうどあそこに薬局があるな……{n}すいませーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ。{n}どういったご用件で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "風邪に効く薬を……ゴホッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "ではこの秘薬・竜丸をどうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、秘薬とかじゃなくて{n}市販品で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "いえ、これが効果てきめんで{n}ございますので。どうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴクッゴクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L05@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あれ……ほんとに治った？{H}",
+   "en": ""
+  }
+ ]
+}

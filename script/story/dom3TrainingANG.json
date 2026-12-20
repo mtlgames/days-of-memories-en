@@ -1,0 +1,686 @@
+{
+ "file": "Script/dom3TrainingANG.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3TrainingANG@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、のんびり歩くには楽しい町{n}だ。ずっといてもいいくらいだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、すいませ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なっ！まさかこの展開は！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "貴様、俺の背中が{n}そんなに好きか……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、滅相も！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "そのフ抜けた顔……{n}斬らずにはおれんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱりぃ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあぁぁぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？　ここは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "起きられましたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な……黒装束の人……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "はい、黒子です。傷はちゃんと{n}縫っておきましたので、ご安心を。{n}では、仕事中ですので{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……俺、無事なのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ま、また会ってしまった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "散れッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐえぇぇぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "また斬られたんですか？{n}流した血も無駄にしませんから、{n}ご安心を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんでこの人ばかり……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "カスが、邪魔だ、失せろッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どあぁぁぁ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "斬られるのが好きな人ですねぇ。{n}ついでに盲腸も切っておきました。{n}ご安心を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もう、俺は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "そのまま寝ていろッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どえぇぇぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "そろそろ限界ですよ？{n}輸血もしておきました。ご安心を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "もう殺ス！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0008A4",
+   "addr": "0x0008A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "このまま続けては死んでしまいます{n}よ？とりあえず内臓も足しておき{n}ましたので、ご安静に{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000990",
+   "addr": "0x000990",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うあああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@0009FC",
+   "addr": "0x0009FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……ほぅ。俺に斬りかかるとは面白{n}い。しかし、やわすぎるわッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000A5C",
+   "addr": "0x000A5C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "一つ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000A7C",
+   "addr": "0x000A7C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "二つ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000A9C",
+   "addr": "0x000A9C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "三つ、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000AC8",
+   "addr": "0x000AC8",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "猪鹿蝶ッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああああ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "フンッ……くだらんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000B64",
+   "addr": "0x000B64",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "もう、どうなっても知りませんよ？{n}これ以上は、私たちの蘇生術を持っ{n}てしても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000BF4",
+   "addr": "0x000BF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう我慢の限界だ！うあああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000C38",
+   "addr": "0x000C38",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000C70",
+   "addr": "0x000C70",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000C84",
+   "addr": "0x000C84",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……ほぅ。まだ俺に斬りかかるか。{n}貴様ごときにやれるかッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000CCC",
+   "addr": "0x000CCC",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "一つ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000CEC",
+   "addr": "0x000CEC",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "二つ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000D0C",
+   "addr": "0x000D0C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "三つ、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000D20",
+   "addr": "0x000D20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でぇぇえいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000D54",
+   "addr": "0x000D54",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000D78",
+   "addr": "0x000D78",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ちっ！　……貴様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000D98",
+   "addr": "0x000D98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ……いつも斬られると{n}思ったら大間違いだぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000DF4",
+   "addr": "0x000DF4",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……面白い。{n}俺の刀をはじき返したのは、{n}あの男以外に貴様が初めてだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000E48",
+   "addr": "0x000E48",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "なかなか骨のある奴だ……{n}ついてこい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingANG@000E7C",
+   "addr": "0x000E7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……？{H}",
+   "en": ""
+  }
+ ]
+}

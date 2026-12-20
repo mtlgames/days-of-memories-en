@@ -1,0 +1,446 @@
+{
+ "file": "Script/dom1Kula_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_S04@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、クーラ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ア、{P22}だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……めずらしいな。{n}クーラがイリュージョンで{n}イチゴパフェ食べてるなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "グーゼンだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "前から思ってたけど、クーラみたい{n}にちっちゃい子がそーゆー服を着て{n}ると、お人形さんみたいで可愛いな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラはちっちゃくないよ！身長{n}だって169センチあるんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっ！！そうかぁ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "身体測定のとき、背伸びしたからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ズルじゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラはもうオトナだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……。ここにもお兄ちゃんを探しに{n}来たのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂から聞いたよ。俺達と同い年の{n}兄貴がいるんだってな。フダ付きの{n}ワルで家を飛び出したんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}にカンケーないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "関係ないことないよ。お兄ちゃんを{n}探すために、海堂みたいな不良に{n}くっついてるんだろ、クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……別に隠すことないよ。お兄ちゃ{n}ん想いでスゴイじゃないか。{n}えらいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なでなで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "どうしたんだ、{P11}君。{n}可愛い妹さんができたみたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん、からかわないでくださ{n}いよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}！メロンソーダ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（これじゃほんとに子守だよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}だ。もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またイチゴパフェか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "オイシーよ。{P22}も食べる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はパフェはいいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "お誉めにあずかり光栄だが、{n}あまり食べ過ぎると太っちゃうぞ、{n}お嬢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うるさいなぁ、クーラは太ったりし{n}ないもん。ママみたいに怒らない{n}で！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "マ、ママ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……クーラのママって、恐いの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん、すっごくうるさい。学校ちゃ{n}んと行きなさいとか、勉強しなさい{n}とか、手を洗いなさいとか、{H}お兄ちゃんみたいになったら{n}ダメとか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お兄ちゃんみたいに……か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……でも、ママのことはキライじゃ{n}ないよ。いつもクーラのこと大事に{n}してくれるもん{H}お兄ちゃんも、クーラのこと{n}大事にしてくれたけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@0009F8",
+   "addr": "0x0009F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今はそばにいないもんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000A28",
+   "addr": "0x000A28",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラ、お兄ちゃんにきらわれ{n}ちゃったのかも。だから、家に{n}帰ってきてくれないのかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないよ。きっと戻ってく{n}るから、心配するなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000AD4",
+   "addr": "0x000AD4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、まだパフェ残ってるぞ。{n}好きなんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S04@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  }
+ ]
+}

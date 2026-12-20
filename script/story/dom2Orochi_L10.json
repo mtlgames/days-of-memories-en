@@ -1,0 +1,134 @@
+{
+ "file": "Script/dom2Orochi_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L10@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "待っていたわ{P11}君。{n}覚悟はいいわね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@000094_0",
+   "addr": "0x000094",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "はい！",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@000094_1",
+   "addr": "0x000094",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いいえ",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！腹はくくりました！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "では……オロチの遺産に向かう前に{n}、残された時間でできる限りオロチ{n}の伝承について調べてみましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "残された時間？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ。私が調べた限りでは、{n}オロチの長がその血に覚醒すると{n}される日にはまだ数日あるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あと数日……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それまでに、自分たちにでき得る{n}限りの準備をしましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、その……まだです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そう……{n}残された時間はあとわずかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L10@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  }
+ ]
+}

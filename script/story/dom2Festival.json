@@ -1,0 +1,6776 @@
+{
+ "file": "Script/dom2Festival.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Festival@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ？もうこんな時間か……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、今日は夏祭りだね！{n}誰かと行く予定あるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。まあね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ふーん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、そろそろ待ち合わせの{n}時間だから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いってらっしゃ～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、巳沢さん、もう来てる）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、お待たせ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ううん、私もさっき来たところ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン、遅いよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめんごめん……って、{n}時間ピッタリじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ううんっ。30秒は待ったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "秒単位で待たれても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボク、楽しみにしてたんだからっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……その音は、フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわ！お待たせですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待ってないよ。{n}急がなくていいから、ほら立って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はいっ！今日は楽しみですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（えっと……神楽先輩は）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたいた。{n}神楽先輩、すみません、{n}お待たせして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "構わないわ。行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガヤガヤ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アントン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よかった……見つかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "人ごみでは気配を消すクセが{n}あるからかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待ち合わせのときくらいは、{n}気配消さないでください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ＯＫ！さあ、行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "お待たせ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "言い寄ってくる男どもを調教してた{n}ら、思ったより時間を食って{n}しまったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、調教ですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "行くわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（来るかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おまたせ、{P11}くんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000890",
+   "addr": "0x000890",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮！……あ、浴衣っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0008B4",
+   "addr": "0x0008B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ、実家を探してたら{n}出てきたんだ。行こう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（麻宮……ただでさえ有名人なのに{n}こんな可愛い浴衣で……{n}大丈夫かなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、別に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0009A4",
+   "addr": "0x0009A4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そうなんだ。{n}じゃあほたると行こうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0009D8",
+   "addr": "0x0009D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000A50",
+   "addr": "0x000A50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわー、さすがにすごい人の{n}数だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ようこそ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩。すごいですね、{n}大盛況じゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ、我が神楽神社の伝統と、{n}街の有志たちが総力を{n}結集してますからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも大変ですね、神楽先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000B78",
+   "addr": "0x000B78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お祭りを楽しめないんじゃ{n}ないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "みなさんの幸せな笑顔が、{n}私を幸せにしてくれるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000BEC",
+   "addr": "0x000BEC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それに、雰囲気だけでもじゅうぶん{n}に楽しませてもらっているわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000C38",
+   "addr": "0x000C38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "みんなの幸せが自分の幸せ、か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000C64",
+   "addr": "0x000C64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は誰かを幸せにして{n}あげられるのかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000CA4",
+   "addr": "0x000CA4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あなたならだいじょうぶよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000CCC",
+   "addr": "0x000CCC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "まずは、そのおとなりにいる方を{n}笑顔にしてあげてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000D0C",
+   "addr": "0x000D0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、はい！ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000D54",
+   "addr": "0x000D54",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "素敵な人ね、神楽先輩って。{n}憧れちゃうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000D8C",
+   "addr": "0x000D8C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000DC8",
+   "addr": "0x000DC8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんって巫女さんと{n}知り合いなんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000E00",
+   "addr": "0x000E00",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "すっごーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000E1C",
+   "addr": "0x000E1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大学の先輩ってだけだけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000E68",
+   "addr": "0x000E68",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "え、幸せにしてあげるって{n}ボクのこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000E9C",
+   "addr": "0x000E9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰もそうは言ってないだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000EE8",
+   "addr": "0x000EE8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわわわ……。{n}やっぱりちづる先輩は{n}素晴らしい人です～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000F30",
+   "addr": "0x000F30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。頼むから神楽神社に迷惑かけ{n}ないでくれよ、フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000F98",
+   "addr": "0x000F98",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "今の人……スキがなかったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@000FC0",
+   "addr": "0x000FC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなの探さないでください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00100C",
+   "addr": "0x00100C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "敵に塩を送るとは、{n}神楽も味な真似を……。{n}フフ、たっぷり楽しませてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001060",
+   "addr": "0x001060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00109C",
+   "addr": "0x00109C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわー、さすがに{n}すごい人の数だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0010DC",
+   "addr": "0x0010DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩。すごいですね、{n}大盛況じゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001128",
+   "addr": "0x001128",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ、我が神楽神社の伝統と、{n}街の有志たちが総力を結集して{n}ますからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0011A0",
+   "addr": "0x0011A0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あっ、お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0011C0",
+   "addr": "0x0011C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる、クラスの友達と{n}来たんだな、結局{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0011F8",
+   "addr": "0x0011F8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……いいもんっ！ほたる、今日は{n}不良になっちゃうもん！{H}買い食いだっていっぱい{n}しちゃうんだからね！しらないっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001284",
+   "addr": "0x001284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ！……なんだよ、あいつ。{n}なんであんな怒ってるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0012E4",
+   "addr": "0x0012E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "妹さん、よかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001308",
+   "addr": "0x001308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん。いつものことだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001358",
+   "addr": "0x001358",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ほたるに悪いコトしちゃったな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001388",
+   "addr": "0x001388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "3人で来ればよかったかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0013BC",
+   "addr": "0x0013BC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "でも、今日の{P22}クンは{n}『ほたるのお兄ちゃん』じゃ、{n}ないからネ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001430",
+   "addr": "0x001430",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あの！わたし、何かいけないこと{n}でもしたんでしょうか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001478",
+   "addr": "0x001478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……まぁ、{n}反抗期だとでも思ってくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0014D4",
+   "addr": "0x0014D4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "悲しそうな顔をしていたわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0014FC",
+   "addr": "0x0014FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001514",
+   "addr": "0x001514",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "妹さん、大事にしてあげてね……{n}明日から{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001570",
+   "addr": "0x001570",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "仲のいい兄妹ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00158C",
+   "addr": "0x00158C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう少し自立してくれるといいんで{n}すけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0015C4",
+   "addr": "0x0015C4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いつかあの子も旅立つわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001610",
+   "addr": "0x001610",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "兄と妹……禁断の果実ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001634",
+   "addr": "0x001634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに言ってんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00166C",
+   "addr": "0x00166C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "イイ夜をお過ごしで？{P22}ク～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001698",
+   "addr": "0x001698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0016C0",
+   "addr": "0x0016C0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "なぁに？やっぱりボクと来ればよ{n}かったって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0016FC",
+   "addr": "0x0016FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰もそんなこと言ってないぞ。{n}それにキサラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001738",
+   "addr": "0x001738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえ、何人の男を連れて{n}歩いてるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00177C",
+   "addr": "0x00177C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハ！もう夏祭りの誘いを断る{n}のに疲れちゃったからネ、{H}この際ひとまとめにして{n}デートすることにしたんだッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0017F8",
+   "addr": "0x0017F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クラスの男どもを引き連れて……{n}いいご身分だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001834",
+   "addr": "0x001834",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "やっぱり幸せはみんなに分け{n}与えないとネ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00186C",
+   "addr": "0x00186C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0018A0",
+   "addr": "0x0018A0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "強い子だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0018B8",
+   "addr": "0x0018B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0018D8",
+   "addr": "0x0018D8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんは、ダメな子だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001924",
+   "addr": "0x001924",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……お兄ちゃんは、キサラちゃんが{n}なんであんなことするかわかる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001974",
+   "addr": "0x001974",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001988",
+   "addr": "0x001988",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……なんでもない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0019CC",
+   "addr": "0x0019CC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "すごいですね！まるで軍隊のように{n}男性を従えてます！かわいい{n}隊長さんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001A28",
+   "addr": "0x001A28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ある意味、{n}戦場かもしれないな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001A80",
+   "addr": "0x001A80",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ああいう楽しみ方もあるのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001AA8",
+   "addr": "0x001AA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よ、余計なこと覚えないで{n}くださいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001B00",
+   "addr": "0x001B00",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あの中に刺客がいたら……危険ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001B2C",
+   "addr": "0x001B2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "間違いなくいないですから、{n}安心してください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001B8C",
+   "addr": "0x001B8C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "男は量ではなく質よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001BB0",
+   "addr": "0x001BB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんです、いきなり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001BD4",
+   "addr": "0x001BD4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001C10",
+   "addr": "0x001C10",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さ～ん、{n}見てくださーーいっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001C44",
+   "addr": "0x001C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001C64",
+   "addr": "0x001C64",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジャジャーン！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001C84",
+   "addr": "0x001C84",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "これが、科学の髄を凝らして{n}造った、フィオさんの{n}最高傑作ですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001CD4",
+   "addr": "0x001CD4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんじゃこりゃーっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001CF4",
+   "addr": "0x001CF4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "名付けて、{n}メタルスラッグ夏祭りＶｅｒ．！！{H}これで、このお祭りはわたしが{n}いただいたも同然です！{n}ワハハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001D74",
+   "addr": "0x001D74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィ、フィオが高らかに笑ってる…{n}…すごい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001DAC",
+   "addr": "0x001DAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "っていうか、神社で戦車ってアリか{n}よ！バチがあたるぞそんなことし{n}たら！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001E04",
+   "addr": "0x001E04",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "し～ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001E1C",
+   "addr": "0x001E1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、お客さんみんなヒいてる{n}し……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001E50",
+   "addr": "0x001E50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうか、フィオが神楽神社の神様に{n}祟られませんように……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001EBC",
+   "addr": "0x001EBC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "なにと戦うつもりだろうね。{n}{P11}くんといっしょにいる{n}私とかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001F0C",
+   "addr": "0x001F0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに言ってんだか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001F50",
+   "addr": "0x001F50",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんのゼミって、戦車を作る{n}ゼミなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@001F8C",
+   "addr": "0x001F8C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違う！あれは工作部の出し物だ！{n}というか、フィオの個人的{n}趣味だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002004",
+   "addr": "0x002004",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンって、大学であんなコト{n}してるの？チョ～過激☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002048",
+   "addr": "0x002048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は違うぞ！{n}いたって平和な学生だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0020A0",
+   "addr": "0x0020A0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……来年からは事前に出し物をこの{n}目でチェックすることにするわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0020EC",
+   "addr": "0x0020EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですね、それがいいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002140",
+   "addr": "0x002140",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "彼女……危険だわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002160",
+   "addr": "0x002160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、だいじょうぶです！{n}ああ見えて、無害ですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0021C4",
+   "addr": "0x0021C4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "{P11}君……世の中には私でも理解で{n}きないことがあるのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002208",
+   "addr": "0x002208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰も理解できませんって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002238",
+   "addr": "0x002238",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さ～ん、うえええ～んっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002260",
+   "addr": "0x002260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだ？{n}このみっともない泣き声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0022A4",
+   "addr": "0x0022A4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたしの、わたしのレポート{n}がぁぁぁぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0022DC",
+   "addr": "0x0022DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0022F4",
+   "addr": "0x0022F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レポートって……ああそうか、夏祭{n}りの出し物は神楽神社の歴史につい{n}て調べたレポートにしたんだよな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002368",
+   "addr": "0x002368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どれどれ……ってなんだよこれ！{n}いったい何ページあるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0023B4",
+   "addr": "0x0023B4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし凝り性で、調べだしたら{n}とまらなくて……{H}気づいたら訪問販売する百科事典{n}みたいな枚数になって{n}しまったんですぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00243C",
+   "addr": "0x00243C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "で、お客さんは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00245C",
+   "addr": "0x00245C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "し～ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002474",
+   "addr": "0x002474",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "うううっ、誰も、誰もこの努力の{n}結晶を読んでくれないぃぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0024BC",
+   "addr": "0x0024BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、たしかに祭りに来て百科事典を{n}読むやつはいないよな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002504",
+   "addr": "0x002504",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんは、{P22}さんだけは{n}読んでくれますよねっ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002548",
+   "addr": "0x002548",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ご、ごめん、僕、ふたりで{n}回ってるから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002584",
+   "addr": "0x002584",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はううううう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0025A4",
+   "addr": "0x0025A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ、元気出せよ。じゃあなっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0025E8",
+   "addr": "0x0025E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いいの？読んであげなくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002610",
+   "addr": "0x002610",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪いけど時間が惜しいんだ。{n}せっかく巳沢さんと{n}いっしょなんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00266C",
+   "addr": "0x00266C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……ふーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0026A8",
+   "addr": "0x0026A8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "人でにぎわってるのに、{n}あそこだけ無人……かわいそうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0026F0",
+   "addr": "0x0026F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あまりジロジロ見るんじゃないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002740",
+   "addr": "0x002740",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハ！気の毒だから{P22}クン{n}だけでも見てきてあげなヨ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002788",
+   "addr": "0x002788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……{n}見殺しにしてしまった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0027E0",
+   "addr": "0x0027E0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "すごいわね……ゆっくり読ませても{n}らいたいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00281C",
+   "addr": "0x00281C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、今はダメですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002864",
+   "addr": "0x002864",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "すごい情報収集能力ね。{n}パートナーになってくれないかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0028AC",
+   "addr": "0x0028AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そしたらきっと{n}大変だろうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002904",
+   "addr": "0x002904",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あの子の青春はあれで{n}いいのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002938",
+   "addr": "0x002938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕に聞かれても……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002988",
+   "addr": "0x002988",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0029A0",
+   "addr": "0x0029A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この声は……アントンか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0029C8",
+   "addr": "0x0029C8",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "クゥ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0029E0",
+   "addr": "0x0029E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、マリーさんは？{n}あ、あそこか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002A1C",
+   "addr": "0x002A1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんばんは、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002A40",
+   "addr": "0x002A40",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002A5C",
+   "addr": "0x002A5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですね、その浴衣{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002A80",
+   "addr": "0x002A80",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ、試しに着てみたんだけど……{n}なんだか胸元が涼しくて、{n}おかしな感じね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002AD8",
+   "addr": "0x002AD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっとマリーさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002B00",
+   "addr": "0x002B00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなところで胸を{n}覗き込まないで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002B34",
+   "addr": "0x002B34",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あら、失礼{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002B4C",
+   "addr": "0x002B4C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それにしても、とてもにぎやかね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002B78",
+   "addr": "0x002B78",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "小さなお店がたくさんあって、{n}キラキラしてて、{n}花火の中を歩いてるみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002BD0",
+   "addr": "0x002BD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、これが日本のお祭りの{n}醍醐味です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002C08",
+   "addr": "0x002C08",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "これは来年も来ないとね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002C2C",
+   "addr": "0x002C2C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それじゃ、私はこれで失礼するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002C7C",
+   "addr": "0x002C7C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いい目の保養になったわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002CA4",
+   "addr": "0x002CA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "み、巳沢さんの目、笑ってないね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002CF4",
+   "addr": "0x002CF4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……どうせ、ほたるは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002D1C",
+   "addr": "0x002D1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おいおい、なんで暗い顔に{n}なってるんだよ、ほたる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002D80",
+   "addr": "0x002D80",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……フーン、{P22}クンはその{n}胸の人とそーゆー関係なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002DC4",
+   "addr": "0x002DC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どーゆー関係だよ！{n}って言うか、胸の人って言うなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002E2C",
+   "addr": "0x002E2C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わァ！大胆な方ですね！{n}女性の魅力満載です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002E64",
+   "addr": "0x002E64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（フィオも浴衣を着たら{n}あんなこと……おいおい、{n}何を考えてるんだ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002EDC",
+   "addr": "0x002EDC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "楽しんでもらえて、光栄だわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002F04",
+   "addr": "0x002F04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002F40",
+   "addr": "0x002F40",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……私も胸なら負けないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002F68",
+   "addr": "0x002F68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "対抗しないでください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002FB0",
+   "addr": "0x002FB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、金魚すくいだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@002FE4",
+   "addr": "0x002FE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003000",
+   "addr": "0x003000",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あら、{P11}君。{n}とっても残念だけど、今はあなたの{n}相手をしてあげる余裕はないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00305C",
+   "addr": "0x00305C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（い、いつになく楽しそうな笑み…{n}…殺る気だ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00309C",
+   "addr": "0x00309C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシャ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0030B4",
+   "addr": "0x0030B4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あぁ！失敗だわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0030D0",
+   "addr": "0x0030D0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "もう一度よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0030EC",
+   "addr": "0x0030EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003100",
+   "addr": "0x003100",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシャ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003118",
+   "addr": "0x003118",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あぁ！また！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003134",
+   "addr": "0x003134",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "もう一度よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003150",
+   "addr": "0x003150",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003164",
+   "addr": "0x003164",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003178",
+   "addr": "0x003178",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00318C",
+   "addr": "0x00318C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "や、やったわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0031A8",
+   "addr": "0x0031A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おめでとうございます、{n}マチュアさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0031DC",
+   "addr": "0x0031DC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ごめんなさい。{n}今はこの子に夢中なの。{n}もう一度よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003220",
+   "addr": "0x003220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、それじゃマチュアさん、{n}僕らもう行きますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003264",
+   "addr": "0x003264",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あぁ！また失敗！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003284",
+   "addr": "0x003284",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "もう一度よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0032A0",
+   "addr": "0x0032A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（聞いてないし……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0032E8",
+   "addr": "0x0032E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "待ってなくてよかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003310",
+   "addr": "0x003310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "冗談でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00332C",
+   "addr": "0x00332C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフ……さあ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00336C",
+   "addr": "0x00336C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ほたるも金魚すくいしたいっ！{n}お兄ちゃん、取ってくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0033B4",
+   "addr": "0x0033B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁ、どんくさいほたるには{n}無理だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00340C",
+   "addr": "0x00340C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……で、{P22}クンも一緒に{n}釣られたいって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003444",
+   "addr": "0x003444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなわけないだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00348C",
+   "addr": "0x00348C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "フィオさんも負けてられません！{n}金魚すくい、勝負を挑んできます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0034DC",
+   "addr": "0x0034DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やめておいたほうがいい……血を{n}見るよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003534",
+   "addr": "0x003534",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……子どもね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003550",
+   "addr": "0x003550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、たしかに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003590",
+   "addr": "0x003590",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "面白い知り合いね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0035B0",
+   "addr": "0x0035B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと変わった人なんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003608",
+   "addr": "0x003608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巳沢さんだ……ひとりなの{n}かな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003648",
+   "addr": "0x003648",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんばんは、巳沢さん。誰かと待ち{n}合わせ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003680",
+   "addr": "0x003680",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いいえ、ひとりよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0036A0",
+   "addr": "0x0036A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなんだ。にぎやかでいいよ{n}ね、お祭りって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0036EC",
+   "addr": "0x0036EC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんは、ふたりでとても{n}楽しそうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003720",
+   "addr": "0x003720",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん、目が笑ってないよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00374C",
+   "addr": "0x00374C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "生まれつきこういう目なの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003774",
+   "addr": "0x003774",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そっか。{n}それじゃ、僕はそろそろ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0037AC",
+   "addr": "0x0037AC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん、さようなら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0037E4",
+   "addr": "0x0037E4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……もぉ！お兄ちゃんずっと{n}巳沢さんのこと見てる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003824",
+   "addr": "0x003824",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ？そんなことないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00386C",
+   "addr": "0x00386C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……あの人、誰かさんのこと待って{n}たんじゃない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0038AC",
+   "addr": "0x0038AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？誰かって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0038C8",
+   "addr": "0x0038C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "さぁ。ステキなレディにしかわかん{n}ないのかもねッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00392C",
+   "addr": "0x00392C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "雫さん、いつもかっこいいですね！{n}人と群れないところ、尊敬しちゃ{n}います！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003984",
+   "addr": "0x003984",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ひとりでいるのが好き、{n}なのかな……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0039E4",
+   "addr": "0x0039E4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "おひとりで来るなんて、{n}どうしたのかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003A1C",
+   "addr": "0x003A1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さ、さあ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003A5C",
+   "addr": "0x003A5C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "よかったの、彼女？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003A7C",
+   "addr": "0x003A7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いつものことですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003AC8",
+   "addr": "0x003AC8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "若い嫉妬と羨望……素敵ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003AF0",
+   "addr": "0x003AF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003B30",
+   "addr": "0x003B30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神社の外れまで来ちゃった。{n}あっという間だったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003B70",
+   "addr": "0x003B70",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん。もうこんな時間……。{n}祭りも、もう終わりだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003BB0",
+   "addr": "0x003BB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "楽しい時間は、いつも早い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003BD8",
+   "addr": "0x003BD8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうだね。{n}さびしさはいつまでも続くのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003C14",
+   "addr": "0x003C14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003C28",
+   "addr": "0x003C28",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、ごめんね。{n}お祭りの最後にこんなこと言って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003C64",
+   "addr": "0x003C64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんのさびしさは、{n}どうすれば癒えるのかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003CA0",
+   "addr": "0x003CA0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "わからない。{n}……誰かが抱きしめてくれたら、{n}かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003CE0_0",
+   "addr": "0x003CE0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "抱きしめる",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003CE0_1",
+   "addr": "0x003CE0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "誰かって、誰に？",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003D4C",
+   "addr": "0x003D4C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003D60",
+   "addr": "0x003D60",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003D74",
+   "addr": "0x003D74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003D88",
+   "addr": "0x003D88",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003DA8",
+   "addr": "0x003DA8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003DD4",
+   "addr": "0x003DD4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ダメだよ、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003DF4",
+   "addr": "0x003DF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003E08",
+   "addr": "0x003E08",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私、期待しちゃうから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003E2C",
+   "addr": "0x003E2C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ずっと、ずっといっしょにいてくれ{n}るのかな、って期待しちゃうから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003E7C",
+   "addr": "0x003E7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "心配しないで。{n}巳沢さんが望むなら、僕は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003EB8",
+   "addr": "0x003EB8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私、かわいくないよ？{n}すぐ怒るし、わがままだし、{n}ほんとは……すぐ泣くし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003F10",
+   "addr": "0x003F10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ。全部、がまんしなくていい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003F40",
+   "addr": "0x003F40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕にだけは、本当の巳沢雫を見せて{n}ほしいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003F7C",
+   "addr": "0x003F7C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "本当は、怖い子かもしれないよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003FA8",
+   "addr": "0x003FA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "全部、受け止める{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003FD4",
+   "addr": "0x003FD4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "クス……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@003FEC",
+   "addr": "0x003FEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕、なにかおかしなこと言った？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004018",
+   "addr": "0x004018",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ううん。かっこいいな、って思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004048",
+   "addr": "0x004048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004064",
+   "addr": "0x004064",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ありがとう……{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0040AC",
+   "addr": "0x0040AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰かって、誰に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0040CC",
+   "addr": "0x0040CC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0040E0",
+   "addr": "0x0040E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0040F4",
+   "addr": "0x0040F4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……帰ろうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004110",
+   "addr": "0x004110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004150",
+   "addr": "0x004150",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……、ほたる、{n}浴衣着たくなっちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004190",
+   "addr": "0x004190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ゆかた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0041A8",
+   "addr": "0x0041A8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "だって、浴衣を着てる女の子{n}多いんだもん{H}お願い、すぐに戻ってくるから、{n}お家に行って浴衣着てきていーい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004220",
+   "addr": "0x004220",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ここからなら近いから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004244",
+   "addr": "0x004244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかったわかった、待ってるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004288",
+   "addr": "0x004288",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……はぁ、はぁ、お兄ちゃん、{n}お待たせ！",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0042C8",
+   "addr": "0x0042C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "むぎゅうっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0042E0",
+   "addr": "0x0042E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "人ごみで走るなよ。{n}こけたら浴衣が台無しだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00431C",
+   "addr": "0x00431C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "でも……きゃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00433C",
+   "addr": "0x00433C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、危ない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004364",
+   "addr": "0x004364",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004390",
+   "addr": "0x004390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ったく、あわてんぼうだな、{n}ほたるは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0043C4",
+   "addr": "0x0043C4",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0043DC",
+   "addr": "0x0043DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よかったな、浴衣着れて。{n}似合ってるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004410",
+   "addr": "0x004410",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、ありがと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004430",
+   "addr": "0x004430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした？ああ、手をつないでる{n}のが嫌だったんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004470",
+   "addr": "0x004470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、ごめん。{n}もう子どもじゃないもんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0044A8",
+   "addr": "0x0044A8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "えっ、あっ、ぅぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0044CC",
+   "addr": "0x0044CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんだ？真っ赤になって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0044F4_0",
+   "addr": "0x0044F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "たずねる",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0044F4_1",
+   "addr": "0x0044F4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "もう一度手をつなぐ",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004530",
+   "addr": "0x004530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "言いたいことがあるならはっきり{n}言えよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004564",
+   "addr": "0x004564",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ぅぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00457C",
+   "addr": "0x00457C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった、トイレだな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0045A0",
+   "addr": "0x0045A0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ちっ、ちがうよ！もぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0045C4",
+   "addr": "0x0045C4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……お兄ちゃんの、バカ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0045E8",
+   "addr": "0x0045E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004614",
+   "addr": "0x004614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ったく、はっきり言えば{n}いいのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004648",
+   "addr": "0x004648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00465C",
+   "addr": "0x00465C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00466C",
+   "addr": "0x00466C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今だけだぞ？またつまづくかも{n}しれないからな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0046AC",
+   "addr": "0x0046AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……お兄ちゃん、ほっぺた赤ぁい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0046D8",
+   "addr": "0x0046D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バカ、ほたるが赤いから、つられて{n}赤くなっちゃったんだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004720",
+   "addr": "0x004720",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……フフッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004738",
+   "addr": "0x004738",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、ほたるはお兄ちゃん{n}からけっして離れません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004780",
+   "addr": "0x004780",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ったく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0047D4",
+   "addr": "0x0047D4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン、さっきからいろんな{n}女の子に会ってるけど、ボクを{n}見せびらかしてるの？フフッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004838",
+   "addr": "0x004838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違うよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004850",
+   "addr": "0x004850",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "なーんだ。ボクは{P22}クンの{n}コト、みんなに見せびらかしたい{n}けどな～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0048A4",
+   "addr": "0x0048A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0048BC",
+   "addr": "0x0048BC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "だけど、いっぱい回ってちょっと{n}疲れたかな。まだ回る？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004900_0",
+   "addr": "0x004900",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "回る",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004900_1",
+   "addr": "0x004900",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "休む",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004928",
+   "addr": "0x004928",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "せっかくのお祭りだし、{n}もっと見て回ろうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004960",
+   "addr": "0x004960",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "そーお？まーいーけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004984",
+   "addr": "0x004984",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お腹もすいたし……あ、{n}たこ焼き食べよう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0049C8",
+   "addr": "0x0049C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ちょっと！走らないでよ。{n}見失っちゃうじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004A04",
+   "addr": "0x004A04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004A28",
+   "addr": "0x004A28",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "デートで女を置いていくなんて、{n}サイテー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004A78",
+   "addr": "0x004A78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。少し休憩しようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004AA0",
+   "addr": "0x004AA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004AB8",
+   "addr": "0x004AB8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ん？カキ氷？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004AD4",
+   "addr": "0x004AD4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "宇治金時のね。祭りのときはいつも{n}これを食べてたろう？キサラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004B2C",
+   "addr": "0x004B2C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "覚えてたんだ……{P22}クン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004B54",
+   "addr": "0x004B54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "付き合い長いからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004B80",
+   "addr": "0x004B80",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フフッ、じゃあご褒美に、はい、{n}あ～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004BB4",
+   "addr": "0x004BB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぐっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004BC8",
+   "addr": "0x004BC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……もぐもぐ。{n}突然やるなよ、恥ずかしいなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004C1C",
+   "addr": "0x004C1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ところでフィオ、ずっと神社で{n}いじってた、とっておきのアレは{n}どうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004C84",
+   "addr": "0x004C84",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ふふふ……。{n}もちろんですよ{P22}さん！{n}そのお言葉、待ってましたぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004CD8",
+   "addr": "0x004CD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ、いつになく強気なフィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004D04",
+   "addr": "0x004D04",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "じゃじゃーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004D2C",
+   "addr": "0x004D2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ……なんだこれ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004D50",
+   "addr": "0x004D50",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "メタルスラッグ、夏祭りＶｅｒ．で{n}す！！コレで子どもたちの視線も{n}釘づけですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004DB0",
+   "addr": "0x004DB0",
+   "op": 0,
+   "speaker_id": 89,
+   "speaker": "子ども",
+   "box": "dialogue",
+   "jp": "わー！戦車や～ん☆戦車や～ん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004DDC",
+   "addr": "0x004DDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほんとだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004DFC",
+   "addr": "0x004DFC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタンッ！　ガガガガ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004E20",
+   "addr": "0x004E20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な～んか様子がおかしいな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004E4C",
+   "addr": "0x004E4C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "きゃー！とまらないですー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004E74",
+   "addr": "0x004E74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004E98",
+   "addr": "0x004E98",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004ED0",
+   "addr": "0x004ED0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004EE4",
+   "addr": "0x004EE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004EFC",
+   "addr": "0x004EFC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ごめんなさいですぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004F20",
+   "addr": "0x004F20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……うん。{n}まぁ、誰もケガしないでよかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004F5C",
+   "addr": "0x004F5C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はいぃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004F74_0",
+   "addr": "0x004F74",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "次があるよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004F74_1",
+   "addr": "0x004F74",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "反省しなよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004FA8",
+   "addr": "0x004FA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "次がんばればいいじゃないか。{n}落ち込むなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@004FEC",
+   "addr": "0x004FEC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005008",
+   "addr": "0x005008",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオといると、{n}退屈しなくて楽しいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00503C",
+   "addr": "0x00503C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これだけじゃなくて、{n}また遊びに行こうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005074",
+   "addr": "0x005074",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "え、えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005090",
+   "addr": "0x005090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0050A4",
+   "addr": "0x0050A4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そそそ、そんなわけないです！{n}光栄ですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0050DC",
+   "addr": "0x0050DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ明日、{n}繁華街で待ち合わせでいいかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005124",
+   "addr": "0x005124",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "うれしいです！{n}フィオさん、感激ですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005180",
+   "addr": "0x005180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "少しは反省しないとダメだぞ？{n}もう、あまり無茶な発明は{n}しないことだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0051D4",
+   "addr": "0x0051D4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そ、そうですね。ごめんなさい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005228",
+   "addr": "0x005228",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "とても楽しかったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005248",
+   "addr": "0x005248",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "でも、なにかもうひとつくらい思い{n}出がほしいわね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00528C",
+   "addr": "0x00528C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（思い出……{n}どんなのがいいのかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0052C0_0",
+   "addr": "0x0052C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ロマンティックに",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0052C0_1",
+   "addr": "0x0052C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ビューティフルに",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005300",
+   "addr": "0x005300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと待っててください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005334",
+   "addr": "0x005334",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005354",
+   "addr": "0x005354",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005370",
+   "addr": "0x005370",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005398",
+   "addr": "0x005398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ、す、すみません、{n}お待たせしました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0053D4",
+   "addr": "0x0053D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これ、縁日で買ったやつですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00540C",
+   "addr": "0x00540C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}くん、これ……指輪じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005438",
+   "addr": "0x005438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "思い出に残るのは、やっぱ品物かな{n}って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00547C",
+   "addr": "0x00547C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ダメよ、簡単にこんなものを{n}女の人に渡したら。{n}祭りだからって浮かれすぎ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0054D4",
+   "addr": "0x0054D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すいません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0054FC",
+   "addr": "0x0054FC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……いちおうもらっておくけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005528",
+   "addr": "0x005528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いちおうって……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005564",
+   "addr": "0x005564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっと待っててください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00558C",
+   "addr": "0x00558C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0055AC",
+   "addr": "0x0055AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0055C8",
+   "addr": "0x0055C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0055F0",
+   "addr": "0x0055F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ、す、すみません、{n}お待たせしました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00562C",
+   "addr": "0x00562C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行きましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005648",
+   "addr": "0x005648",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005674",
+   "addr": "0x005674",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "どういうこと？こんな人気のない{n}場所に連れてきて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0056B8",
+   "addr": "0x0056B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、これ。線香花火です。{n}やっぱり、祭りのシメは{n}花火でしょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005714",
+   "addr": "0x005714",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "クス……おかしな人ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005738",
+   "addr": "0x005738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、火をつけますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00575C",
+   "addr": "0x00575C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005770",
+   "addr": "0x005770",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、神楽先輩？反対です。{n}そっちは手に持つほうですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0057C4",
+   "addr": "0x0057C4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あ、そ、そうだったわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0057E8",
+   "addr": "0x0057E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "つけますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005800",
+   "addr": "0x005800",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005814",
+   "addr": "0x005814",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチパチ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005830",
+   "addr": "0x005830",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……きれい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005848",
+   "addr": "0x005848",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの……思い出になりました？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005878",
+   "addr": "0x005878",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ。{n}最高に素敵な思い出になったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0058AC",
+   "addr": "0x0058AC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0058F4",
+   "addr": "0x0058F4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "素晴らしいわね、{n}日本のサマーフェスティバル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005930",
+   "addr": "0x005930",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マリーさん、{n}やり残したことはないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005968",
+   "addr": "0x005968",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "うーん、そうね……さっきの金魚す{n}くいというのを私もやってみたいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0059B8",
+   "addr": "0x0059B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました、行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005A1C",
+   "addr": "0x005A1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、どうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005A38",
+   "addr": "0x005A38",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "これですくえばいいわけね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005A60",
+   "addr": "0x005A60",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "案外簡単そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005A7C",
+   "addr": "0x005A7C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005A90",
+   "addr": "0x005A90",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシャ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005AA8",
+   "addr": "0x005AA8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005ABC",
+   "addr": "0x005ABC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、もう一度{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005AD8",
+   "addr": "0x005AD8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005AEC",
+   "addr": "0x005AEC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005B00",
+   "addr": "0x005B00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシャ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005B18",
+   "addr": "0x005B18",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005B38",
+   "addr": "0x005B38",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005B5C",
+   "addr": "0x005B5C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "アントン、静かにして！{n}気が散るわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005B8C",
+   "addr": "0x005B8C",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "クゥ～ン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005BA8",
+   "addr": "0x005BA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、マリーさん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005BCC",
+   "addr": "0x005BCC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005BE0",
+   "addr": "0x005BE0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシャ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005BF8",
+   "addr": "0x005BF8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005C0C",
+   "addr": "0x005C0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005C20",
+   "addr": "0x005C20",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "やってみせてちょうだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005C44",
+   "addr": "0x005C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005C58",
+   "addr": "0x005C58",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "このゲームがインチキじゃない{n}ことを、私に証明して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005C98",
+   "addr": "0x005C98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005CB8_0",
+   "addr": "0x005CB8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "狙いを定めて一発必中",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005CB8_1",
+   "addr": "0x005CB8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "慎重に狙って計画的に",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005D00",
+   "addr": "0x005D00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴクッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005D18",
+   "addr": "0x005D18",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005D2C",
+   "addr": "0x005D2C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005D40",
+   "addr": "0x005D40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、やった！取れました！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005D74",
+   "addr": "0x005D74",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005D98",
+   "addr": "0x005D98",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……やるわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005DB4",
+   "addr": "0x005DB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よかった……なんとか日本人の{n}面目を保ったぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E0C",
+   "addr": "0x005E0C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴクッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E24",
+   "addr": "0x005E24",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E38",
+   "addr": "0x005E38",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E4C",
+   "addr": "0x005E4C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E60",
+   "addr": "0x005E60",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E74",
+   "addr": "0x005E74",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ペシャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005E88",
+   "addr": "0x005E88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "む、無理ですよ。{n}マリーさんにできないのに、{n}僕にできるわけないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005EE8",
+   "addr": "0x005EE8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フゥ……。私はもう行くわ。{n}まだ仕事が残ってるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005F28",
+   "addr": "0x005F28",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "今日はありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005F6C",
+   "addr": "0x005F6C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あぁ、素敵よ……！{n}どれもすばらしいわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005FA4",
+   "addr": "0x005FA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（え、えらいテンションだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@005FD0",
+   "addr": "0x005FD0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ゾクゾクするわ……あなたもわかる{n}でしょ、この……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006010_0",
+   "addr": "0x006010",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "高揚感ですね！",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006010_1",
+   "addr": "0x006010",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "緊張感ですね！",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00604C",
+   "addr": "0x00604C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "高揚感ですね！{n}お祭りって、独特の空気が{n}ありますもんね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006094",
+   "addr": "0x006094",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフフ、さすが私の教え子ねぇ、{n}よくわかってるじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0060D8",
+   "addr": "0x0060D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、僕は教え子ってわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006108",
+   "addr": "0x006108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "というか、マチュアさんは{n}秘書でしょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00613C",
+   "addr": "0x00613C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "さあ、次は射的よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00615C",
+   "addr": "0x00615C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私のハートを打ち抜いて{n}ごらんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006190",
+   "addr": "0x006190",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そうすれば、{n}今夜の私は……あなたのモノよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0061C8",
+   "addr": "0x0061C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それってどういう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0061F0",
+   "addr": "0x0061F0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ウフフ……ダメな子ねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00622C",
+   "addr": "0x00622C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "緊張感ですね！{n}お祭りって、独特の空気が{n}ありますもんね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006280",
+   "addr": "0x006280",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "緊張感？{n}それを言うなら高揚感でしょ？{n}ダメな子ねぇ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0062C8",
+   "addr": "0x0062C8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "まったくだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006304",
+   "addr": "0x006304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バ、バイスさん！いつの間に……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006334",
+   "addr": "0x006334",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "バイス、この子どうしようかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006360",
+   "addr": "0x006360",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "再教育の必要があるな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006390",
+   "addr": "0x006390",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そうね、お仕置きが必要ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0063B8",
+   "addr": "0x0063B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガシッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0063CC",
+   "addr": "0x0063CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルズルズル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0063EC",
+   "addr": "0x0063EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょ、ちょっと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006410",
+   "addr": "0x006410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわー！誰か助けてぇ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006468",
+   "addr": "0x006468",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うわー……今年もにぎやかだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006494",
+   "addr": "0x006494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこから回ろうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0064B4",
+   "addr": "0x0064B4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あの……。{n}あなたもしかして、{n}麻宮アテナさんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006504",
+   "addr": "0x006504",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006514",
+   "addr": "0x006514",
+   "op": 0,
+   "speaker_id": 90,
+   "speaker": "ファン",
+   "box": "dialogue",
+   "jp": "やはり！麻宮さんと会えるとは{n}光栄ですね。{n}サインをいただけますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006568",
+   "addr": "0x006568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱりファンに見つかったか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006598_0",
+   "addr": "0x006598",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サインを拒む",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006598_1",
+   "addr": "0x006598",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "アテナに任せる",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0065D4",
+   "addr": "0x0065D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すみません、{n}ちょっと今日は勘弁してください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006610",
+   "addr": "0x006610",
+   "op": 0,
+   "speaker_id": 90,
+   "speaker": "ファン",
+   "box": "dialogue",
+   "jp": "今日は？この日をどれだけ待った{n}と思うんです！苦情は受け付けま{n}せんよ。お引き取り下さい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006678",
+   "addr": "0x006678",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、今日は彼女の休日……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0066B0",
+   "addr": "0x0066B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "いいよ、{P11}くん。ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0066DC",
+   "addr": "0x0066DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006708",
+   "addr": "0x006708",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "いつも応援ありがとうございます。{n}どこにサインすればいいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006758",
+   "addr": "0x006758",
+   "op": 0,
+   "speaker_id": 90,
+   "speaker": "ファン",
+   "box": "dialogue",
+   "jp": "はい！では、この手帳に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006780",
+   "addr": "0x006780",
+   "op": 0,
+   "speaker_id": 86,
+   "speaker": "祭り客１",
+   "box": "dialogue",
+   "jp": "えっ、あれ本物の麻宮アテナなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0067B0",
+   "addr": "0x0067B0",
+   "op": 0,
+   "speaker_id": 87,
+   "speaker": "祭り客２",
+   "box": "dialogue",
+   "jp": "ほんとだ！{n}あの、アタシもお願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0067E8",
+   "addr": "0x0067E8",
+   "op": 0,
+   "speaker_id": 88,
+   "speaker": "祭り客３",
+   "box": "dialogue",
+   "jp": "俺も俺も！{n}おーい、お前らちょっと来いよ！{n}アテナちゃんがいるぞー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006854",
+   "addr": "0x006854",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（……夏祭りは大混乱に{n}見舞われた……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00688C",
+   "addr": "0x00688C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（ひっきりなしにサインや握手を{n}求められて……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0068CC",
+   "addr": "0x0068CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "（それでも、麻宮の笑顔は崩れな{n}かった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00692C",
+   "addr": "0x00692C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "店じまいしているところも{n}ちらほら……。{n}ほとんど祭り、終わっちゃったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006990",
+   "addr": "0x006990",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ごめんね、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0069B4",
+   "addr": "0x0069B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0069CC",
+   "addr": "0x0069CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "やっぱり、わたしなんかがお祭りに{n}来ちゃダメだったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006A10",
+   "addr": "0x006A10",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんにも迷惑かけちゃった。{n}……帰るね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006A4C",
+   "addr": "0x006A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006A64_0",
+   "addr": "0x006A64",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "手をにぎる",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006A64_1",
+   "addr": "0x006A64",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "抱きしめる",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006AA4",
+   "addr": "0x006AA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006AD0",
+   "addr": "0x006AD0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006AE8",
+   "addr": "0x006AE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕のことは気にしないで。{n}ほら、まだ開いている店も{n}あるんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006B38",
+   "addr": "0x006B38",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006B4C",
+   "addr": "0x006B4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "回ろう？まだ、祭りは終わってな{n}い。ゆっくり楽しんでいこうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006B98",
+   "addr": "0x006B98",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006BF0",
+   "addr": "0x006BF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "待って、麻宮！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006C0C",
+   "addr": "0x006C0C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もういいの！{n}わたしがいたら、また……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006C40",
+   "addr": "0x006C40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うるさいなぁっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006C68",
+   "addr": "0x006C68",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガバッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006C94",
+   "addr": "0x006C94",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "！　……{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006CB4",
+   "addr": "0x006CB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと言うなよ、僕、麻宮と来{n}たかったんだから。麻宮といっしょ{n}に来れて、うれしいんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006D24",
+   "addr": "0x006D24",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006D3C",
+   "addr": "0x006D3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これくらい平気だよ。{n}僕、ぜんぜん強くないけど、{n}麻宮のためなら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006D90",
+   "addr": "0x006D90",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006DB0",
+   "addr": "0x006DB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006DC8",
+   "addr": "0x006DC8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……でも、今日だけじゃ{n}ないでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006DFC",
+   "addr": "0x006DFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006E10",
+   "addr": "0x006E10",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "こんな目にあうの、{n}今日だけじゃないでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006E4C",
+   "addr": "0x006E4C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "昨日の夜、マネージャーが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006E84_0",
+   "addr": "0x006E84",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "気にしないで",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006E84_1",
+   "addr": "0x006E84",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "知らないよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006EBC",
+   "addr": "0x006EBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕のことは気にしないで。{n}ほら、まだ開いている店も{n}あるんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006F0C",
+   "addr": "0x006F0C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006F20",
+   "addr": "0x006F20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "回ろう？{n}まだ、祭りは終わってない。{n}ゆっくり楽しんでいこうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006F6C",
+   "addr": "0x006F6C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006FAC",
+   "addr": "0x006FAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……知らないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006FD4",
+   "addr": "0x006FD4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "えっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@006FE8",
+   "addr": "0x006FE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなの知らないよ。会ってないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007024",
+   "addr": "0x007024",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007050",
+   "addr": "0x007050",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007064",
+   "addr": "0x007064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007078",
+   "addr": "0x007078",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P11}くんの、バカ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0070A8",
+   "addr": "0x0070A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポカ、",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0070C8",
+   "addr": "0x0070C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0070E8",
+   "addr": "0x0070E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよ麻宮{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007108",
+   "addr": "0x007108",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんのバカバカバカ！{n}そんなことしたら、わたし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00714C",
+   "addr": "0x00714C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたし、また会っちゃうよ？{n}{P11}くんに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007184",
+   "addr": "0x007184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00719C",
+   "addr": "0x00719C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんと会うの、{n}ガマンできないよ？{n}それでもいいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0071E4",
+   "addr": "0x0071E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……僕が嫌だって言うと思う？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00721C",
+   "addr": "0x00721C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……もう、今度の火曜日、{n}{P11}くんの部屋に行っちゃうかも{n}しれないよ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007274",
+   "addr": "0x007274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00728C",
+   "addr": "0x00728C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0072A0",
+   "addr": "0x0072A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "回ろう？{n}まだ、祭りは終わってない。{n}ゆっくり楽しんでいこうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0072EC",
+   "addr": "0x0072EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0073D4",
+   "addr": "0x0073D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふう。夏祭りもあっという間に終わ{n}りか。なんだかんだで楽しかった、{n}かな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007490",
+   "addr": "0x007490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あっという間に昼過ぎだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0074CC",
+   "addr": "0x0074CC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、今日は夏祭りだね！{n}誰かと行く予定あるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007510",
+   "addr": "0x007510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。巳沢さんと行くことにしたん{n}だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007550",
+   "addr": "0x007550",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ふーん。最近モテモテだね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007578",
+   "addr": "0x007578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "茶化すなよ。じゃ、そろそろ待ち合{n}わせの時間だから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0075B8",
+   "addr": "0x0075B8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いってらっしゃ～い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007608",
+   "addr": "0x007608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そろそろ待ち合わせの時間{n}だよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007658",
+   "addr": "0x007658",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "PLLLLL……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007684",
+   "addr": "0x007684",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もしもし？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00769C",
+   "addr": "0x00769C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くん？巳沢だけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0076C0",
+   "addr": "0x0076C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん、どうしたの？{n}まさかトラブルに巻き込まれたり{n}とか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00770C",
+   "addr": "0x00770C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん……ちょっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00772C",
+   "addr": "0x00772C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたの！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007748",
+   "addr": "0x007748",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……イリュージョンがすごく{n}忙しくて、まだしばらく{n}抜けられそうにないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0077A0",
+   "addr": "0x0077A0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ほんとに申し訳ないんだけど、{n}今日はキャンセルさせて。{n}ほんとにごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0077F4",
+   "addr": "0x0077F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなんだ……。あ、でも、そ{n}れだったら巳沢さんの仕事が終わる{n}まで待ってるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007854",
+   "addr": "0x007854",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "でも……すごく遅くなるかもしれな{n}いよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00788C",
+   "addr": "0x00788C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "せっかくのお祭りだし、それじゃ{n}{P11}くんに悪いよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0078CC",
+   "addr": "0x0078CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、僕はひとりでブラブラ祭り{n}を見て回っとくから、神楽神社で{n}合流しよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007928",
+   "addr": "0x007928",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いいの、ほんとに？他の女の子に{n}誘われたりしてるんじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007974",
+   "addr": "0x007974",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "してないよ。巳沢さんだけだって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0079A0",
+   "addr": "0x0079A0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……じゃあ、信じちゃう。なるべく{n}早く行くから、待っててね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0079E8",
+   "addr": "0x0079E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、わかった。それじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007A10",
+   "addr": "0x007A10",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "また後で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007A34",
+   "addr": "0x007A34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007A48",
+   "addr": "0x007A48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う～ん……{n}ひとりで夏祭りか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007A94",
+   "addr": "0x007A94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわぁ、すごい賑わいだな。{n}でもひとりで来てる人なんて{n}ほとんどいないなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007AF0",
+   "addr": "0x007AF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うぅ……{n}ちょっと孤独を感じる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007B24",
+   "addr": "0x007B24",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}クン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007B48",
+   "addr": "0x007B48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、キサラ……って、お前何人男を{n}連れてるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007B88",
+   "addr": "0x007B88",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハ、みんながボクと夏祭りに行{n}きたいって言うから、みんなでいっ{n}しょに来たんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007BEC",
+   "addr": "0x007BEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、そう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007C08",
+   "addr": "0x007C08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（この人たち……{n}それでいいのかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007C3C",
+   "addr": "0x007C3C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あれ、{P22}クンはひとりなの？{n}しょうがないなぁ、キミも{n}いっしょに連れて行ってあげよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007CA0",
+   "addr": "0x007CA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……男たちの視線が痛い。{n}これ以上ライバルが増えることを{n}断固拒否する視線だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007D08",
+   "addr": "0x007D08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぼ、僕はいいよ。{n}巳沢さんを待ってるんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007D4C",
+   "addr": "0x007D4C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "巳沢？ふーん、ボクよりその女の{n}ほうがいいんだ？勝手にすれば{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007D98",
+   "addr": "0x007D98",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "みんな、行こう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007DB8",
+   "addr": "0x007DB8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "オーッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007DD0",
+   "addr": "0x007DD0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゾロゾロ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007DF8",
+   "addr": "0x007DF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、何人連れてるんだよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007E30",
+   "addr": "0x007E30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うーん、巳沢さん遅いなぁ。{n}やっぱり間に合わないのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007E7C",
+   "addr": "0x007E7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？あれは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007EC0",
+   "addr": "0x007EC0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……なの？では……するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007EE8",
+   "addr": "0x007EE8",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "社とシェルミーは……だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007F10",
+   "addr": "0x007F10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（秘書ズのふたり……と、{n}いっしょにいるのは……誰だ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007F70",
+   "addr": "0x007F70",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "俺たちの……全員……消しておこう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007FA0",
+   "addr": "0x007FA0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ここの神主は……よね。だから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@007FD0",
+   "addr": "0x007FD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、怖そう……やっぱり類は友を{n}呼ぶんだなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00804C",
+   "addr": "0x00804C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あぁ……もうそろそろ祭りも終わ{n}りだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0080A0",
+   "addr": "0x0080A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "PLLLLL{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0080C8",
+   "addr": "0x0080C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もしもし、巳沢さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0080EC",
+   "addr": "0x0080EC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめんね、{P11}くん。お待たせ。{n}やっとイリュージョン{n}抜けられたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008140",
+   "addr": "0x008140",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "でももう夏祭り終わっちゃうよね…{n}…どこに行けばいい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008184",
+   "addr": "0x008184",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな……神社の裏手にでも行っ{n}て、ゆっくりしようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0081C8",
+   "addr": "0x0081C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんも仕事で疲れただろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0081F4",
+   "addr": "0x0081F4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}くん。{n}それじゃ、15分後に神社の裏手で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00823C",
+   "addr": "0x00823C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008250",
+   "addr": "0x008250",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008264",
+   "addr": "0x008264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よかった、なんとか会えそうだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0082A0",
+   "addr": "0x0082A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、まだ来てないのかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0082CC",
+   "addr": "0x0082CC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "お待たせ……{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008308",
+   "addr": "0x008308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さ……ん。きれいだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008330",
+   "addr": "0x008330",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008348",
+   "addr": "0x008348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまった！浴衣で来るとは{n}思ってなかったから、つい恥ずかし{n}い本音を……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0083A8",
+   "addr": "0x0083A8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ありがとう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0083C4",
+   "addr": "0x0083C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0083DC",
+   "addr": "0x0083DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、大変だったね、仕事のほう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008408",
+   "addr": "0x008408",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん。夏祭りのせいか、{n}客足が途絶えなくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008440",
+   "addr": "0x008440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "祭りを見れなかったのは残念だった{n}ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008478",
+   "addr": "0x008478",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いいの、こうして{P11}くんに{n}会えたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0084B0",
+   "addr": "0x0084B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "このまま時間が止まればいいのにな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0084E0",
+   "addr": "0x0084E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0084F4",
+   "addr": "0x0084F4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "時間が止まれば、私は今のままの{n}私でいられるし、{P11}くんは{n}ずっとここにいてくれる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008554",
+   "addr": "0x008554",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "誰かに傷つけられることも、{n}傷つけることもない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008594",
+   "addr": "0x008594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0085B0",
+   "addr": "0x0085B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "この浴衣の柄、かわいいでしょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0085DC",
+   "addr": "0x0085DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、はばたく蝶だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008600",
+   "addr": "0x008600",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "地上から大空を夢見たイモムシが、{n}やがてサナギになって……いつか夢{n}見た大空を舞う蝶になるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00866C",
+   "addr": "0x00866C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "でも私は蝶になれないサナギ{H}大空を飛ぶことを夢見ながら、{n}閉じこもって殻を破れない{n}サナギのまま……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0086E0",
+   "addr": "0x0086E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どうしたの、巳沢さん？{n}なんか変だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008718",
+   "addr": "0x008718",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめんね。冷たいの。{n}心が冷たい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008764",
+   "addr": "0x008764",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008778",
+   "addr": "0x008778",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@00878C",
+   "addr": "0x00878C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕のぬくもりじゃ足りないだろうけ{n}ど、少しだけならあたためてあげら{n}れるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0087E4",
+   "addr": "0x0087E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……少しだけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008800",
+   "addr": "0x008800",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、その……巳沢さんが{n}いいなら、きっと、ずっと、{H}もっと、あたためてあげられると{n}思うけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008870",
+   "addr": "0x008870",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "きっと、ずっと、もっと……か。{n}いいね、それ。そう思ってもらえ{n}たら、私しあわせだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0088D8",
+   "addr": "0x0088D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "時間は止められないけど、{n}ぬくもりはあげられるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008918",
+   "addr": "0x008918",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "怖いよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008930",
+   "addr": "0x008930",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008944",
+   "addr": "0x008944",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんがぬくもりをくれた{n}から……それがなくなるのが、{n}怖い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008990",
+   "addr": "0x008990",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それを失ったとき、{n}自分がどうなってしまうのか怖い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@0089D0",
+   "addr": "0x0089D0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんに永遠を求めてしまう{n}自分が、怖い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008A0C",
+   "addr": "0x008A0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぼ、僕は……永遠は約束できないけ{n}ど……今のこのぬくもりだけは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008A68",
+   "addr": "0x008A68",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008A7C",
+   "addr": "0x008A7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008AAC",
+   "addr": "0x008AAC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "今だけならいらない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008AD0",
+   "addr": "0x008AD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待って、{n}僕はそんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008B04",
+   "addr": "0x008B04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巳沢さん……さっきまで僕の胸の{n}中にいたのに……どこに隠れてるん{n}だ！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008B60",
+   "addr": "0x008B60",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私は、私を永遠に必要としてくれる{n}人がほしいの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008BA0",
+   "addr": "0x008BA0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ずっとそばでだいじょうぶだよって{n}言ってくれる人がほしいの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008BEC",
+   "addr": "0x008BEC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "刹那のぬくもりじゃサナギは孵らな{n}いんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008C28",
+   "addr": "0x008C28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008C40",
+   "addr": "0x008C40",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうして謝るの？{P11}くんはなに{n}も悪いことしてないじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008C88",
+   "addr": "0x008C88",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうして謝ったりするのよ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008CB4",
+   "addr": "0x008CB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん……僕は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008CD8",
+   "addr": "0x008CD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008CF0",
+   "addr": "0x008CF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……巳沢さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008D0C",
+   "addr": "0x008D0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこに行ったんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008D3C",
+   "addr": "0x008D3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……待ってよ。{n}もう少しちゃんと君を護れる{n}自信がついたら、{H}手を離したりしないから……{n}もう少しだけ待ってくれよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008DC0",
+   "addr": "0x008DC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今の僕の手じゃ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008DFC",
+   "addr": "0x008DFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただいま……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008E24",
+   "addr": "0x008E24",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お帰り、お兄ちゃん！巳沢さんと{n}のデート、楽しかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008E68",
+   "addr": "0x008E68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごめん、今は話したくない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008EA0",
+   "addr": "0x008EA0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008EBC",
+   "addr": "0x008EBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめんな、ほたる。{n}ちょっと、ひとりにしてくれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Festival@008F08",
+   "addr": "0x008F08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（巳沢さん……僕はどうしたら{n}よかったんだよ……）{H}",
+   "en": ""
+  }
+ ]
+}

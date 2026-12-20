@@ -1,0 +1,456 @@
+{
+ "file": "Script/dom2Orochi_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、やっぱり我が家が{n}一番落ち着くなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ファ～……眠い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グゥ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "収穫なし、か。{n}想像以上に厄介な仕事ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ねばつくような空気……{n}日本の夏ってこういうところが{n}苦手だわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フゥ……そろそろ姿を見せたら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "グルルル……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ウフフ、気づいてたの、{n}私たちのこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "さすがは凄腕のエージェントって{n}ところか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "私になんの用？{n}ただのファンとも思えないけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "アハハハ、ずいぶんと余裕ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ずばり言うとね、あなた邪魔なのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "鼻の良すぎる犬には、このへんで{n}退場してもらおうかと思ってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あなたたちにできるのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "ナメた口きくじゃねぇか。{n}できないかどうか、試してみやがれ{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｃｏｍｅ ｏｎ，Ｂｏｙ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "いっちまいなぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ、",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカァッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "この程度なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "チッ！ナメんじゃねぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バチバチッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "グッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "（で、電撃……！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ウフフ、背中ががら空きよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "誰が手を貸せっつったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "なに言ってるのよ。{n}苦戦してたくせに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "だ、誰が苦戦だ！{n}遊んでただけだろうがよぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "おとなしく寝てろぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "もういいじゃない。{n}それより、さっさと運びましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "チッ、わかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "うるせぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0007D4",
+   "addr": "0x0007D4",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "キャイーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "あらあら、容赦ないわねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "うっとうしいんだよ、{n}キャンキャンと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "さ、早く行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L01@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 93,
+   "speaker": "社",
+   "box": "dialogue",
+   "jp": "おう{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom1Athena_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L10@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ。どうしたんだよ、そんな{n}顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……わたし、みんなといっしょに{n}清嶺学園を卒業したい。{n}{P22}たちと離れたくない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういうことだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……わたし、9月から東京に行かな{n}いといけないかもしれないの{H}マネージャーに、東京でアイドル{n}活動に専念しようって言われて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "どうしよう、{P22}！{n}このまま、東京に行かないと{n}いけないのかな！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0002C8_0",
+   "addr": "0x0002C8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "アテナはもうアイドルなんだから",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0002C8_1",
+   "addr": "0x0002C8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "離れても気持ちは通じるだろ？",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……アテナはもう立派なアイドルな{n}んだから、そんな子供みたいなわが{n}まま、言えないだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "東京に呼ばれるなんて、すごいこと{n}じゃないか。喜んで行けよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……そうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "離れても応援してるよ。周りの心が{n}わかるアテナなら、大丈夫だって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……うん。{P22}、ありがとう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……たとえ東京に行っちゃっても、{n}俺とアテナの気持ちは通じてる{n}だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "会えなくても、ひとりぼっちじゃな{n}いよ。アテナなら、俺が今どんな{n}気持ちかわかるはずだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夢だったんだろ。東京に行って、{n}アイドルとして思いきりがんばって{n}こいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L10@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}……ありがとう！{n}{P22}に会ったら、不安が{n}ふきとんじゃった！{H}",
+   "en": ""
+  }
+ ]
+}

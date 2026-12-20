@@ -1,0 +1,476 @@
+{
+ "file": "Script/dom1Kasumi_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L10@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いよいよ、武道天覧会が近づいて{n}きましたね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "では、今日の稽古はここまで！{n}先輩、一緒に帰りましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "むむ、怪しい気配{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "背中が甘～い！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "藤堂流奥義！重ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "重ね当て～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズズ～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さま！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "うむむ……腕を上げたな、香澄{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "ふぅ。まだ腰が痛むのう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういう親子だよ……久々の対面が{n}あれって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さま！今までどこへ行ってたん{n}ですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "わしに代わってお前を倒す人材を{n}探しにだ。そしてわしはついに{n}見つけた。海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お前がなんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "へっ、驚いたか{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "この海堂には、お前にも教えていな{n}い技を教えてある。5日後の武道天{n}覧会で、その力を知ることになろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "なにを馬鹿なことを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "馬鹿なことではない！よいか、海堂{n}には、勝てばお前を嫁がせると言っ{n}てある。心してかかるがよい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "な……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "父さまの妄執にはこれ以上つき合っ{n}ていられません！大会を待たずと{n}も、ここで決着をつけます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おっと、相手ならオレがしてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "邪魔をするな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……香澄、やめとけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！どうして止めるんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……本番は5日後だろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "しかし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "わっはっはっ！まだわからんのか{n}香澄、その男の言わんとする{n}ところが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "どういうことです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "今この海堂と仕合っても、お前では{n}勝てぬと言っているのだ。なかなか{n}見所のある男ではないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そんな……先輩、本当ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……そうなんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 12,
+   "speaker": "竜白",
+   "box": "dialogue",
+   "jp": "修行が足りんようじゃな、香澄。{n}あと5日でなにができるか、よく{n}考えてみるんだな。行くぞ、海堂{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おい{P11}。{n}お前も大会に出るんだったよな？{H}香澄の次はお前の番だ。{n}せいぜい無駄な努力をして{n}みるんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩……本当に、今のままでは勝て{n}ませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000974",
+   "addr": "0x000974",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。お前も、俺も……な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そうですか。わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0009D0",
+   "addr": "0x0009D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうするつもりだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あと5日あります。それまでに、必{n}ず新たな奥義を体得してみせます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。なら俺もそれにつき合うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いいんですか？練習嫌いの先輩が{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000A9C",
+   "addr": "0x000A9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひとりより、ふたりのほうがいい{n}だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L10@000ADC",
+   "addr": "0x000ADC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……はい！{H}",
+   "en": ""
+  }
+ ]
+}

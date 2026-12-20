@@ -1,0 +1,306 @@
+{
+ "file": "Script/dom3ED_Ukyou.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3ED_Ukyou@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……せめて、死ぬ前にひと目、{n}母さんの顔を見たかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ふわっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんとよいかおり。{n}これは、母さんの好きだった花の{n}かおり……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}殿……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ……ここは……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "拙者の寺子屋……。{n}動いては、いかん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……じゃ、この手当ては、{n}右京さんが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "{P22}殿……そなたはよく{n}頑張った……もう、十分だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな！俺はまだまだ……いてて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "これを、そなたに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、花？なんと美しい花だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "これは……究極の華……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "究極の華？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "そなたには……女性より、{n}その華が、似合う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女性より花……って、{n}慰めてくれてるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "恋の痛手はじきに癒える……。{n}華は、そなたを裏切らぬ……",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ゴホ、",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ゴホッ、",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ガハァッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（右京さん、命がけでこれを……！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（かたじけない！{n}こうなったら一から出直しだ。{n}あきらめたりしないぞ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Ukyou@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

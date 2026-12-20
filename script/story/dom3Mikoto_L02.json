@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom3Mikoto_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さ……あれ、いない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 154,
+   "speaker": "和狆",
+   "box": "dialogue",
+   "jp": "命なら部屋に……。{n}あれ？どこに行ったんじゃ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0000B4_0",
+   "addr": "0x0000B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "探しに行く",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0000B4_1",
+   "addr": "0x0000B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ここで待つ",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、探してきます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あんな体でどこへ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ、はぁ。{n}町にも河原にもいなかった。{n}あとはこの山しか……あ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんな山の中で、何を……。{n}ん？何か様子が変だぞ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……いや。あなたなんて知らない。{n}お願い、出て行って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホホホ、世迷言を。{n}ソナタはワラワ、ワラワがソナタの{n}真の姿ではないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何か話している……。{n}いったい、誰と……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "イヤッ。……やめて、……これ以上{n}わたくしを苦しめないで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ならば早う、ワラワを受け入れよ！{n}さすれば、苦しみもくだらぬ感情{n}もなくなろうぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "いやぁ！{n}……お願い……やめて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……だれか、……助け……て。{n}……だ……れ……か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "み、命さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はぁ、……ゴホッ、ゴホッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫ですか？命さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今のはいったい……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……お願いです、忘れてください。{n}どうか、わたくしにはもう{n}会わないで{H}……このような、呪われた{n}わたくしには{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（命さんの中で、いったい何が{n}起こってるんだ……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こちらで待たせたもらって{n}いいでしょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 154,
+   "speaker": "和狆",
+   "box": "dialogue",
+   "jp": "おお、それはけっこうじゃ。{n}なんなら、廊下の雑巾がけでも{n}しながら待つか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ、はい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダダダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "――け、けっこうしんどいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 154,
+   "speaker": "和狆",
+   "box": "dialogue",
+   "jp": "感心な若者じゃのう。{n}それが終わったら次は薪割りじゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L02@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（命さん、早く帰ってきて……）{H}",
+   "en": ""
+  }
+ ]
+}

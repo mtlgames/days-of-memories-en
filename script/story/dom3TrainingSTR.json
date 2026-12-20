@@ -1,0 +1,526 @@
+{
+ "file": "Script/dom3TrainingSTR.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3TrainingSTR@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おっ、{P22}じゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さん、道場で何を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "何って、俺はここの指南役だぜ。{n}道場に来たってコトはおめぇ、剣の{n}道を極めにきたってことか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別にそういうつもりでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "しのごの言ってねぇで、早く剣を{n}構えな。うしろに木刀があんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの、ちょっと覇王丸さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "一本っっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "すこしはシャキッとしたかい？{n}俺でよければ、いつでも剣の道に{n}付き合ってやるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ありがとうございます……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おっ、また来たのか。{n}よし、みっちり稽古つけてやるぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よ、よろしくお願いします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "なかなかよくなってきたぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ……。{n}ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "俺はいつまでも手ほどきばかり{n}しないぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "弧月斬！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うあっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "真剣になれなきゃ剣は振っちゃ{n}いけねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "いいか、太刀筋を読むんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "旋風裂斬！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあぁっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ボーっとしてちゃ、読む前に斬られ{n}ちまう。しっかり見切るんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "よし、今日はてめぇから斬り込んで{n}来な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たぁぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシ、",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "どうしたぁ！てめぇの力はそんな{n}もんじゃねぇだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000840",
+   "addr": "0x000840",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く……まだまだぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "よし、今日はてめぇから斬り込んで{n}来な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たぁぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000910",
+   "addr": "0x000910",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "くっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、覇王丸さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "止まるな！{n}死合いに待ったはねぇんだ。{n}すきを見せれば死ぬぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すいません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@0009D4",
+   "addr": "0x0009D4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "{P22}……てめぇ、強くなったな。{n}俺から教えれることは、もうねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、でも俺はまだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000A48",
+   "addr": "0x000A48",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "あとはおめぇさんが本気に{n}なるだけだ{H}その、のん気ささえ捨てられりゃ、{n}おめぇは立派なサムライだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000AB8",
+   "addr": "0x000AB8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000ACC",
+   "addr": "0x000ACC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おめぇの刀は、好いた女を守るため{n}の剣だろ？がんばれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3TrainingSTR@000B10",
+   "addr": "0x000B10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ、ありがとうございます！{H}",
+   "en": ""
+  }
+ ]
+}

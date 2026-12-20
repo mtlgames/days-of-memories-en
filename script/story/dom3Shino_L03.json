@@ -1,0 +1,364 @@
+{
+ "file": "Script/dom3Shino_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_L03@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 105,
+   "speaker": "客１",
+   "box": "dialogue",
+   "jp": "がんばれー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 106,
+   "speaker": "客２",
+   "box": "dialogue",
+   "jp": "もうすこしだー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？{n}えらい盛り上がりようだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 124,
+   "speaker": "客３",
+   "box": "dialogue",
+   "jp": "だ、だめだっ。降参～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "へっ、また俺の勝ちか？わりぃな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さん、いったい{n}何をやってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あら{P22}さん、絶好の{n}たいみんぐね。{n}もちろん、やる気バッチリよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "毎月恒例の『大食い大会』に決まっ{n}てるじゃない！よーし、みんな、{n}新しい挑戦者よぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 70,
+   "speaker": "客",
+   "box": "dialogue",
+   "jp": "おぉー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おっ、次はおまえさんか。{n}こいつぁ楽しみだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "じゃ、今度は特盛うどんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "一本目{n}{W}いざ尋常に{n}{W}勝負！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょちょ、ちょっと待ってよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガツガツガツッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "おおーっと覇王丸さん、{n}三人抜きした直後だというのに{n}素晴らしい勢い！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "この勝負も圧勝でしょうかー？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く、くそ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0003F0_0",
+   "addr": "0x0003F0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "慎重に食べ始める",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0003F0_1",
+   "addr": "0x0003F0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "とにかく食べまくる",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぱくぱく、もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "挑戦者、ようやく食べ始めました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "しかし悠長です。{n}優勝する気はあるんでしょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "うっ！　げほげほっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "おっと覇王丸選手、むせはじめ{n}ました。やはりこれまでの試合が{n}たたったのでしょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごちそうさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "なにぃ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "なんと！{n}そのすきに挑戦者が完食！{n}優勝は{P22}さんで～す！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっぷ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……で、なんで俺はこんなこと{n}してるんだろう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガツガツガツッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "おお、挑戦者も本領発揮です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぅ！　げほっ、げほげほっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっと{P22}さん！{n}お戻しは代金十倍払いだからね～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L03@000710",
+   "addr": "0x000710",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うう……やるんじゃなかった……{H}",
+   "en": ""
+  }
+ ]
+}

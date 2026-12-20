@@ -1,0 +1,404 @@
+{
+ "file": "Script/dom3Saya_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "アラァ、{P22}ちゃんじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "偶然ねえ。やっぱりワタシたち、{n}運命の糸でつながっているのかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ははは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、あそこに誰かいるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？あれは……ミナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん、知ってるの？{n}さすが、スミに置けないわネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういうわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "チョット、どんな子なのか{n}話しかけて来ようっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと待って、サヤさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "どうかしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000248_0",
+   "addr": "0x000248",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "関わらないほうがいいですよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000248_1",
+   "addr": "0x000248",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "でも、サヤさんになら話すかも",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "彼女、人見知りが激しいというか、{n}人が嫌いというか。変わった娘だか{n}ら関わらない方がいいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "なら、なおさらほっとけない{n}じゃないの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ちょっとそこのアナタ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……誰？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "こんにちは。ワタシ、サヤ。{n}アナタの名前は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ステキな衣装ね。{n}アナタの国の物なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……わたしに関わらないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "どうして？ワタシはアナタと{n}仲良くなりたいのヨ。{n}ひとりでいることないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ……フラレちゃったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっぱり、ダメだよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "彼女、人見知りが激しい娘{n}なんですが……。{n}サヤさんになら話してくれるかも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "わかったワ、ワタシに任せて{n}チョウダイ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "チョットそこのアナタ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……誰？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "こんにちは。ワタシ、サヤ。{n}アナタの名前は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ステキな衣装ね。{n}アナタの国の物なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……わたしに関わらないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "どうして？ワタシはアナタと{n}仲良くなりたいのよ。{n}ひとりは……寂しいでしょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "マァ……カタクナな子ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L05@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う～ん、サヤさんでも無理{n}だったか……）{H}",
+   "en": ""
+  }
+ ]
+}

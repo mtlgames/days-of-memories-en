@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Yuri_O0729_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0729_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あぁ、俺ってなんて情けな{n}いんだろう……。香澄からまで、{n}ユリさんに守ってもらって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何やってんだ、俺……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どうしたの？暗い顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん……。{n}その、すいませんでした。{n}変な騒ぎに巻き込んでしまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "気にすることないッチ！あの子が{n}極限流に恨みがあるの、{n}前から知ってたことだし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……家族が突然いなくなるって、{n}つらいよね……{H}何かにあたらないと{n}やってられないよね……あたしも{n}わかるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あっ、ごめん！ちょっとむかしのこ{n}と思い出しちゃった。今はぜんぜん{n}悲しくないから、気にしないで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0002EC_0",
+   "addr": "0x0002EC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "無理しないでください",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0002EC_1",
+   "addr": "0x0002EC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺がいますよ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無理しないでください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "母親を亡くすなんて、{n}つらくてあたりまえですよ{H}月日で悲しみが薄れていっても、{n}けっして無くなるもんじゃ{n}ないと思います{H}……大人になったって、思いきり{n}悲しんでもいいんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんて、わからない俺が言えた{n}セリフじゃないですけどね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "……ううん。ありがとう、そんな風{n}に言ってくれて。うれしいよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺がいますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悲しいなんて、さみしいなんて{n}思わないでください！{H}俺がユリさんのそばにいます{n}から！その……お母さんの代わり{n}にはなれないですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "アハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんで笑うんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ごめんごめん、いや、すごい真剣な{n}顔で言うから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は真剣ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0729_2@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ごめん！ちがうの、うれしいの、{n}そんな風に言ってくれて。{n}ありがとう、{P22}くん！{H}",
+   "en": ""
+  }
+ ]
+}

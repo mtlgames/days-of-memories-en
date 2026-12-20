@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom2Chizuru_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_M03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（たまには朝から散歩するのも{n}いいもんだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まだ涼しくて気持ちいいや）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピチチ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パタ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……チーちゃん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "おはよう、{P11}君。{n}またチーちゃんがお世話に{n}なっているみたいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはようございます、神楽先輩。{n}早いですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "この時間の空気は澄んでいてとても{n}気持ちがいいの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君はお散歩かしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。{n}じつはちょっと眠れなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "なにか悩み事？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自分に守れるものって、どれくらい{n}あるのかな……なんてことを考えて{n}たら、眠れなくなっちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "護りたいものがあるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0002E0_0",
+   "addr": "0x0002E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "はい、あります",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0002E0_1",
+   "addr": "0x0002E0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いえ、特にないです",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "守らなくちゃいけないものが{n}あります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……そう。なら、胸を張りなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "大切なのは、護れるかどうかではな{n}いの。護る決意があるかどうかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "その強い意思があれば、あなたは{n}きっと、それを護ることができるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "決意……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、あなたならできるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "特にこれといったものが{n}あるわけではないんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そう。なら悩む必要はないじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_M03@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それもそうか……）{H}",
+   "en": ""
+  }
+ ]
+}

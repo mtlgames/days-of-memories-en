@@ -1,0 +1,1302 @@
+{
+ "file": "Script/dom2Fio_X04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_X04@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ほたる、おはよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……今日も早いね。{n}また大学？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、今日は大学じゃないけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "じゃ、デート？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんで怒るんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、{n}最近あんまり家にいないし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "彼女できたんでしょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ？何を言って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ、お兄ちゃんのフケツ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何、早とちりしてるんだよ、{n}ほたる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}さーーん！おまたせですぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、時間ピッタリだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ふふふ！今日は楽しみです！{n}さぁ、行きましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……たしかに、女の子とばかり{n}会ってるんだから、{n}ほたるも怒るかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（でもフィオは彼女じゃないし、{n}今日も買い物の付き合うだけ{n}だし……）{H}（別にやましいことは{n}ないよな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そりゃ、{n}フィオは魅力的な子だけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "どうしたんですか？{P22}さん。{n}暗い顔してます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、なんでもないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日は何を買うんだ？{n}あまり重過ぎる荷物は持てないよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あの、その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "スカートを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "スカート？いいじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "その、{P22}さんの好みの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "い、いえ、なんでもないです！{n}早く行きましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あら、おふたり？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい！2名様です～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やあ、巳沢さん。{n}ふたりでランチをもらいに来たよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "大きな荷物……デートしてたんだね{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "デ、デートだなんてそんな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そそそ、そうですよ！{n}買い物につきあってもらって{n}たんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうなんだぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すぐにランチを2人前{n}用意しますから、{n}少々お待ちください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0008A4",
+   "addr": "0x0008A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0008CC",
+   "addr": "0x0008CC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あわわ……わたし、{n}何か気にさわるようなことを{n}したでしょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00091C",
+   "addr": "0x00091C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……。{n}きっと、お昼時で忙しいだけだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000954",
+   "addr": "0x000954",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ご迷惑なようなら、お店、{n}出た方がいいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0009AC_0",
+   "addr": "0x0009AC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そうだね",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0009AC_1",
+   "addr": "0x0009AC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そんなことない",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだね……。待ってるお客さんも{n}いるし、出ようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ですね。雫さんの迷惑になりたくな{n}いですもんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000A60",
+   "addr": "0x000A60",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……やっぱり、{n}{P22}さんは優しいですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000AB4",
+   "addr": "0x000AB4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "いえ！なんでもないです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000AE8",
+   "addr": "0x000AE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないよ。僕たちは{n}お客さんなんだから、そこまで気を{n}つかっても、逆に悪いよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうですか……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000B6C",
+   "addr": "0x000B6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は、フィオとランチが食べたくて{n}イリュージョンに来たんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわ！そんなこと言われると、{n}恥ずかしくて食べれませんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これくらいで赤くなるなよ。{n}フィオは子どもだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000CA4",
+   "addr": "0x000CA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぅ。買い物もすんでごはんも{n}食べたし、ここで一休みしようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい！今日は楽しかったです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000D2C",
+   "addr": "0x000D2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ずいぶん買ったなぁ。服と工具と{n}ヘンテコなおもちゃと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000D74",
+   "addr": "0x000D74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの火星人の人形って、{n}はやってるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000DB4",
+   "addr": "0x000DB4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あれは子どもたちの間でも人気{n}なんですよ？戦う火星人です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000DFC",
+   "addr": "0x000DFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなのか……それじゃ、{n}フィオにお似合いだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000E44",
+   "addr": "0x000E44",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "どういう意味ですかぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000E68",
+   "addr": "0x000E68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、フィオはかわいらしいお人形{n}とかより、ああいうものの方が{n}好きなんだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000ED4",
+   "addr": "0x000ED4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんなことないですよ。{n}わたしの部屋には、{n}ペッピーノだっているんですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぺっぴーの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000F48",
+   "addr": "0x000F48",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "生まれたときからずっと一緒にいる{n}、くまのぬいぐるみです！{n}とってもキュートなんですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000FB0",
+   "addr": "0x000FB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へぇ……さぞ、{n}ボロボロなんだろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@000FF0",
+   "addr": "0x000FF0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さーーん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001010",
+   "addr": "0x001010",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "冗談だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001028",
+   "addr": "0x001028",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、今日は本当に楽しかった。{n}買い物っていうより、{n}デートって感じだったけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001090",
+   "addr": "0x001090",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "えぇ！？{P22}さんはデートだと{n}思ってくれてなかったんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0010DC",
+   "addr": "0x0010DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？だって買い物に{n}つきあってって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001110",
+   "addr": "0x001110",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そ、そうですけど、でもわたしは{n}{P22}さんとデートしたかった{n}から……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001164",
+   "addr": "0x001164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それならそう言ってくれよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001190",
+   "addr": "0x001190",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……わたしがデートだって思うの、{n}迷惑でしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0011D0",
+   "addr": "0x0011D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと、ないよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00120C",
+   "addr": "0x00120C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし、わたし、あの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001234",
+   "addr": "0x001234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001248",
+   "addr": "0x001248",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんのこと、{n}好きになっちゃったんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001284",
+   "addr": "0x001284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00129C",
+   "addr": "0x00129C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ごめんなさい。{n}本当は告白するために会おうと{n}したんです、今日{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0012E8",
+   "addr": "0x0012E8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんのこと考えると、{n}何も手につかなくて{H}ドジばっかりしちゃう{n}自分がいて……ドジしちゃうの{n}いつもなんですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00136C",
+   "addr": "0x00136C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "それで、ああわたし、{n}{P22}さんのことが{n}好きなんだなって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0013B8",
+   "addr": "0x0013B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0013D4",
+   "addr": "0x0013D4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "付き合ってくださいなんて{n}言いません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001408",
+   "addr": "0x001408",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんが優しいのは、{n}わたしにだけではないですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00144C",
+   "addr": "0x00144C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ただ、{P22}さんと{n}一緒にいたくて、それで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001488",
+   "addr": "0x001488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0014A0_0",
+   "addr": "0x0014A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "キスする",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0014A0_1",
+   "addr": "0x0014A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "手をつなぐ",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0014E0",
+   "addr": "0x0014E0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001504",
+   "addr": "0x001504",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴッチーン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001520",
+   "addr": "0x001520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001538",
+   "addr": "0x001538",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ななな、なんで顔を{n}近づけるんですか？{n}おでこ、ぶつかりますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001588",
+   "addr": "0x001588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だって……顔を近づけないと{n}キスできないだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0015D0",
+   "addr": "0x0015D0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "えええええ！！{n}キ、キキキキキ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001600",
+   "addr": "0x001600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ほら、動かないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001624",
+   "addr": "0x001624",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわわわ！！！{n}こ、こーゆーときって{n}メガネを外すんでしょうか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001678",
+   "addr": "0x001678",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし、キスってまだ未確認で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0016A8",
+   "addr": "0x0016A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……わかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0016C4",
+   "addr": "0x0016C4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0016E8",
+   "addr": "0x0016E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001700",
+   "addr": "0x001700",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "………ううっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00171C",
+   "addr": "0x00171C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……息は止めなくていいんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001748",
+   "addr": "0x001748",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "口がふさがったら息できません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001778",
+   "addr": "0x001778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "鼻があるだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001794",
+   "addr": "0x001794",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そ、そんな高等技術、{n}わたしにはムリですぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0017D0",
+   "addr": "0x0017D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、ずっと止めてたらいいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0017FC",
+   "addr": "0x0017FC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はぅぅ……{P22}さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001838",
+   "addr": "0x001838",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ギュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00184C",
+   "addr": "0x00184C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ななな、{n}なんで手をつなぐんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001880",
+   "addr": "0x001880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや？だったら離すよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0018B0",
+   "addr": "0x0018B0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "いえ！！そのままでお願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0018E0",
+   "addr": "0x0018E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "了解です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001904",
+   "addr": "0x001904",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "……{P22}さんの手……{n}あったかいです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@00199C",
+   "addr": "0x00199C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……さっきから困った顔するなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0019C8",
+   "addr": "0x0019C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕、悪いことした？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@0019E8",
+   "addr": "0x0019E8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そ、そんなことないですぅ。{n}ただ、恥ずかしくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001A28",
+   "addr": "0x001A28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕だって恥ずかしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001A4C",
+   "addr": "0x001A4C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、あ、あの、フィオさん、{n}もう帰ります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001A84",
+   "addr": "0x001A84",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "夜も遅いですし、このままいたら{n}気絶しちゃいそうです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001AC8",
+   "addr": "0x001AC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "気絶って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001AE4",
+   "addr": "0x001AE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかったよ。じゃあ送るよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001B18",
+   "addr": "0x001B18",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "いいです！{n}ひとりで走って帰りますから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001B50",
+   "addr": "0x001B50",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "今日は、ステキな思い出ができて、{n}それだけでもう感激です……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001B9C",
+   "addr": "0x001B9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "思い出って、まだこれから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001BD4",
+   "addr": "0x001BD4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さん！ありがとうです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001C14",
+   "addr": "0x001C14",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001C28",
+   "addr": "0x001C28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_X04@001C40",
+   "addr": "0x001C40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁいいか。フィオらしいや{H}",
+   "en": ""
+  }
+ ]
+}

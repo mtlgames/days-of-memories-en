@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom1Mai_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_L06@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日も疲れたな……マンガでも{n}読んで寝よう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、停電かな？懐中電灯は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もしかして、ほかの部屋も停電に{n}なってるのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0000F4_0",
+   "addr": "0x0000F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "舞さんは大丈夫かな",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0000F4_1",
+   "addr": "0x0000F4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ま、どうでもいいか",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちょっと様子を見に行こう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶですか、舞さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ええ、だいじょうぶ。ちょっとびっ{n}くりしただけ{H}それより、さっきからロウソクを{n}探してるんだけど……キャッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドタッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "あ……！ちょっと……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、あ！ごめんなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ、この沈黙は……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もしかして、このまま……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ねえ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は……はい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "いつまでこうしてるつもり？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、すみません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何を期待してるんだ、俺は）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ありがと、心配して来てくれて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ほらほら、いつまで若い乙女の部屋{n}にいるつもり？早く自分の部屋に{n}帰りなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、俺はこのへんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L06@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、電気がついた。やっぱり大し{n}たことなかったんだな）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Jenny_O0728_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0728_4@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アテナすごかったわーん。ロック{n}じゃないけど、タマシイはしっかり{n}ロックだったわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よくわからないけど……俺も、いい{n}ライブだったと思います{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "やっぱりニンゲン、夢をもたないと{n}ねん！アテナはダレよりも強い夢を{n}もっていたから、今ああやって{H}ステージに立つことができるのよ{n}ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そーですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}はないの？夢{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？俺？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "将来なりたい夢ならダレだって持っ{n}てるでしょ？{P22}は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000248_0",
+   "addr": "0x000248",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "べつにないです",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000248_1",
+   "addr": "0x000248",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "今はベースが楽しいです",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "べつにないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モォ！夢もないなんておもしろく{n}ないわねん！そんなんじゃホント{n}にイイ演奏なんてできないわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}はマダマダね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今はベース弾くのが楽しいから、そ{n}れ意外のことは考えてないですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "フーン。じゃ、音楽が夢になっ{n}ちゃったりして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん……どうだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーなったら楽しいわよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そーゆージェニーの夢はなんなんで{n}すか？やっぱりメジャーデビュー？{n}それとも教師？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシの夢はねー……ヒ・ミ・ツ、{n}よーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんですかそれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヒミツにしたほうが叶うって言う{n}じゃなーい。さっ、明日もはやいし{n}グッバ～イ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひとにきいておいて秘密かよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アハハハハ。タイヘンだったわねー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大変どころじゃないですよ！{n}何壊してんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "イヤ～、ゲームってあんまりしない{n}から、加減がわからなかったの{n}よーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0728_4@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "疲れをフッ飛ばすどころか、{n}よけいに疲れましたよ……トホホ{H}",
+   "en": ""
+  }
+ ]
+}

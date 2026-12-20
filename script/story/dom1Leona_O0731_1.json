@@ -1,0 +1,629 @@
+{
+ "file": "Script/dom1Leona_O0731_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_O0731_1@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ……と、ハイデルンさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "なんだ、その顔は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、べつに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "{P11}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "任せとけ、レオナ。ばっちり合格し{n}てみせるからさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "フン、そう簡単にいくかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それで、試験はどこでやるんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "ここでやってもいいのだが……{n}イマイチ盛り上がりに欠ける{n}きらいがある{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "少し、ヘンだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "なんの話だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、なんでもないです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "……まあいい。場所を移そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました。行きましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "うむ、なかなかの面構えだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "ほう、なかなかいい河原じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さあ、始めてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "よし、ルールを説明するぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "問題は全部で5問。私が決めた{n}合格ラインより多く正解{n}すれば、君の勝ちだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "しかしもし合格ライン以下の{n}成績だった場合は……{H}レオナは次の赴任地に連れて行く！{n}わかったな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0004FC_0",
+   "addr": "0x0004FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わかりました",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0004FC_1",
+   "addr": "0x0004FC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "もう一度お願いします",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました。始めてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "よし、では……ちょっと待て{n}レオナ、どうして{P11}の方へ{n}行く？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "この構図ではどう見ても私が悪役{n}じゃないか。納得いかんぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺たちの邪魔は誰にもさせない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "……親の愛ほど報われぬものはない{n}な……。いいだろう、では行くぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "{P11}とレオナが初めて出会った{n}場所はどこ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000738_0",
+   "addr": "0x000738",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "学校の教室",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000738_1",
+   "addr": "0x000738",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "OROCHi",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000738_2",
+   "addr": "0x000738",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "繁華街",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "では次の問題だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "レオナの通う学園の名前は次のうち{n}どれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000810_0",
+   "addr": "0x000810",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "K.O.F.学園",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000810_1",
+   "addr": "0x000810",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "清嶺学園",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000810_2",
+   "addr": "0x000810",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "雷門学園",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "では次の問題だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0008B4",
+   "addr": "0x0008B4",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "レオナのいるクラスは何年何組？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0008E0_0",
+   "addr": "0x0008E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "３年Ａ組",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0008E0_1",
+   "addr": "0x0008E0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "３年Ｂ組",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@0008E0_2",
+   "addr": "0x0008E0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "３年Ｃ組",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "では次の問題だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "レオナの趣味は何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00099C_0",
+   "addr": "0x00099C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "インターネット",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00099C_1",
+   "addr": "0x00099C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "工場見学",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@00099C_2",
+   "addr": "0x00099C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ハイキング",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "では次の問題だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 15,
+   "speaker": "ハイデルン",
+   "box": "dialogue",
+   "jp": "街中でレオナが探していたものは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000A70_0",
+   "addr": "0x000A70",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ペット",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000A70_1",
+   "addr": "0x000A70",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "友だち",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_O0731_1@000A70_2",
+   "addr": "0x000A70",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "両親",
+   "en": ""
+  }
+ ]
+}

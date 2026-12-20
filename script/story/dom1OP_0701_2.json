@@ -1,0 +1,686 @@
+{
+ "file": "Script/dom1OP_0701_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1OP_0701_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっと昼休みか。……うるさかっ{n}たなぁ、ジェニーって教育実習生{H}授業中に何か言う度に「ヤフー」と{n}か「ノンノン」とか叫んで……{H}まぁ、夏休みまであと半月だ。{n}我慢するか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "お昼、どうするの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はいつも通り。購買部のパンだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたしも今日はお弁当持ってきて{n}ないから、いっしょに買いに{n}行かない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "珍しいな。いつも、栄養バランスを{n}計算し尽くした、豪華な手作り{n}弁当を持ってきてるのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "今日は、{P22}を起こしに行かな{n}きゃって思ってたら、持って{n}くるの忘れちゃって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは、そりゃ悪いな。じゃあ{n}いっしょに行こうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "今日こそは部活に出てもらいます{n}からね！先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わざわざ昼休みに誘いに来るなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "放課後に迎えに行っても、さっさと{n}帰っちゃってるじゃないですか！{n}今日こそは逃しませんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "めんどくせぇなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}、この子……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "柔剣部の後輩だよ。1年の藤堂香澄{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "これ以上のさぼりはこの私が{n}許しません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はもう3年なんだから、{n}別に出なくったっていいだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何をおっしゃる！夏休みには{n}3年生最後の大会、「武道天覧会」{n}があるではないですか！{H}せっかく2年かけて磨いた技を披露{n}することなく、おめおめと腐らせて{n}しまうおつもりですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "腐るって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……じゃあ{P22}、また後でね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、おまえ……。{n}俺だって腹減ってるのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さぁ先輩、邪魔者は消えました{H}今日こそは、わたしといっしょに{n}部活に出てくれると{n}誓ってくれますね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "かんべんしてくれ。俺は何かにしば{n}られるのが一番嫌いなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000784",
+   "addr": "0x000784",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "逃しませんよ！とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ひょいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "きゃあっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あいたた……。先輩！{n}よけるなんてずるいですよ！{n}男のすることじゃありません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いきなり技かけてくる奴があるか！{n}乱暴すぎるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000920",
+   "addr": "0x000920",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "しかし、このわたしの攻撃をよける{n}とは……。先輩、さすがですね{H}わたしの目にくるいはなかった。{n}この逸材を野放しにしておく{n}わけには……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こいつ、人の話聞いてねぇ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！次こそは逃がしません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000A1C",
+   "addr": "0x000A1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "かんべんしろってー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "コラーーーーー！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000A64",
+   "addr": "0x000A64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "んん……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000AA0",
+   "addr": "0x000AA0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "教室で何ヤッてるの！！{n}アンタたち、さわがしいわよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000AE4",
+   "addr": "0x000AE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ……ジェニー先生。すいませ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシもまぜなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000B38",
+   "addr": "0x000B38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000B5C",
+   "addr": "0x000B5C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そんな楽しそうなこと、ふたりだけ{n}でヤルなんてズルイわよーん。{n}アタシも仲間に入れなさーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの、遊んでるわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000BF8",
+   "addr": "0x000BF8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アナタ、3年A組の{n}{P11}{P22}クンよね？{H}アナタをつかまえるって{n}ゲームなわけね、わかったわ！{H}アタシも負けないわよーん！{n}えーーい☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000C98",
+   "addr": "0x000C98",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "どこのどなたか存じませんが、その{n}心意気、感謝します。では援護をよ{n}ろしくお願いします！とおー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000D08",
+   "addr": "0x000D08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あー！いい加減にしろー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000D30",
+   "addr": "0x000D30",
+   "op": 0,
+   "speaker_id": 45,
+   "speaker": "担任",
+   "box": "dialogue",
+   "jp": "…………えー、そこの3人……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000D5C",
+   "addr": "0x000D5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000D74",
+   "addr": "0x000D74",
+   "op": 0,
+   "speaker_id": 45,
+   "speaker": "担任",
+   "box": "dialogue",
+   "jp": "……私のクラスでこのような騒動を{n}……悪は許さん！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000E54",
+   "addr": "0x000E54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（結局、俺と香澄と教育実習生の{n}ジェニーは、担任の説教を{n}たっぷりくらって、{H}昼休みを過ごすハメになった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000EF4",
+   "addr": "0x000EF4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぐ～きゅるるる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000F14",
+   "addr": "0x000F14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……はぁ。いったい何だったんだ{n}か。あの後、急いで購買部へ行った{n}けど、パンは売り切れてるし……{H}昼メシ抜きかよ。{n}とんでもない災難だ。トホホ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000FC4",
+   "addr": "0x000FC4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@000FF0",
+   "addr": "0x000FF0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "はい、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@001008",
+   "addr": "0x001008",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00101C",
+   "addr": "0x00101C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……。焼きそばパン？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@001040",
+   "addr": "0x001040",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}のぶん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@001058",
+   "addr": "0x001058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うそっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@00106C",
+   "addr": "0x00106C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なんか、あの調子じゃお昼食べられ{n}なさそうな気がしたからさ{H}もうすぐ5時限目はじまっちゃう{n}から、急いで食べてね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@0010EC",
+   "addr": "0x0010EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、サンキュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@001118",
+   "addr": "0x001118",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もぐもぐ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0701_2@001134",
+   "addr": "0x001134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ああ、今日ほど焼きそばパンを{n}おいしく思った日はないぜ……）{H}",
+   "en": ""
+  }
+ ]
+}

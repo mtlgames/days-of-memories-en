@@ -1,0 +1,446 @@
+{
+ "file": "Script/dom1Kula_S05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_S05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、クーラ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "なに？ビックリした顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ビックリしたんだよ。どうして道場{n}にいるんだ？クーラも空手習うの{n}か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラがそんなことするわけない{n}じゃん。狂也を待ってるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "よぉクーラ。もう少しで稽古終わる{n}からな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……クーラは、海堂とほんとに仲良{n}いんだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんだろ、この気持ち……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "狂也は強いもん。変な男にナンパさ{n}れたときも、一発で追い返してくれ{n}たんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺だってそれくらい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くそ、なんだかもやもやす{n}る……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、クーラ……。また海堂を待って{n}るのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラは強い男が好きだもんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん、でもお兄ちゃんが一番強いよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お兄ちゃんか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "お兄ちゃんは、いつもクーラのそば{n}にいて、クーラを守ってくれた{n}もん。今はいないけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、たしか家出しちゃっ{n}たんだよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、お兄ちゃんより強い男が現{n}れたら、そいつのこと、お兄ちゃん{n}より好きになるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "お兄ちゃんより好きになるって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……わからないならいいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いなくなったお兄ちゃんにはかな{n}わないのかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "クーラ、帰ろうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "お、{P11}じゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}もいっしょに帰る？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ほっとけよ、そんなフヌケ野郎{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえに言われたくねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ンだとぉ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "モォ、ふたりともウルサイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000830",
+   "addr": "0x000830",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ、すまねぇ、クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ママとお兄ちゃんみたく、ケンカし{n}ないで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ケ、ケンカなんかまったくしてない{n}よクーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "そ、そーだぜ！オレ達、こうみえ{n}てもけっこう仲いーんだぜ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000924",
+   "addr": "0x000924",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……ホント？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000940",
+   "addr": "0x000940",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうそう、ケンカするほど仲がいい{n}ってゆーか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ドツキあいも愛情表現っつーか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "よかった、{P22}も狂也も{n}ダイスキ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S05@0009EC",
+   "addr": "0x0009EC",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "（……トホホ、けっきょくこいつと{n}同レベルかよ……）{H}",
+   "en": ""
+  }
+ ]
+}

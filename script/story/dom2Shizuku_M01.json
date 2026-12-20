@@ -1,0 +1,184 @@
+{
+ "file": "Script/dom2Shizuku_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_M01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日は余裕を持って大学に{n}行けそうだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、キングさん。{n}おはようございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "おはよう。これから大学かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうか、気をつけてな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、キングさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、と……キングさんはよく{n}清嶺学園の生徒たちから恋愛相談を{n}受けているそうですが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "フフ、いいよ。卒業生でも相談に{n}乗ってあげよう。相手はどんな人？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000208_0",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "年上",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000208_1",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "同い年、年下",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハ、まさか私のことじゃ{n}ないだろうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……えええ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "冗談だよ。そういうウブな反応が{n}君のいいところだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（その後、キングさんは親身に{n}なって恋愛相談に乗ってくれた）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハ、青春だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_M01@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（その後、キングさんは親身に{n}なって恋愛相談に乗ってくれた）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom1Leona_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L08@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そろそろ、待ち合わせの時間だな{n}……お、いたいた）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ、お待たせ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いい天気だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "顔、赤くないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "気のせいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、泳ぎに行こうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "行ってきて。ワタシ、ここで荷物を{n}見てるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なぁレオナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その……言いたくなきゃべつにいい{n}んだけど、レオナはなんでいつも街{n}中をうろついてるんだ？{H}何か探してるみたいな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだよな。{n}俺には関係ないな。悪い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……両親を、探してるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？だって、レオナの親父さん{n}は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "あの人は、本当の父親ではないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなのか。でも、もし本当の{n}両親が見つかったらどうするつもり{n}なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "べつに……ひとつ聞きたいことがあ{n}るだけで、どうすることもないわ。{n}ワタシの父は、ひとりだけだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そっか。いい親父さんだもん{n}な。昨日も、レオナのことすごく{n}心配してたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "父に会ったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。レオナのところへ行ってやっ{n}てくれって言われた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……そう。父に言われたから、来て{n}くれたのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうじゃない。もし何も言われなく{n}ても、俺はレオナを追いかけたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "なぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……いいわ、言いたくないなら言わ{n}なくて。でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "ありがとう。あなたが来てくれて{n}……うれしかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そろそろ、泳ごうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだかんだで、いつの間にか帰る{n}時間になってしまった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L08@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっという間の二日間だったけど、{n}楽しかったな……{H}",
+   "en": ""
+  }
+ ]
+}

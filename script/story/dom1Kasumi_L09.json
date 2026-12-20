@@ -1,0 +1,414 @@
+{
+ "file": "Script/dom1Kasumi_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L09@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん……こんな朝早くから誰だ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "おはようございます、先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、香澄……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "おや、まだ寝ぼけてますね。{n}お誘いに来たんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……デートの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "部活です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う～ん、実は今日って、俺の誕生{n}日なんだよな……。今日くらいは{n}ゆっくり過ごしたいけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なあ、香澄……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0001F8_0",
+   "addr": "0x0001F8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "支度するから少し待って",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0001F8_1",
+   "addr": "0x0001F8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺、今日は誕生日なんだ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった。{n}支度するから少し待ってくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ごそごそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "おや、先輩。カレンダーに赤丸が{n}ついていますね。今日は何か{n}ご予定が？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。今日が誕生日なんだ、俺{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "それはまことですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "おめでとうございます！でしたら、{n}今日の部活はお休みにしましょう{H}誕生日くらいはゆっくり過ごすも{n}のです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ありがとう。ほんとうにいい{n}のか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたしとて鬼ではないですよ。なに{n}かプレゼントをさしあげましょう、{n}なにがよろしいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……。だったら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩、ここって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、香澄オススメのコロッケ屋さ{n}んだ。ここのコロッケをプレゼント{n}してもらおうかと思ってさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "こんなものでいいんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は香澄がおいしそうにコロッケを{n}食べる顔が好きなんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お姉さん、ミートとクリームの{n}コロッケをひとつずつね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "はいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら。一緒に食べよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うまいなぁ。やっぱりここの{n}コロッケは最高だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そうですね。わたしはやはりミート{n}コロッケが一番好きです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000710",
+   "addr": "0x000710",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はクリームだな。この、外はサク{n}サク、中はジューシーって加減が{n}最高だよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "フフ、そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんかほのぼのとしたいい誕生日{n}だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、今日は誕生日なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そ……そうですか。おめでとう{n}ございます……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@000864",
+   "addr": "0x000864",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日くらい、ゆっくりさせてくれ{n}ないかな。悪いけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そうですね……わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L09@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（悪いことしたかな……）{H}",
+   "en": ""
+  }
+ ]
+}

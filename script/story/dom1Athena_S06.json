@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom1Athena_S06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_S06@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ。{P22}が来るような気が{n}したんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺って行動が読まれやすいかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "10年以上付き合ってるんだよ？{n}{P22}の行きそうなトコぐらい、{n}わかるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そーだな……。俺は昔からぜんぜん{n}変わってないしな。アテナと違って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたし、変わった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "去年、デビューしてから、ずいぶん{n}環境が変わったじゃないか。{n}すっかりアイドルになっちまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……でも、わたし自身は変わってな{n}いつもりだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。心配性で、気苦労が多い性格{n}は変わってないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "心配性かなぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ、自分のことはぜんぜんわか{n}らないんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "やっぱり{P22}、ここにいた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、俺に用か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}、もうすぐ誕生日でしょ？{n}何が欲しい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、そっか。24日か。すっかり忘れ{n}てたぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、自分の誕生日なのに。{n}今年も、ちゃんとお祝いする{n}からね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ。コンサート前だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "大丈夫だよ！{n}毎年ずっと祝ってたのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、アテナの家に招かれてな。{n}今年は無理だろ？{n}気にしなくていいから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "でも……。なんとか時間作って{n}{P22}の部屋にプレゼント持って{n}いくから、待ってて。ね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無理すんなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はゆっくり遊ぶか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ。よく俺の行き先がわかる{n}な。……俺ってやっぱり読まれ{n}やすいんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "別にそんなわけじゃないけど、{n}たまの休憩ぐらい{P22}と{n}遊びたいもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに周りのことばっかり考えて{n}ると、胃潰瘍になるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただでさえ周りのことを見ちゃうん{n}だからさ、アテナは。もっと気楽に{n}してろよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……{P22}といるときが、一番落ち{n}着くんだけどな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000840",
+   "addr": "0x000840",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハ、そう言われると、幼馴染とし{n}て嬉しいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S06@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……幼馴染として、ね{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom2Shizuku_L09_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_L09_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ～！やっと終わった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お疲れ様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめんね、{P11}くん。{n}付き合わせちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ、僕も楽しかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんのウェディング姿も{n}見れたし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ちょっと恥ずかしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、{n}すごくきれいだったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ほんと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。{n}花婿になる男のことを想像すると、{n}ヤキモチ焼いちゃったもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……じゃあ、{n}{P11}くんがもらってくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000200_0",
+   "addr": "0x000200",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "今の僕じゃ無理だよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000200_1",
+   "addr": "0x000200",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "僕でよければ！",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん……今の僕じゃ無理だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフ……ほめ言葉だと{n}受け取っておくね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん！僕でよければ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いや、あの、{n}あくまで僕でよければ、だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……いいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "2回は言わないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L09_2@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（き、聞き間違いじゃないよな……{n}）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "file": "Script/dom3Shiki_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L08@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれは色さん！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今から蜜蜂屋みたいだな。{n}もう、あまりお金もないけど、{n}行こうか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べべん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 70,
+   "speaker": "客",
+   "box": "dialogue",
+   "jp": "ひぇぇぇ、誰かぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "阿呆ゥが！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドガッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何だ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "貴様が色か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "き、牙神幻十郎！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ん？何だ貴様。{n}分もわきまえず、芸妓と色の稽古か{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何の用だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "俺が用があるのはそっちの女よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ほう……俺を見ても眉ひとつ{n}動かさんとは。なかなか面白い女だ{n}。奴にくれてやるには惜しいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……何か用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "つまらん仕事だ。{n}貴様を連れていくだけのな{H}おとなしくついてくるならよし。{n}さもなくば……斬る！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（む、むちゃくちゃだ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0003C4_0",
+   "addr": "0x0003C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "幻十郎を止める",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0003C4_1",
+   "addr": "0x0003C4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "色を連れて逃げる",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ま、待て！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "貴様……何のつもりだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんを渡すわけにはいかない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "阿呆ゥが！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "貴様ごときが立ちふさがった{n}ところで、我が剣の前では風を{n}薙ぐに等しいわ！死ねィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁぁ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……つ、強い……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色……さん？{n}無事だったのか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あの男なら、あなたを斬って……{n}満足そうに帰っていったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（闘って勝ち目はない……{n}となれば！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000704",
+   "addr": "0x000704",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！逃げるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "ほぅ。{n}貴様……俺から逃げるつもりか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L08@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタッ！{H}",
+   "en": ""
+  }
+ ]
+}

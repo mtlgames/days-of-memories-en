@@ -1,0 +1,394 @@
+{
+ "file": "Script/dom2Athena_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}クン、イ～ところで{n}会ったわネ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ、こんな時間にお出かけか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フフフッ。今からボク、あの世界の{n}トップアイドル、麻宮アテナの{n}コンサートに行くんだぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっ、麻宮の？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ア、そーか。{P22}クンは{n}麻宮アテナと友達だったんだよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "友達というか、清嶺学園の3年のと{n}きにクラスが同じだっただけだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃー懐かしい再会のために、{n}ボクのコンサート鑑賞に{n}同伴させてあげるヨ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、チケットもう1枚あるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "実は今日、デートに誘われててさ。{n}プラチナチケットだからＯＫしたけ{n}ど、チョームカつく男だから{H}さっき別れてきたの。{n}チケット2枚は確保してネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "さ、レッツゴー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ヒドイ女……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！　キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 84,
+   "speaker": "ファン１",
+   "box": "dialogue",
+   "jp": "アテナちゃーん！{n}世界ツアー成功の凱旋コンサート！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 84,
+   "speaker": "ファン１",
+   "box": "dialogue",
+   "jp": "感激のあまり鉄球{n}回しちゃうぜっ！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 85,
+   "speaker": "ファン２",
+   "box": "dialogue",
+   "jp": "アッシら、どこまでもアテナちゃん{n}を追っかけるでヤンスー！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？なんだか懐かしい声が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "みんな、ありがとう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "アテナがここまでこれたのも、{n}みんなのおかげです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "アテナ、いっきまーす！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "どーしたの？懐かしくって感激～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、なんかもう、あの同級生の頃{n}とは世界が違いすぎて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "まぁ、今や知らない人はいないって{n}感じだからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃー{P22}クンは、かつての{n}クラスメイトより身近な{n}友達の方が大事？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000658_0",
+   "addr": "0x000658",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "クラスメイトも大事",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000658_1",
+   "addr": "0x000658",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "身近な友達が大事",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなのどっちも大事だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮とはもう普通に話せる関係じゃ{n}ないけど、大事な友達だと思ってる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "エ～？このトップアイドルとぉ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "まぁ、相手はキミのこと覚えてない{n}だろうけどね～。ホラ、しんみりし{n}ないでペンライト振って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0007DC",
+   "addr": "0x0007DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪♪♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃ、身近な友達の方が大事だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ホント～？だったらもっとボクの{n}コトも大事にしないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……キサラの方が、僕のことを大事{n}にしなさすぎだと思うけど？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@0008E0",
+   "addr": "0x0008E0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "も～、{P22}クンはわかってない{n}なぁ。ホラホラ、{P22}クンも{n}ペンライト振って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_L01@00093C",
+   "addr": "0x00093C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪♪♪{H}",
+   "en": ""
+  }
+ ]
+}

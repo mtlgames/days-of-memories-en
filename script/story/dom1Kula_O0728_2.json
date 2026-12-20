@@ -1,0 +1,286 @@
+{
+ "file": "Script/dom1Kula_O0728_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0728_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "第１問　クーラのファミリーネーム{n}は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000064_0",
+   "addr": "0x000064",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ダイアモンド",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000064_1",
+   "addr": "0x000064",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ダイアナ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "◎ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "×ブー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "第２問　クーラの誕生日は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000108_0",
+   "addr": "0x000108",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "10月12日",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000108_1",
+   "addr": "0x000108",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "5月29日",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "×ブー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "◎ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "第３問　クーラの血液型は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0001B0_0",
+   "addr": "0x0001B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "AB型",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0001B0_1",
+   "addr": "0x0001B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "不明",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "×ブー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "◎ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "第４問　クーラの大切なものは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000250_0",
+   "addr": "0x000250",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "キャンディー",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000250_1",
+   "addr": "0x000250",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "トモダチ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "◎ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "×ブー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "第５問　クーラの得意なスポーツ{n}は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000300_0",
+   "addr": "0x000300",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "バトミントン",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000300_1",
+   "addr": "0x000300",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "スケート",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "×ブー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "◎ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 36,
+   "speaker": "ママ",
+   "box": "dialogue",
+   "jp": "その程度の知識じゃうちの娘と会う{n}資格はございません。お引きとりく{n}ださい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな！もう一度チャンスを！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 36,
+   "speaker": "ママ",
+   "box": "dialogue",
+   "jp": "……しかたありません。少しだけな{n}ら娘と会わせましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0728_2@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった！{H}",
+   "en": ""
+  }
+ ]
+}

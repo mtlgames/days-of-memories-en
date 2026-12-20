@@ -1,0 +1,888 @@
+{
+ "file": "Script/dom1King_O0727_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_O0727_1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "お、来たな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さ、やりましょう！キングさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "フフ、威勢がいいな。{n}頼もしいよ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃもう、キングさんのためなら{n}なんだってやりますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ありがとう。{n}それじゃ、さっそく始めようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "まず、イリュージョン·ダンスの基{n}本は、リキュールベースだ。そこに{n}材料を加えていくわけだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "正解レシピをそのまま教えても{n}本当の意味で自分の味には{n}ならないから、{H}私がいくつか用意する素材から、{n}{P11}君が正解だと思うものを{n}選んで作ってみてくれないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、俺にできるかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、しっかりと{n}アドバイスはするから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました、やってみます！{n}まずはベースから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000338_0",
+   "addr": "0x000338",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ウォッカベース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000338_1",
+   "addr": "0x000338",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "リキュールベース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君……私の話をちゃんと{n}聞いてたかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、キングさん怒ってる？{n}えっと……なんだったかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今度はちゃんと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000478_0",
+   "addr": "0x000478",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ローズシロップ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000478_1",
+   "addr": "0x000478",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "グレナデンシロップ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000534_0",
+   "addr": "0x000534",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "アプリコットブランデー",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000534_1",
+   "addr": "0x000534",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ローズシロップ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "これだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "やったじゃないか、{P11}君！{n}これこそイリュージョン·ダンス{n}だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほ、ほんとですか！？やったー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "大したもんだ。これで完全に{n}イリュージョン·ダンスは{n}ものにしたな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あ、甘い……。これは失敗だな。{n}シロップの入れすぎだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "最初に選んだシロップは間違って{n}なかったけど、{H}次にもう一度シロップを入れた{n}のは失敗だったな{H}次は、そこのところを工夫して{n}ごらん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000824_0",
+   "addr": "0x000824",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ソーダ水",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000824_1",
+   "addr": "0x000824",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "氷水",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "これはイリュージョン·ダンス……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ではないけど、オリジナル·カクテ{n}ルだな。おいしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "これはこれでおいしいから、{n}気を落とすことはないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ただイリュージョン·ダンスは{n}手順をひとつも間違えるわけには{n}いかないから、{H}最初のシロップ選びから慎重に{n}やり直してごらん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000A18",
+   "addr": "0x000A18",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……これは、失敗だな。この組み合{n}わせはダメだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000A74",
+   "addr": "0x000A74",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そんなに気を落とすことはないよ。{n}誰にだって失敗はあるさ{H}この場合は、最初のシロップ選び{n}から、慎重にやり直してごらん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000AF8",
+   "addr": "0x000AF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000B1C",
+   "addr": "0x000B1C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "まさかこんなに早く{n}イリュージョン·ダンスを完成{n}させるなんて、驚いたよ{H}{P11}君にはセンスがある{n}みたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000B98",
+   "addr": "0x000B98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや～キングさんの教え方がうまい{n}からですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、{n}お世辞を言ったって何もでないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000C0C",
+   "addr": "0x000C0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんとですって。{n}キングさんの教えがなかったら、{H}素人で、しかもテイスティングも{n}できない俺がオリジナル·カクテル{n}を作れるわけないですもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000CA8",
+   "addr": "0x000CA8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "フフ、{P11}君がそう言って{n}くれるなら、{n}そういうことにしておこうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000CF8",
+   "addr": "0x000CF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さて、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000D24",
+   "addr": "0x000D24",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジャンのところへ行ってあげて{n}ください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000D6C",
+   "addr": "0x000D6C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000D80",
+   "addr": "0x000D80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はイリューョン·ダンスを{n}マスターしたんだから、{H}キングさんが店を開けとく{n}必要はなくなったでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000DF4",
+   "addr": "0x000DF4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "それはそうだけど、お客さんのこと{n}を考えると、そんなに何日も休むわ{n}けにもいかないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000E5C",
+   "addr": "0x000E5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……う～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000E74",
+   "addr": "0x000E74",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、31日の手術の時{n}には、必ずジャンのそばにいる{n}から{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000EC4",
+   "addr": "0x000EC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……わかった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000EE0",
+   "addr": "0x000EE0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "な、なんだ急に大声で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000F04",
+   "addr": "0x000F04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "店、俺に任せてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "な、何を言ってるんだいきなり……{n}そんなことできるわけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000F70",
+   "addr": "0x000F70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶですって！ここの{n}ところ何回か店の手伝いをして、{n}ほとんど覚えちゃいましたから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "だからといって、未成年の{n}{P11}君にバーを任せるわけには{n}いかないだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00102C",
+   "addr": "0x00102C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか……。あ、だったら夜だけ{n}キングさん戻ってきてくれません{n}か？{H}昼間は俺がばっちり仕切っとき{n}ますから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0010C0",
+   "addr": "0x0010C0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0010D8",
+   "addr": "0x0010D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、キングさんに頼りにしてもら{n}える男になりたいんです{H}毎日なんとなく生きてるだけの{n}俺だったけど、今はそれが俺の{n}目標なんです。お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@001178",
+   "addr": "0x001178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "頼りないかもしれないけど、{n}俺にイリュージョンを{n}任せてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0011D4",
+   "addr": "0x0011D4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0011E8",
+   "addr": "0x0011E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@001210",
+   "addr": "0x001210",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……わかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00122C",
+   "addr": "0x00122C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんとですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00124C",
+   "addr": "0x00124C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ。むしろこっちが頭を下げて{n}お願いしなくちゃな{H}{P11}君、店を……{n}イリュージョンをよろしく頼む{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0012BC",
+   "addr": "0x0012BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "任せてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0012DC",
+   "addr": "0x0012DC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あ、それから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0012FC",
+   "addr": "0x0012FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@00131C",
+   "addr": "0x00131C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君は、その……頼りなくなんか{n}ないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@001354",
+   "addr": "0x001354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@001370",
+   "addr": "0x001370",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ほんとに、今はすごく頼りにしてる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0013A0",
+   "addr": "0x0013A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0013C4",
+   "addr": "0x0013C4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "礼を言うのは私の方だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0013E8",
+   "addr": "0x0013E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、キングさん。{n}早くジャンのところへ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@001424",
+   "addr": "0x001424",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ、そうさせてもらうよ。{n}ただ、今からいきなり店を{n}任されても困るだろうから、{H}だいたいのところを説明して{n}おくよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0014A8",
+   "addr": "0x0014A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0727_1@0014E8",
+   "addr": "0x0014E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（それから俺はイリュージョンの説{n}明を聞き、明日から店を任せてもら{n}うことになった）{H}",
+   "en": ""
+  }
+ ]
+}

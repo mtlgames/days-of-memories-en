@@ -1,0 +1,194 @@
+{
+ "file": "Script/dom3Shiki_M06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_M06@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん。これからどうする？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あなたに、任せる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（むぅ……牙神幻十郎や、やくざ者{n}たちのことを考えると、やはり{n}この町を離れるべきだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "色{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "！　……あ、あぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "探したぞ……色。{n}おまえは我のもの。{n}我とともに歩むべし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何を言ってるんだ、こいつ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……は……い、ユ……ガ……様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "さぁ、我と共に！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ユガ様と……共に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どういうことだ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@00030C_0",
+   "addr": "0x00030C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "あれが、色さんを呼ぶ声の主？",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@00030C_1",
+   "addr": "0x00030C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あれが、色さんが求める男？",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まさか、あれが色さんを呼んでい{n}た声の主？まるで操り人形みたいに{n}、色さんを連れて行くなんて……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "って、考えてる場合じゃない！{n}色さんを連れ戻さないと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M06@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もしかして、あれが色さんが{n}求めていた男？だとしたら……{n}俺にはどうしようも……）{H}",
+   "en": ""
+  }
+ ]
+}

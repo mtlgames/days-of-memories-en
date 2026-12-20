@@ -1,0 +1,746 @@
+{
+ "file": "Script/dom2OP_0701_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2OP_0701_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふぅ……今日の授業も無事に{n}終わった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "センセイ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、キサラ……さん。どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボク、今の授業でわかんないとこが{n}あったんですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、わかりにくかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "うん、わかりにくかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そっか、ごめん。{n}どこがわからなかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "いっぱいあるから、放課後に教えて{n}もらっていいですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ダメ、ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなことないよ。{n}わかった、放課後に{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "やったぁ！約束だよ、センセイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて、と。昼飯を食べたら、{n}大学に顔を出そうかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "{P22}。パン買いに行くのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、僕は弁当を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "よし、俺の分のパンも頼むわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？いやだから僕は弁当を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "真吾が修行の旅に出ちまったから、{n}パン買ってくる奴がいねぇんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それと僕に、なんの関係が……{n}もう、今回だけですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "これ、忘れ物{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……僕の弁当？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん。ほたるのカバンに入って{n}たんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "いやぁ、わりぃな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "お前はパン買いに行くんだろ？{n}ならそれは俺がもらっといてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "やっぱ持つべき者は先輩思いの{n}後輩だな。じゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "行っちゃったね、草薙先生{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ……結局弁当は食べられないの{n}か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "貴様ッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "いつまでそこにいる……。{n}午後の授業はこの俺だぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "八神先生……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すいません、生徒としゃべっていて{n}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "そこの生徒……貴様は1年では{n}ないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0007E4",
+   "addr": "0x0007E4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "は、はいっ！{n}1年A組の双葉ほたるです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "なぜ、3年の教室にいる……。{n}1年は1年らしく、自分の教室で{n}おとなしくしておけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "す、すいません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ううっ。八神先輩、{n}おっかないなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いつも殺気立ってるっていうか{n}怒ってるっていうか……この人も{n}大学の頃と変わらないよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（笑ってるとこなんて見たことない{n}もんな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000974",
+   "addr": "0x000974",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、八神先輩、この子は僕の弁当を{n}届けに来ただけですから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "半人前が口ごたえか？{n}{P11}{P22}、貴様はこの娘と{n}どういう関係だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000A28",
+   "addr": "0x000A28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、その、兄妹っていうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "顔も髪もまるで違うではないか。{n}俺をたばかる気か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000AC8",
+   "addr": "0x000AC8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "わたし、6年前にお父さんとお母{n}さんが事故で亡くなったんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　……ほたる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000B3C",
+   "addr": "0x000B3C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ひとりぼっちになっちゃって、{n}親戚だったお兄ちゃんの家に{n}あずけられて、それで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000B9C",
+   "addr": "0x000B9C",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000BB4",
+   "addr": "0x000BB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000BD0",
+   "addr": "0x000BD0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんとは血はつながってない{n}けど、でも、ほたるにとっては……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000C20",
+   "addr": "0x000C20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ほたる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000C3C",
+   "addr": "0x000C3C",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "血……か。くだらん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000C5C",
+   "addr": "0x000C5C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000C70",
+   "addr": "0x000C70",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "血のつながり、家柄、境遇。そんな{n}ものに従う必要など、どこにもない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000CC0",
+   "addr": "0x000CC0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "己の存在を証明できるのは、{n}己自身の意志と行動だけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000D04",
+   "addr": "0x000D04",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "……フンッ。{n}飯ぐらい、すきに食えばいい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000D60",
+   "addr": "0x000D60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000D84",
+   "addr": "0x000D84",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……行っちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000DA4",
+   "addr": "0x000DA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000DBC",
+   "addr": "0x000DBC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "でも、いい人だね、八神先生って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000DE8",
+   "addr": "0x000DE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？そうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000E10",
+   "addr": "0x000E10",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "今の言葉、うれしかったな！{n}血なんて関係ないよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000E50",
+   "addr": "0x000E50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000E78",
+   "addr": "0x000E78",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "それじゃ、放課後に迎えに来てね。{n}キサラちゃんが3人で帰ろうって{n}言ってたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000ED4",
+   "addr": "0x000ED4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、そうか。そんな約束したっけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000F0C",
+   "addr": "0x000F0C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "じゃあね、お兄ちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_2@000F48",
+   "addr": "0x000F48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……今日も大学に行けないな）{H}",
+   "en": ""
+  }
+ ]
+}

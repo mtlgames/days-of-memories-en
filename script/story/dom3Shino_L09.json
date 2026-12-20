@@ -1,0 +1,354 @@
+{
+ "file": "Script/dom3Shino_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_L09@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、今日は千夜さんはまだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ええ、待っていれば来るわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……あなたは、相手に憎まれても、{n}愛しぬく人？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ？いきなりなんだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "愛する人には好かれたいわね。{n}憎まれるのはお互い不幸……でも、{n}愛ってそんな平穏なものかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0001C4_0",
+   "addr": "0x0001C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "憎まれても愛する",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0001C4_1",
+   "addr": "0x0001C4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "断じて憎まれることはしない",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "本気で愛する人なら、{n}相手の気持ちなんかかまわずに{n}愛してしまうんじゃないかな{H}傷つけてしまうほどに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ちょっとした遊びをしましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あなたにその気持ちがあるなら、{n}下へ降りた廊下の、{n}一番奥の扉を開けるといいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだろう。{n}気になって来ちゃったけど、{n}この奥にいったい何が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "キャーーー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜……詩乃さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "何してんのよ、ヘンタイッッッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺は色さんに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "さっさと戸を閉めなさーい！{n}いつまで見てんのよぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの、その{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カラーンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ……だ、だまされた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……しかし、今のは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "憎まれるようなこと、ぜったいに{n}しないよ。好きな人の悲しむ姿は{n}見たくないもの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そうね……。{n}あなたならそう言うと思ったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "なら待ちましょう。{n}じっと、おとなしく、ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待たせたね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ！待ってましたよ千夜さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_L09@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "犬みたいにはしゃいじゃって。{n}人気家業もつらいねぇ{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "file": "Script/dom3Saya_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L07@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おまえさぁ、生まれてくんなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわっ、生徒同士でケンカか！？{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "やめなさい！{n}すぐに仲直りしないと許さないわよ{n}！夜血くんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 148,
+   "speaker": "夜血",
+   "box": "dialogue",
+   "jp": "チッ！センセーかよ。{n}その人を見透かした態度、{n}いちいち気にさわるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "キャッ！ドコさわってるのよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 148,
+   "speaker": "夜血",
+   "box": "dialogue",
+   "jp": "アマが。{n}この体、ズタズタに{n}してやろうかァ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんという奴！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000238_0",
+   "addr": "0x000238",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サヤをかばう",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000238_1",
+   "addr": "0x000238",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "夜血を取り押さえる",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "いい加減にしなさいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いだっ！{n}……サヤさんのひじ打ちが、モロに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "や、ヤダ、{P22}ちゃん、{n}どうしてここに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 148,
+   "speaker": "夜血",
+   "box": "dialogue",
+   "jp": "あーあもう、マジになっちゃって。{n}アバヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃん、ダイジョウブ？{n}ゴメンネ。{n}突然飛び出してくるんだもの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う～ん、完全に失敗した……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サヤさんから離れ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "タァ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 148,
+   "speaker": "夜血",
+   "box": "dialogue",
+   "jp": "グァ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ゴメンネ。{n}ママより優しくないの、ワタシ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 148,
+   "speaker": "夜血",
+   "box": "dialogue",
+   "jp": "チクショウ、覚えてろよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、{P22}ちゃん。いたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L07@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……俺が出る幕なんてなかったな{n}）{H}",
+   "en": ""
+  }
+ ]
+}

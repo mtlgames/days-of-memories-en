@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom3Shiki_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_M02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那、今日はどちらにお酌をして{n}ほしいんですかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0000C0_0",
+   "addr": "0x0000C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "色さんに頼もうかな",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0000C0_1",
+   "addr": "0x0000C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "千夜さんに頼もうかな",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、色さんにお願いします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あらあら……妬けるじゃないか。{n}ホラ、色さん、ご指名だよ。{n}色さんが愛おしいって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そこまで言ってないですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと言ったら、{n}色さんに怒られてしまう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……あ、あれ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "フフ、照れない照れない。{n}ほら、色さんも{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "えぇ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とくとく……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（へぇ……千夜さんの言うことには{n}素直なんだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、{n}千夜さんにお願いしようかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あら、あちきでいいんですかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そんなに深い意味は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "いやだね、旦那。{n}あちきのお酌は高いですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……楽しそうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "そらそうだよ。自分が楽しまなきゃ{n}、客を楽しませるなんて{n}できやしないからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "はい、旦那{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とくとく……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_M02@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（すごいな、千夜さん。{n}色さんと普通に話してる……）{H}",
+   "en": ""
+  }
+ ]
+}

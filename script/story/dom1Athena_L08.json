@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Athena_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L08@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}！水がすっごく冷たいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "早く泳ごう？きもちいいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんとうに水着持ってきたんだな、{n}アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あたりまえじゃない。海に来て、{n}泳がなくてどうするの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……。アイドルがそんな{n}プライベートで堂々と水着に{n}なっていいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなの関係ないよ！{H}今日は芸能人じゃなくて、{n}ただの麻宮アテナとして{n}{P22}と遊びに来てるんだもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだけど……。もう、周りには{n}アイドルの麻宮アテナだって{n}こと、バレてるみたいだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え？あ……ほんとだ。{n}みんなじろじろ見てる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00028C_0",
+   "addr": "0x00028C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "かまわず遊ぶ",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00028C_1",
+   "addr": "0x00028C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "アテナをかばう",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁいっか。海の中に入ったらわか{n}らねぇよな。遊ぼうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "う、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 20,
+   "speaker": "観光客１",
+   "box": "dialogue",
+   "jp": "あのー、すいませーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 20,
+   "speaker": "観光客１",
+   "box": "dialogue",
+   "jp": "アテナちゃんですよね？{n}握手してもらえませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 21,
+   "speaker": "観光客２",
+   "box": "dialogue",
+   "jp": "いっしょに写真撮ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、あの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しまった……。遊ぶどころじゃねー{n}な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ、こっち！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "人の少ないところで泳ごう。{n}じゃないと、ふたりでゆっくり{n}遊べないだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……こういうのも、ちょっとおもし{n}ろいよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん、ドキドキするね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L08@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだかんだで、いつの間にか{n}帰る時間になってしまった{H}あっという間の二日間だった{n}けど、楽しかったな……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Nakoruru_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？……何やら{n}いいにおいがするぞ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フラフラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あら、{P22}さん、こんにちは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルルじゃないか。ここで何を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ラタシケプを作っていたんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "らたしけぷ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "わたしの故郷のお料理で、{n}得意料理なんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "煮物のようだが……これが山に{n}漂ってたいいにおいの正体か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さんも召し上がって{n}いきますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000208_0",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いや、帰って食べるよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000208_1",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "それじゃ、遠慮なく",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あいにくだが、家の者が仕度{n}をしてくれているはずだから、{n}帰って食べることにするよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（異国の料理は、ちょっとな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、いいのかい？{n}それじゃ、遠慮なく！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ふふ、たくさん食べてくださいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはもう！いただきまーす！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぱくぱくぱく……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "どうですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うまい！これは、ほんとに……う！{n}ごほっごほっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そんなにあわてて食べなくても、{n}まだたくさんありますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ～、死ぬかと思った。{n}いや、それにしてもうまいなぁ、{n}これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……咳き込んだのが異常に{n}しょっぱいせいだって知ったら、{n}落ち込むだろうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここは、味を感じる前に飲み込む{n}しかない！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガツガツッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "そんなに喜んで食べてもらえると、{n}うれしいです。{n}……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L01@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うぅ、少し罪悪感が……）{H}",
+   "en": ""
+  }
+ ]
+}

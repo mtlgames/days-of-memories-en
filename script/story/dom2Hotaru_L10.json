@@ -1,0 +1,424 @@
+{
+ "file": "Script/dom2Hotaru_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_L10@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うう～ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガブッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あぁ、おはよう、ほたる。{n}えらく早起きだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もー、今日の約束忘れたのぉ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？約束……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ！早く行かないと人{n}いっぱいで泳げないよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "………お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "似合ってなくても笑わないでよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "水着ぐらいで笑うわけないだろ、{n}ったく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ヘンじゃない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ヘンじゃない、ヘンじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ、ちゃんと見てよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった、わかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じ～っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そんなに見ないでよ！{n}恥ずかしいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どっちなんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ねぇ、似合ってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？うーん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000384_0",
+   "addr": "0x000384",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "きれい",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000384_1",
+   "addr": "0x000384",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "かわいい",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、きれいだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え！？キレイって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるも成長したな、前に比べたら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "えぇ！？どういうこと？{n}それって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ！お兄ちゃんのエッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、もじもじするなよ。{n}こっちまで恥ずかしいぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ごめんなさい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "早く海に入ろう。{n}そうすれば恥ずかしくないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうせ昼には帰らないと{n}いけないんだし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん！それまで、お兄ちゃんと{n}この海をひとりじめだね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "似合ってるよ。かわいい、かわいい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ、また子どもあつかいしてるー{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ、キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、イトカツが海を怖がってる……{n}。どうしよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "連れてこなきゃよかったのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "部屋でひとりになんかできないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、これじゃ泳げないぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "じゃあ、砂浜でいっしょに遊ぼう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "せっかく海に来たのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L10@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁいいか、昼には帰る予定{n}だったしな。これじゃ幼稚園の{n}砂場に遊びに来たみたいだ{H}",
+   "en": ""
+  }
+ ]
+}

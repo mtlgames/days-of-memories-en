@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom2Fio_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_L10@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あっ！{P22}さん、{P22}さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした？えらくご機嫌だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ついに完成したんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "フィオさんプレゼンツの新しい{n}アトラクションが！{H}ネオジオワールドのお客さんも{n}大喜びです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、大丈夫なのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "もちろんです！{n}見てください。じゃじゃーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パオ～～～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……象？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうです！象さんに乗ってパーク{n}内を冒険する、その名も{n}エレファントスラッグですぅ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……これでも発明品って言うの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "当然ですよ！{n}{P22}さん、{n}さっそく乗りませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0002B0_0",
+   "addr": "0x0002B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "乗る",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0002B0_1",
+   "addr": "0x0002B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "断る",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よ、よし。男は度胸だ。{n}乗ってみよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パオ～～～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ダメですよ{P22}さん！{H}この子は野生の動物なんですから、{n}もっと素直な気持ちで乗らないと！{H}子どもたちはみんな仲良く{n}してるのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ、僕って動物と相性{n}悪いんだった。トホホ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "無茶言うなよ！{n}こんなの乗れるわけないだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そんな……子どもたちはみんな{n}仲良く乗ってるのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 78,
+   "speaker": "子どもたち",
+   "box": "dialogue",
+   "jp": "わーい、わーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L10@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん、信じられない光景だ……{H}",
+   "en": ""
+  }
+ ]
+}

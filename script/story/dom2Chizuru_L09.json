@@ -1,0 +1,404 @@
+{
+ "file": "Script/dom2Chizuru_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_L09@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ～なんか怖そうな人たちが{n}集まってるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 80,
+   "speaker": "暴走族",
+   "box": "dialogue",
+   "jp": "テメェこら！霧島翔さんが詫び{n}入れろっつってんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、あれがリーダーか……{n}悪そうだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でもちょっと草薙先輩に似てるかも{n}……って、こんなこと言ってるのが{n}バレたら、殺されちゃうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "詫びる？私がですか？{n}どのような理由で？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？この声は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、神楽先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 80,
+   "speaker": "暴走族",
+   "box": "dialogue",
+   "jp": "あぁ？なんだテメェは！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまった！{n}つい大きな声を……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 80,
+   "speaker": "暴走族",
+   "box": "dialogue",
+   "jp": "関係ねぇ奴はすっこんでろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ど、どうしよう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000290_0",
+   "addr": "0x000290",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ちづるを助ける",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000290_1",
+   "addr": "0x000290",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "とりあえず謝る",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、その人、{n}僕の知り合いなんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 80,
+   "speaker": "暴走族",
+   "box": "dialogue",
+   "jp": "あぁ？だからなんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やめてあげてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 81,
+   "speaker": "翔",
+   "box": "dialogue",
+   "jp": "なんだテメェ、関係ねえだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君、あなたは下がっていなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イヤです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は、もう目の前で困っている人{n}から逃げません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 81,
+   "speaker": "翔",
+   "box": "dialogue",
+   "jp": "ほぉ、いい覚悟だ。なら、これを{n}食らっても逃げんじゃねぇぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ウゥ～！ウゥ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 80,
+   "speaker": "暴走族",
+   "box": "dialogue",
+   "jp": "や、やべっ！{n}誰か警察を呼びやがった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 81,
+   "speaker": "翔",
+   "box": "dialogue",
+   "jp": "ちっ！{n}今度会ったときは覚悟しとけよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブォォォン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふぅ……まったく、困った人たちね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩、だいじょうぶですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ありがとう、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、{n}僕は結局なにもできませんでした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "誰かを守ろうとするあなたの勇気が{n}、なによりも美しいのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いいこと言うなぁ、神楽先輩！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ただ……暴走族に絡まれるって、{n}ほんとに巫女なのかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すみません、{n}そういうつもりじゃないんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ウゥ～！ウゥ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 80,
+   "speaker": "暴走族",
+   "box": "dialogue",
+   "jp": "や、やべっ！{n}誰か警察を呼びやがった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 81,
+   "speaker": "翔",
+   "box": "dialogue",
+   "jp": "神楽ちづる！{n}今度会ったときは覚悟しとけよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブォォォン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L09@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふぅ……まったく、困った人たちね{H}",
+   "en": ""
+  }
+ ]
+}

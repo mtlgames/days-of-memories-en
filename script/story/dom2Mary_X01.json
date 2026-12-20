@@ -1,0 +1,2032 @@
+{
+ "file": "Script/dom2Mary_X01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_X01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ふたりでお散歩なんて、{n}久しぶりだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。いつ以来になるのかなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もう思い出せないくらい、{n}ずっと前だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もうほたるも高校生だもんな。{n}そうそういっしょに散歩って{n}わけにもいかないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そんなことない。{n}私も、お兄ちゃんといっぱい{n}お散歩したいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか、それじゃまた行こうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ササッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだ？{n}背後に人の気配が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん！だいじょうぶ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよ。ぶつかっといて{n}ひと言もないなんて、{n}まったく……ん？うわ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お、お兄ちゃん！{n}背中、血が出てるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（血……じゃない。{n}ペンキかなにかか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "痛くない？ひとりで立てる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、だいじょうぶ。{n}ぶつかった拍子にペンキを{n}つけられただけだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もう！ひどいイタズラだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたずら……か。どうだろうな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？ああ、なんでもない。{n}帰ろうか。{n}このままじゃ気持ち悪いし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "こんにちは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん。どうしたの、{n}今日ってなにか約束してたっけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ううん、してないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "学校の図書館でレポートを{n}やろうと思うんだけど、{H}{P11}くんもいっしょに{n}どうかなと思って、誘いにきたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、そうだ……レポート{n}しなくちゃいけないんだったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった、僕も行くよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "よかった！じゃあ行こうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんのほうは、{n}レポートの進み具合どう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0007DC",
+   "addr": "0x0007DC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そっかそっか。{n}なんだか{P11}くんの顔を見てると、{n}安心しちゃうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういう意味だよ。{n}ひどいな巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフ、私もあんまり進んでないから{n}、ちょっとうれしかったの……あれ{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0008B4",
+   "addr": "0x0008B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたの？あ……あれは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00090C",
+   "addr": "0x00090C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マリーさんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "なにやってるのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00094C",
+   "addr": "0x00094C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさん……また危ない{n}仕事をしてるのかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、行っちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マリーさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0009F8",
+   "addr": "0x0009F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（気になる……追いかけたいけど、{n}巳沢さんに何て言おう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000A44_0",
+   "addr": "0x000A44",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "急用ができた",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000A44_1",
+   "addr": "0x000A44",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "お腹が痛くなった",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000A80",
+   "addr": "0x000A80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、巳沢さん！{n}僕、ちょっと急用を思い出したから{n}、行くね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000AD0",
+   "addr": "0x000AD0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え？{P11}くん、レポートは！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんとかするよ！それじゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000B24",
+   "addr": "0x000B24",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000B88",
+   "addr": "0x000B88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ……やっと追いついた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000BB4",
+   "addr": "0x000BB4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "{P11}君、なにをしてるのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000BE0",
+   "addr": "0x000BE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、見つかった……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000C04",
+   "addr": "0x000C04",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "気配も消さないで、ドタドタ追い{n}かけてきたら、アントンじゃ{n}なくても気づくわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000C60",
+   "addr": "0x000C60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハ、ハハ……僕、あんまり尾行は{n}得意じゃないんで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000CA0",
+   "addr": "0x000CA0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フゥ、それで、なんの用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000CC8",
+   "addr": "0x000CC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、その、またマリーさんが{n}危ないことに巻き込まれてるんじゃ{n}ないかなって心配で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "首を突っ込まないでと、{n}何度言ったらわかるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000D74",
+   "addr": "0x000D74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……だって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000D8C",
+   "addr": "0x000D8C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "なに？言いたいことがあるなら{n}ハッキリ言って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000DC8",
+   "addr": "0x000DC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は……僕はマリーさんが{n}心配なんです！気になるんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000E10",
+   "addr": "0x000E10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひとりでこの街に来て、{n}危ない仕事をして、{n}弱みを見せてくれなくて、{H}なんでも全部抱え込んで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000E80",
+   "addr": "0x000E80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなの、{n}ほっとけないじゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000EC4",
+   "addr": "0x000EC4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あ、ありがとう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000EF0",
+   "addr": "0x000EF0",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000F10",
+   "addr": "0x000F10",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "！　動き始めた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000F30",
+   "addr": "0x000F30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、なんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000F4C",
+   "addr": "0x000F4C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "{P11}君。悪いけど、{n}やっぱりあなたを巻き込むわけには{n}いかないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000F9C",
+   "addr": "0x000F9C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "早く家に帰りなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000FBC",
+   "addr": "0x000FBC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@000FF0",
+   "addr": "0x000FF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ちょっとマリーさん！{n}アントン！待って……！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001030",
+   "addr": "0x001030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（追いかけなくちゃ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00106C",
+   "addr": "0x00106C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あいてて！急にお腹が……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0010A0",
+   "addr": "0x0010A0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "だ、だいじょうぶ、{P11}くん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0010CC",
+   "addr": "0x0010CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、ちょっと休んだら{n}追いつくから、先に行ってて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001114",
+   "addr": "0x001114",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そんなこと、{n}できるわけないじゃない！{n}いま救急車呼ぶから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001160",
+   "addr": "0x001160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わあっ！待って待って！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001184",
+   "addr": "0x001184",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "なに！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00119C",
+   "addr": "0x00119C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱり……治りました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0011C0",
+   "addr": "0x0011C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0011D4",
+   "addr": "0x0011D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0011E8",
+   "addr": "0x0011E8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0011FC",
+   "addr": "0x0011FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00122C",
+   "addr": "0x00122C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "さっきの人のことでしょ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001250",
+   "addr": "0x001250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001278",
+   "addr": "0x001278",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "気になるんだったら、どうして{n}追いかけなかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0012B8",
+   "addr": "0x0012B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんに悪いなと思って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0012E4",
+   "addr": "0x0012E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "人のせいにしない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001304",
+   "addr": "0x001304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00131C",
+   "addr": "0x00131C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ほら、早く行って！{n}ちゃんとぶつかってきなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00135C",
+   "addr": "0x00135C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "み、巳沢さん？{n}なんでそんなに必死に怒るんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0013A4",
+   "addr": "0x0013A4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……わからない。{n}でも、{P11}くんはあの人を追いかけ{n}ないといけないと思ったから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001404",
+   "addr": "0x001404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか……そうだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001424",
+   "addr": "0x001424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "逃げてちゃいけないよね。{n}僕がマリーさんを守らなきゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001468",
+   "addr": "0x001468",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう、巳沢さん！{n}僕、行ってくるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0014A0",
+   "addr": "0x0014A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0014BC",
+   "addr": "0x0014BC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "バカ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00151C",
+   "addr": "0x00151C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ……見つからないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001548",
+   "addr": "0x001548",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}クン？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00156C",
+   "addr": "0x00156C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、キサラか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00159C",
+   "addr": "0x00159C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ちょっと！こんなにカワイイ子を{n}目の前にして、ナンダって{n}どういうことよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0015F4",
+   "addr": "0x0015F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、悪かったよ。{n}ちょっと人を探してたから、{n}その人かなと思ってさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001650",
+   "addr": "0x001650",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "人探し？どんな人？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001670",
+   "addr": "0x001670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "金髪のショートヘアで、少し{n}きつい目をした女の人。たぶん、{n}犬もいっしょにいたと思う{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0016D4",
+   "addr": "0x0016D4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "うーん……見たような、{n}見てないような{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001708",
+   "addr": "0x001708",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どっちだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001720",
+   "addr": "0x001720",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、でも、犬なら見たよ。{n}NESTSの前で、{n}じっと座ってる犬がいたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001778",
+   "addr": "0x001778",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ホントに、全然動かないの。{n}あれって、すごい訓練されてるよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0017C4",
+   "addr": "0x0017C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それだ！ありがとう、キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0017F0",
+   "addr": "0x0017F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001818",
+   "addr": "0x001818",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ちょっと{P22}クン！{n}ボクを置いてくつもり！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00189C",
+   "addr": "0x00189C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0018B8",
+   "addr": "0x0018B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれは……やっぱりアントン！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0018E8",
+   "addr": "0x0018E8",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0018FC",
+   "addr": "0x0018FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、吠えない。{n}そうか、仕事中だからだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00193C",
+   "addr": "0x00193C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（と、いうことは、{n}近くにマリーさんもいるはずだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001994",
+   "addr": "0x001994",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いた！まだ僕に気づいてないな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0019C4",
+   "addr": "0x0019C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（誰を追いかけてるんだろう？{n}気になるな。よし、このまま気配を{n}消して近づいて……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001A34",
+   "addr": "0x001A34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガブッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001A4C",
+   "addr": "0x001A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001A60",
+   "addr": "0x001A60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ア、アントン！僕がぎりぎり{n}声を出さない強さで噛むとは……{n}やるね）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001AB4",
+   "addr": "0x001AB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（でも、今はどんなに強く{n}噛まれても、僕はやめないよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001B10",
+   "addr": "0x001B10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まずい、見失う前に{n}追いかけなきゃ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001B48",
+   "addr": "0x001B48",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001BC4",
+   "addr": "0x001BC4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001BF4",
+   "addr": "0x001BF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんとか、見つからずに{n}ついてこれたぞ。今日はもう尾行は{n}終わりかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001C80",
+   "addr": "0x001C80",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001CA8",
+   "addr": "0x001CA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、巳沢さん……今日はごめんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001CD4",
+   "addr": "0x001CD4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いいの、気にしないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001CF8",
+   "addr": "0x001CF8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すごく気になって、キングさんに{n}あの人のこと聞いたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001D3C",
+   "addr": "0x001D3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なにを聞いたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001D6C",
+   "addr": "0x001D6C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "マリーさんの本当の名前が、{n}マリー・ライアンだっていうことと{H}……今マリーさんが飲んでる{n}カクテル、ブルーマリーのこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001DF0",
+   "addr": "0x001DF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "カクテルのこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001E10",
+   "addr": "0x001E10",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "昔の恋人が、マリーさんのために{n}作ったカクテルなんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001E54",
+   "addr": "0x001E54",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "その恋人は事件に巻き込まれて{n}亡くなってるって……お父さんも、{n}その事件でいっしょに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001EBC",
+   "addr": "0x001EBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか……。キングさん、{n}よくそんなこと話してくれたね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001F00",
+   "addr": "0x001F00",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ごめん、私が無理やり頼んだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001F2C",
+   "addr": "0x001F2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さんが謝ることじゃないさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001F58",
+   "addr": "0x001F58",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001F70",
+   "addr": "0x001F70",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くんは、マリーさんのこと{n}好きなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001FA8",
+   "addr": "0x001FA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん……僕にできることは、{n}全部やりたいとは思ってるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@001FFC",
+   "addr": "0x001FFC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そっか……それじゃ、私、{n}仕事に戻るから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002034",
+   "addr": "0x002034",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00206C",
+   "addr": "0x00206C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002090",
+   "addr": "0x002090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんばんは、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0020B4",
+   "addr": "0x0020B4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "こっちに来て飲まないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0020DC",
+   "addr": "0x0020DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……っと、マリーさんは{n}いいんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002144",
+   "addr": "0x002144",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "かまわないわよ。一日中尾行を{n}続けて、疲れたでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002188",
+   "addr": "0x002188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、知ってたんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0021AC",
+   "addr": "0x0021AC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、マリーはプロだぞ。{n}素人の{P11}君が、バレずに{n}ついて行けるわけないだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00220C",
+   "addr": "0x00220C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それじゃどうして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002240",
+   "addr": "0x002240",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "覚悟を、試すためよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002260",
+   "addr": "0x002260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覚悟、ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00227C",
+   "addr": "0x00227C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう。中途半端な好奇心じゃなく、{n}確固たる決意で立ち向かう覚悟よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0022CC",
+   "addr": "0x0022CC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あなたに、それがあるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0022F4_0",
+   "addr": "0x0022F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "あります！",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0022F4_1",
+   "addr": "0x0022F4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あると思います！",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002330",
+   "addr": "0x002330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002348",
+   "addr": "0x002348",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ケガじゃすまないかもしれないのよ{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00237C",
+   "addr": "0x00237C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002398",
+   "addr": "0x002398",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "最悪、命を落とすことだって{n}ありえるのよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0023D0",
+   "addr": "0x0023D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、脅かさないでくださいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0023F8",
+   "addr": "0x0023F8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "脅しじゃないわ。真実よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00241C",
+   "addr": "0x00241C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それでも僕は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002458",
+   "addr": "0x002458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あると思います！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002478",
+   "addr": "0x002478",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "中途半端な返事ね。あるの？{n}ないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0024AC",
+   "addr": "0x0024AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーと……で、でも、マリーさんの{n}ことが心配だっていう{n}自分の気持ちはわかります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00250C",
+   "addr": "0x00250C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それについては、{n}お礼を言っておくわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002540",
+   "addr": "0x002540",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "でも、そんな気持ちではとても{n}あなたに頼ることはできないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00258C",
+   "addr": "0x00258C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0025AC",
+   "addr": "0x0025AC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、マリー、いじめるのは{n}それくらいにしておきなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0025F0",
+   "addr": "0x0025F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002604",
+   "addr": "0x002604",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フフ、そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002620",
+   "addr": "0x002620",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002638",
+   "addr": "0x002638",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君、マリーはね、{n}本当は君に仕事の手伝いを{n}頼もうと思っていたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00268C",
+   "addr": "0x00268C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうなんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0026B0",
+   "addr": "0x0026B0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ごめんなさい。どうしても私{n}ひとりじゃ限界があって、{n}パートナーを探していたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002718",
+   "addr": "0x002718",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "でも、こんなことに一般の人間を{n}巻き込むわけにもいかないし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002764",
+   "addr": "0x002764",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002778",
+   "addr": "0x002778",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君、今朝、君は路上で{n}何者かに警告を受けただろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0027BC",
+   "addr": "0x0027BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "警告？あ、あの赤いペンキのこと{n}ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0027F4",
+   "addr": "0x0027F4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あれは、これ以上この件に{n}深入りするなという警告だった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002838",
+   "addr": "0x002838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、でもどうしてマリーさんが{n}そのことを？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@00287C",
+   "addr": "0x00287C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ごめんなさい。今朝{P11}君に{n}ぶつかった男を、尾行してたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0028C4",
+   "addr": "0x0028C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！あのときマリーさん{n}いたんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0028FC",
+   "addr": "0x0028FC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "もしあなたがあの警告を受け入れて{n}、この件から手を引くのであれば、{H}ひとりでこの件を片付ける{n}つもりだったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002978",
+   "addr": "0x002978",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだったんですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@0029A0",
+   "addr": "0x0029A0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "覚悟は、できるかい？{n}これはスクリーンの向こうの{n}出来事じゃない{H}最悪の場合、{n}本当に命を落とすこともある{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002A18",
+   "addr": "0x002A18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ゴクッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002A30",
+   "addr": "0x002A30",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いいのよ、断って。{n}元々、あなたには関係の{n}ないことなんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002A7C",
+   "addr": "0x002A7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、やります！{n}やらせてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002AC0",
+   "addr": "0x002AC0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "本当にいいのね？{n}もう二度と同じ質問はしないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002B00",
+   "addr": "0x002B00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002B24",
+   "addr": "0x002B24",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002B3C",
+   "addr": "0x002B3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、そんな。僕にできることなら{n}、なんだってやります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002B80",
+   "addr": "0x002B80",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ちょっと頼りないナイトだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002BA8",
+   "addr": "0x002BA8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フフ、そうね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002BC4",
+   "addr": "0x002BC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ひ、ひどいなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002BE4",
+   "addr": "0x002BE4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "冗談よ。明日から、よろしくね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_X01@002C10",
+   "addr": "0x002C10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  }
+ ]
+}

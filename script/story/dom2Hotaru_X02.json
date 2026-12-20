@@ -1,0 +1,1204 @@
+{
+ "file": "Script/dom2Hotaru_X02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_X02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バリバリッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……って、またイトカツか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "毎朝毎朝ご苦労だな。ほたるは？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、今日もいい天気だよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お布団ほしちゃうから、早く起きて{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい、こちらもご苦労様で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "PLLLLL……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、電話？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "わたしが出るから、{n}お兄ちゃんは着替えて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい。こんな朝早くから{n}誰なんだか、ったく……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？{n}主人が用事で遊べないからって、{n}僕にじゃれるなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イタタ……。{n}ったく、見た目だけでぜんぜん{n}かわいくないんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わあっ！もう噛むなよ！油断も{n}スキもない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？どうした。{n}電話、誰からだった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、うん……お家の、お母さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "母さん？何の用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……スイカを送ったから、{n}食べなさいって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。そりゃありがたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……何かあったのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "う、ううんっ、なんでもないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、朝ごはんできてるから、{n}イトカツと食べててっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まぁいいか。忙しいみたいだし。{n}よし、ごはんを食べるぞ、イトカツ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シュウウウウ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる！鍋、吹いてるよ！火！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あっ、ごめん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カチッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ふぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どうした？ボーっとして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ううん。なんでもないよ。{n}ごめんね、今からお味噌汁{n}作るから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……お味噌、買うの忘れちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おいおい、さっき買い物に{n}行ってたじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ごめんなさい。うっかり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000800_0",
+   "addr": "0x000800",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もういいよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000800_1",
+   "addr": "0x000800",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "僕が買いに行こう",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もういいよ。{n}別にお味噌汁ぐらいなくても{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000874",
+   "addr": "0x000874",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "味噌を買い忘れたぐらいで{n}そんなに落ち込むなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "う、うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0008EC",
+   "addr": "0x0008EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今にはじまったことじゃないだろ？{n}ほたるのドジは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "も、もぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ。僕が買いに行こう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000984",
+   "addr": "0x000984",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え？そんなの悪いよ。{n}ほたるが行くよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕だって買い物ぐらいできるよ。{n}心配しないでいいから、{n}他の料理を頼むよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000A1C",
+   "addr": "0x000A1C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "う、うん……。お兄ちゃん、ありが{n}とう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000A80",
+   "addr": "0x000A80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーと、味噌だけでよかったのかな{n}。しょう油とか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000AC4",
+   "addr": "0x000AC4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "俺のために買い出しか？真吾{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000AF8",
+   "addr": "0x000AF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩……。なんで{n}プライベートでまで先輩のパシリを{n}しないといけないんですか{H}それに、何度も言いますけど{n}名前は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000B80",
+   "addr": "0x000B80",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "{P22}だろ？わかってるって。{n}冗談に決まってるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000BC0",
+   "addr": "0x000BC0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "しかし、一人暮らしで自炊か。{n}見かけによらず、えらいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000C04",
+   "addr": "0x000C04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "見かけによらずって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000C28",
+   "addr": "0x000C28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、作るのは妹ですけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000C50",
+   "addr": "0x000C50",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "あぁ、1年の双葉ほたるか。{n}おまえらはほんと仲良いよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000C94",
+   "addr": "0x000C94",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "学校でも、あいつのブラコンぶりは{n}有名だぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000CD0",
+   "addr": "0x000CD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、そうなんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000CF4",
+   "addr": "0x000CF4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "よっぽど{P22}が好きなんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000D1C",
+   "addr": "0x000D1C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "あいつ、両親を亡くしてるんだろ？{n}学校ではそんなそぶり見せないで、{n}いつも元気にふるまってる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000D88",
+   "addr": "0x000D88",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "たぶん、おまえがそばにいるから{n}なんだろうな。これからも、{n}ちゃんと守ってやれよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000DE8",
+   "addr": "0x000DE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000E00",
+   "addr": "0x000E00",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "とくに、八神みたいなやつからはな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000E30",
+   "addr": "0x000E30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫ですよ。{n}八神先輩が狙っているのは{n}草薙先輩ただひとりですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000E84",
+   "addr": "0x000E84",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "いい迷惑だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000EA0",
+   "addr": "0x000EA0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "じゃあな、2学期の指導も{n}ヨロシク頼んだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000EE4",
+   "addr": "0x000EE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "嫌ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000EFC",
+   "addr": "0x000EFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ったく、草薙先輩も、{n}たまには教師らしいことを{n}言うんだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000FAC",
+   "addr": "0x000FAC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000FC4",
+   "addr": "0x000FC4",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@000FE4",
+   "addr": "0x000FE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……おい、イトカツが呼んでるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00101C",
+   "addr": "0x00101C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、なぁに？イトカツッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001040",
+   "addr": "0x001040",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どうしたんだよ。{n}朝から上の空で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001074",
+   "addr": "0x001074",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "な、なんでもないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001094",
+   "addr": "0x001094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0010AC",
+   "addr": "0x0010AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……なに？ほたるの顔をじっと見て{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0010DC",
+   "addr": "0x0010DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よし、ちょっと散歩に出るか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001108",
+   "addr": "0x001108",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00114C",
+   "addr": "0x00114C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ここをほたると歩くのも、{n}久しぶりだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@00118C",
+   "addr": "0x00118C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0011A8",
+   "addr": "0x0011A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるが僕の部屋に来たのは{n}春だったから、もう4ヶ月かな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0011F0",
+   "addr": "0x0011F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001208",
+   "addr": "0x001208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……考えたら、ほたるは前より{n}元気になったよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001244",
+   "addr": "0x001244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "家で両親と暮らしてた頃は、{n}とてもおとなしかった。{n}いつもイトカツとだけ話してた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0012A4",
+   "addr": "0x0012A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕たちに遠慮してたんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0012CC",
+   "addr": "0x0012CC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そんなこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0012E8",
+   "addr": "0x0012E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今の明るいほたるが、{n}本来のほたるなんだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001320",
+   "addr": "0x001320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっと他人行儀が抜けて、家族だと{n}認めてくれたってことかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001378",
+   "addr": "0x001378",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんは昔からほたるの{n}お兄ちゃんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0013B4",
+   "addr": "0x0013B4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いつだって優しかったもん！{n}認めるもなにも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0013F0",
+   "addr": "0x0013F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。だから、もっと甘えて{n}いいんだよ、ほたる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001438",
+   "addr": "0x001438",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001450",
+   "addr": "0x001450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悩んでることがあったら、{n}なんでも言いなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001488",
+   "addr": "0x001488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さみしい気持ちを隠すことは{n}ないんだ{H}この世界で人間ほど、{n}さみしがり屋の生き物は{n}いないんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001504",
+   "addr": "0x001504",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001518",
+   "addr": "0x001518",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001528",
+   "addr": "0x001528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "兄妹なら、手をつないで歩いても{n}おかしくないよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001568",
+   "addr": "0x001568",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0015D8",
+   "addr": "0x0015D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぁ～あ、そろそろ寝ようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001600",
+   "addr": "0x001600",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "お兄ちゃん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001628",
+   "addr": "0x001628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、ほたるももう寝るんだね。{n}おやすみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001660",
+   "addr": "0x001660",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ほたる、{n}お兄ちゃんに甘えてばかりだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001698",
+   "addr": "0x001698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0016AC",
+   "addr": "0x0016AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、優しいから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0016D4",
+   "addr": "0x0016D4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ほたる、もっと大人になるように{n}するね。いつまでもお兄ちゃんに{n}迷惑かけられないから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001738",
+   "addr": "0x001738",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "迷惑なんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001760",
+   "addr": "0x001760",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いいの！ほたるがしっかりしないと{n}、お兄ちゃんはひとりで{n}ごはんもつくれないでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0017C4",
+   "addr": "0x0017C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@0017D8",
+   "addr": "0x0017D8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "がんばるね！{n}おやすみなさい、お兄ちゃんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001810",
+   "addr": "0x001810",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001840",
+   "addr": "0x001840",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_X02@001854",
+   "addr": "0x001854",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……元気になった、のかな？{n}それならいいや……{H}",
+   "en": ""
+  }
+ ]
+}

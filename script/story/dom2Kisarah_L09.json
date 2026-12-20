@@ -1,0 +1,776 @@
+{
+ "file": "Script/dom2Kisarah_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ、どうしたんだ？制服で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ナニ言ってんのヨ！{n}今日は試験の発表日でしょ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日だったのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、僕も行くよ。A組の勉強を{n}見たのは僕なんだからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタバタバタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "貴様ッ！廊下を走るな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0001AC",
+   "addr": "0x0001AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、八神先輩。すいません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "八神先生、発表はどこで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "それぞれの教室に貼ってある。{n}よく見ろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、どれどれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "俺たち、{n}3年A組の勝ちだぜ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……ホントだ！{n}総合得点、5点差で勝ってる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごい！やったぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "さすがは俺のクラスだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや先輩は何もやってないでしょ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "どうだ八神。ケリは……つけたぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フン……。こんなものは{n}余興に過ぎん。本気で俺に{n}勝ったなどと思わぬことだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "それに京、貴様のクラスを{n}指導していたのは、{n}ほとんど{P11}{P22}だろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ハッ、往生際がわりぃなぁ。{n}素直に負けを認めたらどうだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "何だと貴様！俺はお前のクラス{n}などどうでもいいのだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "今この場で全てを{n}終わらせてやってもいいんだぞ！{n}俺のいらだちも、貴様の命もな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わー！ちょっと、ケンカしても{n}何の解決にもならないでしょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……だいたい、{n}テストで対決させるなんて{n}生徒がかわいそうだったんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どちらもがんばったんだから、{n}誉めてあげるのが担任としての{n}務めじゃありませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フンッ……くだらん。興が削がれた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "まぁ、そうだな。よくやったぜ、{n}キサラも{P22}も{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000730",
+   "addr": "0x000730",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ハイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "じゃあな。夏休み、たっぷり遊べよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぅ。{n}ったく、危なっかしいんだから、{n}あのふたりは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あんなコト言ってるけど、ふたりと{n}も自分の生徒が大好きなんだヨ？{H}八神先生も言葉にはしないけど、{n}いつもクラスを見守ってるもの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へぇ、それならいいけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンもおつかれ～。{n}よかったネ、{P22}クンの{n}教え方がよかったんだヨ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、みんなが一生懸命勉強した{n}からだよ。キサラもよくやったな。{n}これ、満点じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクが満点なのは{n}あたりまえじゃな～い。{n}もともと天才なんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "かわいくない言い方だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "なんて、ネ。{P22}クンが{n}応援してくれたからだヨ。{n}ボク、はりきったよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うんうん。よしよし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000A60",
+   "addr": "0x000A60",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナデナデ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000A78",
+   "addr": "0x000A78",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……もっとナデナデしていいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000AA4",
+   "addr": "0x000AA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いつまでやらせるつもりだよ……{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタバタバタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000B10",
+   "addr": "0x000B10",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "廊下を走ってどこへ行く。{n}貴様ら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、八神先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000B9C",
+   "addr": "0x000B9C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "八神先生、発表はどこで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000BC4",
+   "addr": "0x000BC4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "もうすでに出ている。{n}黒板に貼っているだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000C00",
+   "addr": "0x000C00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、どれどれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000C20",
+   "addr": "0x000C20",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "もはや見る必要はない。{n}俺から結果を言ってやろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000C60",
+   "addr": "0x000C60",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "今回の試験対決……我が3年B組の{n}圧倒的勝利だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000CA0",
+   "addr": "0x000CA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ！そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000CCC",
+   "addr": "0x000CCC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ホントだ。{n}総合得点、5点差で負けてる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000D04",
+   "addr": "0x000D04",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フッ、これで京のクラスより俺の{n}クラスの方が優秀だということを{n}思い知っただろう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000D70",
+   "addr": "0x000D70",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "ククク、ハッハッハ、{n}ハァーハッハッハッハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000DAC",
+   "addr": "0x000DAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱり、僕の教え方が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000DD4",
+   "addr": "0x000DD4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "こんなことでいちいち落ち込むなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000E10",
+   "addr": "0x000E10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000E28",
+   "addr": "0x000E28",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "たかがテストだろ？{n}受験で本領発揮すれば{n}いいじゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000E70",
+   "addr": "0x000E70",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "京ッ！負けたからといって、{n}そんな言い訳は見苦しいぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000EB4",
+   "addr": "0x000EB4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "生徒の成績を担任が{n}争う方が見苦しいんだよ。{n}勉強は自分のためのものだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000F0C",
+   "addr": "0x000F0C",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フッ、くだらぬ戯言を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000F34",
+   "addr": "0x000F34",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "自慢じゃないが、俺は高校生の頃に{n}勉強したことなんて一度もないぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000F84",
+   "addr": "0x000F84",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この人、どうやって教師に{n}なったんだホントに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@000FC0",
+   "addr": "0x000FC0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "とにかく、みんなよくがんばったと{n}思うぜ。キサラも、{P22}もな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@00100C",
+   "addr": "0x00100C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いえ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@001030",
+   "addr": "0x001030",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "試験も終わったんだから、{n}たっぷり遊べよ。{n}最後の夏休みなんだからな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0010A8",
+   "addr": "0x0010A8",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "待て、貴様ッ！そんな言い逃れが{n}通用すると思うか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0010E8",
+   "addr": "0x0010E8",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "テストが不服なら、今この場で{n}ケリをつけてやる！{n}俺のいらだちも、貴様の命もな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@001148",
+   "addr": "0x001148",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "京ォォォォォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@001170",
+   "addr": "0x001170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……行っちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@00119C",
+   "addr": "0x00119C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……負けちゃったんだ。{n}くやしい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0011D0",
+   "addr": "0x0011D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0011E8",
+   "addr": "0x0011E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、僕がもっと{n}しっかり教えられれば。{n}キサラは満点なのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@001244",
+   "addr": "0x001244",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンはよく教えてくれたよ。{n}クラスのみんな、感謝してるヨ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@001290",
+   "addr": "0x001290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0012B4",
+   "addr": "0x0012B4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "もー、キミが落ち込んで{n}どーすんの！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_L09@0012E8",
+   "addr": "0x0012E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ご、ごめん……{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "file": "Script/dom3Shiki_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～腹が減った……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 129,
+   "speaker": "八百屋",
+   "box": "dialogue",
+   "jp": "いらっしゃいいらっしゃい！{n}お、そこのお兄さん、{n}今日は大根が安いよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺は金がなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "これ……きれい、ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 129,
+   "speaker": "八百屋",
+   "box": "dialogue",
+   "jp": "お姉さん、お目が高い！{n}そいつは遠い異国からやってきた{n}果物さ。珍しいだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "でも、いずれは食われ……{n}消える運命……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、眼帯なんかして、{n}目をどうかしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うむむ……無視か？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000258_0",
+   "addr": "0x000258",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もう一度尋ねる",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000258_1",
+   "addr": "0x000258",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "話を変える",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、色さん。{n}その目、どうかしたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……なんでもないわ。{n}夕日がまぶしいだけ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夕日が……って、{n}どうして片一方だけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "同じ色は痛むの……私の目に、{n}夕日はまぶし過ぎるわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……この果実も、私の目と同じ色。{n}あの人を待つ、瞳の色……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの人って？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 129,
+   "speaker": "八百屋",
+   "box": "dialogue",
+   "jp": "おや、なんだい、買わないのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さんの目……{n}何かわけありみたいだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さんも腹が減ったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "飢え……？そうね……私はいつも{n}満たされようとしているのかも{n}しれない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに腹が減るんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "えぇ……{n}死も飲み込んでしまえるほどに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 129,
+   "speaker": "八百屋",
+   "box": "dialogue",
+   "jp": "おや、なんだい、買わないのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L01@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（死も飲み込むほどって……{n}そんなに腹が減ってたのか）{H}",
+   "en": ""
+  }
+ ]
+}

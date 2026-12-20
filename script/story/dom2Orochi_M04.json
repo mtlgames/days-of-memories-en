@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom2Orochi_M04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_M04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "真吾！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから、僕は真吾じゃないって……{n}あぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ん？なんだお前、暗い顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "お、おぉ、なんだよ、{n}そんなに俺に会えてうれしいか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！うれしいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "そうかそうか、{n}そんなに感動の再会だったか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "けど悪いな。今はお前と遊んでる{n}暇はないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ユキを待たせてるんでな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、今はそれどころじゃ{n}ないんですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "んだとぉ？今お前、ユキのことを{n}それどころって言ったか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕に草薙の鍵を貸してください！{n}お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "……お前、どこでそれを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩から聞きました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "チッ、あの女……つまらねえことに{n}{P22}を巻き込みやがって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お願いします、草薙先輩。{n}どうしても必要なんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "鍵を貸すのはかまわねぇけど、{n}それがどういうことか{n}わかってるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "くだらねぇ因縁に、お前も取り{n}込まれちまうってことなんだぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってます……！それでも、{n}僕には護りたいものがあるんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "……わかったよ。ほら、持っていけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パシッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これが、草薙の鍵……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "じゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "草薙先輩もいっしょに{n}来てもらえませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "甘えるんじゃねぇ！{n}俺は、そんなのに関わるのは{n}御免なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "関係あるでしょう、草薙先輩は！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "うるせぇ！いいか、とにかく俺は{n}手を貸さねぇからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_M04@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（草薙先輩……様子が変だったな）{H}",
+   "en": ""
+  }
+ ]
+}

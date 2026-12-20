@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom1Kula_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_L07@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あー、やっぱり都会とは空気が{n}違うよなー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "足、つかれたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめんごめん。{n}じゃ、どっかで休憩しようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……ほんとうにクーラが来てく{n}れてうれしいよ。来てくれないかと{n}思ってた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "どうして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（電話の声がほとんど{n}寝ぼけてたし）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラ、おなかもすいたぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな、じゃあ甘いもの食べよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん！ナニ食べるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000250_0",
+   "addr": "0x000250",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いちごのシャーベット",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000250_1",
+   "addr": "0x000250",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あんみつ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いちごのシャーベットにしようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ワーイ！ダイスキ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よかった。来てくれたんだから、{n}遠慮せずにいっぱい食べろよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん！イッパイ食べる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あんみつにしようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん、それでもいーよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "来てくれたんだから、何でも頼んで{n}いいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "あとでキャンディーも買ってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "{P11}～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、この声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、こんなトコにクーラを連れ{n}だしてナニやってんだぁ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでおまえがここに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ア、クーラが教えたの。{n}{P22}に誘われたから、{n}泊まりで遊びに行くって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんてことを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェだけじゃ不安だから、{n}オレが監視役でついててやる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よけーなお世話だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "いーじゃん。きっと3人の方が楽し{n}いよ。明日は海に入るんでしょ？{n}3人であそぼーよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ま、そういうことだ{P11}。帰るまで{n}3人で仲良くしようぜぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L07@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（せ、せっかくふたりっきりだと{n}思ったのに……）{H}",
+   "en": ""
+  }
+ ]
+}

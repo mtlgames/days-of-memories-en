@@ -1,0 +1,296 @@
+{
+ "file": "Script/dom2Chizuru_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_L03@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、暑い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "本当に暑いわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、神楽先輩。暑いですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "海にでも行きたいところね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですね、海{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "じゃあ行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "海よ。思い立ったらすぐ実行{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "善は急げよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？　え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブォォォン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "行くわよ！さあ乗って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ？どうなってるんだ？{n}どうして僕は神楽先輩のバイクに{n}乗せられてるんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う、揺れる……よ、酔う……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……動けない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "だいじょうぶ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、神楽先輩。すみません、{n}ちょっと酔っちゃったみたいで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、いつの間に水着に{n}着替えたんだろう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ま、眩しい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ゆっくり休んでらっしゃい。{n}私も少し休むわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩、行動力ありますね……。{n}いきなり海までバイクを{n}飛ばすなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、何事も後悔したくないのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私は仕事では神社に縛られている{n}から、自由に使える時間では、{H}やりたいと思ったことは{n}我慢しないようにしてるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、でもさっき巫女姿だったよ{n}な……。仕事中だったんじゃないの{n}かな？縛られてないじゃないか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "どうしたの、黙り込んで。{n}そんなに辛いの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そ、そんなに顔を近づけられ{n}たら……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "まあ、顔も赤いわね。{n}本当にだいじょうぶかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、この人、わざとやってるん{n}じゃないだろうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L03@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（結局、僕はバイクと神楽先輩に{n}酔ってしまって、波とたわむれる{n}こともできなかった……）{H}",
+   "en": ""
+  }
+ ]
+}

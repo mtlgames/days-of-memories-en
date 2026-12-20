@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Iroha_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_L07@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うむ、絶好の昼寝日和だ。{n}横になるか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様！良い天気なんだから{n}ゴロゴロしないでください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "良い天気だからゴロゴロするんだろ{n}う。いろはは、こんな晴れの日に{n}出かけるのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "晴れの日に出かけるのは普通です！{n}旦那様もいっしょに行きま{n}しょうよ、お買い物！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "決まりです！{n}今日はふたりでお買い物です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな強引な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ほらほら、おいしそうなお野菜が{n}売ってますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "野菜はちょっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 129,
+   "speaker": "八百屋",
+   "box": "dialogue",
+   "jp": "お、新婚さんかい？{n}まけてあげるから買っていきな！{n}精のつく野菜がお安いよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ほらほら、八百屋さんもああ{n}言ってますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……ちゃんと意味がわかって{n}るのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "もぉ！旦那様は私と外を歩くのが{n}楽しくないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0003C8_0",
+   "addr": "0x0003C8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "楽しい",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0003C8_1",
+   "addr": "0x0003C8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "恥ずかしい",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは、楽しいよ。{n}楽しいに決まってるじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……旦那様、そんな見えすいた{n}ウソつかないでください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "どうせ今日は私がムリヤリ連れてき{n}ましたよ！ふんだっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぴゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと！……女は難しいなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "って言うか、恥ずかしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……私と歩くのが恥ずかしいのです{n}か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だって……いろはみたいな美人と{n}歩いたことなんてないからさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "び、美人だなんてそんな！{n}変なこと言ったら怒りますよ、{n}旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ポカポカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L07@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたた。なんで殴られないといけな{n}いんだよ……{H}",
+   "en": ""
+  }
+ ]
+}

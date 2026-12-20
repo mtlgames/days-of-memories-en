@@ -1,0 +1,154 @@
+{
+ "file": "Script/dom1Leona_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_L10@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（フゥ……なんかここに来ると落ち{n}着くんだよなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、レオナじゃないか。{n}どうしたんだ、そんな顔して……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "もう、会えないかもしれない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@00015C_0",
+   "addr": "0x00015C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "あとを追う",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@00015C_1",
+   "addr": "0x00015C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あとを追わない",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……いない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここにもいない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（レオナ……{n}どこに行ったんだよ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "どうした、すごい顔になってるぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん！レオナ、来ませんで{n}したか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いや、来てないけど……何かあった{n}のかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、なんでもないです。{n}それじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだろ、悲しそうな顔をしてた{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……なんでもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_L10@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだろ、悲しそうな顔をしてた{n}な……）{H}",
+   "en": ""
+  }
+ ]
+}

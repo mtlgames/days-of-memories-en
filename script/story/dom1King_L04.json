@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom1King_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、{P22}。{P22}も来たんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナこそ。忙しいんじゃなかった{n}のか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん、ちょっと休憩。すぐに戻らな{n}いといけないんだけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ふたりとも明日から夏休みか。{n}今夜はゆっくりして行ってくれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ねえ、{P22}。キングさんって{n}素敵だよね。大人の女性って感じで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000230_0",
+   "addr": "0x000230",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ああ、そうだな",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000230_1",
+   "addr": "0x000230",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "アテナのほうがかわいいよ",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ふ～ん……{P22}ってああいう{n}人がタイプなんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよその目は。{n}お前が聞いてきたんだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "べつにいいんだけどね。{n}それじゃ、私そろそろ行くから。{n}キングさん、ごちそうさまでした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あれ、もう帰るのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "はい。今度のコンサートの練習が{n}あるんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうか、大変だな。がんばって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとうございます。{n}じゃあね、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、がんばれよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ありがとう。お世辞でもうれしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バーカ。幼なじみにお世辞なんか{n}言うかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだね。いまさら気を遣っても{n}しかたないもんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういうこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あいかわらずふたりとも仲がいいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "腐れ縁ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃこっちのセリフだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L04@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、夫婦みたいだな{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "file": "Script/dom1Kasumi_O0729_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_O0729_4@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……うわ、もうこんな時間{n}かよ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄、悪い。ちょっとぶらぶらする{n}つもりが、道に迷っちゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "まったく、どこをほっつき歩いて{n}たんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか山の中を歩いてたら遠くに{n}鳥居が見えてさ{H}そこまで行ってきたんだけど、{n}帰り道がわからなくなって{n}参ったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "鳥居？神社ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。そこで、こんな物をもらって{n}きた。やるよ、香澄{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000214",
+   "addr": "0x000214",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか勝負事にご加護のあるお守り{n}らしいんだけど、自分のために{n}祈ってもダメなんだってさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰か大切な人のために祈ることで、{n}願いを叶えてくれるらしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "大切な人……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう。たっぷり祈っといた{n}から、効き目ばっちりだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ふふ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん、何がおかしいんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だって……先輩。はい、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ！同じお守りじゃねえか！{n}香澄もあそこに行ってたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい。ここへ来る前に少しこの辺の{n}ことを調べてみたんです{H}いんたーねっとというやつで。{n}そうしたらあの神社のことが{n}載っていて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか、それでひとりで行った{n}わけか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい。先輩のことを祈るのに、{n}一緒じゃ恥ずかしいですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄にも女の子らしいところが{n}あるんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000578",
+   "addr": "0x000578",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや。まぁなんにしても、これ{n}で俺たちの勝利は間違いなしだな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、でも俺たちが決勝で当たった{n}らどうなるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "その時は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その時は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "全力で勝たせていただきます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "さ、先輩。今日はもう暗くなって{n}しまいましたから、明日は今日より{n}早く起きて稽古ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。残された時間は少ない。{n}悔いの残らないようにやろう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0729_4@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,1250 @@
+{
+ "file": "Script/dom3Iroha_X05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_X05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "覇王丸さんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おお、なんでぇ、おどかして。{n}{P22}じゃねぇえか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0000C0_0",
+   "addr": "0x0000C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ワザをかけてください",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0000C0_1",
+   "addr": "0x0000C0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "勇気をください",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺に何かワザをかけてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "はぁ？いきなり何言ってんだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく今、覇王丸さんのワザを{n}全身で受けたいんです。{n}よろしくお願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "じ、事情はよくわからねぇが、{n}意気込みだけはわかった。じゃ、{n}お望みどおり、くらわしてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "疾風弧月斬！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "グアンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うああああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "どうだ？何かすっきりしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は……はい！{n}ありがとうございますっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺に勇気をください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "はぁ？いきなり何言ってんだい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく今、覇王丸さんの{n}ありあまる勇気が必要なんです！{n}お願いします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "じ、事情はよくわからねぇが、{n}意気込みだけはわかった。じゃ、{n}お望みどおり、わけてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "どりゃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バチーーンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてぇぇぇっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "どうだ？何かすっきりしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は……はい！{n}ありがとうございますっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "どうした……{P22}殿……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0005E0_0",
+   "addr": "0x0005E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ワザをかけてください",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0005E0_1",
+   "addr": "0x0005E0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "優しさをください",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺に何かワザをかけてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく今、右京さんのワザを{n}全身で受けたいんです{H}右京さんは居合いの達人でしょう？{n}よろしくお願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……？？　……承知{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "秘剣 ツバメがえし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うああああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……これで、よいか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0007DC",
+   "addr": "0x0007DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！ありがとうございますっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺に優しさをください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく今、右京さんの優しさが{n}俺に必要なんです。{n}よろしくお願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……？？　……承知{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "ちりてのち{n}{W}のざらす者の{n}{W}悲しさよ{n}{W}　　　右京{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……う、悲しい詩だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000934",
+   "addr": "0x000934",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……これで、よいか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000958",
+   "addr": "0x000958",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！ありがとうございますっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "幻十郎さんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……カスが、俺に何の用だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺に何かワザをかけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000A44",
+   "addr": "0x000A44",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000A74",
+   "addr": "0x000A74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐああああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "乞われるまでもなく、斬ってやる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000ABC",
+   "addr": "0x000ABC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "き、斬りすぎ……。{n}しかし、血が燃えてきたぞ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000B50",
+   "addr": "0x000B50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺は頭で悩みすぎだ！{n}あれこれ悩むより、{n}打たれた方がすっきりする！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000BA8",
+   "addr": "0x000BA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（迷わずいろはを救いに行くぞ！{n}たとえ命を落とすことに{n}なっても……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000C24",
+   "addr": "0x000C24",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……助けに行くの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000C50",
+   "addr": "0x000C50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ミナ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000C6C",
+   "addr": "0x000C6C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "わたしには関係ない……けど、{n}がんばって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000CA4",
+   "addr": "0x000CA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ありがとう！{n}昨日はごめんよ、{n}失礼なこと言って{H}ミナとチャンプルの絆、{n}よくわかったよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000D1C",
+   "addr": "0x000D1C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "うん……。{n}言葉も形も、関係ない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000D50",
+   "addr": "0x000D50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ！{n}俺もミナとチャンプルみたいに、{n}けっして離れない仲になるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000DB0",
+   "addr": "0x000DB0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "うん……。{n}ずっといっしょに、いてあげて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000DEC",
+   "addr": "0x000DEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "約束する！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000E58",
+   "addr": "0x000E58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは！今助けに行くぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000EC4",
+   "addr": "0x000EC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこだぁ！出てこい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000EE8",
+   "addr": "0x000EE8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "フ……やっと現れたか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000F28",
+   "addr": "0x000F28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえが張本人か！？{n}なぜ、いろはをさらったりした！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000F6C",
+   "addr": "0x000F6C",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "この娘の織る機を求める者は多い…{n}…売れば大きな資金源となる。{n}我のために織り続けるべし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "勝手なこと言いやがって。{n}そんなことぜったい許さないぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001020",
+   "addr": "0x001020",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "貴様になにができる……。おぬしに{n}できるのは、残りの反物を我に{n}差し出すのみ。どこにある……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00108C",
+   "addr": "0x00108C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなモン、{n}持って来るわけないだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0010C0",
+   "addr": "0x0010C0",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "ヌゥ……娘がどうなっても{n}よいのか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0010F4",
+   "addr": "0x0010F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はじめっから{n}返す気なんかないくせに！{n}俺が自力で救い出してやる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001144",
+   "addr": "0x001144",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "うるさいハエめ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001164",
+   "addr": "0x001164",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "旦那様ァ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00117C",
+   "addr": "0x00117C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0011AC",
+   "addr": "0x0011AC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様、どうして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0011D0",
+   "addr": "0x0011D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今助けるから、待っていろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0011F8",
+   "addr": "0x0011F8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "また助けに来てくださるなんて……{n}。何故ですか。私のことなど、捨て{n}置いて行かれればよかったのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001268",
+   "addr": "0x001268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことできるわけない！俺は{n}いろはがいないと駄目なんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0012B4",
+   "addr": "0x0012B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはが鶴でももののけでも、{n}この世の者でなくても、{n}なんだっていい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001308",
+   "addr": "0x001308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はいろはと共に生きるんだ！{n}いろはが必要なんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001348",
+   "addr": "0x001348",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "だ、旦那様……{n}そのようなお言葉……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00137C",
+   "addr": "0x00137C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何度でも助け出す……。あの日、{n}罠にかかったいろはを助けたように{n}、俺だけがいろはを救うんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0013E8",
+   "addr": "0x0013E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これからも、ずっと……だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001410",
+   "addr": "0x001410",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……私はまた旦那様に命を…{n}…申し訳ありません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001454",
+   "addr": "0x001454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "謝ってるヒマがあったら、羽ばたく{n}用意でもしていろ！紐を解いたら{n}すぐ飛びたてるようにな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0014BC",
+   "addr": "0x0014BC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ、あ……はいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0014DC",
+   "addr": "0x0014DC",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "別れの言葉は済んだか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001504",
+   "addr": "0x001504",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "ならば、消えよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001530",
+   "addr": "0x001530",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴゴゴゴッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001554",
+   "addr": "0x001554",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様ぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0015CC",
+   "addr": "0x0015CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001610",
+   "addr": "0x001610",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001654",
+   "addr": "0x001654",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーーンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001678",
+   "addr": "0x001678",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "こしゃくな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001694",
+   "addr": "0x001694",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだまだぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0016B0_0",
+   "addr": "0x0016B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "斬る",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0016B0_1",
+   "addr": "0x0016B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "叩く",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0016D8",
+   "addr": "0x0016D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001708",
+   "addr": "0x001708",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001728",
+   "addr": "0x001728",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "……ぬるい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001740",
+   "addr": "0x001740",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "タパナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00176C",
+   "addr": "0x00176C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィーーンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001794",
+   "addr": "0x001794",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあああああっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0017C0",
+   "addr": "0x0017C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そんな、俺はここで{n}終わるのか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00180C",
+   "addr": "0x00180C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いろは……救いだせなくて、{n}ごめん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00185C",
+   "addr": "0x00185C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00188C",
+   "addr": "0x00188C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュゥゥゥッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0018B8",
+   "addr": "0x0018B8",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "グアアアアア……！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0018DC",
+   "addr": "0x0018DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やったか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0018F4",
+   "addr": "0x0018F4",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "我は……滅び……ぬ……ヌオオ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001920",
+   "addr": "0x001920",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそ、まだっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00194C",
+   "addr": "0x00194C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ビュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001978",
+   "addr": "0x001978",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざしゅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@00199C",
+   "addr": "0x00199C",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "グアアッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0019B8",
+   "addr": "0x0019B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　どこから矢が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@0019E8",
+   "addr": "0x0019E8",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "あなたは……滅びるだけ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001A10",
+   "addr": "0x001A10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001A24",
+   "addr": "0x001A24",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "グガガガガ、よ、よくも……{n}我……を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_X05@001A68",
+   "addr": "0x001A68",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴゴゴゴゴ……{H}",
+   "en": ""
+  }
+ ]
+}

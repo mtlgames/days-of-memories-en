@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom2Chizuru_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_L02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブォォォン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんだこの爆音は！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "こんにちは、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、神楽先輩！これって、先輩の{n}バイクの音だったんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そうよ。素敵な音でしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ったく、お前は全然わかってねぇな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "神楽、なかなかいいバイクに乗って{n}るじゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あら、わかってもらえる？{n}さすが草薙ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "へっ、当然だろ。ん、なんだよ神楽{n}。リアサスはいじってねぇのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "少し柔らかくしようかとも思ったん{n}だけど、あまり跳ねるように{n}してもね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "なに言ってんだよ。それも醍醐味{n}じゃねぇか。なぁ{P22}。{n}お前もそう思うだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ、えっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000368_0",
+   "addr": "0x000368",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "今のままでいい",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000368_1",
+   "addr": "0x000368",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "改造したほうがいい",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よ、よくわからないですけど、{n}今のままでいいんじゃないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "よく言ったわ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私のバイクはデリケートなんだから{n}、このままでいいのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ちっ、まったくお前らふたりとも{n}わかってねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（バイクのことなんて{n}わからないよ……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よ、よくわからないですけど、{n}改造したほうがいいんじゃ{n}ないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "{P11}君……あなたもわかってくれ{n}ないのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "{P22}、よく言ったぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "いいか、神楽。{n}お前もレースに出るんだったら、{H}リアサスもしっかり{n}替えとかねぇと、ろくな走りが{n}できねぇぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "仕方ないでしょう、高いんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、経済的な理由だったんだ……{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L02@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "やれやれだ{H}",
+   "en": ""
+  }
+ ]
+}

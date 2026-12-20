@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom2Chizuru_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そういえば、もうすぐここで{n}夏祭りがあるんだなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、神楽先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あら、そっけないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私に会いに来てくれたわけでは{n}ないのかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もしかしたらフィオがいるかなと{n}思って来たんだけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@00017C_0",
+   "addr": "0x00017C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "友だちを探しに来た",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@00017C_1",
+   "addr": "0x00017C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "神楽先輩に会いに来た",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、今日は友だちを探しに……{n}あ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "いたたた…{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "フィオさん平気です！{n}だいじょうぶです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あらあら、{P11}君が探してた{n}お友だちは、この方かしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "へ？{P22}さんがわたしを！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、うん。{n}一緒にレポートしようと思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、仲がよろしいのね。{n}うらやましいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（少し誤解があるような気がする{n}けど……まぁいいか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、神楽先輩に会いに{n}来たんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "うれしいわ。{n}ゼミの課題のことかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうです。神楽神社の歴史に{n}ついて聞きたいな、と思いまして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、とっさに思いついたにしては{n}、けっこうまともな{n}質問じゃないか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "神楽神社の歴史？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、成り立ちとか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "成り立ちか……{H}この神社は神道を信仰するために{n}作られたものではなく、{n}とあるものを護るための社なの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とあるもの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "存在するだけで人を不幸にして{n}しまうものが、世の中にはあるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何かの武器とか道具とか、{n}そういうものですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "残念だけど中身は教えられないわ{H}ここは神聖な地であると同時に、{n}悲しい時代を甦らせないための{n}封印の地でもあるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "む、難しいですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ごめんなさい、お見せできないなら{n}、あまりゼミの課題の役には{n}立たないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、そんなことないです。{n}ありがとうございました！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L01@0007E8",
+   "addr": "0x0007E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（でも、そんな話初めて聞いたなあ{n}……これってものすごく貴重な{n}話だったんじゃないか？）{H}",
+   "en": ""
+  }
+ ]
+}

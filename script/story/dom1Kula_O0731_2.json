@@ -1,0 +1,3260 @@
+{
+ "file": "Script/dom1Kula_O0731_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0731_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000044",
+   "addr": "0x000044",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレ達も相手してやるぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そのケガで闘おうなんて無理だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "おまえら……邪魔しにきたのか。{n}俺ひとりで充分だ、失せろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "まぁそう言うなって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "黙って見てられないぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "フン……勝手にしろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "何人になろうが同じだぜぇっ！{n}くらえぇぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "くるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "割れろー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカァァン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（強い……どうやって闘えば……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "あっちへいってろー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "手加減無しだぜ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ぐあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "てめぇの相手じゃ役不足なんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そうだ……この人みたいに{n}闘えば）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "何ボサっとしてんだ、{P11}！{n}ヤらねぇとくたばるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "消えろォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よし、やってやる！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜アイントリガー＞{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004A0_0",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004A0_1",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004A0_2",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004A0_3",
+   "addr": "0x0004A0",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004CC_0",
+   "addr": "0x0004CC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004CC_1",
+   "addr": "0x0004CC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004CC_2",
+   "addr": "0x0004CC",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004F4_0",
+   "addr": "0x0004F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0004F4_1",
+   "addr": "0x0004F4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00051C_0",
+   "addr": "0x00051C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000540_0",
+   "addr": "0x000540",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000570_0",
+   "addr": "0x000570",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000570_1",
+   "addr": "0x000570",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000594_0",
+   "addr": "0x000594",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0005B8_0",
+   "addr": "0x0005B8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0005DC_0",
+   "addr": "0x0005DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0005DC_1",
+   "addr": "0x0005DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000604_0",
+   "addr": "0x000604",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000628_0",
+   "addr": "0x000628",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000658_0",
+   "addr": "0x000658",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000658_1",
+   "addr": "0x000658",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000658_2",
+   "addr": "0x000658",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000680_0",
+   "addr": "0x000680",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000680_1",
+   "addr": "0x000680",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0006A8_0",
+   "addr": "0x0006A8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0006CC_0",
+   "addr": "0x0006CC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0006FC_0",
+   "addr": "0x0006FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0006FC_1",
+   "addr": "0x0006FC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000720_0",
+   "addr": "0x000720",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00075C_0",
+   "addr": "0x00075C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000780_0",
+   "addr": "0x000780",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000780_1",
+   "addr": "0x000780",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0007A8_0",
+   "addr": "0x0007A8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0007CC_0",
+   "addr": "0x0007CC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0007FC_0",
+   "addr": "0x0007FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0007FC_1",
+   "addr": "0x0007FC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0007FC_2",
+   "addr": "0x0007FC",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000824_0",
+   "addr": "0x000824",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000824_1",
+   "addr": "0x000824",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000848_0",
+   "addr": "0x000848",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00086C_0",
+   "addr": "0x00086C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00089C_0",
+   "addr": "0x00089C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00089C_1",
+   "addr": "0x00089C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0008C0_0",
+   "addr": "0x0008C0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0008E4_0",
+   "addr": "0x0008E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000908_0",
+   "addr": "0x000908",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000908_1",
+   "addr": "0x000908",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00092C_0",
+   "addr": "0x00092C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000950_0",
+   "addr": "0x000950",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000974_0",
+   "addr": "0x000974",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000974_1",
+   "addr": "0x000974",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000974_2",
+   "addr": "0x000974",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00099C_0",
+   "addr": "0x00099C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00099C_1",
+   "addr": "0x00099C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0009C4_0",
+   "addr": "0x0009C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0009E8_0",
+   "addr": "0x0009E8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000A18_0",
+   "addr": "0x000A18",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000A18_1",
+   "addr": "0x000A18",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000A40_0",
+   "addr": "0x000A40",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000A64_0",
+   "addr": "0x000A64",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000A88_0",
+   "addr": "0x000A88",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000A88_1",
+   "addr": "0x000A88",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000AAC_0",
+   "addr": "0x000AAC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000AD0_0",
+   "addr": "0x000AD0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000B00",
+   "addr": "0x000B00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くらぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000B58",
+   "addr": "0x000B58",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ぐあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000B9C",
+   "addr": "0x000B9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそぉぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000BC0",
+   "addr": "0x000BC0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000BE0",
+   "addr": "0x000BE0",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "甘ぇんだよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C1C",
+   "addr": "0x000C1C",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ガーキーどーもー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C3C",
+   "addr": "0x000C3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C4C",
+   "addr": "0x000C4C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜クロウバイツ＞{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C6C_0",
+   "addr": "0x000C6C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C6C_1",
+   "addr": "0x000C6C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C6C_2",
+   "addr": "0x000C6C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C6C_3",
+   "addr": "0x000C6C",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C98_0",
+   "addr": "0x000C98",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C98_1",
+   "addr": "0x000C98",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000C98_2",
+   "addr": "0x000C98",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000CC0_0",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000CC0_1",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000CE8_0",
+   "addr": "0x000CE8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000D0C_0",
+   "addr": "0x000D0C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000D54_0",
+   "addr": "0x000D54",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000D54_1",
+   "addr": "0x000D54",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000D7C_0",
+   "addr": "0x000D7C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000DA0_0",
+   "addr": "0x000DA0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000DC4_0",
+   "addr": "0x000DC4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000DC4_1",
+   "addr": "0x000DC4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000DE8_0",
+   "addr": "0x000DE8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E0C_0",
+   "addr": "0x000E0C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E3C_0",
+   "addr": "0x000E3C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E3C_1",
+   "addr": "0x000E3C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E3C_2",
+   "addr": "0x000E3C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E64_0",
+   "addr": "0x000E64",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E64_1",
+   "addr": "0x000E64",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000E8C_0",
+   "addr": "0x000E8C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000EB0_0",
+   "addr": "0x000EB0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000EE0_0",
+   "addr": "0x000EE0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000EE0_1",
+   "addr": "0x000EE0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000F08_0",
+   "addr": "0x000F08",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000F2C_0",
+   "addr": "0x000F2C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000F50_0",
+   "addr": "0x000F50",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000F50_1",
+   "addr": "0x000F50",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000F74_0",
+   "addr": "0x000F74",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000F98_0",
+   "addr": "0x000F98",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000FC8_0",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000FC8_1",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000FC8_2",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000FF0_0",
+   "addr": "0x000FF0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@000FF0_1",
+   "addr": "0x000FF0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001018_0",
+   "addr": "0x001018",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00103C_0",
+   "addr": "0x00103C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00106C_0",
+   "addr": "0x00106C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00106C_1",
+   "addr": "0x00106C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001094_0",
+   "addr": "0x001094",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0010B8_0",
+   "addr": "0x0010B8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0010DC_0",
+   "addr": "0x0010DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0010DC_1",
+   "addr": "0x0010DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001100_0",
+   "addr": "0x001100",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001124_0",
+   "addr": "0x001124",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001148_0",
+   "addr": "0x001148",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001148_1",
+   "addr": "0x001148",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001148_2",
+   "addr": "0x001148",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001170_0",
+   "addr": "0x001170",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001170_1",
+   "addr": "0x001170",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001194_0",
+   "addr": "0x001194",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0011B8_0",
+   "addr": "0x0011B8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0011E8_0",
+   "addr": "0x0011E8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0011E8_1",
+   "addr": "0x0011E8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00120C_0",
+   "addr": "0x00120C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001230_0",
+   "addr": "0x001230",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001254_0",
+   "addr": "0x001254",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001254_1",
+   "addr": "0x001254",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001278_0",
+   "addr": "0x001278",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00129C_0",
+   "addr": "0x00129C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0012CC",
+   "addr": "0x0012CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くらぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0012FC",
+   "addr": "0x0012FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001324",
+   "addr": "0x001324",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ぐあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001340",
+   "addr": "0x001340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001368",
+   "addr": "0x001368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそぉぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00138C",
+   "addr": "0x00138C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0013AC",
+   "addr": "0x0013AC",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "甘ぇんだよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0013C8",
+   "addr": "0x0013C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0013E8",
+   "addr": "0x0013E8",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "次はアタシだにゃ～。アチョー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001414",
+   "addr": "0x001414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001424",
+   "addr": "0x001424",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜ミニッツスパイク＞{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001448_0",
+   "addr": "0x001448",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001448_1",
+   "addr": "0x001448",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001448_2",
+   "addr": "0x001448",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001448_3",
+   "addr": "0x001448",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001474_0",
+   "addr": "0x001474",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001474_1",
+   "addr": "0x001474",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001474_2",
+   "addr": "0x001474",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00149C_0",
+   "addr": "0x00149C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00149C_1",
+   "addr": "0x00149C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0014C4_0",
+   "addr": "0x0014C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0014E8_0",
+   "addr": "0x0014E8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001518_0",
+   "addr": "0x001518",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001518_1",
+   "addr": "0x001518",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00153C_0",
+   "addr": "0x00153C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001560_0",
+   "addr": "0x001560",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001584_0",
+   "addr": "0x001584",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001584_1",
+   "addr": "0x001584",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0015AC_0",
+   "addr": "0x0015AC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0015D0_0",
+   "addr": "0x0015D0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001600_0",
+   "addr": "0x001600",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001600_1",
+   "addr": "0x001600",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001600_2",
+   "addr": "0x001600",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001628_0",
+   "addr": "0x001628",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001628_1",
+   "addr": "0x001628",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001650_0",
+   "addr": "0x001650",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001674_0",
+   "addr": "0x001674",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0016A4_0",
+   "addr": "0x0016A4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0016A4_1",
+   "addr": "0x0016A4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0016C8_0",
+   "addr": "0x0016C8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0016EC_0",
+   "addr": "0x0016EC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001710_0",
+   "addr": "0x001710",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001710_1",
+   "addr": "0x001710",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001738_0",
+   "addr": "0x001738",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00175C_0",
+   "addr": "0x00175C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00178C_0",
+   "addr": "0x00178C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00178C_1",
+   "addr": "0x00178C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00178C_2",
+   "addr": "0x00178C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0017B4_0",
+   "addr": "0x0017B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0017B4_1",
+   "addr": "0x0017B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0017D8_0",
+   "addr": "0x0017D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0017FC_0",
+   "addr": "0x0017FC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00182C_0",
+   "addr": "0x00182C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00182C_1",
+   "addr": "0x00182C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001850_0",
+   "addr": "0x001850",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001874_0",
+   "addr": "0x001874",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001898_0",
+   "addr": "0x001898",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001898_1",
+   "addr": "0x001898",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0018BC_0",
+   "addr": "0x0018BC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0018E0_0",
+   "addr": "0x0018E0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001904_0",
+   "addr": "0x001904",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001904_1",
+   "addr": "0x001904",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001904_2",
+   "addr": "0x001904",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00192C_0",
+   "addr": "0x00192C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00192C_1",
+   "addr": "0x00192C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001954_0",
+   "addr": "0x001954",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001978_0",
+   "addr": "0x001978",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0019A8_0",
+   "addr": "0x0019A8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0019A8_1",
+   "addr": "0x0019A8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0019D0_0",
+   "addr": "0x0019D0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0019F4_0",
+   "addr": "0x0019F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001A18_0",
+   "addr": "0x001A18",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001A18_1",
+   "addr": "0x001A18",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001A3C_0",
+   "addr": "0x001A3C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "左",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001A60_0",
+   "addr": "0x001A60",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ｂ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001AA8",
+   "addr": "0x001AA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くらぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001AD8",
+   "addr": "0x001AD8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001B00",
+   "addr": "0x001B00",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "うわあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001B1C",
+   "addr": "0x001B1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001B44",
+   "addr": "0x001B44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそぉぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001B68",
+   "addr": "0x001B68",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001B88",
+   "addr": "0x001B88",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "まだまだ子供だにゃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001BAC",
+   "addr": "0x001BAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001BCC",
+   "addr": "0x001BCC",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "うりゃ！　うりゃ！　うりゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001BF8",
+   "addr": "0x001BF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C08",
+   "addr": "0x001C08",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜ヒートドライブ＞{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C28_0",
+   "addr": "0x001C28",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C28_1",
+   "addr": "0x001C28",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C28_2",
+   "addr": "0x001C28",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C28_3",
+   "addr": "0x001C28",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C60_0",
+   "addr": "0x001C60",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C60_1",
+   "addr": "0x001C60",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C60_2",
+   "addr": "0x001C60",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C90_0",
+   "addr": "0x001C90",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001C90_1",
+   "addr": "0x001C90",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001CC0_0",
+   "addr": "0x001CC0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001CE8_0",
+   "addr": "0x001CE8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001D1C_0",
+   "addr": "0x001D1C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001D1C_1",
+   "addr": "0x001D1C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001D44_0",
+   "addr": "0x001D44",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001D6C_0",
+   "addr": "0x001D6C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001D90_0",
+   "addr": "0x001D90",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001D90_1",
+   "addr": "0x001D90",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001DBC_0",
+   "addr": "0x001DBC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001DE4_0",
+   "addr": "0x001DE4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001E14_0",
+   "addr": "0x001E14",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001E14_1",
+   "addr": "0x001E14",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001E14_2",
+   "addr": "0x001E14",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001E4C_0",
+   "addr": "0x001E4C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001E4C_1",
+   "addr": "0x001E4C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001E7C_0",
+   "addr": "0x001E7C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001EA4_0",
+   "addr": "0x001EA4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001ED8_0",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001ED8_1",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001F08_0",
+   "addr": "0x001F08",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001F30_0",
+   "addr": "0x001F30",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001F58_0",
+   "addr": "0x001F58",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001F58_1",
+   "addr": "0x001F58",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001F88_0",
+   "addr": "0x001F88",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001FB0_0",
+   "addr": "0x001FB0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001FE4_0",
+   "addr": "0x001FE4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001FE4_1",
+   "addr": "0x001FE4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@001FE4_2",
+   "addr": "0x001FE4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002014_0",
+   "addr": "0x002014",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002014_1",
+   "addr": "0x002014",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00203C_0",
+   "addr": "0x00203C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002064_0",
+   "addr": "0x002064",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002094_0",
+   "addr": "0x002094",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002094_1",
+   "addr": "0x002094",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0020C4_0",
+   "addr": "0x0020C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右・下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0020EC_0",
+   "addr": "0x0020EC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002114_0",
+   "addr": "0x002114",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002114_1",
+   "addr": "0x002114",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002140_0",
+   "addr": "0x002140",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00217C_0",
+   "addr": "0x00217C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0021A4_0",
+   "addr": "0x0021A4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0021A4_1",
+   "addr": "0x0021A4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0021A4_2",
+   "addr": "0x0021A4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0021D8_0",
+   "addr": "0x0021D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0021D8_1",
+   "addr": "0x0021D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002204_0",
+   "addr": "0x002204",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00222C_0",
+   "addr": "0x00222C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00225C_0",
+   "addr": "0x00225C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00225C_1",
+   "addr": "0x00225C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00228C_0",
+   "addr": "0x00228C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "下・右下",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0022B4_0",
+   "addr": "0x0022B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0022DC_0",
+   "addr": "0x0022DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0022DC_1",
+   "addr": "0x0022DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002308_0",
+   "addr": "0x002308",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Ａ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00232C_0",
+   "addr": "0x00232C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "右下・右",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002360",
+   "addr": "0x002360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くらぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002390",
+   "addr": "0x002390",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィィィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0023B8",
+   "addr": "0x0023B8",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "ぐあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0023D4",
+   "addr": "0x0023D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0023FC",
+   "addr": "0x0023FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそぉぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002420",
+   "addr": "0x002420",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガスッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002440",
+   "addr": "0x002440",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "まだまだ子供だにゃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002464",
+   "addr": "0x002464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002484",
+   "addr": "0x002484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそぉ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0024A8",
+   "addr": "0x0024A8",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "だから無理なんだよ、てめぇらには{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0024D8",
+   "addr": "0x0024D8",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "おまえらまとめて消えろォー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002504",
+   "addr": "0x002504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002518",
+   "addr": "0x002518",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "オラオラオラァーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002568",
+   "addr": "0x002568",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィッ、ドカァン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002598",
+   "addr": "0x002598",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ぐあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0025B4",
+   "addr": "0x0025B4",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "うにゃあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0025D0",
+   "addr": "0x0025D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0025F0",
+   "addr": "0x0025F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……スゲェ。ほんとに倒しちゃっ{n}た）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00263C",
+   "addr": "0x00263C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "お兄ちゃんスゴイ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002684",
+   "addr": "0x002684",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "フンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002698",
+   "addr": "0x002698",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "やっぱりかなわねぇぜ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0026C0",
+   "addr": "0x0026C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……くそ。けっきょく、守るなん{n}てできなかったな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002714",
+   "addr": "0x002714",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだまだいけるぞ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002744",
+   "addr": "0x002744",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}のヤツ、やるじゃねぇかぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002770",
+   "addr": "0x002770",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "おまえらまとめて消えろォー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00279C",
+   "addr": "0x00279C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぉぉぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0027E4",
+   "addr": "0x0027E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィッ、ドカァン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002814",
+   "addr": "0x002814",
+   "op": 0,
+   "speaker_id": 38,
+   "speaker": "不良１",
+   "box": "dialogue",
+   "jp": "ぐあああああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002830",
+   "addr": "0x002830",
+   "op": 0,
+   "speaker_id": 39,
+   "speaker": "不良２",
+   "box": "dialogue",
+   "jp": "うにゃあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00284C",
+   "addr": "0x00284C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@00286C",
+   "addr": "0x00286C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……はぁ、はぁ。なんとか倒した{n}ぞ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0028BC",
+   "addr": "0x0028BC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}スゴイ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@0028FC",
+   "addr": "0x0028FC",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "やるじゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002924",
+   "addr": "0x002924",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}……オマエ、いつからそんな強{n}くなったんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0731_2@002964",
+   "addr": "0x002964",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うぅ……体中がいてぇ……）{H}",
+   "en": ""
+  }
+ ]
+}

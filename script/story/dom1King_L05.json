@@ -1,0 +1,344 @@
+{
+ "file": "Script/dom1King_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_L05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか暇そうですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "見ての通りさ。{n}みんな花火大会に行ってるよ。{n}{P11}君は行かないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はいいですよ。それよりキング{n}さんは何をやってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "これかい？今度開催される{n}オリジナル·カクテル大会に{n}出ようと思って、試行錯誤中さ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おもしろそうですね！{n}俺にも手伝わせてくださいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "いいけど……{n}作ったお酒は飲ませないからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってますって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし、それじゃ好きなように作って{n}みなさい。最初はベースになるお酒{n}を選ぶんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000298_0",
+   "addr": "0x000298",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ウォッカベース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000298_1",
+   "addr": "0x000298",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "リキュールベース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000304_0",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "コアントロー",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000304_1",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "クランベリー·ジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000374_0",
+   "addr": "0x000374",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "砂糖",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000374_1",
+   "addr": "0x000374",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ライム·ジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……これは、失敗だな。この組み合{n}わせはダメだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "うん、これはカミカゼだな。{n}おいしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000474_0",
+   "addr": "0x000474",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "グレープフルーツ·ジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000474_1",
+   "addr": "0x000474",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "オレンジ·ジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "うん、これはシーブリーズだな。{n}おいしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……これは！オリジナル·カクテル{n}だ。これまでにない新しい味で{n}おいしいよ。やるじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0005CC_0",
+   "addr": "0x0005CC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "オレンジ·ジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0005CC_1",
+   "addr": "0x0005CC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "オレンジ・キュラソー",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "うん、これはカンパリ·オレンジ{n}だな。おいしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "よし。次はこれに何を入れる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000698_0",
+   "addr": "0x000698",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ライム·ジュース",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@000698_1",
+   "addr": "0x000698",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "トニック・ウォーター",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "うん、これはアフター・ディナー{n}だな。おいしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……これは！オリジナル·カクテル{n}だ。これまでにない新しい味で{n}おいしいよ。やるじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なるほど！勉強になりました。{n}ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_L05@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "またおいで{H}",
+   "en": ""
+  }
+ ]
+}

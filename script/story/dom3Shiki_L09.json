@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom3Shiki_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L09@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、ふたりそろって店の前で何を{n}してるんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……色さんが、{n}店に出れなくなっちまったんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ここのところ、色さんを探しに{n}やくざ者が出入りするようになって{n}……お客さんたちが怖がってねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あちきは嫌だけど、{n}お客さんの身を危険にさらすわけには{n}いかないし……{H}ごめんよ、色さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……いいの。{n}私が消えれば、{n}それでいいのだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あ……色さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺にできることって……{n}何かあるんだろうか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000294_0",
+   "addr": "0x000294",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "千夜に詳しい話を聞く",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000294_1",
+   "addr": "0x000294",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "色を追いかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さん、もう少し詳しい話を{n}聞かせてくれますか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……どうも、色さんの着物に{n}ご禁制の薬が入っていた{n}らしいんですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "あちきは間違いなくやくざ者の{n}しわざだと踏んでるんですけど……{H}びびっちまったお客が、{n}『色もやくざの仲間じゃないのか』{n}って言い出してねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……あちきが頼むのは筋違い{n}かもしれないけど、色さんを{n}救ってやってくれないかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "色さん、旦那にはずいぶんと心を{n}開いていたようだし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "めずらしく頼もしいねぇ、旦那！{n}よろしく頼みましたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "任せてください……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、色さんを追いかけます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "頼みましたよ、旦那！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "もう、いい……。{n}私のことは放っておいて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "もう、いい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L09@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さん……）{H}",
+   "en": ""
+  }
+ ]
+}

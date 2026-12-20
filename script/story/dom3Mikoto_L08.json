@@ -1,0 +1,294 @@
+{
+ "file": "Script/dom3Mikoto_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L08@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、命さんが庭に……。{n}いったい、どこに行くつもりだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000088_0",
+   "addr": "0x000088",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ゆっくり追いかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000088_1",
+   "addr": "0x000088",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "急いで追いかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、どこにいるんだ？{n}たしかにねおじ山に{n}入っていったはず……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわあっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ、危なかった。{n}こんなところに崖があるなんて。{n}はっ、命さんは無事か！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0001D4",
+   "addr": "0x0001D4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……運の強い男よの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そのまま落ちておれば、{n}楽に死ねたものを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだって！？お前……悪魔だな！{n}どうしてこんなことを！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "気づいたかえ？{n}だが戯れもここまでじゃ。死にや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザザザッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000320",
+   "addr": "0x000320",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ソナタが現れてから、{n}命のあらがいが激しくなっておる{H}これ以上邪魔をされては面倒。{n}おとなしく死にや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴォウゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くうぅっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ほぅ、なかなかやりよるの。{n}殺すのが惜しゅうなってくるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さんの体から出て行け！{n}こんなことで、俺も命さんも{n}負けないからな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "ホホホッ、これは面白い男じゃ！{n}今日のところは引き下がって{n}やろうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "せいぜい短い余生を楽しむがよい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くっ……命さんは、{n}必ず俺が取り戻す！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、いったいどこへ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサガサガサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッシ～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L08@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなところに崖がある{n}なんて……。くそ、完全に見失って{n}しまったな……{H}",
+   "en": ""
+  }
+ ]
+}

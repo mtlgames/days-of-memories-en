@@ -1,0 +1,266 @@
+{
+ "file": "Script/dom2Chizuru_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Chizuru_L05@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザワザワ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？なんだろ、この人だかり）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 74,
+   "speaker": "学生",
+   "box": "dialogue",
+   "jp": "ど、どっちもすげぇよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 74,
+   "speaker": "学生",
+   "box": "dialogue",
+   "jp": "ああ。狐と蛇のオーラが見えるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なに言ってんだろ……って、{n}あぁ！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩……と、マチュアさん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴゴゴゴゴ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（オ、オーラが……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、あいかわらずファッション{n}という言葉とは無縁のようね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あらあら、化粧と高級ブランドで{n}しか老いを隠せないお歳に{n}なったのかしら、{H}風に散る花びらのマチュアさんは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あなたのそのおかしな身のこなし{n}こそ、歳に似合わないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "伝統芸能って、もっと優雅で美しい{n}ものではなかったかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あら、ごめんなさい。育ちの悪い方{n}には、伝統の美というものは理解{n}できないようですわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "いいのよ、無理しなくて。{n}朽ちかけた神社の伝統なんて、{n}万人に理解し得ないんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あなたはそのままでいいのよ、{n}そのままで。アハハハハハ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、怖い……怖すぎる！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "な、なにごとですか、{P22}さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、フィオ。あんまり近づいちゃ{n}ダメだよ。巻き込まれたら大変な{n}ことになる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ジャパニーズマフィアの抗争勃発{n}ですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、ある意味どんな兵器よりも{n}怖いよね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "フィオさん大興奮です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィ、フィオ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "どちらが学園の平和を守るのか……{n}ドキドキです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どっちが勝っても、学園に平和は{n}訪れないよ……たぶん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "なら、{P22}さんも参戦ですね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Chizuru_L05@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは絶対ムリ！{H}",
+   "en": ""
+  }
+ ]
+}

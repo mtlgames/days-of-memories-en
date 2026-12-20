@@ -1,0 +1,354 @@
+{
+ "file": "Script/dom3Saya_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L08@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、サヤさんも来てたんですね。{n}こんにちは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "コンニチハ。{P22}ちゃんもお昼？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "いらっしゃい！{n}あら、サヤさん、{n}着物なんて珍しいわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "でも、慣れないと苦しくて……。{n}詩乃ちゃん、よくこんなの着て{n}働けるわネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "まあ、あたいなんかは子供の{n}ころからずっと着てるからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ヤッパリ、日本人の体型じゃないと{n}合わないのカシラン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "それって、自分の体型がいいって{n}自慢してるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、そんなつもりで言ったんじゃ{n}ないんだけど、そう聞こえたなら{n}ゴメンナサ～イ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？なんだか雲行きが……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ふ、ふん。デカけりゃいいって{n}もんじゃないでしょ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラヤダ、ワタシがアナタより{n}劣っていると言いたいワケ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと二人ともやめて{n}くださいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "何？{n}{P22}さんはサヤさんの味方なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、そんなことは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "じゃあ、{n}詩乃ちゃんの味方だとでも言うの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "べ、別にそういうわけでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっと、はっきりしなさいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 149,
+   "speaker": "サヤ・詩乃",
+   "box": "dialogue",
+   "jp": "どっちの味方なの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000500_0",
+   "addr": "0x000500",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サヤ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000500_1",
+   "addr": "0x000500",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "詩乃",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……サ、サヤさん、かな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "さっすが、{P22}ちゃん。{n}イイ女を知ってるワ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん……そうだったの……。{n}くやしいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "詩乃さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "じゃあ、{P22}ちゃんはもらって{n}行くわよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぐいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ち、ちょっと、{n}もらって行くってそんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずるずる…… {H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……詩乃さん、かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "え、ヤダ、{P22}ちゃん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん！あたい信じてたよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……。{n}仕方ないわね、おジャマ虫は{n}消えるとするわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L08@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うう、女は恐い……{H}",
+   "en": ""
+  }
+ ]
+}

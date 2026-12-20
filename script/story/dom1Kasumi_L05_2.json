@@ -1,0 +1,222 @@
+{
+ "file": "Script/dom1Kasumi_L05_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L05_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "うわ～すごい人ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。けっこう有名な花火大会{n}らしいからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ！　父さま！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おい、香澄！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（走って行っちゃったよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@00012C_0",
+   "addr": "0x00012C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "あとを追う",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@00012C_1",
+   "addr": "0x00012C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "戻ってくるのを待つ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こう人が多いと、前に進むのも{n}大変だな……っと、見つけた！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "見失っちゃいました……人違いだっ{n}たのかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（結局、いつまで待っても香澄は{n}戻ってこなかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0002D8_0",
+   "addr": "0x0002D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0002D8_1",
+   "addr": "0x0002D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "抱き締める",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "元気出せよ。きっとすぐに見つか{n}るさ。俺も捜すの手伝うからさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい。ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よかった、笑ってくれた）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今は花火を楽しもう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何するんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズズンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまった……ここで重ね{n}当てを繰り出されるとは、{n}予想できなかった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05_2@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたし、帰ります！{H}",
+   "en": ""
+  }
+ ]
+}

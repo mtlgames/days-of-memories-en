@@ -1,0 +1,846 @@
+{
+ "file": "Script/dom2Orochi_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Orochi_L04@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ダメだ……見つからない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（キサラとも連絡が取れないし……{n}どうなってるんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっぱり警察に連絡したほうが{n}いいかな……）{H}（あ！そうだ、もしかしたら{n}神楽先輩ならなにか知ってるかも！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "いらっしゃい、{P11}君。{n}待ってたわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？待ってた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ。そのうちここへたどり{n}着くと思っていたわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういうことです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ここのところ、{n}身の周りでおかしなことはない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　あります！{n}今日もその相談に来たんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なにか知ってるんですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "教えてください！{n}妹は……ほたるは無事なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "残念ながら、消息不明よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "妹さんだけじゃないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "他にも、エージェントのマリーさん{n}、あなたのお友だちのキサラさん、{H}フィオさん、巳沢雫さんの{n}行方がわからなくなっているわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！ど、どういうことなんです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "知っていることがあるなら、{n}教えてください！お願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そうね……あなたはもはや{n}当事者として関わりつつ{n}あるようだし、{H}隠しているよりは、{n}すべてを知っておくほうが{n}いいのかもしれないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なにが起こっているんですか、{n}この街で{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そのことを話す前に、{n}神楽神社にまつわる伝説について、{n}少し聞いてもらえるかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "伝説、ですか？{n}そういえば以前、この神社は何かを{n}護っているって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ。そのことについてお話するわ{n}。ただし、伝説とは言っても、{n}架空の夢物語ではないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました。聞かせてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それはとても古い話……{H}わずかに語り継がれる伝承と、{n}いくつか残るのみとなった{n}文献による歴史の物語……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "その昔、この地はオロチと呼ばれる{n}一族による、血と武力による{n}支配がなされていたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000784",
+   "addr": "0x000784",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それは一部の特権階級による{n}恐怖政治であり、反抗の意思を{n}髪一筋でも見せた者は{H}容赦なく斬り捨てられる、{n}暗黒の時代だった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00080C",
+   "addr": "0x00080C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "しかし御三家と呼ばれる者たちが、{n}民衆を束ねて立ち上がり、{n}激しい戦いの末にオロチを破った{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000874",
+   "addr": "0x000874",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そして、この神楽神社の奥に{n}オロチの遺産を封印したの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、神楽神社の奥に、{n}オロチの遺産ですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ、強大な力よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私たちは、代々その封印を{n}護ってきたわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "私たち？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ、他の御三家、草薙家、{n}八尺瓊家……今の八神家と共にね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、ちょっと待ってください。{n}その御三家って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あなたもよく知っている、{n}草薙京、八神庵、そして神楽ちづる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000A30",
+   "addr": "0x000A30",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私たちは御三家の子孫なのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000A58",
+   "addr": "0x000A58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先輩方、そんなに由緒正しい{n}血筋だったんですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（普通の人たちじゃないとは{n}思ってたけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000AD4",
+   "addr": "0x000AD4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ふふ、驚くのも無理はないわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000B00",
+   "addr": "0x000B00",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "私たちも、つい最近まで、{n}それほど血を意識することは{n}なかったのだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000B54",
+   "addr": "0x000B54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、どういうことです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000B84",
+   "addr": "0x000B84",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……オロチ一族の末裔が、{n}この街に現れたのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000BC0",
+   "addr": "0x000BC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだ絶えてなかったんですか、{n}オロチの血筋は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ。オロチの血筋の中でも特に{n}強大な力を持った者たちが、{n}この地に集まってきているわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000C60",
+   "addr": "0x000C60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんのためにです？{n}今さらこの現代で恐怖支配なんて{n}不可能でしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000CC0",
+   "addr": "0x000CC0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……それはどうかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000CE4",
+   "addr": "0x000CE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "オロチの遺産は、支配者の力。{n}それは、この世界をとりまく{n}根源的な力{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000D54",
+   "addr": "0x000D54",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それが悪しき意思を持つ人間の手に{n}渡れば、なにが起きるか{n}想像もつかないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000DAC",
+   "addr": "0x000DAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "にわかには{n}信じられない話ですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000DEC",
+   "addr": "0x000DEC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そうね、今を生きる私たちには、{n}遠い世界の話のように思えるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000E38",
+   "addr": "0x000E38",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "でも、その力を狙った者たちがいて{n}、{H}その者たちがあなたの周りの{n}世界を侵しているのは{n}紛れもない現実よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000EB0",
+   "addr": "0x000EB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……じゃあ、その人たちを{n}止めないと、ほたるたちは{n}帰ってこないということですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000F18",
+   "addr": "0x000F18",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ、おそらくは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000F38",
+   "addr": "0x000F38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕は……どうすればいいでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000F74",
+   "addr": "0x000F74",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "オロチの一族に遺産が渡らないよう{n}に、解けつつある封印をもう一度{n}施すための手伝いをしてほしいの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@000FE4",
+   "addr": "0x000FE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その遺産をもう一度封印する{n}ことができれば、みんな無事に{n}戻ってくるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001040",
+   "addr": "0x001040",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "絶対の保証はできないけど、{n}今はそれしか方法がないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001084",
+   "addr": "0x001084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0010AC",
+   "addr": "0x0010AC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ただ、オロチの遺産へと続く道は、{n}いくつかの扉によって{n}護られているの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001100",
+   "addr": "0x001100",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "それらをすべて開けてオロチの{n}遺産へたどり着かなければ、{n}封印を施すことはできないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001164",
+   "addr": "0x001164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、それだったら、オロチの末裔{n}たちも遺産にたどり着けないんじゃ{n}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0011BC",
+   "addr": "0x0011BC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "オロチの長ならば、遺産への{n}抜け道を知っているかもしれない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001204",
+   "addr": "0x001204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "オロチの長ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001224",
+   "addr": "0x001224",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ええ。オロチの末裔たちが動き出し{n}たのはおそらく、オロチの長の正統{n}な血筋の人間を見つけたからよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001294",
+   "addr": "0x001294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "オロチの長の……血筋{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0012C4",
+   "addr": "0x0012C4",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そう。オロチ一族を束ねる者にして{n}、遺産を継ぐ資格を持つ者よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001310",
+   "addr": "0x001310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、オロチの長より早くオロチ{n}の遺産へたどり着いて、改めて封印{n}を施す必要があるわけですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001380",
+   "addr": "0x001380",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "そう。そのためには、{n}御三家それぞれに伝わる、{H}オロチの遺産へ続く扉を開く、{n}三種の神器と呼ばれる鍵が{n}必要になるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001404",
+   "addr": "0x001404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "三種の神器……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00142C",
+   "addr": "0x00142C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ひとつは私が持っているわ。{n}残りのふたつは、草薙京と八神庵が{n}それぞれ持っているはずよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001490",
+   "addr": "0x001490",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あなたには、{n}それを受け取ってきてほしいの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0014C8",
+   "addr": "0x0014C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕が、先輩たちからですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0014FC",
+   "addr": "0x0014FC",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "こういう事態になった以上、{n}私はここを離れるわけには{n}いかないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00154C",
+   "addr": "0x00154C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "誰かがふたりから鍵を受け取って{n}こなくてはならないのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001590",
+   "addr": "0x001590",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あのふたりが、そんな大切なものを{n}僕に渡してくれるでしょうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0015E0",
+   "addr": "0x0015E0",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "あなたは巻き込まれてしまった{n}だけで、直接オロチとの宿縁が{n}あるわけではないわ{H}だから無茶を言っているのは{n}わかっているつもり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00166C",
+   "addr": "0x00166C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "でも、今はあなたしかいないの。{n}お願い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@0016C8",
+   "addr": "0x0016C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました。{n}僕だって、このままみんなが{n}戻ってこないなんて認めない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00171C",
+   "addr": "0x00171C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先輩たちを見つけて、{n}鍵を受け取ってきます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@001764",
+   "addr": "0x001764",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "ありがとう。{n}それじゃあ、よろしくお願いね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Orochi_L04@00179C",
+   "addr": "0x00179C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はい！{H}",
+   "en": ""
+  }
+ ]
+}

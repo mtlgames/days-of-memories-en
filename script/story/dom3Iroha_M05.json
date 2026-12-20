@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom3Iroha_M05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_M05@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "きゃーっ！旦那様―！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは？どうした！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ。……今、変な人に{n}追いかけられて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何ぃ！？ちょっと待ってろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "――もう誰もいないぞ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな、今たしかに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またナンパだったんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "違います、そんなのじゃ{n}ありません！{n}とても恐ろしい大男が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく無事だったんだ。{n}落ち着いた方がいい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000278_0",
+   "addr": "0x000278",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "気のせいだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000278_1",
+   "addr": "0x000278",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "安心しろ",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "気のせいだって。{n}心配性だなぁ、いろはは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "でも、でも旦那様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それより、お茶でも飲もう。{n}のどがかわいただろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "安心しろ。もし誰か来ても、{n}俺が追い返してやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それとも、俺じゃ頼りないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんなことありません！{n}旦那様ほど頼もしい方は{n}いらっしゃいません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "いろははもう……何も{n}怖くはありません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M05@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……いったい誰がいろはを{n}怖がらせたんだ？{n}何もなければいいけど……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "file": "Script/dom2Mary_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_L02@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて……ほたるに頼まれた{n}買い物も終わったし、帰ろうかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、マリーさん。な、なんだろ、{n}えらく怖い顔をしてるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なにか探してるようだけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ん？あぁ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、こんにちは。{n}なにか探しものですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いいえ、ただの散歩よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごく怖い顔してましたけど……{n}お仕事のことでなにか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……あなたには関係のないことよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（や、やばい！怒らせちゃった！{n}ど、どうしよう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000254_0",
+   "addr": "0x000254",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "他の話題に移る",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000254_1",
+   "addr": "0x000254",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "さらに聞いてみる",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そういえば、マリーさんの{n}名前ってオシャレですよね！{n}ブルーって響きがかっこよくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ありがとう。{n}本名は別にあるんだけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{n}ブルー·マリーって芸名ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "芸名？コードネームのこと？{n}まぁそんなところよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんか微妙に{n}噛み合ってないな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それじゃ、私はこれで失礼するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんとか機嫌直して{n}くれたかな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もしかして何か{n}探してるんですか？{H}ここらへんで特別なものといったら{n}、神楽神社に関係するとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、当たらずとも遠からず{n}、って感じかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "フゥ……どうしてそんなことを{n}聞きたがるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、なんか気になるというか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いい？そんな子どもの好奇心で{n}首を突っ込むような世界じゃないの{n}、私のいる世界は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "意思と覚悟もなしに、{n}踏み込んではいけない世界よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "わかったら、もうついてこないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……意思と、覚悟）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L02@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（マリーさんって、いったいどんな{n}世界に身を置いてるんだ……？）{H}",
+   "en": ""
+  }
+ ]
+}

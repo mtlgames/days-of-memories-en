@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom3Mikoto_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L01@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（枯華院に行くなら、何かお見舞い{n}の品を持っていった方がいいかなぁ{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}殿……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "迷いが顔に出ている……{n}いかが致した……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん、ちょうど良いところに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今から知り合いのお見舞いに行くん{n}ですけれど、どんなものを持って{n}いけばいいでしょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "見舞い……。{n}歌……果物……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0001DC_0",
+   "addr": "0x0001DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "歌",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0001DC_1",
+   "addr": "0x0001DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "果物",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "――まぁ、{P11}様。{n}どうしたのですか？{n}うれしそうな顔をされて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふふ、命さんが元気になるようにと{n}、歌を作ってきたんですよ、俺{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "わたくしのために歌を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええ。では……ゴホンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とこしえに……{n}{W}床につくなり……{n}{W}ミコトさん……{n}{W}{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……そうですね……。{n}わたくしは、永久に病に伏せる{n}運命ですから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（し、しまったぁ～。{n}駄目だ、俺はもっと歌を{n}勉強しないと……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "――まぁ、{P11}様。{n}なんですか？{n}その手に持っているものは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふふ、いい見舞いの品を持って{n}きましたよ。台所はこっちですか？{n}ちょっと包丁をお借りしますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "え？いったい何を……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "寺子屋の右京さんからいただいた、{n}リンゴという果物です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "真っ赤できれいでしょう。{n}まるで命さんの瞳のようです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……覇王丸おじ様から{n}聞いたことがあります{H}とても甘い果物だと。{n}……いただいてよろしいのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん、早く食べてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そ、そんな、{n}わたくし自分で食べられますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいから。遠慮しないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "で、では……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あーん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しゃく、しゃりしゃり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……おいしぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L01@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（喜んでもらえたみたいだな。{n}よかった……）{H}",
+   "en": ""
+  }
+ ]
+}

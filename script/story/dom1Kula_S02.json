@@ -1,0 +1,336 @@
+{
+ "file": "Script/dom1Kula_S02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_S02@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、あの後ろ姿は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、制服じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "今日は学校ないもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……いつもそんな服で歩いてるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "フツーだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅん。ひとりみたいだけど、友達{n}と待ち合わせしてるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "トモダチなんていないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クラスの女の子とか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "いないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ダメだぜ、海堂なんかと{n}ばかり、いっしょにいたら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "いいもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…あんなヤツのどこがいいんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "イイ？イイってどーゆーコト？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どーゆーことって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ア！……じゃあバイバイ、{n}{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（行っちゃった……。やっぱり誰か{n}と待ち合わせてたのか？{H}なんで海堂にくっついてんのか、{n}ますますわからん）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あのひらひらしたスカート{n}は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "また会ったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "そーだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……誰か探してたの？{n}周りを見回してたけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "べつに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "クーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "キャンディ買ってきてやったぜ！{n}……って、なんで{P11}がいんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、海堂といっしょだったのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだとはなんだ。デートのジャマ{n}すんなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "デートなんかじゃないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "えぇ？クーラから、オレといっしょ{n}にいたいって言ってきたくせに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "知らないもん！狂也となんか、{n}デートしないもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁっ、クーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_S02@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだ？海堂にくっついてるわ{n}りには、好きってわけじゃないみた{n}い……）{H}",
+   "en": ""
+  }
+ ]
+}

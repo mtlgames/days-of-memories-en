@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Shiki_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 137,
+   "speaker": "猫",
+   "box": "dialogue",
+   "jp": "にゃ～お……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……お前はどこから来たの……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれは……色さん。{n}猫と話してる？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0000D0_0",
+   "addr": "0x0000D0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0000D0_1",
+   "addr": "0x0000D0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "声をかけずにおく",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 137,
+   "speaker": "猫",
+   "box": "dialogue",
+   "jp": "にゃっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……今の猫、{n}色さんの知ってる猫ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……知らない。{n}あなたのことと同じくらい……{n}知らないし、興味もないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、俺って野良猫と同じ{n}扱いなのか……ひどいな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何やら通じている様子……{n}そっとしておくか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 137,
+   "speaker": "猫",
+   "box": "dialogue",
+   "jp": "にゃ～ご{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "お前も……行くところがないのね。{n}あてどなくさまよって……{n}私と同じ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "誰にも必要とされず……誰も求めず{n}……意味を教えられずに生きている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "なのに……それでも、{n}お前はあたたかいのね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 137,
+   "speaker": "猫",
+   "box": "dialogue",
+   "jp": "ごろごろ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "お前……私の子になる……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 137,
+   "speaker": "猫",
+   "box": "dialogue",
+   "jp": "にゃ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（猫の奴、行ってしまったか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そうね……私たちは……ひとりで{n}生きるのが似合い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L02@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……そういえば、俺も……{n}ひとりだな）{H}",
+   "en": ""
+  }
+ ]
+}

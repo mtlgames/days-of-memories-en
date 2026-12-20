@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Rinka_M05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_M05@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、凛花だ。{n}ボーッと立って、どうしたんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……父さ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0000E4_0",
+   "addr": "0x0000E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "呼び止める",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0000E4_1",
+   "addr": "0x0000E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "追いかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おい、待てよ凛花！凛花！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……人ごみにまぎれて消えて{n}しまった。あいつ、小さいから{n}探しにくいんだよなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "なんだって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁ！凛花、いたのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "誰がチビだ！{P22}のバカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたっ！誰も、チビだなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（どこに行くんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おい、凛花……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "うるさいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "突然走りだして、どうしたんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……似てたんだ。後ろ姿が{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "もういないのに。{n}死んでるって、わかってるのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……お父さんか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0003F4",
+   "addr": "0x0003F4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "父さんは、侍に殺されたんだ。{n}母さんも、後を追うように……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あたしは立ち止まってなんか{n}いれないんだ。{n}父さんと母さんのために……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あっ。{n}……今度こそ行ってしまった）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M05@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（侍に殺されたって……だから侍が{n}嫌いなのか？）{H}",
+   "en": ""
+  }
+ ]
+}

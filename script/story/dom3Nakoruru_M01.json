@@ -1,0 +1,264 @@
+{
+ "file": "Script/dom3Nakoruru_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_M01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いろはに、きのこを採ってきてと{n}頼まれたものの……見たことない{n}ものばかりだな）{H}（果たして食えるのやら）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴロゴロゴロ……",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……{n}だ、誰かに突き飛ばされた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "姉様に近づかないで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へ？何だ、いきなり……。{n}君は、ナコルルの妹の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "姉様には大事な仕事があるんだから{n}、邪魔しないでよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@00025C_0",
+   "addr": "0x00025C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わ、わかったよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@00025C_1",
+   "addr": "0x00025C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ナコルルの仕事って？",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "約束だよ！{n}やぶったら、氷づけに{n}しちゃうんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……何だっていうんだ、まったく{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "邪魔をするつもりなどないが……{n}ナコルルの仕事って？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "あんたに言ってもわかんないもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大自然の声、{n}というのと関係があるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "え、{n}あんたも大自然の声が聞こえるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、さっぱり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "姉様から何か聞いたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん、そんなことをチラリと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "……こんなやつに自然の声の話を{n}するなんて、姉様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 126,
+   "speaker": "リムルル",
+   "box": "dialogue",
+   "jp": "もういいもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M01@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あぁ、行ってしまった。{n}まったく、変わった姉妹だな）{H}",
+   "en": ""
+  }
+ ]
+}

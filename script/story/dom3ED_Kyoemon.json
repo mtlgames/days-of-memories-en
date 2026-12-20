@@ -1,0 +1,506 @@
+{
+ "file": "Script/dom3ED_Kyoemon.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3ED_Kyoemon@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日も暑い。ここは実に暑い町だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おっと、太陽がまぶしすぎて浮かれ{n}てしまったか。どうもすいませ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "俺の背中がまぶしいだと……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわー！なんで俺は、町中で{n}ぶつかるといえば幻十郎なんだ！{n}これは運命なのか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 119,
+   "speaker": "幻十郎",
+   "box": "dialogue",
+   "jp": "……そうだ。運命だ。{n}貴様が俺に斬られるというな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おたすけーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざくぅっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあぁぁぁっ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……し、しかしへこたれないぞ。{n}回復力だけは、人一倍なんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "我の道をふさぐか……。消えよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわあああああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もぅ……駄目、だぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？どこだ、ここは……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ようやくお目覚めか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？ま、まさかこの声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なさけねぇな。ったく、{n}オレ様が通りかからなきゃ、{n}どうなったことか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門、お前が手当てを？{n}信じられん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "あ？人をバカにしてんのか？{H}テメーは気に食わねぇが、のたれ{n}死ぬとこを見殺しにするほど{n}非道じゃねぇぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "つかぬことを聞くが……{n}今日は何日だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "よく言うぜ、五日間も寝といて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うあああ！{n}俺の貴重な夏の日が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0006D8",
+   "addr": "0x0006D8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "何言ってんだよ。そんなもん、{n}いくらでも取り戻せるだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……こんなことになったのも、{n}すべて俺の不甲斐なさ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "おい、立ち上がるな。{n}まだ動ける身体じゃねぇぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "修行だー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "おいっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はははは！{n}もう全快だ、どこまででも走るぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "待ちやがれ{P22}！ハア、ハア{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうした狂エ門ー！{n}俺を捕まえてみろよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テ、テメエーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハア……ハア……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0008E0",
+   "addr": "0x0008E0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ハア……ハア……待ちやがれー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@00090C",
+   "addr": "0x00090C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はは、楽しいな！{n}このままずっと走っていたい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000948",
+   "addr": "0x000948",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ふ、ふざけやがって……！{n}ハア……ハア……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの水平線の向こうまで競走だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0009AC",
+   "addr": "0x0009AC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "の……望むところだーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0009D4",
+   "addr": "0x0009D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フフ……フフフ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ハハハ……ハハ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺達の夏は、まだまだこれからだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000ABC",
+   "addr": "0x000ABC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お疲れ様！{n}少しは楽しんでくれたかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "……あ！{n}いっけない!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000B38",
+   "addr": "0x000B38",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドロンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000B68",
+   "addr": "0x000B68",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "こんぷりーと、おめでとう！{n}今度むささび屋に来たら、善哉{n}いっぱい食べさせてあげるね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000BD8",
+   "addr": "0x000BD8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "せーのっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3ED_Kyoemon@000BF0",
+   "addr": "0x000BF0",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "わたしたちをみつけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

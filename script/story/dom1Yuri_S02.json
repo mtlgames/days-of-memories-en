@@ -1,0 +1,516 @@
+{
+ "file": "Script/dom1Yuri_S02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_S02@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、道場やってるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！来てくれたんだ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。今日はちゃんとユリさんの{n}稽古を受けてみようと思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "大歓迎ッチ！じゃあ、さっそく{n}この道着に着替えて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000160",
+   "addr": "0x000160",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "{P11}～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェ、オレ様にわざわざやられに{n}来たのかぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂……。なんだっておまえがこの{n}道場にいるんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "それはこっちのセリフだ！{n}大事な稽古の邪魔だから帰れよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "仲いいね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "どこが！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "じゃあ{P22}くん、まずはあたしが{n}基礎を教えるね。{n}拳の握り方と立ち方だけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こうですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "スゴイ！基本はバッチリ！{n}やっぱり、何か武術を{n}習ってたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "フン。調子に乗るんじゃねーぞ、{n}{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{n}また来てくれたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさんが教えてくれる空手、{n}おもしろくて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うれしいッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "{P11}～～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "よし！今日は特別にオレ様が稽古{n}をつけてやる！かかってこい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえなんかに教わることは何ひと{n}つない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ンだとぉ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "はいはい。遊んでないで、稽古！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "遊んでるわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん、じゃあ技を教える{n}から、あたしにかけてみて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "じゃあ、いくよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0006EC",
+   "addr": "0x0006EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッキーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わああああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あれれ。フッ飛ばしちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}、いいザマだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！今日もビシバシ稽古{n}されに来たんだね！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ、まぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000848",
+   "addr": "0x000848",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キョロキョロ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どうかしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00088C",
+   "addr": "0x00088C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……。今日は海堂のやつはいな{n}いんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん、休みだよ。やっぱり、友達が{n}いないとつまんないかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00091C",
+   "addr": "0x00091C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな！メチャクチャうれしいで{n}すよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "アハハ、おもしろいね、{n}{P22}くんと海堂くんって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000998",
+   "addr": "0x000998",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0009C0",
+   "addr": "0x0009C0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん。お兄ちゃん達みたい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@0009E8",
+   "addr": "0x0009E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お兄ちゃん達？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000A04",
+   "addr": "0x000A04",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あたしのお兄ちゃんとお兄ちゃんの{n}親友。空手バカなんだけど、ちょっ{n}と{P22}くん達に似てるかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へぇ。空手、強いんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ふたりとも師範やってるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000AC0",
+   "addr": "0x000AC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなすごいふたりに似てる{n}なんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000B04",
+   "addr": "0x000B04",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん！なんか、お兄ちゃんみたい{n}な弟ができたってカンジ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_S02@000B4C",
+   "addr": "0x000B4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、弟ですか……（ガクッ）{H}",
+   "en": ""
+  }
+ ]
+}

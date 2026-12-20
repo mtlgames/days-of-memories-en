@@ -1,0 +1,434 @@
+{
+ "file": "Script/dom3Nakoruru_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_L04@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ちやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "狂エ門か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェ、最近ここらでデカイ面{n}してるらしいじゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別にそんなつもりはないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "うるせぇ！{n}そういう態度が気に入らねぇんだよ{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00013C",
+   "addr": "0x00013C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと待て！{n}いきなり刀を抜く奴があるか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0001D0",
+   "addr": "0x0001D0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェも武士ならかかってこいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "やめなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "おふたりとも、刀を納めてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "あァン！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今刀を納めるのは、{n}逆に危ない……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0002DC_0",
+   "addr": "0x0002DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ナコルルの言う通りにする",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0002DC_1",
+   "addr": "0x0002DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "狂エ門に集中する",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかったって！{n}そんな顔しないでくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ……チャキン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "テメェ、何してやがる！{n}このまま斬られてぇのか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前、刀を納めた俺を斬るのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "う……く、くそっ！仕切り直しだ！{n}今度会ったら覚えてやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "どうして、{n}人を傷つけようとするのですか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺はそんなつもりは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、悪かったよ。{n}もう無闇に刀を抜いたりしないから{n}……そんな顔しないでくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル、下がっててくれ。{n}君まで巻き添えを食うぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……刀を納めてくれないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今は無理だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "わかりました……{n}そんなわからず屋さんたちには……{n}おしおきです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ヒュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシッ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ぐへぇぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……ナコルル、何を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "みね打ちです。{n}もう喧嘩しちゃいけませんよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "く……あ、あいつ、何者だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_L04@000808",
+   "addr": "0x000808",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わからん……{H}",
+   "en": ""
+  }
+ ]
+}

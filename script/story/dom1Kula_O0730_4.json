@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom1Kula_O0730_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0730_4@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……オマエ、今日のやり合い、{n}ちゃんと見てたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あんな闘いについていけんのかよ。{n}足手まといになるだけだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないよ。まぁ勝つのは無{n}理だろうけど……助太刀にはなるは{n}ずだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……ヘッ、しかたねぇ。ホントは{n}オレ様だけでヤっつけるつもり{n}だったのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あんなスゲェケンカ見たのひさしぶ{n}りだ。ワクワクするぜ。明日はオレ{n}も負けてらんねーぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……おまえもやるつもりか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@00022C_0",
+   "addr": "0x00022C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "俺ひとりでいいよ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@00022C_1",
+   "addr": "0x00022C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ふたりで兄貴の助太刀しよう",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺ひとりでいいよ。おまえは来るな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "アァン！？テメーだけでクーラに{n}いいトコ見せようって魂胆か！{H}そーはいくかよ！オレ様がクーラ{n}のヒーローになってやるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ヒ、ヒーロー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "せいぜいオレ様の足を引っぱらねー{n}よーにするんだな。オマエまでかば{n}ってやったりしねーぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい、わかったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふたりで兄貴の助太刀をしよう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ホントはオレ様ひとりで十分なトコ{n}ロなんだが……しかたねぇ。おまえ{n}もつきあわせてやるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、えらそーだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "まぁ、せいぜぃオレ達の足をひっぱ{n}らないことだな。本気でヤらねぇと{n}ヤバイぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0730_4@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、わかってるよ！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "file": "Script/dom1Kasumi_O0730_0.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_O0730_0@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズズン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふぁ～……なんだ、この音？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドドーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……香澄がいない。{n}まだ夜も明けてないのに）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズドォォォン！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（まさかあいつ、またひとりで！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ハァ、ハァ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あいつやっぱり……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "せ、先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お前、何やってんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "今のまま海堂さんと闘ったとして、{n}よくて互角。おそらくまだわたしの{n}方が劣るでしょう{H}だから、その差を少しでも{n}埋めようと思って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　ってお前……その腕！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "だ、だいじょうぶです、大した{n}傷じゃないですから……痛っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お前……ひどいケガじゃない{n}か。なんでこんなになるまで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたしは、負けられないから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だからって香澄、このケガじゃ明日{n}の大会には出られないだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いえ、わたしは出ます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメだ。こんな右腕で、海堂に勝て{n}るわけがない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "嫌です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "嫌です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "絶対にダメだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩には関係ないじゃないですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩にわたしの気持ちなんて{n}わからないんです{H}もう放っておいてください。{n}今まで修行に付き合ってくだ{n}さって、ありがとうございました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000608_0",
+   "addr": "0x000608",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "顔をぶつ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000608_1",
+   "addr": "0x000608",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "なだめる",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パシッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "！　何をするんですか！女の顔を{n}ぶつなんて……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……悪い、つい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いえ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000710",
+   "addr": "0x000710",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしても出るのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000770",
+   "addr": "0x000770",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あ、あの……先輩。さっきは言い{n}過ぎました。ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、いいんだ。たしかに俺には{n}香澄の気持ちはわからないから{H}でもな、俺がお前の心配をする{n}のに、そんなもの必要か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は香澄がなんと言おうと香澄の{n}心配をするし、絶対にお前の{n}ことを守り通してみせる{H}俺はここに来る前にそう{n}誓ったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……もう大会に出るなとは{n}言わない。ただ、ひとつだけ{n}約束してくれ{H}どうしてもダメだと思ったら、無理{n}だと思ったら、海堂を倒すのは俺に{n}任せてほしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……わかりました。もしもの時は、{n}先輩にすべてをお任せします。{n}わたしの未来も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ありがとう、香澄。さっきは悪かっ{n}たな。痛くないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "どんな奥義よりも、痛かったです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000A58",
+   "addr": "0x000A58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪かった、ほんとに。しかしとりあ{n}えず、今日の修行は中止だな。その{n}ケガじゃこれ以上は無理だろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000AD4",
+   "addr": "0x000AD4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "でも、それじゃ先輩の修行が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000B00",
+   "addr": "0x000B00",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶだよ。本番は明日なん{n}だ。街へ戻って、今日はゆっくり{n}羽根をのばそう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000B6C",
+   "addr": "0x000B6C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000B8C",
+   "addr": "0x000B8C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今までの俺たちの関係って{n}なんだったんだよ{H}そんな簡単に終わらせてしまえる{n}ような程度のものだったのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000C28",
+   "addr": "0x000C28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……たしかに俺には香澄の気持ちは{n}わからないかもしれない{H}でもな、俺がお前の心配を{n}するのに、そんなもの必要か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000CA8",
+   "addr": "0x000CA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は香澄がなんと言おうと香澄の{n}心配をするし、絶対にお前のことを{n}守り通してみせる{H}俺はここに来る前に{n}そう誓ったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000D2C",
+   "addr": "0x000D2C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000D44",
+   "addr": "0x000D44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……もう大会に出るなとは言わ{n}ない。ただ、ひとつだけ約束して{n}くれ{H}どうしてもダメだと思ったら、無理{n}だと思ったら、海堂を倒すのは俺に{n}任せてほしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000DE8",
+   "addr": "0x000DE8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……わかりました。もしもの時は、{n}先輩にすべてをお任せします。{n}わたしの未来も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000E48",
+   "addr": "0x000E48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶだよ。俺は必ず勝つ。{n}さあ、今はそのことは忘れて、街へ{n}戻ってゆっくり羽根をのばそう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000EC4",
+   "addr": "0x000EC4",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_O0730_0@000EFC",
+   "addr": "0x000EFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（思わぬハプニングに見舞われた{n}3日間だったな……{H}正直、今の香澄じゃ海堂には{n}勝てないだろう。{n}俺がなんとかしなくちゃな……）{H}",
+   "en": ""
+  }
+ ]
+}

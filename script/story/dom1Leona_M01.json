@@ -1,0 +1,264 @@
+{
+ "file": "Script/dom1Leona_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_M01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（レオナだ。一緒にいるのは誰{n}だ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何か話してるみたいだな。レオナ{n}が話をするなんてめずらしい）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、どっか行っちゃったよ。{n}誰だったんだろう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000160_0",
+   "addr": "0x000160",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "今の人は？",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000160_1",
+   "addr": "0x000160",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "散歩か？",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よう。今の人、誰だったんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……アナタには関係ないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……。で、でもさ、気になるじゃ{n}ないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "なぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なぜって……なんかレオナって{n}つらそうに見えるから。心の底に感{n}情を封印してるような……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（これじゃアテナの受け売りだ{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "そう。でも、問題ないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか？ならいいけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "それじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、俺にはこれ以上は無理{n}だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夜の散歩か？俺もたまにするんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "散歩？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違うのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "誘導尋問かしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……どういう意味だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "見てたんでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "それじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_M01@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そんなつもりじゃ……）{H}",
+   "en": ""
+  }
+ ]
+}

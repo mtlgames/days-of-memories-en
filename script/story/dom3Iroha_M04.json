@@ -1,0 +1,374 @@
+{
+ "file": "Script/dom3Iroha_M04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_M04@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "暗くなったなぁ。そろそろ帰ろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あれ、旦那様？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは、こんな時間まで外に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい、ちょっと用事がありまして。{n}でも、もう帰るところです。{n}いっしょに帰りましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ひそ、ひそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "どうされました？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さっきから、道行く人々がみんな{n}俺たちを指さしてる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "なんでしょうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 157,
+   "speaker": "町民１",
+   "box": "dialogue",
+   "jp": "……なんという格好じゃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 158,
+   "speaker": "町民２",
+   "box": "dialogue",
+   "jp": "恥ずかしくないのかしら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハッ！いろは、その格好だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "え？なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな服で歩いてるからみんな{n}見るんだよ！どうしていつものお{n}出かけ用の着物を着てないんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "えぇ？急いでましたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000370_0",
+   "addr": "0x000370",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "服を着せる",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000370_1",
+   "addr": "0x000370",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "怒って走る",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁもう、これでも着ろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "がばっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "きゃあ！旦那様、いきなり脱ぎだ{n}してどうしたんですか！{n}こんなところでそんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "男なら裸でもいいだろ！{n}とにかく、これを羽織って{n}早く帰りなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい！{n}わぁ、旦那様のぬくもりが{n}残ってて、あったかいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はそれどころじゃな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へーくっしょんっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バカ！恥ずかしくないのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "そんな……この服のどこが{n}いけないのですか？{n}旦那様、お嫌いだったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、個人的にはアリだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様が気に入って下さったら、{n}私はそれでいいんです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁもう、走るぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "は、はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズッテーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ああ旦那様、水たまりに……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、は、はーくっしょん！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M04@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんでこんな目に……{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom3Saya_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、{P22}ちゃん。{n}今日の授業はもう終わったわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "どうしたの？{n}ワタシに愛の告白かしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、そういうわけでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "照れなくていいのヨ、カワイイ人☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あのね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "じゃあ、相談事？{P22}ちゃんは{n}旅の浪人って聞いたけど、{n}仕官先を探して旅をしているの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ダメよ、若者がフラフラしてちゃ。{n}せっかくのイイ男が台ナシ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "何かしたいコトはないの？{n}大恋愛とか、世界一の剣豪に{n}なるとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000294_0",
+   "addr": "0x000294",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "恋愛がしたい",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000294_1",
+   "addr": "0x000294",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "剣の道を極めたい",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "恋愛がしたいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "それはイイ目標ネ！恋愛は人生を{n}大きく変えてくれるわヨ。{n}お相手はダレかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000358",
+   "addr": "0x000358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……モゥ、ワタシが気になるなら{n}気になるって、言わなきゃダメよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……これは、つっこんだ方がいい{n}のだろうか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "まぁ、イイワ。{n}また誰か好きな人ができたら{n}相談してネ{H}{P22}ちゃんの相談なら、{n}何でも聞いちゃうカラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それなら……剣の道を極めたいです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "それはステキネ。{n}サムライ、ブシドー、{n}カッコイイわ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんなら、強い剣豪に{n}なれるかもしれないワネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしてそう思うんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "この前の一件で、{P22}ちゃんの{n}強さはお見通しヨ！{n}隠したってダメなんだからッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは勘違いですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "まぁ、そういうコトにしたいのなら{n}それでもイイワ{H}アナタの強さは、ワタシだけが{n}知ってるから……フフフッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L02@0006A8",
+   "addr": "0x0006A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺が剣豪……無理に決まってるな{n}）{H}",
+   "en": ""
+  }
+ ]
+}

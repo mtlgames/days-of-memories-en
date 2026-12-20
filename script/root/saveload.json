@@ -1,0 +1,159 @@
+{
+ "file": "saveload.mes",
+ "format": "root",
+ "pad_null": true,
+ "entries": [
+  {
+   "id": "saveload@000",
+   "index": 0,
+   "box": "saveload",
+   "jp": "２０００／００／００　　００：００{n}　　　　　　　　　７／　　　　　時",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@001",
+   "index": 1,
+   "box": "saveload",
+   "jp": "２０００／００／００　　００：００{n}　　　　　　　　　　　　　それから",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@002",
+   "index": 2,
+   "box": "saveload",
+   "jp": "　８時",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@003",
+   "index": 3,
+   "box": "saveload",
+   "jp": "１２時",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@004",
+   "index": 4,
+   "box": "saveload",
+   "jp": "１５時",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@005",
+   "index": 5,
+   "box": "saveload",
+   "jp": "１７時",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@006",
+   "index": 6,
+   "box": "saveload",
+   "jp": "２０時",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@007",
+   "index": 7,
+   "box": "saveload",
+   "jp": "辰の刻",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@008",
+   "index": 8,
+   "box": "saveload",
+   "jp": "午の刻",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@009",
+   "index": 9,
+   "box": "saveload",
+   "jp": "未の刻",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@010",
+   "index": 10,
+   "box": "saveload",
+   "jp": "申の刻",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@011",
+   "index": 11,
+   "box": "saveload",
+   "jp": "戌の刻",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@012",
+   "index": 12,
+   "box": "saveload",
+   "jp": "セーブするファイルを{n}選択してください。",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@013",
+   "index": 13,
+   "box": "saveload",
+   "jp": "　　プレイデータがあります。{n}　　上書きしてよろしいですか？",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@014",
+   "index": 14,
+   "box": "saveload",
+   "jp": "ファイルを選択してください。",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@015",
+   "index": 15,
+   "box": "saveload",
+   "jp": "　　データを読めませんでした。{n}　　電源を切って、カードを差し込み直{n}　　してください",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@016",
+   "index": 16,
+   "box": "saveload",
+   "jp": "　　データを書けませんでした{n}　　電源を切って、カードを差し込み直{n}　　してください",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@017",
+   "index": 17,
+   "box": "saveload",
+   "jp": "　　セーブデータを初期化します。{n}　　すべてのデータは消去されますが、{n}　　よろしいですか？",
+   "en": "",
+   "sep_n": 2
+  },
+  {
+   "id": "saveload@018",
+   "index": 18,
+   "box": "saveload",
+   "jp": "　　タイトル画面に戻ります。{n}　　よろしいですか？",
+   "en": "",
+   "sep_n": 3
+  }
+ ]
+}

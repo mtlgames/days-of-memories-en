@@ -1,0 +1,404 @@
+{
+ "file": "Script/dom1Jenny_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（さて、たまにはぶらぶら買い物で{n}もするか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "{P22}☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生、またそんな格好で{n}どうしたんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "今からライブに行くわよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またライブですか。ほんと、好きで{n}すね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "何いってるの。{n}{P22}も行くのよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺も？そんな予定は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ホラホラはやく！OROCHiへゴー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ったく、強引なんだから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日もまた激しいロックバンドが{n}出てますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "サイコー！ヤフー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それよりも激しい人が横にいるけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "オォ！？{P11}じゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？この声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "女づれで、生意気にデートかぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000350",
+   "addr": "0x000350",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アラン。{P22}のオトモダチ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別に友達じゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アタシ、{P22}のクラスで教育実習{n}してるジェニーよん。{n}ヨロシクねーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オレは海堂狂也だ。{n}美人じゃねーか。{n}うまくやってんなぁ、{P11}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どう、うまくやるんだよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "よーし、3人でライブたのしもー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0004BC_0",
+   "addr": "0x0004BC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "こんな奴ほっときましょう",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0004BC_1",
+   "addr": "0x0004BC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "別にいいですけど",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんな奴ほっといて、ふたりで楽し{n}みましょうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アラン。アタシとの仲を、ダレにも{n}ジャマされたくないってワケェ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（海堂が嫌ってだけですけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オイオイ、オレ様をのけものにする{n}とはどーゆーわけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00061C",
+   "addr": "0x00061C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "関係ねぇだろ、あっち行け{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オマエの方が場違いなんだよ。{n}ライブってガラじゃねーだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別にいいですけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "よし、オマエは邪魔だから帰れ。{n}オレがジェニーさんとライブを{n}楽しむ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでそうなるんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00073C",
+   "addr": "0x00073C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "だいたいオマエはライブってガラ{n}じゃねーだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000790",
+   "addr": "0x000790",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アナタは音楽やってそうよねん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "中学のときはバンド組んでドラムた{n}たいてたぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000810",
+   "addr": "0x000810",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "カッコイ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺だって楽器ぐらいできるぞ！{n}……ベースさわるぐらいだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}もできるの！？{n}スゴイじゃなーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L04@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんか、まずいこと言ったかな、{n}ひょっとして……）{H}",
+   "en": ""
+  }
+ ]
+}

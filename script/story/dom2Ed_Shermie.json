@@ -1,0 +1,716 @@
+{
+ "file": "Script/dom2Ed_Shermie.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Ed_Shermie@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "朝か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだか長い夢を見ていたような{n}気がするけど……思い出せないや）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おはよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "だいじょうぶ？{n}なんだかうなされていた{n}みたいだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "どうかした？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんで、僕の家にいる！！{n}お前は、お前は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "シェルミー……だよな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ねぼけてるの？{n}朝ごはんできてるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "私、今日はちょっと遅くなるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "{P22}はいいよね、夏休みだから{n}ぼーっとできて……ちょっと、{n}聞いてるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "シェルミー。{n}僕、ふたり暮らしをしていた{n}ような気がするんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "やあねえ。{n}ずっとふたりで暮らしてるじゃない{n}、私と{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだったっけ……？{n}誰か別の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "別のぉ！？{n}まさか{P22}、浮気でも{n}したんじゃないでしょうね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うわきぃ！？{n}しないよそんなの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだろう……頭がぼうっとして{n}……うまく動かない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "だったらいいけど。{n}あ、そろそろ打ち合わせの時間。{n}行ってきまーす{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってらっしゃい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕も出かけようかな。{n}家にいても仕方ないし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そっか、課題は提出{n}したんだっけ。{n}……そうだっけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしてこんなとこ来たんだろう。{n}知り合いもいないのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだろう。{n}人は多いのに……活気がない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000768",
+   "addr": "0x000768",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "いらっしゃーい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000784",
+   "addr": "0x000784",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "コーヒーを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@00079C",
+   "addr": "0x00079C",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "はい、ただいま{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 44,
+   "speaker": "店員",
+   "box": "dialogue",
+   "jp": "……どうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズッ……ズズ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まず……なんて苦いコーヒーなんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだろう、何か足りない{n}気がする……頭がぼうっとして、{n}思い出せない……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0008A0",
+   "addr": "0x0008A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "帰ろう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0008E4",
+   "addr": "0x0008E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000904",
+   "addr": "0x000904",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "おかえり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@00091C",
+   "addr": "0x00091C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、ただいま{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "暗い顔ねぇ。{n}夢からまだ覚めてないような感じ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000974",
+   "addr": "0x000974",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夢？夢……そうかもしれない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@00099C",
+   "addr": "0x00099C",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "なにかあったの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0009B8",
+   "addr": "0x0009B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何か大切なことを忘れているような{n}気がするんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@0009F4",
+   "addr": "0x0009F4",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "大切なこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕には、どうしても護りたい何かが{n}あったような気がするんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000A58",
+   "addr": "0x000A58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "思い描いただけで胸の中を熱くする{n}ような……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕の……大切な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000ACC",
+   "addr": "0x000ACC",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ないわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000AE4",
+   "addr": "0x000AE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000AF8",
+   "addr": "0x000AF8",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "そんなの、はじめからないのよ。{n}いいこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "あなたに妹はいない{H}世話焼きの幼なじみも、{n}心安い友達も、頼りになる先輩も、{n}誰もいないの{H}はじめからいないの。{n}わかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ガ……ガガガ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000BF8",
+   "addr": "0x000BF8",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "あなたは私だけ見ていればいいの。{n}それ以外、何も存在しない。{n}わかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000C50",
+   "addr": "0x000C50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだよね。愛してるよシェルミー{n}。どうでもいいことで悩んでたなぁ{n}今日は。さ、夕食にしようよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000CBC",
+   "addr": "0x000CBC",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "そうね。{n}{P22}、今夜は何が食べたい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000CF0",
+   "addr": "0x000CF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでもいいよ。ハラペコだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000D1C",
+   "addr": "0x000D1C",
+   "op": 0,
+   "speaker_id": 71,
+   "speaker": "シェルミー",
+   "box": "dialogue",
+   "jp": "ふふっ。待っててね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000D48",
+   "addr": "0x000D48",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日の僕はどうかしてたなぁ。{n}まったく時間を無駄にしたよ。{n}愛してるよシェルミー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000DA8",
+   "addr": "0x000DA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悩むことなんて何もない生活だね。{n}おっ、焼き魚の匂いがするぞ。{n}愛してるよシェルミー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000E0C",
+   "addr": "0x000E0C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でもなんだろう、胸が冷たいな。{n}愛してるよシェルミー{H}さびしくて凍えそうだ。{n}愛してるよシェルミー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000E7C",
+   "addr": "0x000E7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "君だけを愛してるよシェルミー愛し{n}てるシェルミー愛してるシェルミー{n}愛してる愛してる愛してる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000F58",
+   "addr": "0x000F58",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すごい、シナリオをぜんぶ読んで{n}くれたんだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000F94",
+   "addr": "0x000F94",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "これは私たちからのささやかな{n}プレゼントです。{n}受け取ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@000FF4",
+   "addr": "0x000FF4",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "おめでとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Ed_Shermie@001018",
+   "addr": "0x001018",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "私たちを見つけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

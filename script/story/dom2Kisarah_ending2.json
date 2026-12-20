@@ -1,0 +1,376 @@
+{
+ "file": "Script/dom2Kisarah_ending2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_ending2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ僕、キサラとはもう{n}幼馴染じゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "テメェ、俺のキサラに{n}ナニしてんだぁー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッキーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわあっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いったい今のパンチは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "俺のいない間に調子に{n}乗ってんじゃねーぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、誰なんだ。{n}この赤い学ランの男は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "条！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 101,
+   "speaker": "条",
+   "box": "dialogue",
+   "jp": "キサラァ！おまえ、俺の彼女に{n}なるって約束したんじゃ{n}ねーのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ナニ言ってんのよッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "突然いなくなって、3年もほったら{n}かしにしてたクセによくゆーわネ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 101,
+   "speaker": "条",
+   "box": "dialogue",
+   "jp": "しかたねーじゃん。{n}男にはケンカがつきもんなんだぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "知らないわよ、バカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "約束を破ったのは条よ！{n}もうボクには{P22}クンっていう{n}カレシがいるんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、あの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 101,
+   "speaker": "条",
+   "box": "dialogue",
+   "jp": "上等だぁ、{P22}！決闘だぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな無茶な！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ナニよ{P22}クン、{n}ボクのために戦ってくれないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そーゆー問題じゃないだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 101,
+   "speaker": "条",
+   "box": "dialogue",
+   "jp": "ごちゃごちゃ言ってんじゃねーよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 101,
+   "speaker": "条",
+   "box": "dialogue",
+   "jp": "男なら男らしく、拳で話し合いだぜ{n}！この『日本一の赤豹』とよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッキーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐわぁぁっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ちょっと、条！{n}アンタさっきから乱暴すぎるのヨ！{n}このケンカ馬鹿！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 101,
+   "speaker": "条",
+   "box": "dialogue",
+   "jp": "キサラを賭けて、{n}男と男の決闘だぜーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クンもなによ！{n}さっきから逃げてばっかりじゃない{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だって、いきなり決闘だなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000644",
+   "addr": "0x000644",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "モ～～、どいつもこいつも！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "男なんて自分勝手なんだから！{n}サイテーよッ！{n}勝手にやってれば、バカッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょっ、ちょっと待てよ、キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しまった。肝心なところで弱腰に{n}なっちゃって……。僕、全然{n}成長してないじゃないか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんなに情けない姿を見せて、{n}キサラが怒るのも当然だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_ending2@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今夜は飲まないと{n}やってられない……{H}",
+   "en": ""
+  }
+ ]
+}

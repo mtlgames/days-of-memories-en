@@ -1,0 +1,428 @@
+{
+ "file": "Script/dom1Leona_S02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Leona_S02@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、レオナだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000134_0",
+   "addr": "0x000134",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000134_1",
+   "addr": "0x000134",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あとをつける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～い、レオナ。何やってんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……なんでもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～行っちゃったよ。謎が多いや{n}つだなぁ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、動き出した！どこに行くん{n}だろう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～見失った！しかし謎が多い{n}奴だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（むむ！またもレオナ発見！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000374_0",
+   "addr": "0x000374",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000374_1",
+   "addr": "0x000374",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あとをつける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～い、レオナ。何やってんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……なんでもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～行っちゃったよ。謎が多い奴{n}だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、動き出した！どこに行くん{n}だろう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここに用があるのか……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ！また消えた！忍者か、あ{n}いつは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（またまたレオナ発見！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000678_0",
+   "addr": "0x000678",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000678_1",
+   "addr": "0x000678",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あとをつける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0006B0",
+   "addr": "0x0006B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～い、レオナ。何やってんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……なんでもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～行っちゃったよ。謎が多い奴{n}だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、動き出した！どこに行くん{n}だろう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここに用があるのか……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000980",
+   "addr": "0x000980",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここに用があるわけじゃなさそう{n}だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000A78",
+   "addr": "0x000A78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、立ち止まった。ついに目的地{n}か。ん？なんかキョロキョロして{n}るな……何を見てるんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しまった！見失った！一瞬目{n}を離した隙に……グリーンベレー{n}か、あいつは）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000BA0",
+   "addr": "0x000BA0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（出た！レオナだ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000BC4_0",
+   "addr": "0x000BC4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "声をかける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000BC4_1",
+   "addr": "0x000BC4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あとをつける",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～い、レオナ。何やってんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000C40",
+   "addr": "0x000C40",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……なんでもないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000C78",
+   "addr": "0x000C78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ～行っちゃったよ。謎が多い奴{n}だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000CE4",
+   "addr": "0x000CE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、動き出した！どこに行くん{n}だろう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000DE0",
+   "addr": "0x000DE0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここに用があるのか……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000ECC",
+   "addr": "0x000ECC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここに用があるわけじゃなさそう{n}だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@000FC4",
+   "addr": "0x000FC4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ここに用があるわけでもない、{n}と……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@00102C",
+   "addr": "0x00102C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（お、立ち止まった。ついに目的地{n}か？でもここってただの工場だよ{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0010B4",
+   "addr": "0x0010B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（サングラスを外した……けど、あ{n}いつ何を見てるんだよ。ますます意{n}味わかんねえな{H}やっぱ声かけてみるのが一番か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@001134",
+   "addr": "0x001134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お～い、レオ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@00116C",
+   "addr": "0x00116C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おい、ちょっと待てよ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Leona_S02@0011A4",
+   "addr": "0x0011A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……見失ってしまった。レオナ…{n}…謎が多い奴だな）{H}",
+   "en": ""
+  }
+ ]
+}

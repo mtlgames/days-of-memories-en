@@ -1,0 +1,556 @@
+{
+ "file": "Script/dom1OP_0702_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1OP_0702_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やっと昼休みだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぐ～きゅるるる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さぁてメシだメシ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ジェニー……先生{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あのね、{P22}におねがいが{n}あるのーん。{n}きてきて、レオナ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "レオナは転校してきたばかり{n}だから、ガッコウのことナニも{n}知らないでしょ？{H}{P22}、案内してあげてよん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、俺がですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーよん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんで俺なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アナタはオンナノコと{n}仲イーでしょーん？{H}昨日だって教室でカワイイ年下の{n}コとじゃれあってたじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あれがじゃれてるように{n}見えましたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "モゥ、テレたりして！{n}コーイツ～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………（絶句）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "だ・か・ら、レオナにも楽しく{n}ガッコウ案内してあげてよん。{n}イイ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも俺、今から昼メシ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "オトコがメシのひとつやふたつで{n}ゴチャゴチャ言わない！{n}なさけないわよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんてメチャクチャな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あとでふたりにランチをおごってあ{n}げるから、そんなこと気にせず{n}行ってらっしゃい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい、わかりましたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフー！わかればヨロシイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "その代わり、豪華な昼メシ、{n}期待してますからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "オーケーオーケー。{n}ステーキでもビフテキでも{n}なんでも用意するわん{H}じゃあ、レオナのこと、{n}ヨ・ロ・シ・クねーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行っちゃった……。{n}あ、ステーキとビフテキって{n}同じなんじゃ……{H}まぁいいか。じゃあ行こうか、{n}レオナ……さん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（何かしゃべってよーん☆{n}って言ってもしゃべって{n}くれないんだろうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……で、ここが音楽教室で、次がそ{n}の準備室で……。ひととおり回った{n}かな。じゃあ、教室に戻ろうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しかし、おとなしい子だな。{n}もともと無口なのか、俺のことが{n}気に入らないのか……{H}何を考えてるのか全然{n}わからない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00087C",
+   "addr": "0x00087C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000894",
+   "addr": "0x000894",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（この子、昨日OROCHiで見たサング{n}ラスの女の子だよなぁ。俺と会った{n}こと、気づいてんのかなぁ？{H}ぶつかったときに目は合ってる{n}はずだけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000938",
+   "addr": "0x000938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あのさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000950",
+   "addr": "0x000950",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000968",
+   "addr": "0x000968",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "昨日だけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000984",
+   "addr": "0x000984",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@00099C",
+   "addr": "0x00099C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、会ってるよな？夕方頃に{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0009C4",
+   "addr": "0x0009C4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@0009DC",
+   "addr": "0x0009DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "レオナ、サングラスかけてさ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000A08",
+   "addr": "0x000A08",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "知らないわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000A24",
+   "addr": "0x000A24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000A3C",
+   "addr": "0x000A3C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000A70",
+   "addr": "0x000A70",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000A88",
+   "addr": "0x000A88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（絶対にこの子なんだけどなぁ。{n}なんで隠したりするんだろ？{n}あやしい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000AEC",
+   "addr": "0x000AEC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000B18",
+   "addr": "0x000B18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、チャイム……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000B38",
+   "addr": "0x000B38",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……じゃあワタシ、席に戻るわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000B64",
+   "addr": "0x000B64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ああ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……昨日のこと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000B98",
+   "addr": "0x000B98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000BAC",
+   "addr": "0x000BAC",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……忘れて。アナタには関係ない{n}ことよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000BE4",
+   "addr": "0x000BE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_2@000C14",
+   "addr": "0x000C14",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、昼メシ食べそびれた……。{n}くそ、絶対にステーキかビフテキを{n}おごってもらうからな、{n}あの教育実習生……{H}",
+   "en": ""
+  }
+ ]
+}

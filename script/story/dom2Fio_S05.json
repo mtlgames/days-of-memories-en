@@ -1,0 +1,416 @@
+{
+ "file": "Script/dom2Fio_S05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_S05@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わわっ、なんだぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "どうしても……やるのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "今さら命乞いか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドターン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バターン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わー！{n}こんなところでやりあって……。{n}なんて争いの耐えないふたり！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、{P22}さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "これは何ですか？{n}何かのアトラクションですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違うよ！この世で一番おっかない{n}男同士のケンカだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "へぇ、ステキですね。{n}宿命のライバル同士の闘いって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなのんきな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ところで{P22}さん、{n}おなかすきませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし、ちょうどサンドイッチを{n}持ってきてるんです！{H}いっしょに食べながら、{n}この闘いを見守りませんか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ？いきなりシートを広げて{n}何やってるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドターン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バターン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "見晴らしのいい食事は最高ですね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000540",
+   "addr": "0x000540",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、{P22}さ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大丈夫かよ、フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう……。平気です、大丈夫です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "本当にドジだなぁ。{n}昔から運動音痴だったんだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000638",
+   "addr": "0x000638",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "失礼な！わたし、これでも社交{n}ダンスが得意なんですよ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "社交ダンス？それは初耳だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そういう家だったもんで。{n}いいでしょう、{n}特別に教えてあげます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？教えるって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガシッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "いいですか？{n}ダンスはリズムが大事です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "アン・ドゥ・トロワ、{n}アン・ドゥ・トロワ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わーっ！恥ずかしいだろ、{n}こんなとこで踊るなんて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あっ、ダメですよリズムを{n}こわしちゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000854",
+   "addr": "0x000854",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……むぎゅぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000898",
+   "addr": "0x000898",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "だだ、大丈夫ですか？{P22}さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0008C4",
+   "addr": "0x0008C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@0008D8",
+   "addr": "0x0008D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あったかいクッションが{n}あったから、大丈夫だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@000924",
+   "addr": "0x000924",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "きゃあっ！{P22}さんのエッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S05@00095C",
+   "addr": "0x00095C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バチーン！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom2Shizuku_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あぁ、{P11}君、いらっしゃい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ……キングさん！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "久しぶりだな、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん、{n}いつ帰ってきたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イギリスに買い出しに{n}行ってたんじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "あぁ、ジャンとの旅行も兼ねてね。{n}さっき帰ってきたところだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだったんですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうだ。この間から、{n}うちにアルバイトで入って{n}くれている子を紹介しておくよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あの、新しくバイトで入った、{n}巳沢雫です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "み、巳沢さん、今さらあらたまって{n}なに言ってんの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "よろしくね、お客さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい、こちらこそ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、なんだか仲がよさそうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "{P11}君も隅に置けないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@00036C",
+   "addr": "0x00036C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうですよ、ほんとに。{n}女の子のお友だちいっぱいだもんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ほう、そりゃ贅沢な話だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "み、巳沢さん、なに言ってんだよ。{n}キングさんまでいっしょになって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "同じゼミの友だちなんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、すまない。1杯おごるから{n}、ゆっくりしていってくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん帰ってきてよかったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん。これからは私もカクテルの{n}作り方を教えてもらうんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へぇ、すごいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "第一号のお客さんは、{n}{P11}くんで決まりだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000588_0",
+   "addr": "0x000588",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "それはちょっと……",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000588_1",
+   "addr": "0x000588",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "もちろん、喜んで！",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはちょっと……僕が実験台に{n}なるってことでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000610",
+   "addr": "0x000610",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ぼやかない、ぼやかない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "だいじょうぶ。ひとり暮らしが長い{n}から、お料理は得意なんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん、喜んで！{n}楽しみにしてるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0006C0",
+   "addr": "0x0006C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フッフッフ、{n}実験台を手に入れちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、僕で実験するの！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_L04@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "だいじょうぶ、バッチリ{n}習っとくから{H}",
+   "en": ""
+  }
+ ]
+}

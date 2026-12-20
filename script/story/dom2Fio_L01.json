@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom2Fio_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_L01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドドーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだぁ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、ここは工作部の研究室……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ゲホ、ゲホゲホ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あっ、{P22}さん！{n}平気です、大丈夫です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まだ何も言ってないよ。{n}何があったんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "その、突然マシンが暴走して……{n}自爆しちゃったんですぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自爆ぅ？ケガ人は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "研究室にはわたししか{n}いなかったんで大丈夫です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "でも、また先輩に怒られちゃいます{n}。研究室を壊したの、{n}これで3回目なんです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "3回も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0002A0_0",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ケガをしなくてよかった",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0002A0_1",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "自業自得だ",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく、{n}ケガをしなくてよかったよ。{n}気をつけろよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう……{P22}さん、{n}ありがとうです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいよ。{n}それより中を片付けよう。手伝うよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "平気です！なれっこですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、あまり慣れたくはないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "危なすぎるよ！自業自得だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はうう……ごめんなさいぃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "人がいなくてよかったけど、誰かを{n}ケガさせたらどうするんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうですよね……。{n}わたし、もっともっと気をつけます{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L01@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや……。{n}まぁ、研究に失敗はつきものだと{n}思うけど……{H}",
+   "en": ""
+  }
+ ]
+}

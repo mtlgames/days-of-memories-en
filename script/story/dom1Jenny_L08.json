@@ -1,0 +1,474 @@
+{
+ "file": "Script/dom1Jenny_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L08@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……さーて、やっと海に来たぞ。{n}ジェニー先生、どんな水着着て{n}くるんだろ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}！おまたせ～☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "なに～？アタシのダイナマイト{n}バディにクギヅケェ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなことないですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（期待通りというかなんという{n}か……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "フフ、じゃあ、アタシにも、{n}{P22}の新しいスガタを見せて{n}もらおうかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "キョウエイしよーよん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "競泳？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "どっちが遠くまでおよげるか、{n}キョーソーよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それでどうやって新しい姿見るん{n}ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "いーから！するの？しないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0002B4_0",
+   "addr": "0x0002B4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "負けませんよ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0002B4_1",
+   "addr": "0x0002B4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "それより遊びましょう",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よーし、負けませんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーこなくっちゃ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ンじゃ、いくわよ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ゴクリ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "レディ……ゴー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジャブジャブ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジャブジャブ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぷ、ぷはぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "フフッ、ビューティフル{n}ビクトリ～！{n}{P22}、マダマダねーん☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く、くっそー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そ、そういえばこの人、趣味が{n}「領海侵犯」だったよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}、くやしい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃそうですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ンじゃ、もっともっと泳ぎましょ。{n}陽がしずむまで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "望むところですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヤフ～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それより、浅瀬で遊びましょうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "エ～？{P22}、アタシに負けるの{n}が怖いのぉ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういうわけじゃないですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（競泳なんかしたら、じっくり水着{n}が見れないじゃないか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ア！いま、すっごくヤラシ～コト{n}かんがえたなぁ？エッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あぁ、海で遊びつかれてクタクタ{n}だ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}！とっても楽しかったわん。{n}アリガト～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえいえ、こちらこそ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃ、アタシもお返しに楽しい{n}イベントを{P22}にプレゼント{n}するわよん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イベント？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "25日、OROCHiに来て！今日より{n}スリリングでエキサイトなコトが、{n}{P22}を待ってるわん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@000888",
+   "addr": "0x000888",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いったいなんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ウフフ☆まだヒ・ミ・ツよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L08@0008FC",
+   "addr": "0x0008FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだかんだで、いつの間にか{n}帰る時間になってしまった{H}あっという間の二日間だったけど、{n}楽しかったな……）{H}",
+   "en": ""
+  }
+ ]
+}

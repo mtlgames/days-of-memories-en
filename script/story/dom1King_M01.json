@@ -1,0 +1,114 @@
+{
+ "file": "Script/dom1King_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_M01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、キングさんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "おはよう、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはようございます。キングさんは{n}これからお仕事ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ。こう見えてもいろいろと大変{n}でね。{P11}君はこれからお出かけ{n}かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@000128_0",
+   "addr": "0x000128",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "キングさんに会いに来た",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@000128_1",
+   "addr": "0x000128",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ちょっとぶらっと",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ハハハ、ありがとう。{P11}君が{n}お酒を飲める歳になったら、{n}もう一度聞かせてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "チェッ、いつまでたっても子ども扱{n}いだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そんなにヒマなら、店を手伝ってい{n}くかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@000254",
+   "addr": "0x000254",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、遠慮しときます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_M01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "フフ、冗談だよ{H}",
+   "en": ""
+  }
+ ]
+}

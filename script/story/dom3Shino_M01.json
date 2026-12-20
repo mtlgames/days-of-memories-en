@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom3Shino_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_M01@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あぁ～、{P22}さん！{n}探してたのよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、何事？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "今、お店が超大忙しなの！{n}ほらほら、早く！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "って……手伝えってこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "あたりまえでしょ？{n}受けた恩はちゃ～んと返すのが、{n}まっとうな人間ってもんよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "歩いてる人間をひっつかまえて、{n}強制労働させるのがまっとうな{n}人間とは思えないがな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ヤダ、むずかしいこと言っても{n}わかんないわっ。それよりほら、{n}お客さんが待ってるわよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんと強引な……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ほらほら、おそばができたわよ、{n}持っていって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はいはいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "洗い物がたまってるわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へへ～っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "いいじゃない！{P22}さん、{n}けっこう向いてるんじゃない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@00035C_0",
+   "addr": "0x00035C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "すがすがしいな",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@00035C_1",
+   "addr": "0x00035C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "でも疲れた",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、なんだかすがすがしい{n}気分だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "今日は{P22}さんのおかげで{n}助かっちゃった。{n}ありがとう！はい、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、これは……おむすび？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなに大きな……。{n}もぐもぐ、うん、おいしい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、疲れたな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "もぉ、だらしないわねぇ。{n}これぐらいでへこたれるなんて{n}みっともない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M01@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ムリヤリ働かせておいて{n}無茶苦茶だな……{H}",
+   "en": ""
+  }
+ ]
+}

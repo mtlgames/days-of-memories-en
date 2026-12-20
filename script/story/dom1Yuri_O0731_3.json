@@ -1,0 +1,726 @@
+{
+ "file": "Script/dom1Yuri_O0731_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_O0731_3@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フッフッフ……。その程度の腕で{n}よくやって来たな……。無謀な{n}勇気だけは誉めてやる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……海堂くん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くそ……。やっぱり俺がユリさん{n}を助けるなんて無理だったの{n}か……！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ぬ……。どうやらただのガキじゃな{n}いみたいだな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん、海堂くん、スゴイ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ヨシ！このままユリさんを助け{n}出すぜ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フッ……。極限流だけはあるな。{n}なかなか見せてくれるじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！海堂くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（くっ……。{n}まだまだいけるぞ！！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "どれ、ショーは終わりだ。{n}最後はこの私が相手をしてやろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "やっとボスのお出ましかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こいつを倒せば、ユリさんを助け{n}られる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "どうした。ふたりがかりでかかって{n}こないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ナメやがって、おらぁーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ぐああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "海堂くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "フッ、しょせんガキはガキだ。{n}大人の世界に首を突っ込んじゃあ{n}いけないぜ、ボウヤ達{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000570",
+   "addr": "0x000570",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ぐああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "やめてーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ハハハハハ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くそぉぉぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドスッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くんっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "どうだ？まだ殴られたいか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぐあああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000738",
+   "addr": "0x000738",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "いやーーーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000754",
+   "addr": "0x000754",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "どうした。もうおしまいか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まだ……まだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドスッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000814",
+   "addr": "0x000814",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あああっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "もうやめてーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ハハハハハ！{n}さっきの威勢はどうした？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0008C8",
+   "addr": "0x0008C8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{P22}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0008EC",
+   "addr": "0x0008EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……くそ……もう指一本動かない{n}……俺は大事な人ひとり守ることも{n}できないのか……{H}こんなことなら、もっとまじめに{n}稽古しておけばよかった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はいつもそうだ……面倒だとか、{n}しんどいだとかで練習を{n}さぼって……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@0009E4",
+   "addr": "0x0009E4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{P22}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000A08",
+   "addr": "0x000A08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（楽な方にばかり流されて、{n}大事なものを失うんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000A4C",
+   "addr": "0x000A4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "けっきょく俺はその程度の人間なん{n}だ……しかたないんだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！{P22}くん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000ABC",
+   "addr": "0x000ABC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………。ちがう……ここであき{n}らめちゃダメだ……俺はユリさんを{n}助けるって誓ったんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000B28",
+   "addr": "0x000B28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "負けちゃダメだ……立ち上がらない{n}といけないんだ……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000B70",
+   "addr": "0x000B70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……くっっそぉ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000BC0",
+   "addr": "0x000BC0",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ホゥ。まだ向かってくるつもりか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000BEC",
+   "addr": "0x000BEC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん！もうやめて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000C10",
+   "addr": "0x000C10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユリさん……待っててください……{n}ぜったい、助けますから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000C5C",
+   "addr": "0x000C5C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000C78",
+   "addr": "0x000C78",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ハハハ！オマエの闘志はみあげた{n}ものだ！褒美にとどめをくれてや{n}る！くらえっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000CD4",
+   "addr": "0x000CD4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "イヤーーー！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000D08",
+   "addr": "0x000D08",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドォン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000D38",
+   "addr": "0x000D38",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "な、なんだこの娘の構えは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000D64",
+   "addr": "0x000D64",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユ、ユリさん……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000D90",
+   "addr": "0x000D90",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "極限流奥義！覇王翔吼拳ーッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000DD4",
+   "addr": "0x000DD4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000E00",
+   "addr": "0x000E00",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ぐあああああ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000E20",
+   "addr": "0x000E20",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "覇王翔吼拳ーッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000E58",
+   "addr": "0x000E58",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000E84",
+   "addr": "0x000E84",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ぬおおおおお！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000EA4",
+   "addr": "0x000EA4",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "虎煌とみせかけて、もう一発！{n}雷神覇王翔吼拳ーッ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000F00",
+   "addr": "0x000F00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 13,
+   "speaker": "Mr.ビッグ",
+   "box": "dialogue",
+   "jp": "ぎゃあああああ……！！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000F6C",
+   "addr": "0x000F6C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_O0731_3@000F84",
+   "addr": "0x000F84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  }
+ ]
+}

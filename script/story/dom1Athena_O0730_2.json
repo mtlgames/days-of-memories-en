@@ -1,0 +1,586 @@
+{
+ "file": "Script/dom1Athena_O0730_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_O0730_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@00004C",
+   "addr": "0x00004C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ……。くそ、誰もいねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……アテナのメール、『河原の話{n}を聞いた』って、きっと昨日の俺達{n}の会話のことだ{H}……聞かれたんだ、アテナが{n}他人の感情を読めるって話……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナはそいつに会いに行ったに{n}違いない。くそ、いったい誰なん{n}だ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメだ。どこを探したらいいのかわ{n}かんねぇ……。こうなったら町中し{n}らみつぶしに探すしかないぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（はぁ、はぁ、誰もいねぇ……{H}まぁ、香澄がアテナの居場所知って{n}るわけねぇしな……。{n}他を探そう！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "どうしたんだい{P11}君。{n}そんなに息を切らして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キングさん、アテナを見ませんでし{n}たか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "アテナ？いや、最近は店に来て{n}ないが……{H}コンサートが明日だろう。{n}仕事で忙しくしてるんじゃないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……いなくなったのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……{P11}君、そういうときはただ{n}闇雲に探すだけでなく、{H}彼女のことを気にかけていた{n}人にもあたった方がいい{H}私もお客さん達に聞いておくよ。{n}……早く見つかるといいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000668",
+   "addr": "0x000668",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あ、あのさ！アテナ見なかっ{n}たか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "アテナ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "前に会ったことあるだろう？{n}こぅ、髪が長くてふわっとし{n}た……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000700",
+   "addr": "0x000700",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "あー、アイドルしてる人だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そう！どこかで見なかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "見てないよ。有名人だから、誰か見{n}てたらすぐにわかるんじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0007A0",
+   "addr": "0x0007A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなんだけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "あれ、{P22}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、こんにちはユリさん。……はぁ{n}……はぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ランニングしてきたの？がんばっ{n}てるね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0008B8",
+   "addr": "0x0008B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そうじゃなくて……。あの、{n}女の子見ませんでした？髪が長く{n}て可愛い感じの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000928",
+   "addr": "0x000928",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "う～ん、汗くさい男しか見ない生活{n}だから、見たら覚えてるんだけど…{n}…{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか……すいません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000A04",
+   "addr": "0x000A04",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}、すごい汗！どーしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000A30",
+   "addr": "0x000A30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生！あの、アテナ知り{n}ませんか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000A6C",
+   "addr": "0x000A6C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アテナ？アテナは明日コンサート{n}でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000AA4",
+   "addr": "0x000AA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それがいなくなっちゃって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000ADC",
+   "addr": "0x000ADC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000AF4",
+   "addr": "0x000AF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "何か知りませんか、ジェニー先生！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000B24",
+   "addr": "0x000B24",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……{P22}、{P22}はアテナのこと、{n}オサナナジミとしか思ってないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？いきなり何ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000B98",
+   "addr": "0x000B98",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}とアテナは幼いコロから{n}ずっといっしょだって知ってる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000BE0",
+   "addr": "0x000BE0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アテナはきっと、{P22}のこといつも{n}見てたよ。でも{P22}は？{n}ずっとアテナのこと見てた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000C44",
+   "addr": "0x000C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000C5C",
+   "addr": "0x000C5C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "このまえのライブ見て、チョット感{n}じた。アテナはナニか悩んでるよ。{n}それは{P22}とのことだと思う。{n}{P22}はナニも感じなかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000CE8",
+   "addr": "0x000CE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……俺とのこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000D14",
+   "addr": "0x000D14",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……{P22}はもっとチャント、アテナ{n}のこと考えて！{n}そしたらアテナはみつかるよ！{H}アテナのココロを解決できるのは、{n}{P22}にしかムリだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000DA8",
+   "addr": "0x000DA8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000E24",
+   "addr": "0x000E24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000E38",
+   "addr": "0x000E38",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "{P11}。テメー、めずらしく汗だく{n}になってナニやってんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000E7C",
+   "addr": "0x000E7C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえ、アテナをどこにやった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000EA8",
+   "addr": "0x000EA8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "はぁ？なんだって？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000EC8",
+   "addr": "0x000EC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ、はぁ。アテナが行方不明{n}なんだよ。知らねぇか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000F1C",
+   "addr": "0x000F1C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "知らねぇよ！なんでオレがアテナ{n}ちゃんを隠したりするんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000F68",
+   "addr": "0x000F68",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだな、すまねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000F98",
+   "addr": "0x000F98",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……ずっと探してんのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000FBC",
+   "addr": "0x000FBC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@000FDC",
+   "addr": "0x000FDC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……テメェ、アテナちゃんの{n}幼馴染だろぉ！？{n}しっかりしろよ！{H}オマエが守ってやらなくて{n}どーすんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@001054",
+   "addr": "0x001054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@00106C",
+   "addr": "0x00106C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "そんな顔してねーでさっさと探しに{n}行け！バカ野郎！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@0010AC",
+   "addr": "0x0010AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0730_2@001118",
+   "addr": "0x001118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ……。ダメだ、誰も来た{n}様子がない……。くそ、どこに行っ{n}たんだよ、アテナ！{H}",
+   "en": ""
+  }
+ ]
+}

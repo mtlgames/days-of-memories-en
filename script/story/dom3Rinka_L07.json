@@ -1,0 +1,506 @@
+{
+ "file": "Script/dom3Rinka_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_L07@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日だな、ふたりの試合は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "けっこう人が集まってるな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（凛花、気合入っているな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ちゃんと来てるとは、感心だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あんたこそ、遅かったじゃない。{n}逃げたかと思ったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "へん、その減らず口、{n}すぐにきけなくしてやるぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "両者、前へどうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだか俺までドキドキ{n}してきたぞ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "構えて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "いざ尋常に……{n}{W}勝負！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "夢想夕雲流・吉野凛花、参る！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "来いや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じり、じりっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（両者とも構えたまま動かない。{n}勝負は一瞬だな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……動いた！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スパーーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "グハッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "や、やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "勝者……{n}{W}吉野凛花！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……はぁ、はぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やったぞ！凛花！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "く、くそぉ……。{n}オレ様があんな小娘に負けるなんて{n}。今に見てろっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……勝てたの？あたし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごいじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "{P22}、見てたんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろんだよ。{n}俺のかわいい一番弟子の{n}試合だからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ？怒ったかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……んたのおかげだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……あんたのおかげだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000620",
+   "addr": "0x000620",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……あ、ありがと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "だから、ありがとうって{n}言ってるんだよ！{n}何度も言わせるな、バカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハハ。凛花が礼を言うなんて{n}めずらしいからな、{n}何度も聞きたいじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000718",
+   "addr": "0x000718",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "なっ……からかうなんて、{n}サイテーだ！知らないッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……けっこうかわいいところも{n}あるじゃないか、こいつ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0007B8",
+   "addr": "0x0007B8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "キャア！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "凛花！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0007E4",
+   "addr": "0x0007E4",
+   "op": 0,
+   "speaker_id": 146,
+   "speaker": "黒子",
+   "box": "dialogue",
+   "jp": "勝者……{n}{W}狂エ門！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ハッ！俺様の勝ちだな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "次からは、相手を見てケンカ{n}するんだな、おじょーちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0008B0",
+   "addr": "0x0008B0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ちくしょう。{n}あんな奴に負けるなんて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@0008E8",
+   "addr": "0x0008E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "凛花……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ちくしょう、ちくしょうっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000944",
+   "addr": "0x000944",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L07@000958",
+   "addr": "0x000958",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ……。{n}……しかたない。{n}これが勝負の世界だ{H}",
+   "en": ""
+  }
+ ]
+}

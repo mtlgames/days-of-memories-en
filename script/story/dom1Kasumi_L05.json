@@ -1,0 +1,184 @@
+{
+ "file": "Script/dom1Kasumi_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kasumi_L05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、どうしたんだ香澄？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "何がです？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "香澄が道場で制服着てんの、初めて{n}見た気がするんだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "わたし、ここに来ると気分が落ち{n}着くんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "いろいろ考えると、疲れちゃうこと{n}があって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "親父さんのこととか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ええ、それもあります。あと、先輩{n}をいかに稽古に連れ出すか、とか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "気苦労かけて悪かったよ。おわびっ{n}てわけじゃないけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0001F0_0",
+   "addr": "0x0001F0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "花火大会に行かないか",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0001F0_1",
+   "addr": "0x0001F0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "一発殴らせてやるよ",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日の花火大会、一緒に行かない{n}か？たくさん人が集まるから、親父{n}さんも来るかもしれないし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "そうですね、行きましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、それじゃ一回帰って、着替え{n}て河川敷で待ち合わせよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "せ、先輩ってそういう趣味が……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そうじゃなくて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "きゃー！近寄らないでください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kasumi_L05@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだよ、人がせっかく……）{H}",
+   "en": ""
+  }
+ ]
+}

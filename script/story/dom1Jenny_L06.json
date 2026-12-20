@@ -1,0 +1,64 @@
+{
+ "file": "Script/dom1Jenny_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L06@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？あそこにいるのは{n}ジェニー先生だ……{n}浴衣を着てるぞ{H}花火大会だから気合入ってるん{n}だなぁ{H}……ひとりみたいだし、いっしょに{n}見ようかな。どうしようかな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06@0000E4_0",
+   "addr": "0x0000E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ジェニーといっしょに見る",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06@0000E4_1",
+   "addr": "0x0000E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ジェニーといっしょに見ない",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニー先生！いっしょに河川敷{n}に行きましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ジェニー先生といると騒がしいか{n}らな……やめておくか）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "file": "Script/dom3Mina_L08.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mina_L08@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ははは！{n}チャンプル、こっちだこっち！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "う～、あはあはー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ、はぁ。{n}よし、ちょっと休憩しようか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ミナ、おなか空かないか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……少し{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。それじゃ……今日は俺が{n}ごちそうをふるまおうかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000180",
+   "addr": "0x000180",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "めー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よーし、ここはひとつ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0001DC_0",
+   "addr": "0x0001DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "琉球料理を作ろう！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0001DC_1",
+   "addr": "0x0001DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "男の創作料理を作ろう！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（やはりミナの故郷の料理で{n}勝負だ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジュー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザッザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コトコト……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、できたぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "なーべーらー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、よく知ってるな、チャンプル。{n}そう、へちまの味噌煮だ！{n}さあ、食べてみてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……いただきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうかな……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……おいしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "う～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、チャンプルも気に入って{n}くれたか？よかったよかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（男の創作料理で勝負だ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジュー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザッザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジュワー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、できたぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちょ、ちょっとこげたけど、{n}大丈夫だろう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 123,
+   "speaker": "チャンプル",
+   "box": "dialogue",
+   "jp": "ゆたさいびーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……いらない……って。{n}わたしも、遠慮するわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@0005CC",
+   "addr": "0x0005CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……ちょっと見た目は{n}悪いけど、味の方は……ばくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……！ま、まずい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 110,
+   "speaker": "ミナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mina_L08@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うう、完全に失敗だ……）{H}",
+   "en": ""
+  }
+ ]
+}

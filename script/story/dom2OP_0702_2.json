@@ -1,0 +1,1856 @@
+{
+ "file": "Script/dom2OP_0702_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2OP_0702_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぅ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんとか最後の授業も終えられたや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さて、これからは大学の単位取得に{n}専念しないと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "やっと{P11}くんに会えた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "昨日はごめんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "もう、まだ言ってる。{n}今からゼミに行くところだったの、{n}一緒に行きましょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。ええっと、教室は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ビュウッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "きゃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？いきなり強い風が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ……、紙が風に舞って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……この、吹雪のようにレポート{n}用紙を散らす人と言えば……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……あなた、こんなブザマな出来で{n}よく提出しようと思ったわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "その度胸だけは誉めてあげても{n}よくってよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 69,
+   "speaker": "男子学生",
+   "box": "dialogue",
+   "jp": "ああ、おれのレポートが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "こんなものは紙くずも同然……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "私の13センチのピンヒールに踏み{n}にじられるのが、せいぜいお似合い{n}と言ったところね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 69,
+   "speaker": "男子学生",
+   "box": "dialogue",
+   "jp": "イ、イチから修行のやり直しだ……{n}ううっ、草薙さん{n}ごめんなさ～い……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コツ、コツ、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、お久しぶりです、{n}マチュアさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "相変わらず、紙吹雪とともに{n}華麗なるご登場で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あら、久しぶりに来たのに、{n}ちゃんと私のこと覚えてたのね。{n}えらいわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "も、もちろんですよ。{n}マチュアさんは有名人ですから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（どうもこの人は苦手なんだよ{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ふぅん、私はどう有名なのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、と……学長秘書で、美人で{n}有能で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（レポートを紙吹雪にしまくるから{n}「風に散る花びら」って）{H}（呼ばれてる、って{n}言ったら怒るだろうな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000720",
+   "addr": "0x000720",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ、かわいい子ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの……僕、ゼミがあるんで、{n}これで失礼します{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "待ちなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "これを見なさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0007D8",
+   "addr": "0x0007D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、これは、僕の成績表？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000800",
+   "addr": "0x000800",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そう、あなたのものよ。{n}ここをごらんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、と……民俗学、評価……D？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000864",
+   "addr": "0x000864",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そうね、正解よ。これがなにを意味{n}するかわかるかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "単位が取れない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "わかってるじゃない。{n}じゃあこれは知ってるかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000914",
+   "addr": "0x000914",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "この大学では、自分の専門分野で{n}単位を落とすと進級できないのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？いやでも、こないだまで{n}講義がなかったんですよ。{n}なんで成績がついてるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0009C8",
+   "addr": "0x0009C8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私がつけたからよ。{n}あなたのゼミの、ゲーニッツ先生に{n}一任されたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000A18",
+   "addr": "0x000A18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうしてマチュアさんに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000A44",
+   "addr": "0x000A44",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "さあ、それはわからないわ。ただ、{n}教師と生徒の自主性を重んじるのが{n}我が清嶺大学の校風ですからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000AB4",
+   "addr": "0x000AB4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "先生から頼まれれば、断れないわ。{n}もちろん、あなたのお願いも聞いて{n}あげるわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000B10",
+   "addr": "0x000B10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、じゃあ評価をAにしてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000B40",
+   "addr": "0x000B40",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "へぇ、意外に抜け目ないこと{n}言うじゃない。でもそれは無理ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000B88",
+   "addr": "0x000B88",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ゼミの先生がいなくても、{n}独力で学べることはいくらでも{n}あったはずよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000BDC",
+   "addr": "0x000BDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それはそうですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000C04",
+   "addr": "0x000C04",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おい、マチュア。{n}いつまでもそんな奴を相手に{n}している場合ではないぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000C58",
+   "addr": "0x000C58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000C90",
+   "addr": "0x000C90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ゲゲッ、秘書ズが揃って{n}しまった！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000CC4",
+   "addr": "0x000CC4",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "バイス、ちょっと待ってて。{n}今いいところなの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000D00",
+   "addr": "0x000D00",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "そんな男、留年が決定してから{n}退学勧告でもなんでも叩きつけて{n}やればいい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000D58",
+   "addr": "0x000D58",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "それより、学長の相手が先だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000D8C",
+   "addr": "0x000D8C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "イヤね、また変なコレクションでも{n}はじめる気かしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000DD0",
+   "addr": "0x000DD0",
+   "op": 0,
+   "speaker_id": 66,
+   "speaker": "バイス",
+   "box": "dialogue",
+   "jp": "形ばかりでも、一応学長だからな。{n}ほら、行くぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000E30",
+   "addr": "0x000E30",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "しかたないわね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000E50",
+   "addr": "0x000E50",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……いい？7月中にレポートを{n}提出しないと、とんでもない{n}ことになるわよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000EA8",
+   "addr": "0x000EA8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "もう覚悟を決めているのなら、{n}何も言わないけれど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000EEC",
+   "addr": "0x000EEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえいえ、決めてないですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000F24",
+   "addr": "0x000F24",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフッ、何かわからないことが{n}あれば、いつでも秘書室のドアを{n}たたいていいのよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000F84",
+   "addr": "0x000F84",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "手取り足取り、お姉さんが教えて{n}アゲルから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000FC0",
+   "addr": "0x000FC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はいぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@000FD8",
+   "addr": "0x000FD8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "じゃあ、ふたりでいるところを邪魔{n}してごめんなさいね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00101C",
+   "addr": "0x00101C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ホホホホホ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001050",
+   "addr": "0x001050",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コツ、コツ、コツ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001074",
+   "addr": "0x001074",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あぁっ、ドッと疲れたぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00109C",
+   "addr": "0x00109C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "久しぶりに見てもすごい迫力だな。{n}学長の秘書ズは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0010F8",
+   "addr": "0x0010F8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "大丈夫？　{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001118",
+   "addr": "0x001118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "平気だよ、巳沢さん。早くゼミに{n}行ってレポートの件を聞こう、{n}もう脅されたくないからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001188",
+   "addr": "0x001188",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そう？ほんとうは、マチュアさんと{n}ふたりっきりの個人授業を受けたい{n}って思ってるんじゃなぁい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0011F4",
+   "addr": "0x0011F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？そんなわけないだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001220",
+   "addr": "0x001220",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうかなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001238",
+   "addr": "0x001238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いじわるだな、巳沢さんは！{n}早くゼミに行こうよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001278",
+   "addr": "0x001278",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00128C",
+   "addr": "0x00128C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……女の人ってみんな怖いな、{n}やれやれ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0012DC",
+   "addr": "0x0012DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？ゲーニッツ先生、きてないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00130C",
+   "addr": "0x00130C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "きゃあああ！{n}前を通してくださ～いっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001340",
+   "addr": "0x001340",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00136C",
+   "addr": "0x00136C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーーんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001388",
+   "addr": "0x001388",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "イタタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0013A4",
+   "addr": "0x0013A4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "だ、だいじょうぶ？フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0013E4",
+   "addr": "0x0013E4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい！平気です、大丈夫です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001410",
+   "addr": "0x001410",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "久しぶりだね、フィオ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001440",
+   "addr": "0x001440",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、{P22}さん。{n}お久しぶりですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001470",
+   "addr": "0x001470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなに久しぶりだった{n}かな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0014A4",
+   "addr": "0x0014A4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい！とっても！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0014C4",
+   "addr": "0x0014C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0014E0",
+   "addr": "0x0014E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……それにしても、相変わらず{n}変な敬語だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00151C",
+   "addr": "0x00151C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（同い年で同じ3回生なのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00154C",
+   "addr": "0x00154C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ところで先生は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00156C",
+   "addr": "0x00156C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "今日もお休みみたいです。{n}このプリント、休講中の課題{n}らしいですよ{H}どうぞです……キャッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0015D4",
+   "addr": "0x0015D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガタタ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001604",
+   "addr": "0x001604",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズテ～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001628",
+   "addr": "0x001628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だ、だいじょうぶ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00164C",
+   "addr": "0x00164C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわわ！へ、平気です、{n}だいじょうぶです！{n}え～と……あれ？メガネメガネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0016A4",
+   "addr": "0x0016A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、落ちたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0016CC",
+   "addr": "0x0016CC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、ありがとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0016F4",
+   "addr": "0x0016F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しっかし、すごい荷物だなぁ。{n}なんだこれ、ガラクタばっかり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00174C",
+   "addr": "0x00174C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ガラクタじゃないです！{n}ちゃんとした部品ですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00178C",
+   "addr": "0x00178C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうか。ごめんごめん。{n}またこれで発明品を作るんだね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0017E0",
+   "addr": "0x0017E0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうですっ！夏祭りに向けて、{n}フィオさん大ハリキリですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001828",
+   "addr": "0x001828",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夏祭り？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00184C",
+   "addr": "0x00184C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい、今年も神楽神社でお祭りが{n}あるんですけど、それに何か出品{n}できないかなと画策中で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0018B4",
+   "addr": "0x0018B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん……。この部品を集めて、{n}みこしでも作るとか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001904",
+   "addr": "0x001904",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あっ、それイイですね！{n}ありがとうです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00193C",
+   "addr": "0x00193C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし、神楽神社で作業してると{n}思うんで、他にも思いついたら{n}教えてくださいね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00199C",
+   "addr": "0x00199C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、任せといて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0019BC",
+   "addr": "0x0019BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（って、安請け合いしてだいじょう{n}ぶかな……どうも困ってる人を見る{n}と、放っておけないんだよなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001A5C",
+   "addr": "0x001A5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ところでさ、フィオはどうしてこの{n}ゼミを取ってるの？専門はカイロプ{n}ラクティックじゃなかったっけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001AD8",
+   "addr": "0x001AD8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わたし、日本の伝統文化にすごく{n}興味があるんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001B24",
+   "addr": "0x001B24",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そっか、フィオはイタリアから{n}来たんだったね。それじゃ最近{n}ゼミがないのは残念だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001B84",
+   "addr": "0x001B84",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "いえ、自分ひとりでも勉強できる{n}ことっていっぱいありますから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001BD0",
+   "addr": "0x001BD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……マチュアさんと同じ{n}ことを）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001C10",
+   "addr": "0x001C10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだよね。僕も神楽神社なん{n}かで、文献を調べたりしてるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001C5C",
+   "addr": "0x001C5C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "すご～い！{P22}さんは勉強家さん{n}なんですね。{n}将来はサムライですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001CB0",
+   "addr": "0x001CB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんでそうなるんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001CD8",
+   "addr": "0x001CD8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ジャパニーズ軍人といえば、{n}サムライですよね？{n}私も卒業したら軍人ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001D3C",
+   "addr": "0x001D3C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え、そうなの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001D58",
+   "addr": "0x001D58",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ジェルミ家では、{n}代々当主は軍人であるべし、{n}というのがしきたりですから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001DB0",
+   "addr": "0x001DB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕はイヤだなぁ、争いごとは。{n}フィオはいいの、それで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001E00",
+   "addr": "0x001E00",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい！フィオさんは世界平和の{n}ために頑張ります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001E4C",
+   "addr": "0x001E4C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そう。すごいな、フィオは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001E78",
+   "addr": "0x001E78",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "それじゃ、そろそろ行ってきます、{n}{P22}さん、雫さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001EE0",
+   "addr": "0x001EE0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001F04",
+   "addr": "0x001F04",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずってーーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001F20",
+   "addr": "0x001F20",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001F38",
+   "addr": "0x001F38",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "って言ってるそばからこけるなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001F88",
+   "addr": "0x001F88",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "イタタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001FA4",
+   "addr": "0x001FA4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "へ、平気です、大丈夫です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@001FCC",
+   "addr": "0x001FCC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しょうがないな、持ってあげるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002004",
+   "addr": "0x002004",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わぁっ！{n}{P22}さん優しいですね！{n}感激ですっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00204C",
+   "addr": "0x00204C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ほんとう、{P11}くんって、{n}誰にでも優しいのね。{n}尊敬しちゃうわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002098",
+   "addr": "0x002098",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0020B4",
+   "addr": "0x0020B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……こ、これは純粋に誉めて{n}くれてるのかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002124",
+   "addr": "0x002124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ゼミも休みだし、{n}これからどうしようか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00215C",
+   "addr": "0x00215C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうだね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002178",
+   "addr": "0x002178",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブォォォォォン！ブォォォン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0021B0",
+   "addr": "0x0021B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "きゃっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0021C8",
+   "addr": "0x0021C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大型バイクだ。{n}でも、あのシルエットは、{n}もしかして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002210",
+   "addr": "0x002210",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あら？　奇遇ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002250",
+   "addr": "0x002250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "神楽先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002268",
+   "addr": "0x002268",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "こんにちは、{P11}君、昨日は我が{n}神楽神社にお越しいただいて、{n}ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0022C0",
+   "addr": "0x0022C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえいえ、こちらこそ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0022E4",
+   "addr": "0x0022E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、私、同じ3回生の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00230C",
+   "addr": "0x00230C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "巳沢雫さんね。初めまして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002334",
+   "addr": "0x002334",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え……。どうして名前を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002368",
+   "addr": "0x002368",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "院生の間でも、可愛い後輩がいる{n}って噂は流れてるものよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0023BC",
+   "addr": "0x0023BC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0023D8",
+   "addr": "0x0023D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……う～ん、ちょっと年上なだけ{n}なのに、すごい大人の雰囲気だな、{n}神楽先輩）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00244C",
+   "addr": "0x00244C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "じゃあ、みなさん、{n}またお会いしましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002484",
+   "addr": "0x002484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0024C8",
+   "addr": "0x0024C8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ステキなひとだったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0024EC",
+   "addr": "0x0024EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、優しい先輩で良かった。{n}神楽神社のレポートも作りやすいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002538",
+   "addr": "0x002538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも神社に仕える人って大変なんだ{n}なぁ。なんだか、住む世界が違うっ{n}て感じだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002594",
+   "addr": "0x002594",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……あ、あの、神楽先輩？{n}出口でしたらこっちですけど……。{n}そっちはトイレですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0025F4",
+   "addr": "0x0025F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002630",
+   "addr": "0x002630",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……ほほほ、大学って広いから、{n}たまに迷子になっちゃうのよねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00267C",
+   "addr": "0x00267C",
+   "op": 0,
+   "speaker_id": 59,
+   "speaker": "ちづる",
+   "box": "dialogue",
+   "jp": "……ではみなさん、ごきげんよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0026CC",
+   "addr": "0x0026CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0026E4",
+   "addr": "0x0026E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0026FC",
+   "addr": "0x0026FC",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002714",
+   "addr": "0x002714",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ、そうだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002730",
+   "addr": "0x002730",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "なに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002744",
+   "addr": "0x002744",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。昨日、神社で資料を借りて{n}きたんだ。僕はもう読んだから、{n}巳沢さんも使いなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0027B0",
+   "addr": "0x0027B0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ほんとに！？やったー！{n}{P11}くん、ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0027EC",
+   "addr": "0x0027EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00280C",
+   "addr": "0x00280C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "じゃあ、夜にごはんでも食べに行こ{n}うか。お礼におごっちゃうから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@00285C",
+   "addr": "0x00285C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、悪いよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002884",
+   "addr": "0x002884",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いいのいいの、ついでにレポートに{n}備えて情報交換もしとこうよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0028D0",
+   "addr": "0x0028D0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "私、今から塾講師のアルバイト{n}だから、夜にイリュージョンで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002918",
+   "addr": "0x002918",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……巳沢さんは自分で生活費を{n}稼いでるからえらいなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002960",
+   "addr": "0x002960",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……そういえば、巳沢さんの{n}家族の話って、聞いたことないや）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0029AC",
+   "addr": "0x0029AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ひとり暮らし、そんなに長いのか{n}な……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@0029E4",
+   "addr": "0x0029E4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "明日からカウンターを挟むことに{n}なるし、ゆっくり飲みましょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002A30",
+   "addr": "0x002A30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん、バーテンダーの面接{n}受かったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002A68",
+   "addr": "0x002A68",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "うん。いっぱいお店に来てね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002A90",
+   "addr": "0x002A90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もちろん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002AA8",
+   "addr": "0x002AA8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "それじゃ今夜、楽しみにしてる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002AD4",
+   "addr": "0x002AD4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。じゃあ、またあとで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_2@002B08",
+   "addr": "0x002B08",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "バイバイ{H}",
+   "en": ""
+  }
+ ]
+}

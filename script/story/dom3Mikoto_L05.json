@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom3Mikoto_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L05@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん、今日はわらび餅を{n}買って来たんです。{n}いっしょに食べましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "まぁ、わたくしなんかに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいからいいから。{n}ほら、俺が食べさせてあげますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "お、わらび餅かぁ。風流だねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "あら、おじ様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おめぇたち、俺の知らない間に{n}ずいぶん仲よくなっちまって{H}こりゃ、俺はとっとといなく{n}なった方がいいみてぇだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "な、何をおっしゃるんです！{n}そんな、わたくしのような者とでは{n}、{P11}様に失礼です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "そんなことねぇだろう。{n}なぁ、{P22}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0002BC_0",
+   "addr": "0x0002BC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もちろんです",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0002BC_1",
+   "addr": "0x0002BC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "命さんに失礼です",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、もちろんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ほれ、見ろ。ハハハ！{n}照れるな、照れるな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "もう、嫌ですわ。{n}おじ様も{P11}様も、わたくしを{n}からかったりして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（別にからかってるつもりは{n}ないのに。命さんは、{n}恥ずかしがりやだなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、{n}俺の方こそ命さんに失礼ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000448",
+   "addr": "0x000448",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんな、{P11}様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "お、命が赤くなった。{n}こりゃ、まんざらでもねぇな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "おじ様っ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ハハハ、そう怒るな。{n}でも、命、おめぇ最近{n}明るくなったぞ{H}{P22}、今後もこの調子で{n}よろしく頼むな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、はい、{n}俺こそよろしくお願いします！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L05@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様ったら……{H}",
+   "en": ""
+  }
+ ]
+}

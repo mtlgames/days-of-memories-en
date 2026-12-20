@@ -1,0 +1,384 @@
+{
+ "file": "Script/dom3Shiki_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L03@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べんべん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とんてんてん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さん……。見事な三味線だな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べべん……{n}{W}ピンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（絃が切れたのか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000144_0",
+   "addr": "0x000144",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "代わりの三味線を渡す",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000144_1",
+   "addr": "0x000144",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "色に話しかける",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……どこから、それを？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっと……そこの隣の間に飾って{n}あったのをちょっと拝借して……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……いけない人。{n}でも……礼を言うわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "続き……聴かせてくれますか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ええ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べんべん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とんてんてん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（惚れ惚れする音色だ……色さんの{n}顔も心なしか生き生きとして見える{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日はめずらしく、{n}いい気分で酔えそうだ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチパチパチ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いい音色でした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんはどこで三味線を{n}覚えたんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ここで……習ったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "千夜さんに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "仲がいいんですね、おふたりは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……拾われただけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ふらふらとうつろをさまよう私は…{n}…あの人に拾われたのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あの人は……{n}私に何も聞かなかった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いい人ですね……千夜さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……そう、ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L03@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（色さんも千夜さんも、{n}素性の知れない人たちだな）{H}（まぁでも、{n}俺も似たようなものか……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,1030 @@
+{
+ "file": "Script/dom3Shiki_X05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_X05@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様、色様……{n}いってらっしゃいませ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "いろはは、旦那様と過ごせた日々を{n}、けっして忘れません……！{H}おふたりのお幸せを、{n}遠くから見守っております！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……俺も、いろはに世話になった{n}日々は、けっして忘れないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いままで、本当にありがとう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "だ、旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ、いけませんね！{n}喜ばしいおふたりの門出に{n}泣いたりなんかしちゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "それでは、気をつけていって{n}らっしゃいませ！ぜったいに幸せに{n}ならないと、めっ！ですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、足元に気をつけて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ええ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "長い道のりになるけど、{n}ふたりなら大丈夫ですよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そうね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待て……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？何か言いましたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私は、何も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "色……戻ってくるのだ……{n}我の元へ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、この声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あ、あぁ……っ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ユ、ユガ！！{n}そ、そんな……確かに倒した{n}はずなのに……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "我の肉体は失われど……精神を{n}木偶に宿らせ……戻ってきた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "精神って……怨霊じゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "この姿の……ままでは、{n}長くこの世に{n}とどまることはできぬ……{H}さあ、色。{n}その男を殺して……{n}我の魂の受け皿となれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "う……うぁ……ユ、ガ……様{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いけない、色さん！{n}あいつの声に耳を貸すんじゃない！{n}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "さあ、戻っておいで……色{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0006A0",
+   "addr": "0x0006A0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……はい……ユガ様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！くそぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0006F0_0",
+   "addr": "0x0006F0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "心を強く持つんだ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0006F0_1",
+   "addr": "0x0006F0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "耳をふさぐんだ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "さあ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！心を強く持つんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "く……う……私は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "ぬうぅ……色、何をしている……{n}時間が、ないのだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0007DC",
+   "addr": "0x0007DC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あぁ……う……ユガ様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000828",
+   "addr": "0x000828",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "さあ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000840",
+   "addr": "0x000840",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん、耳をふさぐんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000868",
+   "addr": "0x000868",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "うぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000880",
+   "addr": "0x000880",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "無駄なこと……我の声は{n}頭に届く……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ユ、ガ様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん？{n}刀を抜いてどうするつもりだ……！{n}ま、まさか……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000940",
+   "addr": "0x000940",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……堕ちなさい……{n}ユガ様のために……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00098C",
+   "addr": "0x00098C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0009B0",
+   "addr": "0x0009B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……色……さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ど、どうして……こんな……。{n}うぅ……色さん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000A40",
+   "addr": "0x000A40",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000A6C_0",
+   "addr": "0x000A6C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いっしょに帰るんだ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000A6C_1",
+   "addr": "0x000A6C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "もう少しこらえるんだ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000AB8",
+   "addr": "0x000AB8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ダ、メ……私は……ユガ様の……{n}もの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さん！いっしょに京都へ帰ると{n}約束したじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000B34",
+   "addr": "0x000B34",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "一生を添い遂げるって！{n}しあわせな夫婦になるって約束した{n}じゃないか！思い出してくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000B98",
+   "addr": "0x000B98",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……しあわせ、に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000BBC",
+   "addr": "0x000BBC",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "……色！もう……時間が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000BE4",
+   "addr": "0x000BE4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "あう……！ユガ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000C04",
+   "addr": "0x000C04",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（も、もう少し……もう少しの{n}はずなんだ！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000C40",
+   "addr": "0x000C40",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "色……お前は……我の操り人形……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000C70",
+   "addr": "0x000C70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "く……この！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000C98",
+   "addr": "0x000C98",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "も、う……ダメ……私は……{n}ユガ様の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000CD0",
+   "addr": "0x000CD0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう少し……もう少しだけ{n}こらえるんだ！奴に残された{n}時間はあとわずかだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000D2C",
+   "addr": "0x000D2C",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "……色！時間が……ないのだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000D64",
+   "addr": "0x000D64",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ユ、ガ様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000D80",
+   "addr": "0x000D80",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000D94",
+   "addr": "0x000D94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん？{n}刀を抜いてどうするつもりだ……！{n}ま、まさか……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000DE4",
+   "addr": "0x000DE4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "堕ちなさい……ユガ様のために……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000E2C",
+   "addr": "0x000E2C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000E50",
+   "addr": "0x000E50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……色……さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000E90",
+   "addr": "0x000E90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ど、どうして……こんな……。{n}うぅ……色さん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000EE0",
+   "addr": "0x000EE0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000F0C_0",
+   "addr": "0x000F0C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "色さんは強い人だ！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000F0C_1",
+   "addr": "0x000F0C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "色さんは人形じゃない！",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000F54",
+   "addr": "0x000F54",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私は……人形……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000F74",
+   "addr": "0x000F74",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "負けるな、色さん！色さんは{n}強い人だ！ユガの呪縛にだって{n}打ち克てるはずだ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@000FD0",
+   "addr": "0x000FD0",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "さあ、色……我の、手の中へ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001008",
+   "addr": "0x001008",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "ユ、ガ様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001024",
+   "addr": "0x001024",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001038",
+   "addr": "0x001038",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "し、色さん？{n}刀を抜いてどうするつもりだ……！{n}ま、まさか……！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001088",
+   "addr": "0x001088",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "堕ちなさい……ユガ様のために……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0010D0",
+   "addr": "0x0010D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0010F4",
+   "addr": "0x0010F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな……色……さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001134",
+   "addr": "0x001134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ど、どうして……こんな……。{n}うぅ……色さん……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001184",
+   "addr": "0x001184",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0011BC",
+   "addr": "0x0011BC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私は……人形……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0011DC",
+   "addr": "0x0011DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "違う！{n}色さんは人形なんかじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001210",
+   "addr": "0x001210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "昨日流した涙を思い出すんだ！{n}千夜さんと舞った夜を{n}思い出すんだ！{H}俺と交わした契りを思い出すんだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001284",
+   "addr": "0x001284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "全部、色さんの心に通じ……{n}動いていたはずだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0012C0",
+   "addr": "0x0012C0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "こ、こ、ろ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0012DC",
+   "addr": "0x0012DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんはもう、ひとりの人間として{n}自分の意思で立ったんだ！{n}そして、俺とふたりで行くんだ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001348",
+   "addr": "0x001348",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "う……{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001364",
+   "addr": "0x001364",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ！戻ってこい、色！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00138C",
+   "addr": "0x00138C",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "色……お前は……我の人形……{n}我の元でしか生きられぬ運命……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0013D8",
+   "addr": "0x0013D8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……ち、が、う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0013F8",
+   "addr": "0x0013F8",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "色……我の手の中へ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001428",
+   "addr": "0x001428",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "私は人形じゃない！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@00144C",
+   "addr": "0x00144C",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "ぬぅ……お前は……我の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001474",
+   "addr": "0x001474",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "もう、あなたの言葉になど、{n}背中の呪いになど負けない！{n}私は、私の意思で生きていくわっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0014DC",
+   "addr": "0x0014DC",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "こしゃくな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@0014F8",
+   "addr": "0x0014F8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "消えなさいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001514",
+   "addr": "0x001514",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001540",
+   "addr": "0x001540",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザシュッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_X05@001570",
+   "addr": "0x001570",
+   "op": 0,
+   "speaker_id": 142,
+   "speaker": "ユガ",
+   "box": "dialogue",
+   "jp": "グ、グ、グアアアァァ……{H}",
+   "en": ""
+  }
+ ]
+}

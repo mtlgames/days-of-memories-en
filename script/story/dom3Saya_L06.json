@@ -1,0 +1,284 @@
+{
+ "file": "Script/dom3Saya_L06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L06@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、右京さん、{n}もう体はいいんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……うむ、なんとか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "よかったワ。{n}じゃ、快復気祝いにドコか{n}行きましょうヨ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ネェ、右京先生……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ピトッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "サ、サヤ殿……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "温泉とかどうかしら……。{n}右京先生の体にも良さそうだし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "……モチロン、混浴のところ、ネ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こ、混浴ぅ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……ガハァッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "イヤン、右京先生、ダイジョウブ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@00026C",
+   "addr": "0x00026C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（サヤさん、やりすぎだよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000298_0",
+   "addr": "0x000298",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サヤを止める",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000298_1",
+   "addr": "0x000298",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サヤに加勢する",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "サ、サヤさん、右京さん、{n}血を吐いてますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、ホント{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ちょっとやりすぎちゃったわネ。{n}ゴメンネ、右京先生{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふきふき{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……ゴホッゴホッ。{n}い、いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0003D4",
+   "addr": "0x0003D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？今、鼻の下にも血が付いて{n}いたような……。気のせいか）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "右京さん、サヤさんがこんなに{n}熱烈に誘ってくれるんですから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "まさか、イヤとは言わないわよねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0004C0",
+   "addr": "0x0004C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ムギュウ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 118,
+   "speaker": "右京",
+   "box": "dialogue",
+   "jp": "……キュウ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "チョ、チョット右京先生！{n}ダイジョウブ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L06@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しまった……。{n}右京先生、死んじゃうよ……）{H}",
+   "en": ""
+  }
+ ]
+}

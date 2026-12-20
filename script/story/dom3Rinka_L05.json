@@ -1,0 +1,304 @@
+{
+ "file": "Script/dom3Rinka_L05.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_L05@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "っんだと、コラァ。{n}もういっぺん言ってみろや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "何度でも言ってやるよ。{n}このバカ侍っ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、ケンカか？まったく{n}ケンカの多い町だ。血の気の多い{n}人間が集まってるのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわぁ、またこの二人だよ！{n}よく飽きないなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "男がべらべら喋るんじゃないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ガキが生意気な口を利くんじゃねェ{n}！本気でやられたら泣いて{n}逃げるくせによ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "じゃあ、あたしが現実を見せて{n}やるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャキッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ああ、また刀を手に……！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000294_0",
+   "addr": "0x000294",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "止めに入る",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000294_1",
+   "addr": "0x000294",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "様子を見る",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "簡単に刀を抜くんじゃない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0002F0",
+   "addr": "0x0002F0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "あぁん、またテメェかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あんたはひっこんでろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんな往来で斬り合ったら、{n}他の人に迷惑だ。もっと平和的に{n}解決できないのか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……たしかに、こんなところで{n}チビを斬っても、{n}俺の名前に傷がつくだけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000410",
+   "addr": "0x000410",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……だったら、正々堂々と道場で{n}勝敗をつける。{n}刀じゃなければいいんだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "上等じゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "――勝負は五日後の二十日。{n}やめるんなら今のうちだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "それはこっちの台詞だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "よし。じゃあ{P22}、{n}テメェが証人だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっ、俺？{n}……うう、そんなつもりで言ったん{n}じゃないのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "フン、やめとけやめとけ。{n}おまえじゃ俺には勝てねぇよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "やってみなくちゃわからないだろう{n}。あんたも抜きな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ガキなんか斬ったら寝覚めが悪いぜ{n}。刀じゃなくても勝負はできるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……だったら、正々堂々と道場で{n}勝敗をつける。{n}あたしの剣で叩きつけてやるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "上等じゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "――勝負は五日後の二十日。{n}やめるんなら今のうちだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "それはこっちの台詞だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_L05@000750",
+   "addr": "0x000750",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（と、とりあえず斬り合わずに{n}すんだな……。{n}でも、勝負だなんて……）{H}",
+   "en": ""
+  }
+ ]
+}

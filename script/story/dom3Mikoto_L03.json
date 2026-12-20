@@ -1,0 +1,344 @@
+{
+ "file": "Script/dom3Mikoto_L03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_L03@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{P11}様。……どうして。{n}もう会わないでと{n}申し上げたのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "先日の命さんのことがどうしても{n}気になって……。{n}あれは一体？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……。{n}……どうしても、放っておいては{n}下さらないのですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000144_0",
+   "addr": "0x000144",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "言いたくないならいい",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000144_1",
+   "addr": "0x000144",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "どうしても聞きたい",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "言いたくないのなら、{n}無理には聞かないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0001D8",
+   "addr": "0x0001D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺のようなヨソ者には言えない、{n}やっかいな事情なのでしょう。{n}無理にたずねて申し訳ないです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000240",
+   "addr": "0x000240",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、俺はこれで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{P11}様っ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え？どうしたのですか、{n}俺の袖なぞつかんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……いえ、なんでもありません。{n}失礼しました……。{n}どうぞ、{P11}様はお元気で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（命さん……。{n}これで、よかったんだよな……？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "放ってなんておけないよ。{n}俺で力になれることがあるなら{n}なんでもしたい{H}だから、どうか話してくれないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "{P11}様、そこまで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……わかりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ゴクリッ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……わたくしの病は、{n}ただの病ではないのです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000504",
+   "addr": "0x000504",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "悪魔が……。わたくしの体の中に、{n}悪魔のようなもう一人のわたくしが{n}住んでいるのです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪魔だって？そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "それは生まれたときからわたくしの{n}中に宿っておりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0005D0",
+   "addr": "0x0005D0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "幼い頃、発作を起こしたように暴れ{n}ることが何度かあったと、おじい様{n}から聞いたことがあります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "わたくしが成長するにつれ、悪魔も{n}言葉をあやつりだし、わたくしや{n}皆様を苦しめだして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "悪魔に、体と心を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "わたくしを完全にのっとろうとして{n}います。このままでは、いつかわた{n}くしはわたくしでなくなり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "だから、{P11}様に嫌われる前に{n}消えてしまいたいのです！{H}わたくしでないわたくしなど、{n}見られたくない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん……。でも、それでは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0007E4",
+   "addr": "0x0007E4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "いいのです。{n}これがわたくしのさだめなのです。{n}もはや、悪魔とともに滅ぶしか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いけない！{n}それでは、あまりにも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "よいのです、わたくしはそれで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0008A8",
+   "addr": "0x0008A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいはずなんてない！{n}だって命さん……、{n}泣いてるじゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_L03@0008F8",
+   "addr": "0x0008F8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……いいのです……これで……{H}",
+   "en": ""
+  }
+ ]
+}

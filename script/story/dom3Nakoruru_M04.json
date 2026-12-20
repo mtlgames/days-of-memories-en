@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom3Nakoruru_M04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_M04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……何だか今日は山が静かだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ザザッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナ、ナコルルか。{n}どうしたんだ、怖い顔して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "山に……邪悪な気配が……{n}{P22}さんは何か{n}感じませんでしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000140_0",
+   "addr": "0x000140",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "静かで平和じゃないか",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000140_1",
+   "addr": "0x000140",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "静か過ぎて不気味だな",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、別に。静かで平和じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……そうですか。{n}やはり、この声は聞こえないん{n}ですね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？どういうことだ……？{n}あんな、はりつめた顔をして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、{n}俺もおかしいと思っていたんだ{H}虫の声も鳥の羽音も聞こえない{n}なんて……静か過ぎて不気味だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "何か、嫌な予感がします……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "……少し、怖い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺もだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さんも？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、手を貸して{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ほんと……{P22}さんの胸、{n}すごく鼓動が早い。{n}それに、顔も赤いみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや、顔が赤いのはナコルルが{n}触れてるから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "え……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M04@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何でもないです！{H}",
+   "en": ""
+  }
+ ]
+}

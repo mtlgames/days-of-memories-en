@@ -1,0 +1,926 @@
+{
+ "file": "Script/dom1OP_0702_3.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1OP_0702_3@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000098",
+   "addr": "0x000098",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}、もう帰るの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。俺は誰よりも早く帰ることを{n}モットーにしている男だからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ、変なモットー。{n}じゃあ、いっしょに帰ろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいけど、仕事は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "今日はちょっと余裕あるから、{n}たまには{P22}と帰りたいなって{n}思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふーん。じゃあ早く行こうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ちょっとくらい待ってよ、{n}せっかちなんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "先輩！稽古の時間ですよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "もう帰ってしまわれたか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "……というか、逃げた？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "しかし、なんというフットワークの{n}軽さ。やはり、なんとしても部活に{n}出てきてもらわなくては……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……香澄に見つかることなく{n}学校を出れたぞ{H}ジェニー先生に変なことを押しつけ{n}られるのも嫌だからな……{H}ったく、俺の平和はあの学校にはな{n}いのだろうか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "どうしたの？{n}むずかしい顔したまま歩いて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、なんでもない。……そう言う{n}アテナはやけに楽しそうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ！こうやってゆっくり帰れ{n}るの、久しぶりだもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000598",
+   "addr": "0x000598",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか、アテナも最近はすげぇ{n}忙しそうだもんな。学校にまで{n}マネージャーが飛んで来て、{H}仕事に連れて行っちゃったりな。{n}さすがは将来のトップアイドル{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう、{P22}までそんな風に{n}言わないでよ{H}わたしはみんなと一緒に、{n}清嶺学園を卒業したいんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0006B4",
+   "addr": "0x0006B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、月末にはコンサートが{n}あるんだろ？{H}クラスのやつらも盛り上がってる{n}し、『アイドル』として崇め{n}まくってるやつまでいるしな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん……。わたしは、去年と同じよ{n}うに、みんなと遊んで夏休みを{n}過ごしたかったのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（日本のアイドルにして学園の{n}マドンナってゆー、他人が見たら{n}うらやましい立場にも、{H}いろいろと悩みがあるみたいだな。{n}俺みたいな一般人にはわからん{n}けど）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000850",
+   "addr": "0x000850",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "でも、わたしはいいんだ。みんなが{n}支えてくれるし、{P22}っていう、{n}なんでも話せる幼馴染もいるし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0008BC",
+   "addr": "0x0008BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は小さい頃からアテナを知ってる{n}からな。今さらアイドルって言われ{n}てもピンと来ないんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000924",
+   "addr": "0x000924",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ねえ、今日の転校生、不思議な子{n}だったね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000960",
+   "addr": "0x000960",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？ああ……。{n}不思議って言うか、{n}無口すぎるよな{H}まるで何も感情を持ち合わせて{n}いないみたいっつーか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0009D8",
+   "addr": "0x0009D8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0009F0",
+   "addr": "0x0009F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "彼女がどうかしたのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000A20",
+   "addr": "0x000A20",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "彼女は、感情がないわけじゃないと{n}思うわ{H}ただ、とても深いところに{n}感情を『封印』しているんだと{n}思う……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000A98",
+   "addr": "0x000A98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "どうしてかはわからないけど……。{n}とても、つらそうだった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000AFC",
+   "addr": "0x000AFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000B18",
+   "addr": "0x000B18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（相変わらずだな、アテナ。他人の{n}コトを気にしてるヒマなんか全然な{n}いはずなのに、いつも自分より、{H}他の誰かを心配している。{n}ったく、気苦労の多いヤツ{n}だぜ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000BC8",
+   "addr": "0x000BC8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "オイ。そこにいんのは、{n}{P11}じゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000BFC",
+   "addr": "0x000BFC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………。こ、このイヤな声は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000C50",
+   "addr": "0x000C50",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "テメエ、アテナちゃんといっしょだ{n}からって、デレデレ歩いてんじゃ{n}ねぇよ、あぁ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000CB0",
+   "addr": "0x000CB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やれやれ。どうやら今日も厄日だっ{n}たらしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000CE8",
+   "addr": "0x000CE8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あなたは……。{n}たしか、雷門学園の海堂くん……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000D28",
+   "addr": "0x000D28",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "さすがはアテナちゃん！{n}アイドルのくせに記憶力いいね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000D6C",
+   "addr": "0x000D6C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000D84",
+   "addr": "0x000D84",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "海堂……。おまえ、俺になんか用か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000DC0",
+   "addr": "0x000DC0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメエに用なんかねぇよ！オレ様{n}が気持ちよく歩いてる先を邪魔しや{n}がって！さっさとどきやがれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000E2C",
+   "addr": "0x000E2C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "相変わらずムチャクチャな{n}イチャモンつけてくるな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000E70",
+   "addr": "0x000E70",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "海堂くん……。{n}なんだか、会うたびに{P22}に{n}怒ってるみたいだけど……{H}どうしてなの？{n}{P22}が何かしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000EE8",
+   "addr": "0x000EE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こいつ、1年のときに武道天覧会の{n}決勝で俺に負けたのを、ずっと根に{n}持ってんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@000F48",
+   "addr": "0x000F48",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ちげーよ、ボケ！{H}オレがテメエにムカついてんのは{n}なぁ、1年で優勝するはず{n}だったオレを、{H}何のマグレか打ち負かした{n}テメエが、2年の大会には出場すら{n}しなかったってコトなんだよ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00100C",
+   "addr": "0x00100C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だってめんどくせーもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001030",
+   "addr": "0x001030",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オマエに負けて以来、オレがどれだ{n}け修行を積んだか知ってんのか？{H}オマエを地にひざまずかせるため{n}に、苦しい特訓を耐えてきたオレの{n}闘志……{H}今年こそはぜってぇ出場{n}しろよっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0010F0",
+   "addr": "0x0010F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "2年ではおまえが優勝したん{n}だから、もう満足だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001130",
+   "addr": "0x001130",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オマエに勝たないと、意味がねぇん{n}だよっ！なんだったらここで決着{n}つけてやろうかぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001194",
+   "addr": "0x001194",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ちょっと、ふたりとも！こんなと{n}ころで大声出したら、まわりに迷惑{n}だよ。海堂くん、落ちついて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001210",
+   "addr": "0x001210",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "……あぁ。たしかに、オマエとの決{n}着はこんなところでつけるべきじゃ{n}ねぇな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00126C",
+   "addr": "0x00126C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うしろの女の子も、おびえてるよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00129C",
+   "addr": "0x00129C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ、ゴメンなクーラ。驚いたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0012F0",
+   "addr": "0x0012F0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "べつに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001304",
+   "addr": "0x001304",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん？　女の子？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001324",
+   "addr": "0x001324",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "可愛い子ね。海堂くんの学校の子？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001354",
+   "addr": "0x001354",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ああ、雷門学園の中等部のヤツ{n}でさ、クーラっていうんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001398",
+   "addr": "0x001398",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "…………（ペロペロ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0013BC",
+   "addr": "0x0013BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こんな子、海堂の後ろに{n}いたっけ？{H}小さくて見えなかった。{n}なんか、一心不乱にキャンディ{n}なめてるけど……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001438",
+   "addr": "0x001438",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "海堂くんと仲良いんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00145C",
+   "addr": "0x00145C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんでか知らねぇけど、最近よく{n}オレの後をついてくんだ。まぁ、{n}オレもけっこうモテるしな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0014C8",
+   "addr": "0x0014C8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "べつに、ついてなんかないもんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0014F4",
+   "addr": "0x0014F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんかワガママそう……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00151C",
+   "addr": "0x00151C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "じゃーな{P11}！{n}武道天覧会は31日だ{H}あとひと月もねぇぜ。{n}今年こそは逃げずに出ろよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001580",
+   "addr": "0x001580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい。もうわかったから、{n}さっさと消えてくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0015E4",
+   "addr": "0x0015E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スタスタスタ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001600",
+   "addr": "0x001600",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……{P22}は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00161C",
+   "addr": "0x00161C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、おう（いきなり呼び捨て……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00164C",
+   "addr": "0x00164C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}はフリョーじゃないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001674",
+   "addr": "0x001674",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は不良じゃないよ。優等生でもな{n}いけどな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0016AC",
+   "addr": "0x0016AC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "なーんだ。つまんない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0016F4",
+   "addr": "0x0016F4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "クーラ！　そんな奴としゃべってね{n}えで、ネオジオランド行こうぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001744",
+   "addr": "0x001744",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001770",
+   "addr": "0x001770",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001798",
+   "addr": "0x001798",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……なんで海堂なんかにくっつい{n}てんだろ、あの子）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0017E8",
+   "addr": "0x0017E8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "いっけない！　もう、マネージャー{n}が家に来ちゃう！{H}{P22}、悪いけどわたし、{n}走って帰るね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001850",
+   "addr": "0x001850",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、俺こそごめんな、変なことに{n}巻き込んじゃって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001890",
+   "addr": "0x001890",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うぅん、大丈夫！{n}じゃあ{P22}、気をつけて{n}帰ってね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0018D0",
+   "addr": "0x0018D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0018E4",
+   "addr": "0x0018E4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ちゃんと着替えてね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001904",
+   "addr": "0x001904",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001918",
+   "addr": "0x001918",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "お風呂にも入るんだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@00193C",
+   "addr": "0x00193C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかったよ！{n}おまえは俺のおふくろか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@001970",
+   "addr": "0x001970",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "じゃあ、また明日、学校で！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0019B0",
+   "addr": "0x0019B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタタタタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1OP_0702_3@0019CC",
+   "addr": "0x0019CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ふぅ。やっと落ち着いて、部屋に{n}帰れるぜ）{H}",
+   "en": ""
+  }
+ ]
+}

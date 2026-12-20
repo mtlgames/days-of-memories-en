@@ -1,0 +1,344 @@
+{
+ "file": "Script/dom2Mature_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（八神先輩、あいかわらずすごい{n}人気だったなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（かっこいいライブだったもんな、{n}当然か）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "大した人気ね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、マチュアさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさんも八神先輩のライブを{n}見に来たんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ええ、そんなところよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、八神先輩、お疲れ様でした！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "貴様……この女となにをしている{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？なにをって……{n}話してただけですが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フフ……なんだか{n}嫌われているようね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フン……貴様など、{n}毛ほども眼中にない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "言ってくれるわね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0002D0",
+   "addr": "0x0002D0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "でも、私はあなたにとても{n}興味があるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000304",
+   "addr": "0x000304",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "知ったことか。あまり目障りだと{n}ただでは済まさんぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、あの、八神先輩？{n}暴れないでくださいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "俺の敵は京だけだ。{n}取るに足りん者を{n}相手にするつもりはない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ひどいわ。{n}よっぽど嫌われてるみたいね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "何度も言わせるな。{n}貴様などに興味はない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "{P11}君。{n}女がここまで言われてるのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "男ならなにか言うべきことが{n}あるんじゃない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、え、僕がですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0004D4_0",
+   "addr": "0x0004D4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "庵をいさめる",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0004D4_1",
+   "addr": "0x0004D4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "マチュアを元気づける",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……八神先輩、{n}少し言いすぎじゃないですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "フン、くだらん。{n}俺は弱い者に興味はない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "やれやれ、{n}頼りないナイトねぇまったく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんで僕が謝らなくちゃ{n}いけないんだよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マチュアさん、{n}あんまり気にしないで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "フゥ……ダメな子ねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "まぁいいわ。ありがとう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "茶番はもうじゅうぶんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L04@000728",
+   "addr": "0x000728",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（八神先輩とマチュアさんって、{n}なにか因縁でもあるのかな……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "file": "Script/dom1Yuri_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Yuri_L04@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ぶらりと歩くか……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "あっぶな～い！　よけてぇー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こ、この声は……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キキキキィー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ひょいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "いたた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大丈夫ですか、ユリさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "{P22}くん……。よくよけたね。{n}いたた……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さすがにもう慣れましたよ。ユリさ{n}ん……まだそのボロ自転車に乗って{n}るんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あーあ、もう完全に壊れましたよ。{n}しかたないなぁ、俺が押していって{n}あげますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ありがと！道場までお願いね。{n}フィットネスクラブの帰りなの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィットネス？{n}へえ、習ってるんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ううん。インストラクターのバイト{n}だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え！道場だけじゃないんですか、{n}教えてるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "道場だけじゃ家計が成り立たないか{n}らね～。バイトもしないと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだったんですか……。大変です{n}ね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "もぅ慣れっこ。よゆうッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……だから自転車も修理に出せな{n}いのか……。そんな苦労も垣間みせ{n}ず、ユリさんはいつも笑顔で……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "どうしたの？目がうるんでるけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0004E8_0",
+   "addr": "0x0004E8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "困ったことがあったら言って下さい！",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0004E8_1",
+   "addr": "0x0004E8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "道場までおんぶしますよ！",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "困ったことがあったら、俺になんで{n}も言って下さい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "ホント！？じゃあ、新しい門下生{n}を100人連れてきて！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0005E8",
+   "addr": "0x0005E8",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "なーんてね。心配しなくていいよ。{n}ありがとー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺ひとりの力で、ユリさんを助け{n}るなんて無謀だよな……バカみたい{n}だ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "道場までおんぶしますよ！{n}背中に乗って下さい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "え！？自転車も押してるのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0006F8",
+   "addr": "0x0006F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よゆうッチ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "んじゃ、お言葉にあまえて～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ひょいっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズッテーン☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0007AC",
+   "addr": "0x0007AC",
+   "op": 0,
+   "speaker_id": 6,
+   "speaker": "ユリ",
+   "box": "dialogue",
+   "jp": "コラ！レディーを乗せてつぶれる{n}なんて、失礼だぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Yuri_L04@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなハズじゃ。イタタ……{H}",
+   "en": ""
+  }
+ ]
+}

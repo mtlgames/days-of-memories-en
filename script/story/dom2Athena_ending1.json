@@ -1,0 +1,416 @@
+{
+ "file": "Script/dom2Athena_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_ending1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……ゆっくりでも、いいかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんと、ゆっくり{n}付き合っても、いいかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "つ、付き合うって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたし、ずっとずっと{n}閉じこもってた{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もう1年も、麻宮アテナは生身の{n}人間じゃなくて、アイドルとして{n}だけ生きてたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "すぐには戻れないけど、ゆっくり{n}{P11}くんの隣で、変わって{n}いっていいかな……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんになら、すべて{n}許しちゃいそうなんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "がばっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "きゃっ！こんなところで抱きしめ{n}たら、みんなに見られるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "かまわないよ。麻宮も今だけはがま{n}んしろ。変わるって言ったんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000300",
+   "addr": "0x000300",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……うん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "麻宮……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@00033C",
+   "addr": "0x00033C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "え……{P11}くん、東京に{n}来てくれるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？いきなり何？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000394",
+   "addr": "0x000394",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "卒業したら東京に来て{n}くれるんでしょ？{n}今、そう思ってくれたよね！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんでそのこと……あとで{n}言おうと思ったのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くんに抱きしめられたら{n}伝わってきたよ！{n}心臓がそう言ってるよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "本当かよ……。ああもう、わかった{n}から、おとなしくしてろよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。{P11}くんの胸、{n}すごく熱いよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ずっとずっと、{n}このままだからね……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "――麻宮、もう収録、終わったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0005B0",
+   "addr": "0x0005B0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん！だから2時間11分と29秒は{n}デートできるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "秒刻みのスケジュールかよ。{n}よし、精一杯遊ぶぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "コラーッ！アテナ、これからプロ{n}デューサーさんと打ち合わせやで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0006A4",
+   "addr": "0x0006A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドドドドド……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0006C0",
+   "addr": "0x0006C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ！なんか、カメラ持ってる{n}人とかもいるぞ……あれ、{n}パパラッチ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "アハハ！{n}{P11}くん、さっさと逃げよう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000748",
+   "addr": "0x000748",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、逃げ切れるかな、{n}あんな人数……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なに弱気なこと言ってるの！そん{n}なことじゃ、麻宮アテナのカレシは{n}つとまらないよ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0007E0",
+   "addr": "0x0007E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そうだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0007FC",
+   "addr": "0x0007FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし麻宮、あの路地に突っ込むぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@00082C",
+   "addr": "0x00082C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうこなくっちゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P11}くん……{n}ふたりで、いっぱいいっぱい{n}遊ぼうね！{H}{P11}くんとの出来事で{n}毎日をいっぱいにしたい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0008C0",
+   "addr": "0x0008C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、世界中を引っかき{n}まわしてな！{n}ずっとずっと、一緒だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000978",
+   "addr": "0x000978",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "すごい、シナリオをぜんぶ読んで{n}くれたんだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@0009B4",
+   "addr": "0x0009B4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "これは私たちからのささやかな{n}プレゼントです。{n}受け取ってください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000A14",
+   "addr": "0x000A14",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "おめでとうございます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_ending1@000A38",
+   "addr": "0x000A38",
+   "op": 0,
+   "speaker_id": 102,
+   "speaker": "全員",
+   "box": "dialogue",
+   "jp": "私たちを見つけてくれて、{n}ありがとう！{H}",
+   "en": ""
+  }
+ ]
+}

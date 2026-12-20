@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom1Jenny_O0730_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_O0730_4@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "いよいよ明日はホンバンねん！{n}今夜はゆっくりねましょーね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。……明日、よろしくお願いし{n}ます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "アハハ！もーそんなかたくならな{n}くていーわよん。アタシも、明日は{n}ちゃんとリラックスしてやるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい。……じゃあ、おやすみなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "グンナ～イ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0001B0_0",
+   "addr": "0x0001B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "部屋に戻る",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0001B0_1",
+   "addr": "0x0001B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "学校に行く",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いよいよ明日はコンテストか……{n}あれよあれよという間に話が進ん{n}で、まだ現実感がないな……{H}まぁ考えても緊張するだけだ。{n}さっさと寝て明日にそなえよう！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パチン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（…………ダメだな。気持ちが{n}高ぶってなかなか寝つけ…………{n}ぐー……ぐー、ぐー……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（明日が本番だと思うと、なかなか{n}寝れない……。俺が一番ヘタなんだ{n}し、もっと練習しないと！{H}学校なら夜でもベース弾ける{n}だろう。行ってみよっと）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000404",
+   "addr": "0x000404",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "どーしたのん？さっき部屋に{n}もどったのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ジェニーこそ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……なんかドキドキしちゃって！{n}ねれないから散歩してたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0004B0",
+   "addr": "0x0004B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……俺も寝れなくて、学校でベース{n}でも弾こうと思って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "じゃーアタシも行くわん！{n}いっしょにうたうわよーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇっ、大丈夫ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヘーキよん！まだまだゲンキはあ{n}りあまってるわん。レッツゴー☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_O0730_4@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ハイ！{H}",
+   "en": ""
+  }
+ ]
+}

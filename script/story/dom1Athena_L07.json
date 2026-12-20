@@ -1,0 +1,374 @@
+{
+ "file": "Script/dom1Athena_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_L07@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やっぱ、たまに来るといいよな。{n}こういう情緒ある街は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "待ってよ、{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もぅ、ひとりで行かないでよ。{n}ふたりで来てるのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わりぃ。いや、まさか本当にアテナ{n}と来れると思わなかったよ。{n}ダメ元で誘ったのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わたしも休みもらえてビックリ。{n}日頃の努力の賜物かな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナはがんばり屋だからな。{n}たまにはこうやって羽をのばさない{n}と倒れちゃうだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "マネージャーにも言われたよ。{n}ゆっくり休んでこいって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう！じゃ、まずはどこ行く？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだなぁ。おみやげを買いに{n}行きたいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0002B0",
+   "addr": "0x0002B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いきなりおみやげかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ねぇ、スタッフへのおみやげ、{n}どっちがいいと思う？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000318_0",
+   "addr": "0x000318",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "もみじまんじゅう",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000318_1",
+   "addr": "0x000318",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "クッキーの詰め合わせ",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もみじまんじゅうなんて、{n}いいんじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだね！わたしも大好き！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ、むかし食いすぎて腹壊した{n}ことあったもんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もー、そんなこといつまでも覚えて{n}なくていいよ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おみやげって言って、自分のために{n}買うんじゃないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことないよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0004E4",
+   "addr": "0x0004E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クッキーだったら誰でも食べるだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000514",
+   "addr": "0x000514",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだね。そうしようかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、人のことよりまずは自分{n}だろ。アテナは気を遣いすぎだぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうかなぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "けっきょく買い物で一日つぶれ{n}ちゃったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフッ。ついでに色んなところを{n}見ることができたし良かったじゃ{n}ない。……あっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おっと。……石畳はつまずきやすい{n}からな。気をつけ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う、後ろから抱きしめるかたちに{n}なってしまった……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アテナの瞳……キラキラして{n}る……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "{P22}……私……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、悪い。じゃあ……そろそろ旅館{n}行くわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ……。うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@00080C",
+   "addr": "0x00080C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "また明日な{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000824",
+   "addr": "0x000824",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。また、明日……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_L07@000860",
+   "addr": "0x000860",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  }
+ ]
+}

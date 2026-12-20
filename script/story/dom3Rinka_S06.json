@@ -1,0 +1,286 @@
+{
+ "file": "Script/dom3Rinka_S06.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_S06@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日も何かに取り憑かれたように{n}、木刀を振っているな、凛花……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ハァハァ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなになるまで稽古しなくて{n}も……。凛花ちゃんは他に{n}やりたいこととかないのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……うるさい。あたしは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あたしは、こうやって生きていく{n}しかないんだ。強くなるんだ。{n}父さんや母さんのためにも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "父さんや母さんのため？{n}娘がふらふらになるまで稽古を{n}望む親なんて、いないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "何も知らない侍が、{n}知ったような口をきくな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……どうしてそんな無理をするん{n}だ。両親に何かあるのか？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、覇王丸さんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おっ、今日もやってるねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……何か用？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "こりゃ、ごあいさつだな。これでも{n}一応ここの指南役だからな、ちゃん{n}と稽古してるか見にきたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "ふん。侍なんかに見られても、{n}嬉しくないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "相変わらずの侍嫌いだなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "侍なんて、弱い者にしか刀を{n}抜けない腰抜けばっかりだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0004FC",
+   "addr": "0x0004FC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ふむ。{n}まあ、侍の本分は命のやり取りだか{n}らな。そういう奴も中にはいるさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "でも、そんな奴ばかりじゃないと{n}思うぜ。例えば、そいつとかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっ、俺！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0005C8",
+   "addr": "0x0005C8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "あ、あんた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "俺は嫌われてるみたいだし、お前に{n}頼むぜ。侍の魂、教えてやんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、覇王丸さ～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@00067C",
+   "addr": "0x00067C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……え、えっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……ふんっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_S06@0006F0",
+   "addr": "0x0006F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんだ？{H}",
+   "en": ""
+  }
+ ]
+}

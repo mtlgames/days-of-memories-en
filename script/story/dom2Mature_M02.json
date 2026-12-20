@@ -1,0 +1,284 @@
+{
+ "file": "Script/dom2Mature_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_M02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、{P11}くん、いらっしゃいませ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巳沢さん、こんばんは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ねぇねぇ、ちょっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "見て、あそこ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マ、マチュアさん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうする？声かける？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "声かけないと、後が怖いから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "そうだね。ファイト！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんばんは、マチュアさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あら～{P11}君じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もしかして、酔ってます？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ウフフ……{n}お姉さん酔わせてどうするつもり？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうもしませんよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "冷たいわねぇ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、マチュアさん、{n}本気でヘコんでる？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……僕でよかったら、{n}付き合いましょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000380",
+   "addr": "0x000380",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ありがとう、坊や。{n}ついでに夏祭りにも{n}付き合ってくれるかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0003DC_0",
+   "addr": "0x0003DC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いいですよ",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@0003DC_1",
+   "addr": "0x0003DC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ちょっと無理です",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕でよければ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ありがとう……約束よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000470",
+   "addr": "0x000470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、なんか巳沢さんから鋭い{n}視線を感じるけど……{n}今はマチュアさんだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "夏祭りは、ちょっと無理です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "冷たい子ねぇ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_M02@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "file": "Script/dom3Shiki_L07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shiki_L07@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べべん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とんてんてん……♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今宵も色さんの三味線は{n}冴えているな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ハラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ！{n}色さんの着物がはだける……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "べべん♪{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今、色さんが着物を直す前に{n}ちらっと見えたのは……刺青？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……何を見ているの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000208_0",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "刺青が見えたから……",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000208_1",
+   "addr": "0x000208",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "見て見ぬふりをする",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すいません……今、刺青が{n}見えたような気がしたから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……これのこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パサ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ごくり{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "禍々しい、呪われた刺青……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうしてそんな刺青を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……わからない。{n}でも……思い出そうとすれば、{n}心がざわつくわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "何か、闇から伸びる手に胸を{n}つかまれそうな……ひどく不安な{n}気配を感じる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "思い出さない方がいいことなの{n}かもしれませんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "そう……これはきっと、{n}人に見せてはいけないもの……{n}思い出してはいけないもの……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ど、どうしてそれを俺に？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "わからない……。あなたになら、{n}見せてもいいような気がしたの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……これが、色さんの記憶の{n}鍵なのかもしれませんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "鍵……そうね。何かの鍵。{n}開けてはいけない扉の……{n}そんな気がする{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（呪われた刺青……いったい誰が{n}そんなものを……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（昔、何かがあったん{n}だろうけど……）{H}（色さん自身は忘れてしまっている{n}ようだし、あまり触れない方が{n}いいだろう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@000684",
+   "addr": "0x000684",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "色さんがあまりに美しかったので、{n}見とれてしまって。はは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 114,
+   "speaker": "色",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shiki_L07@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（はぁ……俺は何を軟派な台詞を{n}口にしてるんだか……）{H}",
+   "en": ""
+  }
+ ]
+}

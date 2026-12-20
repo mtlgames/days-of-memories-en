@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom1King_O0728_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1King_O0728_4@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000078",
+   "addr": "0x000078",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、お帰りなさい、キングさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ただいま。ありがとう{P11}君、{n}助かったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ。それより、ジャンの様子は{n}どうでした？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ、ずいぶん落ち着いてて、少し{n}だけど会話を交わすこともできたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そっか、よかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "お店の方は、困ったことはなかった{n}かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、問題なかったです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "そうか……さすがだな。飲み込みが{n}早いよ、{P11}君は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "へへ……必死ですからね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000260",
+   "addr": "0x000260",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "さてと、それじゃ後は私が引き受け{n}るよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、お願いします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ほんとにありがとう、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やめてくださいよ、俺が好きでやっ{n}てることですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "このお礼は必ずするから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいですよ、そんなの。{n}それじゃ、俺は帰ります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "ああ、気をつけて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（フ～、疲れた……今日はぐっすり{n}眠れそうだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……グ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピンポ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グ～……グ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "……お邪魔するよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "グ～……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "まったく、カギ開けっ放しで寝てる{n}なんて、無用心だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……グ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "起こすのも悪いし、帰るか……。{n}今日はありがとう、{P11}君。{n}これはお礼だ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チュッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@0005EC",
+   "addr": "0x0005EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ムニャ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1King_O0728_4@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "フフ、寝顔はまだまだやっぱり子ど{n}もだな。それじゃ、また明日……{H}",
+   "en": ""
+  }
+ ]
+}

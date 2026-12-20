@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom2Mature_L01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mature_L01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ん～今日は金曜日だ！踊るぞー！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あら、{P11}君じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "あなたも踊りに来たの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0000C4",
+   "addr": "0x0000C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！せっかくの週末ですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "私と同じってワケね、{n}いい心がけだわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "さぁ、朝まで踊り狂うわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、朝まで！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "どうしたの？{n}まさかイヤだとでも言うのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う……マチュアさん、{n}笑ってるけど目が怖い……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0001F0_0",
+   "addr": "0x0001F0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "わ、わかりました！",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0001F0_1",
+   "addr": "0x0001F0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "朝までは無理です",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "朝まで行きましょう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "そうでなくちゃね、若者は！{n}さぁ、風になって踊り狂うわよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0002B4",
+   "addr": "0x0002B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "ホラ、もっと腰を振りなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（な、何時間経ったんだ？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "もっとよ、もっと熱くなりなさい！{n}さあ永遠の夢の世界に案内して{n}あげるわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@00038C",
+   "addr": "0x00038C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そろそろ限界が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "………………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "まだよ……まだまだ！{n}ゾクゾクするわ、最高の快楽よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ダ、ダメだ……{n}もうついて行けない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（こっそり抜け出そう。{n}今のマチュアさんなら{n}気づかないはず……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはちょっと{n}かんべんしてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "……ゼミの成績が私の手の中に{n}握られてることをわかって{n}言ってるのかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う……そ、それは関係ないじゃ{n}ないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "黙りなさい！{n}あなたにはお仕置きが必要なようね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちょ、ちょっと！{n}なに取り出してるんですか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000600",
+   "addr": "0x000600",
+   "op": 0,
+   "speaker_id": 61,
+   "speaker": "マチュア",
+   "box": "dialogue",
+   "jp": "だいじょうぶよ、{n}痛くしないから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うわー！誰か助けてぇ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@000678",
+   "addr": "0x000678",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mature_L01@00068C",
+   "addr": "0x00068C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（も、もうお嫁に行けない……）{H}",
+   "en": ""
+  }
+ ]
+}

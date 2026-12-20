@@ -1,0 +1,326 @@
+{
+ "file": "Script/dom2Athena_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Athena_M02@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンドンッ　ドンドンドンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なな、なんだ？こんな時間に{n}インターホンも押さず、{n}ドアを叩いているのは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0000F8",
+   "addr": "0x0000F8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "アカン、アカン！{n}そらアカンで自分！許さへんで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ。いったい誰なんですか、{n}あなた。新聞は間に合ってますよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "誰が新聞の勧誘員やねん、コラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ワイは、今や知らん者はおらん、{n}泣く子も黙る{n}世界のトップアイドル、{H}麻宮アテナのマネージャーさんや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ、麻宮の……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "自分、最近ウチのアテナとえらい{n}仲良いらしいけどな、そらアカンで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "君とウチのアテナでは住む世界が{n}違うんや。変な勘違いしてもらっ{n}たら困んねや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、僕は別に……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "なんや、元クラスメイトっちゅーこ{n}とで会うたりしてるらしいけど、{n}そんなスキンシップ今だけや{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "オフも今月で終わり。来月からまた{n}東京に戻って、世界を相手に活躍{n}するんや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "君と付き合うてる時間なんて、{n}1秒たりともナイんやで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかってますよ、{n}それくらい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "ど～だかなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "まったく、あの村上っちゅー男と{n}いい、ホンマいい加減な男は困るで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0004C8",
+   "addr": "0x0004C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……村上？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "とにかく！今後一切アテナに手ェ{n}出さんでくれるかぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "ここで退くんが身のためや。{n}男やったら聞き入れぇや！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……断ります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000584",
+   "addr": "0x000584",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "な、なんやてぇ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "住む世界が違うなんてこと、{n}ありえません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕と麻宮が生きているのは同じひと{n}つの星です。今という現在です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たとえ江坂と東京で離れても、日本{n}と外国で離れても、住む世界が違う{n}なんてことありえません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはきっと麻宮も同じ{n}気持ちです！お引取りください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "……ほほう。{n}えらい、ゆうてくれるやないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "ほな、その鋼の友情を見せてもらお{n}か。ゆーとくけど、ウチのアテナを{n}泣かせたらタダじゃおかんで！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@00077C",
+   "addr": "0x00077C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなこと、ぜったいにしません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 27,
+   "speaker": "マネージャー",
+   "box": "dialogue",
+   "jp": "自分の覚悟、見極めさせてもらうか{n}らな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@0007EC",
+   "addr": "0x0007EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Athena_M02@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……大丈夫。僕は逃げたりしない{H}",
+   "en": ""
+  }
+ ]
+}

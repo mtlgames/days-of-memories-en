@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom3Shino_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Shino_M02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さて、帰るとするか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ちな、旦那{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "もうお帰りかい？{n}夜はまだまだこれからだって{n}いうのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、俺は金もあまりないし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "フフ……さっきはかっこよかった{n}ですよ、旦那。{n}あちきにお礼をさせてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ほら、こんなところにお酒が{n}あります。{n}あちきがお酌いたしましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0001E0",
+   "addr": "0x0001E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことしたら、{n}詩乃さんに迷惑が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "かまやしないよ。まさか、{n}あちきよりあんな小娘の方が{n}気になるってェのかい、旦那は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000284",
+   "addr": "0x000284",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@00029C_0",
+   "addr": "0x00029C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "千夜の方が気になる",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@00029C_1",
+   "addr": "0x00029C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "詩乃の方が気になる",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなわけないよ！{n}千夜さんの方が{n}ずっと魅力的なのに！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000334",
+   "addr": "0x000334",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ホホホ。そりゃあそうさ。あんな{n}ションベンくさいガキと比べられ{n}たら、たまったもんじゃないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0003A0",
+   "addr": "0x0003A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハ、そりゃそうだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "じゃあ旦那、気をつけて帰るんだよ{n}。背後には気をつけてねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000430",
+   "addr": "0x000430",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？あ……あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そりゃ、詩乃さんのことは{n}気になるよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "なんで旦那があの娘のことを気に{n}するのさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんでって、わからないけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "フフッ、旦那はかわいいねぇ。{n}あちきまで気になっちゃうじゃ{n}ないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Shino_M02@000560",
+   "addr": "0x000560",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……？{H}",
+   "en": ""
+  }
+ ]
+}

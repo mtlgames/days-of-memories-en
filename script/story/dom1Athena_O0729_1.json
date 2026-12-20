@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom1Athena_O0729_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_O0729_1@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はまだ風があって涼しいな。{n}ここでもいいだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……むかしはこの河原にもよく来た{n}よな。かくれんぼとか、虫取りとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "バッタ嫌いだって言ってるのに、{n}いつも捕まえては見せに来てた{n}わよね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ハハ、怖がるのが面白かったんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "中学のときは、部活帰りによく{n}寄り道したわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0001B4",
+   "addr": "0x0001B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ、部活してたっけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "覚えてないの？わたしが何部だっ{n}たか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000210",
+   "addr": "0x000210",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え～っと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000228_0",
+   "addr": "0x000228",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "テニス",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000228_1",
+   "addr": "0x000228",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ラクロス",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000258",
+   "addr": "0x000258",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "テニス部だっけ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もー、いい加減なんだから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめんごめん。だって、あの頃から{n}歌とか踊りのレッスンの方が忙し{n}かったじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そうだね……。ちゃんと活動できな{n}かったもんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ラクロスだっけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "なんだ、覚えてるじゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんか、虫取り網みたいなの持って{n}たよな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0003E8",
+   "addr": "0x0003E8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もー、クロスだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、あの頃アテナが買い食いして{n}たのは覚えてるぞ。いつもいちご{n}大福だったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "フフ、週に3回は食べてたわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0004A8",
+   "addr": "0x0004A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに……。アイドルがそんな{n}ことしていーのかよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@0004F4",
+   "addr": "0x0004F4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "デビューしたのは去年だもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000520",
+   "addr": "0x000520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういやそうだな。デビューして{n}からガラリと生活が変わったな、{n}アテナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_O0729_1@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "……この河原は、ふたりでかくれん{n}ぼしていた頃から、変わってないの{n}にね……{H}",
+   "en": ""
+  }
+ ]
+}

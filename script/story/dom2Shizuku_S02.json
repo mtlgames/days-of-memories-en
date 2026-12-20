@@ -1,0 +1,316 @@
+{
+ "file": "Script/dom2Shizuku_S02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Shizuku_S02@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やあ、こんにち……だ、{n}大学の学長！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "フム……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "{P11}くん、学長としゃべった{n}ことないの？{n}とっても面白い方なのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "いや、私はそろそろ出よう。{n}巳沢君、体はいたわるようにな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ありがとうございます。{n}また電話しますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 91,
+   "speaker": "学長",
+   "box": "dialogue",
+   "jp": "話はまた今度にしよう。{n}なかなかうまいコーヒーだった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "どうしたの、{P11}くん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0002DC",
+   "addr": "0x0002DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、ずいぶん親しい感じだった{n}から……意外だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "フフッ。{n}もしかして、それってヤキモチ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なに言ってんだか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（いや、ヤキモチかも……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "あ、{P11}くん、いらっしゃい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いつものやつね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000488",
+   "addr": "0x000488",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いつものやつ？{n}そんなのあったっけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、ないけど。{n}ちょっと言ってみたかったんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなこと、巳沢さんにしか{n}言えないだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "ではでは、いつものやつを{n}お持ちしますので、席に着いて{n}お待ちください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "お待たせしました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なに、これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "はい、氷のたっぷり入った、{n}当店特製のウォーターでございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただの水じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "だって、いつものやつといえば、{n}まずはお水でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00069C",
+   "addr": "0x00069C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そりゃそうだけどさ。{n}これだけ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "今なら巳沢雫のスマイルつきです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@0006FC",
+   "addr": "0x0006FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それはいいね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Shizuku_S02@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "え……。あ、ありがとう……{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,1002 @@
+{
+ "file": "Script/dom2Kisarah_X01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Kisarah_X01@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "キュゥッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガブッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000068",
+   "addr": "0x000068",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イトカツ……あ、朝か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0000EC",
+   "addr": "0x0000EC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃん、いつまで寝てるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いい天気だから、{n}外に出ないともったいないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるは朝から元気だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もう朝ごはんもできてるよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたるの朝ごはんか……じゃ、{n}もうひと眠りしようかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バリバリッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0002A8",
+   "addr": "0x0002A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ゼミのレポートも一応完成したし、{n}もうあまりすることって{n}ないんだよなぁ{H}でもせっかくの夏だし、{n}部屋に閉じこもっててもなぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？あそこにいるのは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、{P22}クン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなとこにひとりで{n}何してるんだ？キサラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "……フフッ、ココで{P22}クンに{n}会わせてくれるなんて、{n}ステキだね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "暑いんだから、さっさと涼しい{n}カフェにでも案内しなさいよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "気が利かないわネ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0004B4",
+   "addr": "0x0004B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんて勝手なんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "いらっしゃいませ。あ、{P11}くん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "と、そのカノジョのキサラの{n}2名様でーす。ヨロシク～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おいおい、勝手な自己紹介するなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 55,
+   "speaker": "雫",
+   "box": "dialogue",
+   "jp": "……フフッ、素敵な彼女ね。{n}待ってね、今すぐお水を{n}持ってくるから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0006D4",
+   "addr": "0x0006D4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ムム……なかなか手ごわい女ね。{n}やるわ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00070C",
+   "addr": "0x00070C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんであんなこと言うんだよ、{n}キサラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00074C",
+   "addr": "0x00074C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "今の人、キミと同じゼミの子でしょ{n}？かな～り親密なご関係の{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "普通の友達の、巳沢雫さんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0007C0",
+   "addr": "0x0007C0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "でも、この店を選んだのは{n}{P22}クンだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0007F8",
+   "addr": "0x0007F8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "それって、あの子に会いたかった{n}から？それとも、あの子にボクを{n}見せたかったから？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000858",
+   "addr": "0x000858",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、その質問{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ねェ、答えてよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000894_0",
+   "addr": "0x000894",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "会いたかったから",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000894_1",
+   "addr": "0x000894",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "見せたかったから",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0008D4",
+   "addr": "0x0008D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ……巳沢さんに{n}会いたかったから、かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00091C",
+   "addr": "0x00091C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000934",
+   "addr": "0x000934",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、キサラがいじわるなコト{n}言うからだろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボク、イジワルなコトなんて{n}ひと言も言ってないよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0009BC",
+   "addr": "0x0009BC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "いつだって素直なのに。{n}{P22}クン、勘違いしてる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0009F8",
+   "addr": "0x0009F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どこがだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000A10",
+   "addr": "0x000A10",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン、ボクの素直な気持ちに{n}気づかないの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000A58",
+   "addr": "0x000A58",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラを見せたかったから、かな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000A90",
+   "addr": "0x000A90",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "えっ、{P22}クン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんな面白い奴、{n}なかなかいないもんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000AF0",
+   "addr": "0x000AF0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "どーゆーコトよ、それェ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000B18",
+   "addr": "0x000B18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "冗談だよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000B30",
+   "addr": "0x000B30",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ここ、好きな店だからキサラと{n}来たかったんだよ。{n}それじゃ悪いか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000B8C",
+   "addr": "0x000B8C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "もぉ……それで許してあげるワ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000C0C",
+   "addr": "0x000C0C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アー！{P22}クン、あれも乗ろう、{n}あれも！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000C44",
+   "addr": "0x000C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんでネオジオワールドに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000C74",
+   "addr": "0x000C74",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "せっかく会ったんだもん。{n}遊ばなきゃ損でしょ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000CB4",
+   "addr": "0x000CB4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ったく、昔から変わらないんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000CF0",
+   "addr": "0x000CF0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "もぅ何年の付き合いだと思ってるの{n}？幼馴染なんだから、{n}しっかり付き合いなさいヨ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000D50",
+   "addr": "0x000D50",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000D6C",
+   "addr": "0x000D6C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "その前にあそこでソフトクリーム{n}食べよ～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000DA4",
+   "addr": "0x000DA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりましたよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000DC4",
+   "addr": "0x000DC4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ペロペロ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000DE8",
+   "addr": "0x000DE8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フフッ、真夏のソフトクリームは{n}おいしいわネ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000E24",
+   "addr": "0x000E24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん、たまに食べるといいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000E58",
+   "addr": "0x000E58",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アッ、{P22}クン、ほっぺたに{n}クリームついてるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000E94",
+   "addr": "0x000E94",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000EA8",
+   "addr": "0x000EA8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ペロッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000EC8",
+   "addr": "0x000EC8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ハイ、取ってあげたわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000EEC",
+   "addr": "0x000EEC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ！なんでなめるんだよ、{n}バカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000F2C",
+   "addr": "0x000F2C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "だって、指で取ったら汚れる{n}じゃない。当然でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000F6C",
+   "addr": "0x000F6C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ク、クリームぐらい自分で拭くよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000F9C",
+   "addr": "0x000F9C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "エ～、おいしいのにもったいない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000FC8_0",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "恥ずかしいだろ",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@000FC8_1",
+   "addr": "0x000FC8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "汚いだろ",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001000",
+   "addr": "0x001000",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "恥ずかしいだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001020",
+   "addr": "0x001020",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "どーして？ボクは{P22}クンと{n}だったら、ぜんぜん{n}恥ずかしくないヨ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001070",
+   "addr": "0x001070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001094",
+   "addr": "0x001094",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アハハ！{P22}クン耳まで真っ赤！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0010C0",
+   "addr": "0x0010C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0010D8",
+   "addr": "0x0010D8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "フフッ？{n}{P22}クンのほっぺたのも、{n}おいしかったヨ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001134",
+   "addr": "0x001134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "汚いだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00114C",
+   "addr": "0x00114C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴシゴシ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001170",
+   "addr": "0x001170",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "アーッ！拭き取るなんてサイテー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0011A0",
+   "addr": "0x0011A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえがそんなことするからだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0011D8",
+   "addr": "0x0011D8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "もぉ、{P22}クンのバカ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001248",
+   "addr": "0x001248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぅ。{n}結局1日中遊んじゃったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001288",
+   "addr": "0x001288",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクといるのが楽しすぎて、{n}時間が経つのも忘れちゃったって{n}カンジだね～？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0012E0",
+   "addr": "0x0012E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まぁ、なんでもいいけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001314",
+   "addr": "0x001314",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ボクは{P22}クンと遊べて{n}楽しかったヨ。{n}{P22}クンは楽しくなかったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001368",
+   "addr": "0x001368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、まぁ……楽しかったヨ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@00139C",
+   "addr": "0x00139C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ホラね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0013C0",
+   "addr": "0x0013C0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あのとき、{P22}クンが神社に{n}来てくれて嬉しかった。やっぱり、{n}覚えててくれたんだね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001424",
+   "addr": "0x001424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001444",
+   "addr": "0x001444",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "また明日、神社で会ってくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001470",
+   "addr": "0x001470",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、あ、いいけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001490",
+   "addr": "0x001490",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ヤッタ！{n}じゃ、明日が例の約束の日、ネ！{n}あれから10年だし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@0014DC",
+   "addr": "0x0014DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001500",
+   "addr": "0x001500",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "{P22}クン、おやすみッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001524",
+   "addr": "0x001524",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ、おやすみ。{n}気をつけて帰れよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001564",
+   "addr": "0x001564",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "じゃあねッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Kisarah_X01@001594",
+   "addr": "0x001594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "約束って、10年前……？{H}",
+   "en": ""
+  }
+ ]
+}

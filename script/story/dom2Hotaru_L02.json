@@ -1,0 +1,444 @@
+{
+ "file": "Script/dom2Hotaru_L02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_L02@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ただいま……っと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000050",
+   "addr": "0x000050",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだこれ、笹の葉？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "おかえり、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0000B0",
+   "addr": "0x0000B0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんもいっしょに{n}お願い事しよう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0000E8",
+   "addr": "0x0000E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "高校生が短冊にお願い事ね……{n}まぁいいか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000120",
+   "addr": "0x000120",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、何を書こうかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんは{n}『大学を卒業できますように』{n}でしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000188",
+   "addr": "0x000188",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぎくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00019C",
+   "addr": "0x00019C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あとは、『草薙先生にこれ以上{n}いじめられませんように』かな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぎくぎくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あはは！あたった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00022C",
+   "addr": "0x00022C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、そういうほたるはもう{n}書いたのか？見せてみろよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あっ！ダメだよ、勝手に見ちゃ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "飾ったらどうせ見えるんだから{n}いいだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ダメったらダメ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000304_0",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "見ない",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000304_1",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "見る",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、そこまで言うなら{n}見ないけど、どうして？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "だって、恥ずかしいんだもん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "恥ずかしいお願い事って……{n}おとなっぽくなりますように？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "違うもん！お兄ちゃんのバカ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかった。わかったから早く{n}笹の葉につけなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ダメだよ？見ちゃダメだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はいはい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガサガサ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……よし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "じゃあお兄ちゃん、お兄ちゃんも{n}ちゃんと願い事、書くんだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "パタン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……と言われて、{n}見ないわけないよな。{n}どれどれ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0005A8",
+   "addr": "0x0005A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{n}「お兄ちゃんとずっといっしょに{n}いられますように」……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0005F4",
+   "addr": "0x0005F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ほたるのやつ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000630",
+   "addr": "0x000630",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、変に強情だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ダメダメダメッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーい、すきあり！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000694",
+   "addr": "0x000694",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なになに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "「お兄ちゃんとずっといっしょに{n}いられますように」……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@00071C",
+   "addr": "0x00071C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……バカだなぁ、ほたる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんなコト書かなくても、僕は{n}ずっとほたるのお兄ちゃんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……ホント？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@0007CC",
+   "addr": "0x0007CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どんくさいほたるは、{n}お兄ちゃんが見てやんないとな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_L02@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉー！{H}",
+   "en": ""
+  }
+ ]
+}

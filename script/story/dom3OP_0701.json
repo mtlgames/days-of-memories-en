@@ -1,0 +1,4411 @@
+{
+ "file": "Script/dom3OP_0701.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3OP_0701@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろはを攻略対象に含めますか？",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00008C_0",
+   "addr": "0x00008C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "含める",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00008C_1",
+   "addr": "0x00008C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "含めない",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{r}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0000D8_0",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ゲームスタート",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0000D8_1",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "背景テスト",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0000D8_2",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "背景テスト(暗転)",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0000D8_3",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "キャラテスト",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0000D8_4",
+   "addr": "0x0000D8",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{r}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0001D8_0",
+   "addr": "0x0001D8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サウンドテスト",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0001D8_1",
+   "addr": "0x0001D8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "SEテスト",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0001D8_2",
+   "addr": "0x0001D8",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "個人シナリオ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0001D8_3",
+   "addr": "0x0001D8",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0002A0_0",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "次",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0002A0_1",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "前",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0002A0_2",
+   "addr": "0x0002A0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "BGテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00037C_0",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "次",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00037C_1",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "前",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00037C_2",
+   "addr": "0x00037C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "BGテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000440_0",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ナコルル",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000440_1",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "詩乃",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000440_2",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ミナ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000440_3",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "凛花",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000440_4",
+   "addr": "0x000440",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0004BC",
+   "addr": "0x0004BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0004EC",
+   "addr": "0x0004EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00057C",
+   "addr": "0x00057C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルル_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000690",
+   "addr": "0x000690",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_制服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0006BC",
+   "addr": "0x0006BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_制服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_制服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000714",
+   "addr": "0x000714",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_制服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_制服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_芸妓服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000798",
+   "addr": "0x000798",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_芸妓服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0007C4",
+   "addr": "0x0007C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_芸妓服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0007F0",
+   "addr": "0x0007F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_芸妓服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000820",
+   "addr": "0x000820",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_芸妓服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00084C",
+   "addr": "0x00084C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_忍者服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_忍者服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0008A4",
+   "addr": "0x0008A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_忍者服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0008D0",
+   "addr": "0x0008D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_忍者服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃_忍者服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000950",
+   "addr": "0x000950",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_水着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00097C",
+   "addr": "0x00097C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_水着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0009A8",
+   "addr": "0x0009A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_水着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0009D4",
+   "addr": "0x0009D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_水着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000A00",
+   "addr": "0x000A00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_水着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000A2C",
+   "addr": "0x000A2C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000A58",
+   "addr": "0x000A58",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000AB0",
+   "addr": "0x000AB0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000ADC",
+   "addr": "0x000ADC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナ_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000B2C",
+   "addr": "0x000B2C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_道着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000B58",
+   "addr": "0x000B58",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_道着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000B84",
+   "addr": "0x000B84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_道着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000BB0",
+   "addr": "0x000BB0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_道着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000BDC",
+   "addr": "0x000BDC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_道着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000C08",
+   "addr": "0x000C08",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000C34",
+   "addr": "0x000C34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000C60",
+   "addr": "0x000C60",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000C8C",
+   "addr": "0x000C8C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000CB8",
+   "addr": "0x000CB8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000CF0_0",
+   "addr": "0x000CF0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サヤ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000CF0_1",
+   "addr": "0x000CF0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "命",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000CF0_2",
+   "addr": "0x000CF0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "色",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000CF0_3",
+   "addr": "0x000CF0",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "いろは",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000CF0_4",
+   "addr": "0x000CF0",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000D34",
+   "addr": "0x000D34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_制服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000D60",
+   "addr": "0x000D60",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_制服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000D8C",
+   "addr": "0x000D8C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_制服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000DB8",
+   "addr": "0x000DB8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_制服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000DE4",
+   "addr": "0x000DE4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_制服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000E10",
+   "addr": "0x000E10",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000E3C",
+   "addr": "0x000E3C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000E68",
+   "addr": "0x000E68",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000E94",
+   "addr": "0x000E94",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000EC0",
+   "addr": "0x000EC0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤ_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000F10",
+   "addr": "0x000F10",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_寝巻_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000F38",
+   "addr": "0x000F38",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_寝巻_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000F60",
+   "addr": "0x000F60",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_寝巻_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000F88",
+   "addr": "0x000F88",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_寝巻_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000FB4",
+   "addr": "0x000FB4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_寝巻_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@000FDC",
+   "addr": "0x000FDC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001004",
+   "addr": "0x001004",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00102C",
+   "addr": "0x00102C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001054",
+   "addr": "0x001054",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001080",
+   "addr": "0x001080",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0010CC",
+   "addr": "0x0010CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_芸妓服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0010F8",
+   "addr": "0x0010F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_芸妓服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001124",
+   "addr": "0x001124",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_芸妓服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001150",
+   "addr": "0x001150",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_芸妓服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00117C",
+   "addr": "0x00117C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_芸妓服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0011A8",
+   "addr": "0x0011A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0011D0",
+   "addr": "0x0011D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0011F8",
+   "addr": "0x0011F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001220",
+   "addr": "0x001220",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00124C",
+   "addr": "0x00124C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001298",
+   "addr": "0x001298",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_メイド服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0012C8",
+   "addr": "0x0012C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_メイド服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0012F8",
+   "addr": "0x0012F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_メイド服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001328",
+   "addr": "0x001328",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_メイド服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00135C",
+   "addr": "0x00135C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_メイド服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00138C",
+   "addr": "0x00138C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_外着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0013B8",
+   "addr": "0x0013B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_外着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0013E4",
+   "addr": "0x0013E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_外着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001410",
+   "addr": "0x001410",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_外着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001440",
+   "addr": "0x001440",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろは_外着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001478_0",
+   "addr": "0x001478",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サブキャラ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001478_1",
+   "addr": "0x001478",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001478_2",
+   "addr": "0x001478",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "キャラテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0014C8",
+   "addr": "0x0014C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "狂エ門_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0014F0",
+   "addr": "0x0014F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "狂エ門_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001518",
+   "addr": "0x001518",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "覇王丸_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001540",
+   "addr": "0x001540",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "覇王丸_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001568",
+   "addr": "0x001568",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "右京_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00158C",
+   "addr": "0x00158C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "右京_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0015B0",
+   "addr": "0x0015B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "幻十郎_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0015D8",
+   "addr": "0x0015D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "幻十郎_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001600",
+   "addr": "0x001600",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "リムルル_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001628",
+   "addr": "0x001628",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "リムルル_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001650",
+   "addr": "0x001650",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユガ_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001674",
+   "addr": "0x001674",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユガ_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0016F8",
+   "addr": "0x0016F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{r}{n}タイトル：",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001720",
+   "addr": "0x001720",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "オープニング",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001750",
+   "addr": "0x001750",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メインテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001780",
+   "addr": "0x001780",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "真剣勝負",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0017AC",
+   "addr": "0x0017AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ムーディ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0017D8",
+   "addr": "0x0017D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "悲しみ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001804",
+   "addr": "0x001804",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ナコルルのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001838",
+   "addr": "0x001838",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "詩乃のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001868",
+   "addr": "0x001868",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "千夜のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001898",
+   "addr": "0x001898",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミナのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0018C8",
+   "addr": "0x0018C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凛花のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0018F8",
+   "addr": "0x0018F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サヤのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001928",
+   "addr": "0x001928",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001958",
+   "addr": "0x001958",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "色のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001988",
+   "addr": "0x001988",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いろはのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0019A4",
+   "addr": "0x0019A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {n}¥D",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0019C4_0",
+   "addr": "0x0019C4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "オープニング",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0019C4_1",
+   "addr": "0x0019C4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "メインテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0019C4_2",
+   "addr": "0x0019C4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "真剣勝負",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0019C4_3",
+   "addr": "0x0019C4",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001AAC_0",
+   "addr": "0x001AAC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ムーディ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001AAC_1",
+   "addr": "0x001AAC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "悲しみ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001AAC_2",
+   "addr": "0x001AAC",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ナコルルのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001AAC_3",
+   "addr": "0x001AAC",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001B90_0",
+   "addr": "0x001B90",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "詩乃のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001B90_1",
+   "addr": "0x001B90",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "千夜のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001B90_2",
+   "addr": "0x001B90",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ミナのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001B90_3",
+   "addr": "0x001B90",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001C7C_0",
+   "addr": "0x001C7C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "凛花のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001C7C_1",
+   "addr": "0x001C7C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サヤのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001C7C_2",
+   "addr": "0x001C7C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "命のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001C7C_3",
+   "addr": "0x001C7C",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001D64_0",
+   "addr": "0x001D64",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "色のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001D64_1",
+   "addr": "0x001D64",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "いろはのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001D64_2",
+   "addr": "0x001D64",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001E20_0",
+   "addr": "0x001E20",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "停止",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001E20_1",
+   "addr": "0x001E20",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サウンドテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001E20_2",
+   "addr": "0x001E20",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001ED8_0",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Bang",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001ED8_1",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "刃の合わさる音",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001ED8_2",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "斬られる音",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001ED8_3",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "風を切る音",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001ED8_4",
+   "addr": "0x001ED8",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001FB0_0",
+   "addr": "0x001FB0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "Idea",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001FB0_1",
+   "addr": "0x001FB0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "SEテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@001FB0_2",
+   "addr": "0x001FB0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002050_0",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ナコルル",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002050_1",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "詩乃",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002050_2",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "ミナ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002050_3",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "凛花",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002050_4",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0021D4_0",
+   "addr": "0x0021D4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サヤ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0021D4_1",
+   "addr": "0x0021D4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "命",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0021D4_2",
+   "addr": "0x0021D4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "色",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0021D4_3",
+   "addr": "0x0021D4",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "いろは",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0021D4_4",
+   "addr": "0x0021D4",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00235C_0",
+   "addr": "0x00235C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "狂エ門",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00235C_1",
+   "addr": "0x00235C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00235C_2",
+   "addr": "0x00235C",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "戻る",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002408",
+   "addr": "0x002408",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プロローグからはじめますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002434_0",
+   "addr": "0x002434",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "プロローグからはじめる",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002434_1",
+   "addr": "0x002434",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "７月３日からはじめる",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0024E0",
+   "addr": "0x0024E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002504",
+   "addr": "0x002504",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……ピィ、ピィ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002520",
+   "addr": "0x002520",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002548",
+   "addr": "0x002548",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チチチ、チィチィ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002568",
+   "addr": "0x002568",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ああ、もう朝か。{n}鳥たちがうるさいなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0025A4",
+   "addr": "0x0025A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うぅ～ん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0025E4",
+   "addr": "0x0025E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ふぁ～あ。よく寝た、よく寝た{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002614",
+   "addr": "0x002614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……しかし、俺もどこでも寝れる{n}立派な体になったもんだ。{n}一年も放浪してたら当たり前か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002678",
+   "addr": "0x002678",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よぉし、いつの日か、立ったまま{n}寝れる丈夫な体になるまで、{n}がんばるぞ！おー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0026D4",
+   "addr": "0x0026D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……むなしいなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002700",
+   "addr": "0x002700",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィー、キー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00271C",
+   "addr": "0x00271C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？ずいぶんと大きな鳥の{n}鳴き声が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00276C",
+   "addr": "0x00276C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ、キィッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002788",
+   "addr": "0x002788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ！こんな草むらに鳥がはばた{n}いて……。あ、罠か。罠にかかって{n}動けないんだな。かわいそうに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002810",
+   "addr": "0x002810",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィ、キィ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00282C",
+   "addr": "0x00282C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだよ。そんな訴えるような{n}目で俺を見るなよ。これも運命だ、{n}あきらめろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002894",
+   "addr": "0x002894",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キィィ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0028AC",
+   "addr": "0x0028AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……う～ん、しかたないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0028E0",
+   "addr": "0x0028E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャ、ガチャ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002914",
+   "addr": "0x002914",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002930",
+   "addr": "0x002930",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほら、もう捕まったりするんじゃな{n}いぞ。元気でな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00297C",
+   "addr": "0x00297C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キー！　キー!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002998",
+   "addr": "0x002998",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よかった。無事に飛べるみたいだ。{n}あんなにうれしそうに空を{n}回って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0029EC",
+   "addr": "0x0029EC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "優しいんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002A08",
+   "addr": "0x002A08",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002A34",
+   "addr": "0x002A34",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "悲しい声が聞こえてきたので助けに{n}来たんですけど……先を越されてし{n}まいました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002A90",
+   "addr": "0x002A90",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "君は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002AB4",
+   "addr": "0x002AB4",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "この、ねおじ山に住んでる、{n}ナコルルです。はじめまして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002AF8",
+   "addr": "0x002AF8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ねおじ山っていうのかい、{n}この山は。変な名前だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002B50",
+   "addr": "0x002B50",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "名前も知らないで入ったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002B80",
+   "addr": "0x002B80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は旅の者でね。行くとこ行くとこ{n}山ばかりだ。悪いけど、いちいち{n}名前なんて気にしてられないな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002BEC",
+   "addr": "0x002BEC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ここは素敵な山ですよ？{n}木々がのびのび育って、{n}動物たちもたくさんいます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002C44",
+   "addr": "0x002C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだな。{n}一晩寝させてもらったけど、{n}寝心地の悪くない山だったよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002CA0",
+   "addr": "0x002CA0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ふふっ、よく襲われないで{n}すみましたね{H}きっと、邪気がないから、みんなが{n}仲間だと認めてくれたんですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002D14",
+   "addr": "0x002D14",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "刀を持ってるから恐い人かと思った{n}けれど、ぜんぜん違うみたい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002D60",
+   "addr": "0x002D60",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この腰の物は……{n}まぁ、護身用みたいなものさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002D9C",
+   "addr": "0x002D9C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "君、この山に住んでるって言ったけ{n}ど、近くに村はないのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002DF4",
+   "addr": "0x002DF4",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "いいえ。この山道を進んで南に{n}降りると、すぐに町があります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002E3C",
+   "addr": "0x002E3C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか。ならば町で熱いお茶でも{n}もらっていこう。もう湧き水で腹を{n}冷やしたくないしなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002EA0",
+   "addr": "0x002EA0",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あなたはふもとの町から来た人では{n}ないのですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002EDC",
+   "addr": "0x002EDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。東の方からあてもなく流れて{n}きただけだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002F18",
+   "addr": "0x002F18",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "名は{P11}{P22}。{n}……君はなぜ、町に降りず{n}こんな山の中で――{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002F70",
+   "addr": "0x002F70",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バサバサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002F88",
+   "addr": "0x002F88",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わぁっ！大きな鷹がこっちに……{n}危ない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@002FCC",
+   "addr": "0x002FCC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "大丈夫。ママハハは無闇に人を{n}襲ったりしません。ね？ママハハ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003018",
+   "addr": "0x003018",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピーッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00302C",
+   "addr": "0x00302C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……君の鳥か。びっくりした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003058",
+   "addr": "0x003058",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "もぉ、驚かせたりして、{n}いじわるだなぁ。ママハハは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0030A4",
+   "addr": "0x0030A4",
+   "op": 0,
+   "speaker_id": 121,
+   "speaker": "ママハハ",
+   "box": "dialogue",
+   "jp": "ピィッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0030C8",
+   "addr": "0x0030C8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "{P22}さん、気をつけて旅を続けて{n}くださいね。大自然を甘くみると、{n}おしおきされちゃいますよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003134",
+   "addr": "0x003134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おしおき？それはおっかないな。{n}気をつけるとしよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003174",
+   "addr": "0x003174",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "くれぐれも、その刀で悪さしたり{n}しないでくださいね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0031B8",
+   "addr": "0x0031B8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "あなたからは穏やかな気しか感じな{n}いので、大丈夫だと思いますけど。{n}……それでは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003230",
+   "addr": "0x003230",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003248",
+   "addr": "0x003248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……行っちゃった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003268",
+   "addr": "0x003268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "不思議な女の子だったな。どこか、{n}この国の人間ではないような……{n}まぁいいか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0032C4",
+   "addr": "0x0032C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく、町へ降りてみるか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00332C",
+   "addr": "0x00332C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ざわ、ざわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003344",
+   "addr": "0x003344",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ずいぶんにぎやかな町だなぁ。{n}人が多くて、活気に満ちてる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00338C",
+   "addr": "0x00338C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とにかく、のどが渇いて{n}しょうがない。どれどれ、どこかに{n}お茶屋は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0033E0",
+   "addr": "0x0033E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お、あったあった。{n}「むささび屋」か。{n}ふむ、よい感じの店じゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00344C",
+   "addr": "0x00344C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガラッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003460",
+   "addr": "0x003460",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "いらっしゃいませー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003480",
+   "addr": "0x003480",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すいませんが、お茶を一杯いただけ{n}ないでしょうか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0034C0",
+   "addr": "0x0034C0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "はいはい、お茶ならここに……{n}って、ああーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0034FC",
+   "addr": "0x0034FC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ズルッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003528",
+   "addr": "0x003528",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バッチャーンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003544",
+   "addr": "0x003544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うあああっちぃぃーっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003580",
+   "addr": "0x003580",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "きゃああ！ごめんなさい！{n}すぐにふきますからっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0035BC",
+   "addr": "0x0035BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あつつ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0035D4",
+   "addr": "0x0035D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふき、ふき{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0035EC",
+   "addr": "0x0035EC",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "大丈夫？ヤケドはしてない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003614",
+   "addr": "0x003614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うむ……なんとか、大丈夫だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003648",
+   "addr": "0x003648",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "きゃああ！これ、厠の雑巾だわ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003680",
+   "addr": "0x003680",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "がくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0036A0",
+   "addr": "0x0036A0",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "お客さん、しっかりして！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0036C8",
+   "addr": "0x0036C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ううっ、もう雑巾はいいよ……。{n}君は、このお店の子かい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00371C",
+   "addr": "0x00371C",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "ええ。あたいは詩乃！このむささび{n}屋の看板娘、美人の詩乃ちゃんとは{n}あたいのことさ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003780",
+   "addr": "0x003780",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0037A4",
+   "addr": "0x0037A4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "お客さん、見ない顔だね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0037C8",
+   "addr": "0x0037C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺はさっき、この町に来たばかり{n}で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003808",
+   "addr": "0x003808",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "旅のお人？{n}それならゆっくりしていって。{n}ここはいい町だから！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003854",
+   "addr": "0x003854",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "お茶でも飲んで一服していきなよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003884",
+   "addr": "0x003884",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、お茶はもういい……。{n}頭から頂戴したからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0038C4",
+   "addr": "0x0038C4",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "アハハ！それもそうねっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0038E8",
+   "addr": "0x0038E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "笑い事じゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003910",
+   "addr": "0x003910",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "怒らないで。おわびに{n}おだんご出してあげるから。{n}それで許して、ね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003964",
+   "addr": "0x003964",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おだんご？やった！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003984",
+   "addr": "0x003984",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ハハハ！{n}みっともねぇなあ、おめぇさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0039D0",
+   "addr": "0x0039D0",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ちょっと覇王丸さん、{n}いじめないでよ！この人、{n}町に来たばかりなんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003A28",
+   "addr": "0x003A28",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "いじめてるのはおめぇの方だろ。{n}まぁ、詩乃のドジは今にはじまった{n}ことじゃねぇがな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003A88",
+   "addr": "0x003A88",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "覇王丸さーん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003AA4",
+   "addr": "0x003AA4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003ACC",
+   "addr": "0x003ACC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おう、俺はこの近所の寺で{n}暮らしてる覇王丸だ。{n}おめぇさん、名は？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003B1C",
+   "addr": "0x003B1C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "{P11}{P22}といいます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003B3C",
+   "addr": "0x003B3C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "{P22}か。武者修行で日本を{n}まわってるのかい？粋だねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003B80",
+   "addr": "0x003B80",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、そういうわけでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003BA8",
+   "addr": "0x003BA8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "刀を持って旅してるってことは、{n}闘いながら町を渡ってるんだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003BF4",
+   "addr": "0x003BF4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "どうだい。この町での初仕合いは、{n}この覇王丸にしねぇか？大歓迎だぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003C44",
+   "addr": "0x003C44",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、仕合いなんてしない{n}ですよ！これは闘うために{n}持ってるわけでは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003C9C",
+   "addr": "0x003C9C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "なんだい。じゃあ、ただの飾りか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003CCC",
+   "addr": "0x003CCC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まぁ、そうです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003CEC",
+   "addr": "0x003CEC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ハッ、つまらねぇなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003D10",
+   "addr": "0x003D10",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "まぁいい。急ぎ旅じゃねぇんなら、{n}しばらくここにとどまったら{n}どうだ{H}そこのオテンバ娘が言うように、{n}悪くねぇ町だと思うぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003DA8",
+   "addr": "0x003DA8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "そうよ！なんせ、ここには{n}むささび屋があるし、{n}詩乃さんもいるしね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003DFC",
+   "addr": "0x003DFC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "メシはあまりうまくねぇけどな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003E34",
+   "addr": "0x003E34",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "覇王丸さんっっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003E54",
+   "addr": "0x003E54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも知り合いもいませんし。{n}宿代も……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003E94",
+   "addr": "0x003E94",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "浪人が宿代なんて小せぇこと気にし{n}てどうする！体で稼ぎゃぁいいだ{n}ろ。俺みたいに剣術なんかでよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003F10",
+   "addr": "0x003F10",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "覇王丸さんのは大道芸だけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003F48",
+   "addr": "0x003F48",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "知り合いだって、歩けばいくらでも{n}作れるだろ！現に、俺とおめぇは{n}もう知り合いだぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003FAC",
+   "addr": "0x003FAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@003FCC",
+   "addr": "0x003FCC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "なんなら俺が町を案内してやっても{n}いいぜ。剣の相手なら{n}いつでもなってやるし！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004028",
+   "addr": "0x004028",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それはちょっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004048",
+   "addr": "0x004048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まぁ、せっかくだから{n}散歩だけでもしてみます。{n}ごちそうさまでした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0040A8",
+   "addr": "0x0040A8",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "ありがとうございます！{n}お茶とおだんご、{n}合わせて五文になります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0040F8",
+   "addr": "0x0040F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？このだんごはおわびじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004130",
+   "addr": "0x004130",
+   "op": 0,
+   "speaker_id": 108,
+   "speaker": "詩乃",
+   "box": "dialogue",
+   "jp": "{P22}さん、いい町だからって{n}そんなに甘くないですよ！{H}この世は善人ばかりじゃ{n}ないんですからねっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0041A0",
+   "addr": "0x0041A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな、サギだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0041C0",
+   "addr": "0x0041C0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ハハハ！こりゃまた一杯くわされ{n}たな、おめぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0041FC",
+   "addr": "0x0041FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "トホホ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004268",
+   "addr": "0x004268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ま、ああ言ったんだ。商魂{n}たくましい町なのはわかったけど、{n}ぶらりとしてから次の町へ移ろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0042D4",
+   "addr": "0x0042D4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "待ちな！{n}逃げるなんて男らしくないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004308",
+   "addr": "0x004308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004328",
+   "addr": "0x004328",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "んだとぉ？{n}オレ様がいつ逃げたっつーんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004364",
+   "addr": "0x004364",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "おまえたち侍は弱いものにしか刀が{n}抜けないんだろ！この腰抜け！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0043B0",
+   "addr": "0x0043B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……おいおい、ケンカか？{n}……ずいぶんガラの悪そうな{n}男だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0043FC",
+   "addr": "0x0043FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "人垣で相手の姿は見えないが……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004440",
+   "addr": "0x004440",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "文句があるなら刀を抜きな！{n}あたしが斬ってやる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004480",
+   "addr": "0x004480",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "上等じゃねぇか、チビ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0044A4",
+   "addr": "0x0044A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なっ！相手は女の子じゃないか！{n}あんなに小さい体で刀を……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004504",
+   "addr": "0x004504",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004518",
+   "addr": "0x004518",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "抜いた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004530",
+   "addr": "0x004530",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "だまれ！チビなんかじゃないっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00455C",
+   "addr": "0x00455C",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "……ガキが、泣きてぇのか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004584",
+   "addr": "0x004584",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "危ない、このままでは血が流れる！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0045B4",
+   "addr": "0x0045B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やめろ！ふたりとも！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0045D8",
+   "addr": "0x0045D8",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "……あ？なんだ、テメェは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004600",
+   "addr": "0x004600",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "事情は知らないが、刀を出すような{n}ケンカではないだろう。{n}早く納めなさい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004658",
+   "addr": "0x004658",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "うるさい！{n}部外者が口出しすんじゃないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004690",
+   "addr": "0x004690",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "あんただって刀を持ってるじゃない{n}か。侍だからっていばって……{n}おまえらはみんなそうだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0046F8",
+   "addr": "0x0046F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は別にいばってなんか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004720",
+   "addr": "0x004720",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "これ以上文句を言うなら、{n}あんたからやっつけるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004760",
+   "addr": "0x004760",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "たぁっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004778",
+   "addr": "0x004778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええい、仕方ないっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0047A4",
+   "addr": "0x0047A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "チャッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0047D0",
+   "addr": "0x0047D0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キンッ{W}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0047F0",
+   "addr": "0x0047F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガチャン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004820",
+   "addr": "0x004820",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "うっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004838",
+   "addr": "0x004838",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "刀を一瞬で落とした……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00485C",
+   "addr": "0x00485C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "君みたいな子供が、そんな大きな刀{n}を振り回すんじゃない。{n}ケガをしたらどうするんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0048C8",
+   "addr": "0x0048C8",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "だ、だまれ！あたしにはこうやって{n}生きていくしかないんだ！よくも{n}父さんの刀を……ちくしょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004934",
+   "addr": "0x004934",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ヂッ、ヂッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004950",
+   "addr": "0x004950",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？この青いネズミは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004984",
+   "addr": "0x004984",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "……ごめんね、鉄之介。{n}また怖がらせちゃったね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0049C0",
+   "addr": "0x0049C0",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "……わかった。もういくよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0049E8",
+   "addr": "0x0049E8",
+   "op": 0,
+   "speaker_id": 122,
+   "speaker": "鉄之介",
+   "box": "dialogue",
+   "jp": "ヂッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004A08",
+   "addr": "0x004A08",
+   "op": 0,
+   "speaker_id": 40,
+   "speaker": "女の子",
+   "box": "dialogue",
+   "jp": "あたしは、侍なんかにぜったい{n}屈さないからね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004A5C",
+   "addr": "0x004A5C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004A70",
+   "addr": "0x004A70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あんな子どもが、どうして刀を{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004AAC",
+   "addr": "0x004AAC",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "オイ。テメェ、見かけねぇツラだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004ADC",
+   "addr": "0x004ADC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺は浪人の{P22}という者だ。{n}ふたりとも、この町の者かい？{n}どうしてあの子と争ってたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004B4C",
+   "addr": "0x004B4C",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "オレは何もしてねぇよ！刀を{n}持ってるってだけで、あのガキが{n}つっかかってきたんだ{H}手をかけるつもりなんざ{n}ハナからねぇぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004BD4",
+   "addr": "0x004BD4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "むぅ……血の気の多い人間も、{n}けっこういるみたいだな、{n}この町は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004C24",
+   "addr": "0x004C24",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "ほぅ。おめぇさん、なかなか度胸が{n}あるじゃねぇか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004C70",
+   "addr": "0x004C70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あなたは……さっきの茶屋の、{n}覇王丸さん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004CA8",
+   "addr": "0x004CA8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "いくら子どもとはいえ、抜いた刀を{n}即座に打ち落とすなんて、{n}フ抜け野郎にはできないぜ{H}意外としっかりしてるんだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004D28",
+   "addr": "0x004D28",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そんなに頼りなく{n}見えますか、俺{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004D5C",
+   "addr": "0x004D5C",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "ケッ！あれくらいオレにだって{n}できたぜ。それをコイツが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004DA0",
+   "addr": "0x004DA0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "狂エ門、おめぇも暴れてばかり{n}いねぇで、たまには人の役に{n}立ったらどうだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004DF8",
+   "addr": "0x004DF8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "そんなだから、あんな娘子に馬鹿に{n}されるんだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004E34",
+   "addr": "0x004E34",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "う、うるせぇなぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004E54",
+   "addr": "0x004E54",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……{P22}、ヨソもんがこの町で{n}デケェ顔してんじゃねーぞ。{n}目ざわりだぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004EB4",
+   "addr": "0x004EB4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004EC8",
+   "addr": "0x004EC8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……なんか俺、{n}嫌われてしまったかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004EFC",
+   "addr": "0x004EFC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "気にすんな。悪い奴じゃねぇんだ{n}が、あいつはちょっと短気で{n}いけねぇ。ここらじゃ有名だ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004F60",
+   "addr": "0x004F60",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "それよりどうだい。こいつも{n}縁だし、ちょっくら俺の部屋で{n}酒でも酌み交わさねぇか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004FC0",
+   "addr": "0x004FC0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お言葉はうれしいですけど、俺、{n}酒は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@004FF8",
+   "addr": "0x004FF8",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "情けねぇこと言ってんじゃねぇよ。{n}町に来た歓迎だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005038",
+   "addr": "0x005038",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005054",
+   "addr": "0x005054",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ほら、こっちだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005080",
+   "addr": "0x005080",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずる、ずる……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00509C",
+   "addr": "0x00509C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ううう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0050F0",
+   "addr": "0x0050F0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "ここだ。{n}まぁ、遠慮しないで入ってくれ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005124",
+   "addr": "0x005124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……こんなところに住んでるん{n}ですか？町中なのに、ずいぶん{n}さみしい雰囲気ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005190",
+   "addr": "0x005190",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "修行場所にもしてたし、{n}丁度いいんだ。{n}汚い荒れ寺だが気にすんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0051E0",
+   "addr": "0x0051E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ。おじゃまします{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005204",
+   "addr": "0x005204",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……覇王丸おじ様？{n}どなたかいらっしゃるのですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005244",
+   "addr": "0x005244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？奥に人が……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005264",
+   "addr": "0x005264",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おう、珍しく客人だぜ。{n}命（ミコト）もたまには布団から{n}出て、こっちに来たらどうだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0052C4",
+   "addr": "0x0052C4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0052DC",
+   "addr": "0x0052DC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "すこしくらいなら体にもさわらねぇ{n}だろ。安心しろ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00531C",
+   "addr": "0x00531C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00534C",
+   "addr": "0x00534C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005360",
+   "addr": "0x005360",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "えー、この町にはじめてやって{n}来たっていう、{n}浪人の……{P11}{P22}だ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0053B4",
+   "addr": "0x0053B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、はじめまして{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0053D4",
+   "addr": "0x0053D4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "はじめまして。こんな、何もない寺{n}に来られて……。また、おじ様が{n}ムリヤリ連れてきたのでしょう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005444",
+   "addr": "0x005444",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "そんなことねぇよ。{n}こいつがどうしても来たいって{n}言ったんだぜ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005494",
+   "addr": "0x005494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0054B4",
+   "addr": "0x0054B4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんなこと言って……。{n}ごめんなさい。{n}ご迷惑をおかけしてしまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005504",
+   "addr": "0x005504",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005518",
+   "addr": "0x005518",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おいおい、人聞きが悪いなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00554C",
+   "addr": "0x00554C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "何のおもてなしもできませんが、{n}ゆっくりしていってくださいね{H}でも、あまりおじ様に振り{n}回されてはいけませんよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0055CC",
+   "addr": "0x0055CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう手遅れな感じです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0055F4",
+   "addr": "0x0055F4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "よぉし、今夜は三人で飲むかぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00562C",
+   "addr": "0x00562C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "もぅ、わたくしは飲める{n}体じゃ……。以前、お爺様にも{n}怒られたじゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005688",
+   "addr": "0x005688",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "それは骸羅の奴だろう？{n}俺はそんなことした覚えは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0056D4",
+   "addr": "0x0056D4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "おじ様たち、ふたりともです。{n}本当に無茶ばかりされるんだから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005720",
+   "addr": "0x005720",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "しかたねぇなぁ。{n}少しくらいならいけると思うんだが{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005760",
+   "addr": "0x005760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、失礼ですけど、お体が悪いん{n}ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0057A4",
+   "addr": "0x0057A4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はい。もうずっと床にふせって{n}おります{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0057DC",
+   "addr": "0x0057DC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "病気なんて、お天道さんの光を浴び{n}りゃあ、ケロッと治る。いつまでも{n}閉じこもってるからいけねぇんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00584C",
+   "addr": "0x00584C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "そんなことをしては、また皆様に{n}迷惑が！もういいのです。わたくし{n}の病は治らないものと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0058C0",
+   "addr": "0x0058C0",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "思いつめたら治るものも治らねぇ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0058F0",
+   "addr": "0x0058F0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "しかし、わたくしの内に巣食う{n}病は、この身を一生{n}……ゴホ、ゴホッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00594C",
+   "addr": "0x00594C",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "……すまねぇ、命。無理させたな。{n}もういいから、横になって休みな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00599C",
+   "addr": "0x00599C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……ごめんなさい、覇王丸おじ様{H}{P11}様もせっかくいらっしゃっ{n}たのに、お見苦しいところを{n}見せてしまって……お恥ずかしい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005A24",
+   "addr": "0x005A24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、そんな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005A4C",
+   "addr": "0x005A4C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "どうかわたくしのことはお気に{n}なさらず、おじ様と楽しんでいって{n}ください。では……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005AC4",
+   "addr": "0x005AC4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005ADC",
+   "addr": "0x005ADC",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "……すまねぇな。{n}空気を悪くしちまって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005B10",
+   "addr": "0x005B10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "かまいません。病は大変ですね。{n}彼女は覇王丸さんのご家族ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005B60",
+   "addr": "0x005B60",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "いや、血のつながりはねぇが。{n}まぁ、家族みたいなもんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005BA4",
+   "addr": "0x005BA4",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "小せぇ頃から病気がちで、なんとか{n}元気にしてやりてぇんだが……{n}俺じゃあちょっと無理みてぇだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005C10",
+   "addr": "0x005C10",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "あんたみたいな奴がそばにいりゃ、{n}案外すぐ治るのかもしれねぇな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005C5C",
+   "addr": "0x005C5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺なんかなんの役にも立たない{n}ですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005C90",
+   "addr": "0x005C90",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "そうか？さっき、ケンカをあっさ{n}り収めたみてぇにチョチョイッと{n}治せるんじゃねぇか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005CF4",
+   "addr": "0x005CF4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことで病気が治るわけ{n}ないじゃないですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005D30",
+   "addr": "0x005D30",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "おめぇからは不思議と、そんな気を{n}感じるんだがな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005D70",
+   "addr": "0x005D70",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005D84",
+   "addr": "0x005D84",
+   "op": 0,
+   "speaker_id": 117,
+   "speaker": "覇王丸",
+   "box": "dialogue",
+   "jp": "……まぁ、今夜は暗い話はナシだ！{n}とにかく酒だ、酒！とことん{n}歓迎してやるぞ、{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005DE8",
+   "addr": "0x005DE8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなに騒いだら命さんが寝れない{n}ですよ！もう……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005E70",
+   "addr": "0x005E70",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふら、ふら……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005E8C",
+   "addr": "0x005E8C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ううっ、お酒は弱いって言った{n}のに、散々飲まされてしまった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005EDC",
+   "addr": "0x005EDC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もう、とっぷり夜じゃないか。{n}今夜はどこで寝よう……{H}宿屋はいいけど、宿代の代わりに{n}薪を割るのも、いい加減に{n}疲れたしなぁ。……また野宿か{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005F78",
+   "addr": "0x005F78",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんにしても、もう故郷には帰れな{n}いんだ。あの家には、ぜったい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005FC8",
+   "addr": "0x005FC8",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "あれ？旦那……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@005FE4",
+   "addr": "0x005FE4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、俺のこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@006018",
+   "addr": "0x006018",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ！なんと美しい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@006040",
+   "addr": "0x006040",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "……こんな夜中に、何をふらふら{n}歩いてなさる。{n}迷子にでもなられたんですかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00609C",
+   "addr": "0x00609C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、俺は旅の途中で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0060D0",
+   "addr": "0x0060D0",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "なら、宿にお困りでしょう。{n}どうです。{n}あちきの店に寄っては{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00611C",
+   "addr": "0x00611C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？そんな、遊女を買うお金{n}なんか、俺にはとても！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00616C",
+   "addr": "0x00616C",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "遊女？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@006180",
+   "addr": "0x006180",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうでしょう。{n}あなたみたいなキレイな人……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0061C8",
+   "addr": "0x0061C8",
+   "op": 0,
+   "speaker_id": 28,
+   "speaker": "女",
+   "box": "dialogue",
+   "jp": "……ふふっ。うれしい言葉だけど、{n}あちきはただの芸妓。そこの蜜蜂屋{n}で芸を売ってる千夜です{H}肌は売っておりませぬ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@006248",
+   "addr": "0x006248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "芸妓さんですか。{n}それは失礼なことを{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@006288",
+   "addr": "0x006288",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "旦那……あちきを買いたいん{n}ですかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0062BC",
+   "addr": "0x0062BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ！？そ、そういうわけでは、{n}あわわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0062FC",
+   "addr": "0x0062FC",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ふふ、冗談よ。おもしろい人だねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00632C",
+   "addr": "0x00632C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くっ……。酔っ払ってるからって、{n}からかわないでくれ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00637C",
+   "addr": "0x00637C",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "お待ち。そんな足取りでどこに？{n}せめて、少し休んでいかれたらどう{n}ですか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0063D4",
+   "addr": "0x0063D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ええい、情けは無用！{n}これくらい平気だぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@006418",
+   "addr": "0x006418",
+   "op": 0,
+   "speaker_id": 109,
+   "speaker": "千夜",
+   "box": "dialogue",
+   "jp": "ああ、旦那……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@00644C",
+   "addr": "0x00644C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……うう、だんだん頭が痛くなって{n}きた。やっぱり、お言葉に甘えて{n}休んでいけばよかったかなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3OP_0701@0064B8",
+   "addr": "0x0064B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いやいや、この町は商売根性{n}たくましい町だからな。どこで{n}スキをつかれるかわからないぞ！{H}しっかりしなきゃ、{n}しっかりしなきゃ……{H}",
+   "en": ""
+  }
+ ]
+}

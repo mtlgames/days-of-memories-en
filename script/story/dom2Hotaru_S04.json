@@ -1,0 +1,332 @@
+{
+ "file": "Script/dom2Hotaru_S04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_S04@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる、{n}またこんなところで遊んで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ふふっ、ねぇお兄ちゃん。{n}ほたる、ジュースが飲みたいなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しかたないなぁ。{n}じゃあ、ほたるの分は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000108_0",
+   "addr": "0x000108",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ココア",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000108_1",
+   "addr": "0x000108",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ソーダ",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000134",
+   "addr": "0x000134",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "炭酸はダメだよな。{n}アイスココアでいいか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うんっ！ありがとう、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなにニコニコして、どうした？{n}おいしいのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0001F0",
+   "addr": "0x0001F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "私が炭酸苦手なの、お兄ちゃんが{n}ちゃーんと覚えてくれてたのが{n}嬉しいんだっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ。そんなの6年もいっしょに{n}いるんだからあたりまえだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "うん。だけどそれが嬉しいの。{n}エヘヘ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ソーダでいいよな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "えー？{n}ほたる、前から炭酸苦手なのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだよ、せっかく買ったのに{n}嫌な顔するなよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "お兄ちゃんが覚えてないのが{n}イヤなの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0003BC",
+   "addr": "0x0003BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（むずかしいなぁ。{n}この年頃の女の子って）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、お兄ちゃんもクレープ{n}食べない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クレープ？……いいな。{n}聞いたら食べたくなった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よし、じゃあ、{n}お兄様がおごってやるか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "わーい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えーっと、ほたるが好きなのは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000558_0",
+   "addr": "0x000558",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "アイスチョコバナナ",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000558_1",
+   "addr": "0x000558",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ブルーベリーチーズ",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "すごい、お兄ちゃん！{n}ほたるの好きなクレープ、{n}覚えてくれてたんだね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。前に家族で来たときも、{n}これ食べてたからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "エヘヘ。もぐもぐ……。{n}うん、おいしいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕も同じのにしよう。もぐもぐ……{n}。うん、おいしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ありがとう、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0006F4",
+   "addr": "0x0006F4",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぐもぐ……。うん、おいしいね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@000724",
+   "addr": "0x000724",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もぐもぐ……。うん、おいしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@00075C",
+   "addr": "0x00075C",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "……でもホントは、アイスチョコ{n}バナナが一番スキなんだ、私{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0007A4",
+   "addr": "0x0007A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうなのか。それならそう{n}言えばいいのに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_S04@0007DC",
+   "addr": "0x0007DC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "いいの。これもおいしいよ！{n}……もぐもぐ{H}",
+   "en": ""
+  }
+ ]
+}

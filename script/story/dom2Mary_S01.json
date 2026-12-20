@@ -1,0 +1,406 @@
+{
+ "file": "Script/dom2Mary_S01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_S01@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あれ、あの人……マリーさん？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうも、マリーさん。{n}今日はお仕事じゃないんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いいえ、今も仕事中よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000164",
+   "addr": "0x000164",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……お仕事中ですか？{n}なにやってるんです、{n}こんなところで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "悪いけど、余計な詮索をされるのは{n}好きじゃないの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません、つい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "じゃあ、私は行くわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "は、はい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000280",
+   "addr": "0x000280",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ＯＬってわけじゃ{n}なさそうだな）{H}（なにやってる人なんだろ……{n}って、詮索しちゃいけないん{n}だったな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君。どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日もお仕事ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ、そうよ。私の仕事には{n}休日なんてないから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すごいなぁ……大変そうだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そうかしら？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000480",
+   "addr": "0x000480",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "みんな、なにかしら大変なものを{n}抱えて生きていると思うから、{n}そんなに特別なことではないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなもんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あなたにはまだ、わからないかも{n}しれないわね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000548",
+   "addr": "0x000548",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕にとって大変なものといったら、{n}今はゼミの課題ですかね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0005A0",
+   "addr": "0x0005A0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……そう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あ、あれ、怒ってる？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0005E0",
+   "addr": "0x0005E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（え～っと、他に大変なものと{n}いえば……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "悪いけど、そろそろ行くわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000664",
+   "addr": "0x000664",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行っちゃった……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@00072C",
+   "addr": "0x00072C",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000744",
+   "addr": "0x000744",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あら、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうも、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000780",
+   "addr": "0x000780",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0007A8",
+   "addr": "0x0007A8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……仕事のこと聞かないのね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0007D0",
+   "addr": "0x0007D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お仕事のことを聞くと、{n}マリーさんを怒らせちゃうんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そうだったかしら{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "でも、首を突っ込むと危険な{n}ことはたしかだから、あまり私に{n}関わらないほうがいいわね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんな危険な仕事なんですか…{n}…大変ですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0008E4",
+   "addr": "0x0008E4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ハンパな同情ならいらないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@00090C",
+   "addr": "0x00090C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すみません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000934",
+   "addr": "0x000934",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "じゃあね、{P11}君。アントン、{n}行くわよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@000974",
+   "addr": "0x000974",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S01@0009A0",
+   "addr": "0x0009A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ハァ……{n}また怒らせちゃったよ……）{H}",
+   "en": ""
+  }
+ ]
+}

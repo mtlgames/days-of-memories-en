@@ -1,0 +1,234 @@
+{
+ "file": "Script/dom1Mai_L07_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Mai_L07_2@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "うわ～、きれいだねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（君のほうがきれいだよ……な～ん{n}て言ったら怒鳴られそうだな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ん、どうしたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、舞さんが持ってる包み、{n}何かなと思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "これ？じゃ～ん、おせち料理を{n}作ってきたんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000144",
+   "addr": "0x000144",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、すげえ。本格的なおせちだ。{n}でも……なんで花火におせち？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "細かいこといわない。まずは食べて{n}みてよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0001C8",
+   "addr": "0x0001C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それじゃ、いただきます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0001EC_0",
+   "addr": "0x0001EC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "う、うまい！",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0001EC_1",
+   "addr": "0x0001EC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "う、う～ん……",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000234",
+   "addr": "0x000234",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ほんとに？よかった。朝からがん{n}ばって作った甲斐があったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "朝から俺のためにこれを……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0002A4",
+   "addr": "0x0002A4",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "そ、そんなに大した手間じゃないの{n}よ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0002D8",
+   "addr": "0x0002D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや～ほんとにうまいです。{n}ありがとうございます{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000318",
+   "addr": "0x000318",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんですか、じーっと見て。{n}俺の顔になんかついてます？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "ううん、ほんとにおいしそうに食べ{n}るなぁと思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0003B0",
+   "addr": "0x0003B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だって、ほんとにうまいですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@0003DC",
+   "addr": "0x0003DC",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "フフ、ありがと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "あれ、おいしくなかった？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000444",
+   "addr": "0x000444",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いや、これはこれで、個性的で……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000474",
+   "addr": "0x000474",
+   "op": 0,
+   "speaker_id": 5,
+   "speaker": "舞",
+   "box": "dialogue",
+   "jp": "……ごめんね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Mai_L07_2@000490",
+   "addr": "0x000490",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんか気まずい空気が……）{H}",
+   "en": ""
+  }
+ ]
+}

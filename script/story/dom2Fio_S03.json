@@ -1,0 +1,354 @@
+{
+ "file": "Script/dom2Fio_S03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_S03@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ、夏祭りの準備か？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ヘヘヘ。{n}そうなんですけど……{n}ちょっとここに座ってください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん、このイスに？よいしょっと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカカッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いだだだっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ああっ、大丈夫ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いてて……なんだ？これ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000194",
+   "addr": "0x000194",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はぁ、夏祭りで疲れたご老人用にと{n}作ったマッサージチェアなんです{n}けど……失敗作みたいですね{H}ごめんなさい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00020C",
+   "addr": "0x00020C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それを僕で実験するなよ……{n}トホホ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0002A0",
+   "addr": "0x0002A0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "誰かとめてくださ～い！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0002C8",
+   "addr": "0x0002C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドッカーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わーっ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さん！大丈夫ですか！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000368",
+   "addr": "0x000368",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、今の物体はいったい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "ごめんなさい、わたしが作った{n}お掃除マシーンなんです{H}夏祭りが終わったら使おうと{n}思ってたんですけど、{n}とまらなくなってしまって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "{P22}さんが体を張って{n}とめてくれて助かりました{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000460",
+   "addr": "0x000460",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別に僕は体を張ったわけじゃ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "やっぱり、こんなわたしが物を{n}作るなんて、やめたほうが{n}いいんでしょうか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0004E4_0",
+   "addr": "0x0004E4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そうかも",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0004E4_1",
+   "addr": "0x0004E4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "そんなことない",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00051C",
+   "addr": "0x00051C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う～ん、人々のためには{n}そうかもしれないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000558",
+   "addr": "0x000558",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はううっ、世のため人のためを{n}心がけて研究してるのに……{n}わたし、ダメダメですぅ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（ちょっと残酷だけど、{n}でも危ないしなぁ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことないよ。{n}フィオは人々のために{n}発明してるんだろう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "そうですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000674",
+   "addr": "0x000674",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃあ、あきらめるなよ。{n}何度でも失敗したら{n}いいじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0006CC",
+   "addr": "0x0006CC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、ありがとうです！{n}フィオさん元気でました！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000774",
+   "addr": "0x000774",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？{n}今日はちょっとにぎやかだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0007B0",
+   "addr": "0x0007B0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい。夏祭りも直前ってことで、{n}工作部の先輩たちが加勢に{n}来てくれたんです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00080C",
+   "addr": "0x00080C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "工作部って4人なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00083C",
+   "addr": "0x00083C",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はい。部員は少ないけど、{n}みんなとっても熱心です！{n}毎日、研究に励んでます！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@000898",
+   "addr": "0x000898",
+   "op": 0,
+   "speaker_id": 79,
+   "speaker": "工作部先輩",
+   "box": "dialogue",
+   "jp": "おい、フィオ！{n}男と遊んでいるヒマがあったら{n}ソースを読め！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@0008F0",
+   "addr": "0x0008F0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "は、はいぃ。ごめんなさいっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_S03@00091C",
+   "addr": "0x00091C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "厳しい先輩だな。{n}準備、がんばってね{H}",
+   "en": ""
+  }
+ ]
+}

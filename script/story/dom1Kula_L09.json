@@ -1,0 +1,382 @@
+{
+ "file": "Script/dom1Kula_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、クーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000064",
+   "addr": "0x000064",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}。どうしたの？{n}うれしそう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日、俺の誕生日なんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "フーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フーンって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（俺の誕生日なんてどうでもいいの{n}かな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000120_0",
+   "addr": "0x000120",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "それでもクーラに祝ってもらう",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000120_1",
+   "addr": "0x000120",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "あきらめる",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だから、なんでもいいから祝ってほ{n}しいんだ、クーラに{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラのプレゼントが欲しいの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。クーラがくれるならなんでも{n}いいし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "そっかぁ。じゃ、ゲームで何か取っ{n}てあげるー。何がいーい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やった、サンキュ！えーっと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "オレ様を祝えーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "か、海堂！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ふざけんな！今日はオレ様の誕生{n}日だぞ！オマエは出てくンな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "げ、海堂と同じ誕生日……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000370",
+   "addr": "0x000370",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "テメェなんかに、クーラから{n}プレゼントをもらう資格{n}ねーんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなのおまえが決めること{n}じゃねーだろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "上等だぁ、勝負するかぁ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000420_0",
+   "addr": "0x000420",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ゲームで勝負する",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000420_1",
+   "addr": "0x000420",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ケンカで決める",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よーし、じゃあ対戦ゲームで決めよ{n}うぜ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "おぅ！勝った方が、クーラから{n}プレゼントな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "go fight!{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@00052C",
+   "addr": "0x00052C",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "オラオラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000544",
+   "addr": "0x000544",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "くっそー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000568",
+   "addr": "0x000568",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……バカみたい。クーラもう帰る{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "ええ！？そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "よーし、おまえと真剣にやりあうの{n}も久しぶりだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "あぁ、2年前みたいに、負けたりし{n}ねーからな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "モォ、ウルサイ！そんなコトするん{n}だったら、どっちにもプレゼント{n}なんてあげないもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0006C4",
+   "addr": "0x0006C4",
+   "op": 0,
+   "speaker_id": 18,
+   "speaker": "{P22}＆海堂",
+   "box": "dialogue",
+   "jp": "そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0006E0",
+   "addr": "0x0006E0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "じゃーね、バイバイ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（しまった……せっかくクーラに{n}祝ってもらうチャンスだったの{n}に！）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@000794",
+   "addr": "0x000794",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "じゃ、じゃあいいや。{n}またな、クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_L09@0007C8",
+   "addr": "0x0007C8",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "うん。バイバイ{H}",
+   "en": ""
+  }
+ ]
+}

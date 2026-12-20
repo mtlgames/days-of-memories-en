@@ -1,0 +1,236 @@
+{
+ "file": "Script/dom1DefScn_Morning.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1DefScn_Morning@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピピピピ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000094",
+   "addr": "0x000094",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぁ～あ。今日もいい天気だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "おはよう、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000118",
+   "addr": "0x000118",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おう。アテナは今日も元気だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もちろん！学校大好きだもの！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよう、香澄{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "おはようございます。{n}先輩、朝練にも出てください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0001FC",
+   "addr": "0x0001FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すまん。俺は朝には弱いんだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 8,
+   "speaker": "香澄",
+   "box": "dialogue",
+   "jp": "ううむ。軟弱な先輩にそこまで期待{n}するのは酷というものか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "聞こえてるぞ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "グンモーニン！気分はどう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "眠いです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "正直でヨロシイ！{n}眠気覚ましにローカに立っとく？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000348",
+   "addr": "0x000348",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "元気いっぱいです、ハイ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはよう、レオナ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……おはよう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "もうすぐ夏休みだな。レオナもどこ{n}かに出かけたりするのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": 4,
+   "speaker": "レオナ",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……えーと。そろそろ授業はじまる{n}時間か、じゃあな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@0004D0",
+   "addr": "0x0004D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぁ～あ。やっと授業が終わった。{n}今日はどうしようかな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@00053C",
+   "addr": "0x00053C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪ピピピピ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Morning@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぁ～あ。今日もいい天気だなぁ。{n}さて、どこに出かけようか……{H}",
+   "en": ""
+  }
+ ]
+}

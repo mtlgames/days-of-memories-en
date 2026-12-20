@@ -1,0 +1,274 @@
+{
+ "file": "Script/dom1Jenny_L06_2.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Jenny_L06_2@000024",
+   "addr": "0x000024",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "もうはじまる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000058",
+   "addr": "0x000058",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うん。もう打ち上がるはず……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "あ、キタ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ヒューー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドーーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "わぁー。ジャパニーズハナビって、{n}すごくキレイねぇ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "そーよん。ニホンに来てよかったわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00017C",
+   "addr": "0x00017C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そういえば……ジェニー先生は{n}どうして日本で教育実習を？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ヒ・ミ・ツよーん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0001E4",
+   "addr": "0x0001E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ……。でも、日本は好きなんで{n}すね。浴衣、似合ってますよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "サンキュウ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今日のジェニー先生は、なんだか{n}しおらしいや。浴衣のせいかな。{n}いろっぽい……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0002AC_0",
+   "addr": "0x0002AC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いつもとぜんぜん違いますね",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0002AC_1",
+   "addr": "0x0002AC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "だまっていっしょに見る",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0002FC",
+   "addr": "0x0002FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いつもとぜんぜん違いますね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "いつものアタシって、どーゆーの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000354",
+   "addr": "0x000354",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "人騒がせでうるさい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ナァニ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いえ、なんでもないです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "ステキね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだかドキドキするな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 9,
+   "speaker": "ジェニー",
+   "box": "dialogue",
+   "jp": "……大空にむかってうちあげる{n}大砲って、タマラナイわよネ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Jenny_L06_2@00049C",
+   "addr": "0x00049C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？今、怖いこと言ったよ{n}うな……）{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "file": "Script/dom1Kula_ending1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_ending1@000054",
+   "addr": "0x000054",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すっかり遅くなっちまったな。{n}いそごう。ママにバレちまうぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どーした？クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0000D4",
+   "addr": "0x0000D4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}バイクのメンキョ持ってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "バイク？いきなりなんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000128",
+   "addr": "0x000128",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "持ってる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000140",
+   "addr": "0x000140",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あるけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00015C",
+   "addr": "0x00015C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "じゃ、明日またクーラの家の前まで{n}来て！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "なんだよ。何があるんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}にきてほしいの！{n}{P22}じゃないとダメ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000224",
+   "addr": "0x000224",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "ヒデェ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "イイ……？明日、来てくれる？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、よくわかんないけど行くよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0002AC",
+   "addr": "0x0002AC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ヤクソクねっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドドドドド……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "キャー！{n}風がキモチイイー、{P22}！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しっかりつかまってろよ、クーラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0003A4",
+   "addr": "0x0003A4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ウンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも……どうしたんだ？{n}急にドライブなんて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラ、{P22}がイイ！{n}{P22}のコト大スキ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えぇ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キキキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000468",
+   "addr": "0x000468",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、危ねぇ。……大スキって、{n}どーゆー……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0004A0",
+   "addr": "0x0004A0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラのこと大事にしてくれて、{n}クーラのこと守ってくれる{n}{P22}が大スキ{H}お兄ちゃんみたい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あぁ、お兄ちゃんみたいね……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000534",
+   "addr": "0x000534",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "でも……お兄ちゃんよりあったかい{n}背中……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅうっ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000588",
+   "addr": "0x000588",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "イテテ、そんなに強くすると{n}痛いよ、クーラ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}は？{P22}はクーラのこと{n}スキ？スキだからいつも{n}守ってくれたの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000614",
+   "addr": "0x000614",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00062C",
+   "addr": "0x00062C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ネェ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000640",
+   "addr": "0x000640",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……そうだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00065C",
+   "addr": "0x00065C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラのことがスキだから、あんな{n}にボロボロになっても闘ってくれた{n}んだよね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0006B8",
+   "addr": "0x0006B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラ、すごくうれしかった……。{n}ゴメンね？クーラのせいでイタイ{n}ことして。なぐられたりして……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "クーラのせいじゃないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000764",
+   "addr": "0x000764",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "エ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000778",
+   "addr": "0x000778",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "自分のためにしたんだよ。{n}ちゃんと、クーラを守れる男に{n}なりたかったから{H}あの兄貴よりも、頼られる存{n}在になりたかったから……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000804",
+   "addr": "0x000804",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00081C",
+   "addr": "0x00081C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅうぅっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000834",
+   "addr": "0x000834",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたい！クーラ、痛いって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00085C",
+   "addr": "0x00085C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "クーラも{P22}が大スキだよ！{n}お兄ちゃんよりスキ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@00089C",
+   "addr": "0x00089C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キキキィ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0008B4",
+   "addr": "0x0008B4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ！お兄ちゃんより！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0008DC",
+   "addr": "0x0008DC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "……う～ん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0008F4",
+   "addr": "0x0008F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "がくっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000908",
+   "addr": "0x000908",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "でも、{P22}のそばにいたい！{n}ずっと、{P22}といっしょに{n}いたいって思うよ、{H}クーラ！イイ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000970",
+   "addr": "0x000970",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……しかたねぇなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000990",
+   "addr": "0x000990",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ナニよそれー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@0009AC",
+   "addr": "0x0009AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……はぁ。はたして俺は兄代わり{n}なのか、それ以上の存在なんだ{n}か……{H}まぁ、いいか。いつか、クーラの中{n}で誰よりも大きな存在になってやる{n}……ぜったい）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000A54",
+   "addr": "0x000A54",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "飛ばすぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000A6C",
+   "addr": "0x000A6C",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "ウンッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000A84",
+   "addr": "0x000A84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドドドドド……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000B18",
+   "addr": "0x000B18",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "全エンディングコンプリート{n}しやがったな！{H}さすがはオレ様のライバルだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_ending1@000B7C",
+   "addr": "0x000B7C",
+   "op": 0,
+   "speaker_id": 29,
+   "speaker": "みんな",
+   "box": "dialogue",
+   "jp": "おめでとー！{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "file": "Script/dom2Hotaru_M01.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Hotaru_M01@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、お兄ちゃん！{n}お兄ちゃんもいっしょに行こう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000088",
+   "addr": "0x000088",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほたる！{n}いきなり現れて何言ってんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あのね、NESTSってトコで{n}Jポップのイベントがあるんだって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000108",
+   "addr": "0x000108",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "キサラちゃんに誘われたんだけど、{n}お兄ちゃんも行こう？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@00014C",
+   "addr": "0x00014C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うーん、行ってもいいけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000184",
+   "addr": "0x000184",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "決まり！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うわ、若い女の子ばっかり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、キサラちゃん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "やっと来たね、ほたる。おや、{n}{P22}クンもいっしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ。クラブなんかに、ほたる{n}ひとりで行かせられないからな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "過保護だなぁ、{P22}クンは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、ほら、始まるよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "キャー！カッコイー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0003CC",
+   "addr": "0x0003CC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "え？これって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0003EC",
+   "addr": "0x0003EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おいおい、歌謡曲じゃないのかよ！{n}八神先輩じゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ん？ほたるが怖がって、なかなか{n}八神先生のライブに来ないから、{H}ちょっとビックリさせようと{n}思ったんだけど？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0004B8",
+   "addr": "0x0004B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "強引すぎるぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、草薙先輩が現れなきゃ{n}いいけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "ああっ！八神先生が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "泣けッ！叫べッ！そして……{n}死ねぇぇぇッ、京ォォォォォ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドターン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0005E4",
+   "addr": "0x0005E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バキーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@0005FC",
+   "addr": "0x0005FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わーっ！{n}ベース弾かないで叩きつけてるよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Hotaru_M01@000634",
+   "addr": "0x000634",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これのどこがライブだよ！{n}来るんじゃなかった……{H}",
+   "en": ""
+  }
+ ]
+}

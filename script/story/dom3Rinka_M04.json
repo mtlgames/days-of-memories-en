@@ -1,0 +1,214 @@
+{
+ "file": "Script/dom3Rinka_M04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_M04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なあ、凛花{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの……前に強くなりたいって{n}言ってたけど、強くなって{n}どうするつもりなんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0000F4_0",
+   "addr": "0x0000F4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "守ってもらうのじゃ駄目なのか？",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0000F4_1",
+   "addr": "0x0000F4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "まさか、侍をみんな斬るつもり？",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "誰か強い人間に守ってもらうのじゃ{n}駄目なのか？女の子なんだし{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0001A8",
+   "addr": "0x0001A8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……それじゃ、ダメだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0001CC",
+   "addr": "0x0001CC",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "そんなんじゃ、あたしは生きて{n}いけない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……でも、人はひとりでは生きて{n}いけないんじゃないか？{H}助け合うためなら、{n}守ってもらうことがあって{n}いいんじゃないかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000288",
+   "addr": "0x000288",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺なら凛花のこと……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "え？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ご、ごめん。なんでもないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "なんだ？変だぞ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……う～ん、俺は何を言おうと{n}したんだ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "まさか誰よりも強くなって、{n}侍をみんな斬ろうと思って{n}いるんじゃ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……それができるならね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000400",
+   "addr": "0x000400",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "本当に！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@000424",
+   "addr": "0x000424",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……なんてね。そんなことできる{n}わけないじゃないか、バカ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@00046C",
+   "addr": "0x00046C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんだぁ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M04@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……で、結局どうするつもり{n}なんだろう？）{H}",
+   "en": ""
+  }
+ ]
+}

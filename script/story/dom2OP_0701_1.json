@@ -1,0 +1,2337 @@
+{
+ "file": "Script/dom2OP_0701_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2OP_0701_1@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{r}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000070_0",
+   "addr": "0x000070",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ゲームスタート",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000070_1",
+   "addr": "0x000070",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "背景テスト",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000070_2",
+   "addr": "0x000070",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "背景テスト(暗転)",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000070_3",
+   "addr": "0x000070",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "キャラテスト",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000070_4",
+   "addr": "0x000070",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "サウンドモード",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0000C8",
+   "addr": "0x0000C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{r}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0001A4_0",
+   "addr": "0x0001A4",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "次",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0001A4_1",
+   "addr": "0x0001A4",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "前",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0001A4_2",
+   "addr": "0x0001A4",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "BGテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000280_0",
+   "addr": "0x000280",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "次",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000280_1",
+   "addr": "0x000280",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "前",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000280_2",
+   "addr": "0x000280",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "BGテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000344_0",
+   "addr": "0x000344",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "雫",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000344_1",
+   "addr": "0x000344",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ほたる",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000344_2",
+   "addr": "0x000344",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "キサラ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000344_3",
+   "addr": "0x000344",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "フィオ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000344_4",
+   "addr": "0x000344",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0003B8",
+   "addr": "0x0003B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0003E0",
+   "addr": "0x0003E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00045C",
+   "addr": "0x00045C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_制服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_制服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_制服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0004D4",
+   "addr": "0x0004D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_制服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000500",
+   "addr": "0x000500",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_制服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_オロチ_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000554",
+   "addr": "0x000554",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_オロチ_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000580",
+   "addr": "0x000580",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_オロチ_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0005AC",
+   "addr": "0x0005AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_オロチ_静怒{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0005D8",
+   "addr": "0x0005D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫_オロチ_激怒{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000628",
+   "addr": "0x000628",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_制服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000654",
+   "addr": "0x000654",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_制服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000680",
+   "addr": "0x000680",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_制服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_制服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0006DC",
+   "addr": "0x0006DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_制服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000708",
+   "addr": "0x000708",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000734",
+   "addr": "0x000734",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000760",
+   "addr": "0x000760",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00078C",
+   "addr": "0x00078C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0007E8",
+   "addr": "0x0007E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_パジャマ_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_パジャマ_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000848",
+   "addr": "0x000848",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_パジャマ_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_パジャマ_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0008AC",
+   "addr": "0x0008AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたる_パジャマ_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_制服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00092C",
+   "addr": "0x00092C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_制服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000958",
+   "addr": "0x000958",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_制服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000984",
+   "addr": "0x000984",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_制服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0009B4",
+   "addr": "0x0009B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_制服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0009E0",
+   "addr": "0x0009E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000A0C",
+   "addr": "0x000A0C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000A38",
+   "addr": "0x000A38",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000A64",
+   "addr": "0x000A64",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000A94",
+   "addr": "0x000A94",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラ_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000AE4",
+   "addr": "0x000AE4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_工作服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000B14",
+   "addr": "0x000B14",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_工作服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000B44",
+   "addr": "0x000B44",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_工作服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000B74",
+   "addr": "0x000B74",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_工作服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000BA4",
+   "addr": "0x000BA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_工作服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000BD4",
+   "addr": "0x000BD4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000C00",
+   "addr": "0x000C00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000C2C",
+   "addr": "0x000C2C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000C58",
+   "addr": "0x000C58",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000C88",
+   "addr": "0x000C88",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオ_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000CC0_0",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ちづる",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000CC0_1",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "マリー",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000CC0_2",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "マチュア",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000CC0_3",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "アテナ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000CC0_4",
+   "addr": "0x000CC0",
+   "op": 1,
+   "choice_idx": 4,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000D10",
+   "addr": "0x000D10",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_巫女服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000D40",
+   "addr": "0x000D40",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_巫女服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000D70",
+   "addr": "0x000D70",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_巫女服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000DA0",
+   "addr": "0x000DA0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_巫女服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000DD0",
+   "addr": "0x000DD0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_巫女服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000E00",
+   "addr": "0x000E00",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000E2C",
+   "addr": "0x000E2C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000E58",
+   "addr": "0x000E58",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000E84",
+   "addr": "0x000E84",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000EB4",
+   "addr": "0x000EB4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづる_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000F04",
+   "addr": "0x000F04",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_仕事着_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000F34",
+   "addr": "0x000F34",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_仕事着_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000F64",
+   "addr": "0x000F64",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_仕事着_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000F94",
+   "addr": "0x000F94",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_仕事着_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000FC4",
+   "addr": "0x000FC4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_仕事着_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@000FF4",
+   "addr": "0x000FF4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001020",
+   "addr": "0x001020",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00104C",
+   "addr": "0x00104C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001078",
+   "addr": "0x001078",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0010A8",
+   "addr": "0x0010A8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリー_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0010F8",
+   "addr": "0x0010F8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_秘書服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001128",
+   "addr": "0x001128",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_秘書服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001158",
+   "addr": "0x001158",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_秘書服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001188",
+   "addr": "0x001188",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_秘書服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0011BC",
+   "addr": "0x0011BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_秘書服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0011EC",
+   "addr": "0x0011EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00121C",
+   "addr": "0x00121C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00124C",
+   "addr": "0x00124C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00127C",
+   "addr": "0x00127C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0012AC",
+   "addr": "0x0012AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュア_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001300",
+   "addr": "0x001300",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00132C",
+   "addr": "0x00132C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_私服_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001358",
+   "addr": "0x001358",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001384",
+   "addr": "0x001384",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_私服_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0013B4",
+   "addr": "0x0013B4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_私服_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0013E0",
+   "addr": "0x0013E0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_浴衣_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00140C",
+   "addr": "0x00140C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_浴衣_笑い{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001438",
+   "addr": "0x001438",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_浴衣_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001464",
+   "addr": "0x001464",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_浴衣_悲しみ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001494",
+   "addr": "0x001494",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナ_浴衣_照れ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0014CC_0",
+   "addr": "0x0014CC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "サブキャラ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0014CC_1",
+   "addr": "0x0014CC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0014CC_2",
+   "addr": "0x0014CC",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "キャラテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00151C",
+   "addr": "0x00151C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "京_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001540",
+   "addr": "0x001540",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "京_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001564",
+   "addr": "0x001564",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "庵_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001588",
+   "addr": "0x001588",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "庵_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0015AC",
+   "addr": "0x0015AC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "庵_普通_メガネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0015D8",
+   "addr": "0x0015D8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "庵_怒り_メガネ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001604",
+   "addr": "0x001604",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイス_秘書服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001634",
+   "addr": "0x001634",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイス_秘書服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001664",
+   "addr": "0x001664",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイス_私服_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001690",
+   "addr": "0x001690",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイス_私服_怒り{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0016BC",
+   "addr": "0x0016BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "クリス{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0016DC",
+   "addr": "0x0016DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゲーニッツ_普通{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001708",
+   "addr": "0x001708",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゲーニッツ_グラサン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001738",
+   "addr": "0x001738",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "社{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001754",
+   "addr": "0x001754",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シェルミー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001778",
+   "addr": "0x001778",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルガール{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00179C",
+   "addr": "0x00179C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キング{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0017BC",
+   "addr": "0x0017BC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ケンスウ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001840",
+   "addr": "0x001840",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{r}{n}タイトル：",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001868",
+   "addr": "0x001868",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "オープニング",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001898",
+   "addr": "0x001898",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メインテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0018C8",
+   "addr": "0x0018C8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "対決",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0018F0",
+   "addr": "0x0018F0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ムーディ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00191C",
+   "addr": "0x00191C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "悲しみ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001948",
+   "addr": "0x001948",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "恐怖",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001970",
+   "addr": "0x001970",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0019A0",
+   "addr": "0x0019A0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほたるのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0019D4",
+   "addr": "0x0019D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キサラのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001A08",
+   "addr": "0x001A08",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フィオのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001A3C",
+   "addr": "0x001A3C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちづるのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001A70",
+   "addr": "0x001A70",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリーのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001AA4",
+   "addr": "0x001AA4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マチュアのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001AD8",
+   "addr": "0x001AD8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アテナのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001B0C",
+   "addr": "0x001B0C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雫(リプライズ)",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001B28",
+   "addr": "0x001B28",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {n}¥D",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001B48_0",
+   "addr": "0x001B48",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "オープニング",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001B48_1",
+   "addr": "0x001B48",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "メインテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001B48_2",
+   "addr": "0x001B48",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "対決",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001B48_3",
+   "addr": "0x001B48",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001C44_0",
+   "addr": "0x001C44",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ムーディ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001C44_1",
+   "addr": "0x001C44",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "悲しみ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001C44_2",
+   "addr": "0x001C44",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "恐怖",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001C44_3",
+   "addr": "0x001C44",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001D34_0",
+   "addr": "0x001D34",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "雫のテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001D34_1",
+   "addr": "0x001D34",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ほたるのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001D34_2",
+   "addr": "0x001D34",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "キサラのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001D34_3",
+   "addr": "0x001D34",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001E38_0",
+   "addr": "0x001E38",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "フィオのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001E38_1",
+   "addr": "0x001E38",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "ちづるのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001E38_2",
+   "addr": "0x001E38",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "マリーのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001E38_3",
+   "addr": "0x001E38",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001F40_0",
+   "addr": "0x001F40",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "マチュアのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001F40_1",
+   "addr": "0x001F40",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "アテナのテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001F40_2",
+   "addr": "0x001F40",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "オロチ編メインテーマ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@001F40_3",
+   "addr": "0x001F40",
+   "op": 1,
+   "choice_idx": 3,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002050_0",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "停止",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002050_1",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "サウンドテスト終了",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002050_2",
+   "addr": "0x002050",
+   "op": 1,
+   "choice_idx": 2,
+   "box": "choice",
+   "jp": "次のページ",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002114",
+   "addr": "0x002114",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プロローグからはじめますか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002140_0",
+   "addr": "0x002140",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "プロローグからはじめる",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002140_1",
+   "addr": "0x002140",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "７月３日からはじめる",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0021EC",
+   "addr": "0x0021EC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002204",
+   "addr": "0x002204",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………えーーん、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002224",
+   "addr": "0x002224",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ん？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002240",
+   "addr": "0x002240",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……えーん、えーん、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002264",
+   "addr": "0x002264",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……誰かが泣いてる……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00228C",
+   "addr": "0x00228C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……えーん、えーん、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0022B0",
+   "addr": "0x0022B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（泣かないで、{n}僕が助けるから……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0022E4",
+   "addr": "0x0022E4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……えーん、えーん、{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002308",
+   "addr": "0x002308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（待ってて、すぐに行くから）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002334",
+   "addr": "0x002334",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（今度こそ、助ける）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002358",
+   "addr": "0x002358",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（もう手を離したりなんかしない）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002388",
+   "addr": "0x002388",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（僕が……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0023A4",
+   "addr": "0x0023A4",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……ちゃん。{W}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0023C0",
+   "addr": "0x0023C0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……お兄ちゃん。{W}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0023E0",
+   "addr": "0x0023E0",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "起きて、お兄ちゃん！{W}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002404",
+   "addr": "0x002404",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "も～、イトカツ、いくよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002450",
+   "addr": "0x002450",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドサッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002464",
+   "addr": "0x002464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あ、あれ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@00248C",
+   "addr": "0x00248C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガブッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0024A4",
+   "addr": "0x0024A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0024D8",
+   "addr": "0x0024D8",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "おはよう、お兄ちゃん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0024FC",
+   "addr": "0x0024FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってぇ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002514",
+   "addr": "0x002514",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おはようじゃないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002538",
+   "addr": "0x002538",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "テンはけっこう歯が鋭いんだぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002570",
+   "addr": "0x002570",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "何度起こしても起きないお兄ちゃん{n}が悪いんだよ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0025B0",
+   "addr": "0x0025B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "起こしてもって……もうそんな{n}時間！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0025F0",
+   "addr": "0x0025F0",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "教育実習、明日まででしょ？{n}最後の最後に遅刻なんかしちゃ{n}ダメだよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002644",
+   "addr": "0x002644",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかってるよ。{n}ほたるじゃないんだからさ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002688",
+   "addr": "0x002688",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "もぉ！子供あつかいしてー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0026B0",
+   "addr": "0x0026B0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ごめん、ごめん。ホラ、早く学校に{n}行かないといけないんだろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002708",
+   "addr": "0x002708",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "あ、そうだった。行くよイトカツ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002738",
+   "addr": "0x002738",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002750",
+   "addr": "0x002750",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "そういえばお兄ちゃん、{n}ケータイ鳴ってたよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002788",
+   "addr": "0x002788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、僕の？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0027AC",
+   "addr": "0x0027AC",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "どうせ女の子からじゃないの？{n}もぉ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0027EC",
+   "addr": "0x0027EC",
+   "op": 0,
+   "speaker_id": 62,
+   "speaker": "イトカツ",
+   "box": "dialogue",
+   "jp": "キュゥ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002804",
+   "addr": "0x002804",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いたた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002828",
+   "addr": "0x002828",
+   "op": 0,
+   "speaker_id": 56,
+   "speaker": "ほたる",
+   "box": "dialogue",
+   "jp": "それじゃ、行ってきまーす！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002868",
+   "addr": "0x002868",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002880",
+   "addr": "0x002880",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ったく、朝から騒がしい……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0028A8",
+   "addr": "0x0028A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さてと、僕もそろそろ起きないと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002904",
+   "addr": "0x002904",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪キーンコーンカーンコーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002938",
+   "addr": "0x002938",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……よし。ラスト2日だ、{n}今日も頑張るぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002970",
+   "addr": "0x002970",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、何か忘れてる気が……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002998",
+   "addr": "0x002998",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "なーにシケた顔してんだよ、真吾！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0029D4",
+   "addr": "0x0029D4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バシーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@0029F8",
+   "addr": "0x0029F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いってー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002A10",
+   "addr": "0x002A10",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……もぉ、僕は{P22}ですよ、{n}草薙先輩！{P11}{P22}です！{H}真吾さんって大学の後輩だった{n}人でしょ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002A80",
+   "addr": "0x002A80",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "そうだったな。わりぃ、わりぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002AAC",
+   "addr": "0x002AAC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それに、後ろから頭を叩いて現れる{n}のもやめてください{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002AF0",
+   "addr": "0x002AF0",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "男が細かいこと気にすんなって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002B1C",
+   "addr": "0x002B1C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "それより……おまえ、いいモン持っ{n}てんじゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002B5C",
+   "addr": "0x002B5C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いいモンって、この焼きそばパンで{n}すか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002B94",
+   "addr": "0x002B94",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "そうそう。わりーな、わざわざ俺の{n}ために{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002BCC",
+   "addr": "0x002BCC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？何言ってるんですか、これは{n}僕の朝ごはんで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002C0C",
+   "addr": "0x002C0C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ヒョイッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002C24",
+   "addr": "0x002C24",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ！焼きそばパンが！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002C48",
+   "addr": "0x002C48",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "ヘッ、ボディが甘いぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002C78",
+   "addr": "0x002C78",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002C98",
+   "addr": "0x002C98",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ひどい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0701_1@002CB0",
+   "addr": "0x002CB0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大学にいた頃とぜんぜん変わってな{n}いよ、草薙先輩……{H}",
+   "en": ""
+  }
+ ]
+}

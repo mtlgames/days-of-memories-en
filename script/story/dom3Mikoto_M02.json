@@ -1,0 +1,254 @@
+{
+ "file": "Script/dom3Mikoto_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Mikoto_M02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "命さん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "やめて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0000B4",
+   "addr": "0x0000B4",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "早う、ワラワを受け入れよ。{n}さすればソナタの望む物すべて{n}手に入ろうぞ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000114",
+   "addr": "0x000114",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……いや……たすけて……{n}だれ、か……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "しっかりして、命さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@00016C",
+   "addr": "0x00016C",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……はぁ……はぁ。{n}……{P11}様……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうです。{P22}です{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0001C0",
+   "addr": "0x0001C0",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……もう、ダメです。{n}闇の……力が、日増しに{n}大きくなって……、{H}もう、わたくしの……力では、{n}……制御できない……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんな……しっかりしてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000274",
+   "addr": "0x000274",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "このままでは、{n}心が壊れてしまいそう……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0002AC_0",
+   "addr": "0x0002AC",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "死なないで！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0002AC_1",
+   "addr": "0x0002AC",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "俺がついてる！",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0002E8",
+   "addr": "0x0002E8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "死なないでください！命さん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "でも、わたくしが死ねば……{n}この苦しみも終わる。{n}……悪の心もいっしょに死ぬ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000374",
+   "addr": "0x000374",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "駄目ですよ、そんな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000398",
+   "addr": "0x000398",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "では、このままでわたくしは{n}どうすれば……ああ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……ううっ、何か方法があれば！{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺がついてます！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000438",
+   "addr": "0x000438",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……{P11}様が？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000454",
+   "addr": "0x000454",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だからいっしょに頑張って、{n}いっしょに悪の心を倒そう！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……いっしょに？わたくしと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0004C4",
+   "addr": "0x0004C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 113,
+   "speaker": "命",
+   "box": "dialogue",
+   "jp": "……そんなことを言われたら……{n}わたくし、希望を持って{n}しまいます……。{P11}様……！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Mikoto_M02@00054C",
+   "addr": "0x00054C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺が、命さんを救ってみせます！{H}",
+   "en": ""
+  }
+ ]
+}

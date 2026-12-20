@@ -1,0 +1,364 @@
+{
+ "file": "Script/dom3Saya_L10.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Saya_L10@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "{P22}ちゃ～ん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、サヤさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわっ、酒臭い）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どうしたんですか、{n}そんなに酔っ払って……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ナ～ニよ、{n}酔っ払ったら悪いってゆ～の？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@00012C",
+   "addr": "0x00012C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いや……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "{P22}ちゃんも、{n}一緒に呑みましょうヨッ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@00018C_0",
+   "addr": "0x00018C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "いいですよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@00018C_1",
+   "addr": "0x00018C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "飲み過ぎですよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（このままほっとけないよな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0001F4",
+   "addr": "0x0001F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わかりました。少しだけですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "さっすが、{P22}ちゃん。{n}サァ、行くワヨォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000264",
+   "addr": "0x000264",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ずるずるずる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000298",
+   "addr": "0x000298",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トクトクトク……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ハイ、{P22}ちゃん。ド・",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0002F4",
+   "addr": "0x0002F4",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ウ・",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ゾ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000324",
+   "addr": "0x000324",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、すいません{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000360",
+   "addr": "0x000360",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラァン、イイ飲みっぷり！{n}さっすが{P22}ちゃん、イイ男ネ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はぁ……。それにしてもサヤさんが{n}お酒を飲むなんて珍しいですね。{n}何かあったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "んモウ、タマにはいいじゃないッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000450",
+   "addr": "0x000450",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ワタシだって、呑みたい時も{n}あるノ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……この表情。{n}やはり何かあったのかな？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0004CC",
+   "addr": "0x0004CC",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ホラ、{P22}ちゃんも呑んで呑んで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "俺、あんまりお酒は……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アラ、心配いらないワヨ。ここには{n}お布団だってあるんだから、帰れ{n}なくなってもダイジョーブ☆{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000594",
+   "addr": "0x000594",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "えっ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0005B8",
+   "addr": "0x0005B8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "凛花には、今夜は帰らないかもって{n}言ってきたし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そ、そんな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000618",
+   "addr": "0x000618",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "ウ～ン、{n}なんだか暑くなって来ちゃったワ。{n}……脱いじゃおうカシラン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@00066C",
+   "addr": "0x00066C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000698",
+   "addr": "0x000698",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ダメですよ、サヤさん。{n}飲み過ぎです。家に帰りましょう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "モゥ！ノリの悪いコね。{n}いいわヨ、ひとりさみしく{n}呑むからッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フラフラァ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Saya_L10@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ああ、サヤさん、待って！{n}……ったく、何があってあんなに{n}酔いつぶれてるんだぁ？{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "file": "Script/dom2OP_0702_4.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2OP_0702_4@000030",
+   "addr": "0x000030",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ、なんとかたどり着いたけど、{n}すごい人だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、{P22}クン、みーつけた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0000AC",
+   "addr": "0x0000AC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "キサラ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "ちゃんとヤクソク守ったんだね、{n}エライ、エライ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "頭をナデるな！{n}や、約束を守るなんて、当然だろ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "おおー。頼もしいお言葉だね！{n}アッ、八神先生出てくるよっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャー！キャー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0001E8",
+   "addr": "0x0001E8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キャーーー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000204",
+   "addr": "0x000204",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "す、すごい人気だな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "へっ、たいしたことねーぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あっ、草薙先輩！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "生徒達が騒いでるから来てみたら{n}……カッコだけじゃねーか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0002C4",
+   "addr": "0x0002C4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "何だとぉ、貴様ッ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000308",
+   "addr": "0x000308",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "き、聞こえちゃってるし……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000330",
+   "addr": "0x000330",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "京！！俺のライブをけなしに{n}来たのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": 63,
+   "speaker": "京",
+   "box": "dialogue",
+   "jp": "何言ってんだよ、{n}ちゃんと観に来てやってんだろ？{n}早く演奏してくれよ、庵サマッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0003C0",
+   "addr": "0x0003C0",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "よかろう！奏でるのは貴様の{n}悲鳴だ、京ォォォォォ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000428",
+   "addr": "0x000428",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ガシャーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドシャーン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わーっ！クラブが潰れる！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "この人達、大学の頃と{n}ぜんぜん変わってないよー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "イイぞぉ、どっちもヤっちゃえー！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000508",
+   "addr": "0x000508",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おまえ、何ノンキに観戦してん{n}だよ！出るぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000550",
+   "addr": "0x000550",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "も～、せっかく面白くなってきたの{n}にぃ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@00059C",
+   "addr": "0x00059C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バターン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0005B4",
+   "addr": "0x0005B4",
+   "op": 0,
+   "speaker_id": 65,
+   "speaker": "庵",
+   "box": "dialogue",
+   "jp": "このままでは終わらんぞォォォ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000604",
+   "addr": "0x000604",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……はぁ、なんだったんだ、{n}まったく{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000650",
+   "addr": "0x000650",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ～あ、八神先生のライブ、{n}今日も中止かぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000688",
+   "addr": "0x000688",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "また出入り禁止になっちゃうんじゃ{n}ないかな～、NESTS{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0006D0",
+   "addr": "0x0006D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなによく問題を起こしてる{n}のか？八神先輩{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000710",
+   "addr": "0x000710",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "『赤毛の男』って呼ばれて、{n}ここら辺じゃ危険物扱いらしいよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000758",
+   "addr": "0x000758",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "危険物……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "PLLLL……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0007BC",
+   "addr": "0x0007BC",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あ、ゴメンッ！{n}友達からメール来ちゃった。{n}じゃあ{P22}クン、またね～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000810",
+   "addr": "0x000810",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おい、これで終わりかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000838",
+   "addr": "0x000838",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "今日は{P22}クンがヤクソク{n}守ってくれて安心したナッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000878",
+   "addr": "0x000878",
+   "op": 0,
+   "speaker_id": 57,
+   "speaker": "キサラ",
+   "box": "dialogue",
+   "jp": "あの『約束』も、もうすぐだネ！{n}じゃ～ね～！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0008CC",
+   "addr": "0x0008CC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタッ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@0008EC",
+   "addr": "0x0008EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2OP_0702_4@000900",
+   "addr": "0x000900",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……あの『約束』って、{n}なんだ……？{H}",
+   "en": ""
+  }
+ ]
+}

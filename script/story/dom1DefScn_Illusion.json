@@ -1,0 +1,56 @@
+{
+ "file": "Script/dom1DefScn_Illusion.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1DefScn_Illusion@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "♪カランコロンカラ～ン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Illusion@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドアを開けると、キングさんがこち{n}らを見てバツの悪い顔をした{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Illusion@0000B8",
+   "addr": "0x0000B8",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "満席だ。ううむ、残念{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Illusion@0000DC",
+   "addr": "0x0000DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "また来ま～す……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1DefScn_Illusion@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 7,
+   "speaker": "キング",
+   "box": "dialogue",
+   "jp": "すまない、{P11}くん{H}",
+   "en": ""
+  }
+ ]
+}

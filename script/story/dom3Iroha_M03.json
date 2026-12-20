@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom3Iroha_M03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_M03@000060",
+   "addr": "0x000060",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "あ、旦那様！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@00007C",
+   "addr": "0x00007C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ、どこかに出かけるのかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "な、なんでもありません！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0000D0",
+   "addr": "0x0000D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ん？{n}今、後ろに隠したものはなんだい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "な、なんでもありませんったら！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ボトッ、コロコロ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000154",
+   "addr": "0x000154",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "これは……反物？なんと色鮮やかな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000190",
+   "addr": "0x000190",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "……私が織ったものです。{n}町へ売りに行くところだった{n}ので……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはが織ったのかい？そうか、{n}あの音は機織りの音だったんだ。{n}いやぁ、見事だなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ほ、本当ですか？うれしいですっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000274_0",
+   "addr": "0x000274",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "がんばって売ってこいよ",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000274_1",
+   "addr": "0x000274",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "でも、どうして織物を？",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "すごいじゃないか、驚いたよ。{n}がんばって売ってきな！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "はい、がんばります！{n}では、行ってまいります！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000364",
+   "addr": "0x000364",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@000378",
+   "addr": "0x000378",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはにあんな才能があった{n}なんて、人は見かけによらないなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0003D0",
+   "addr": "0x0003D0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "でも、どうしていきなり織物なんか{n}はじめたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@00041C",
+   "addr": "0x00041C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "えっ！？それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@00043C",
+   "addr": "0x00043C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……まさか、{n}俺の食事代を稼ぐために{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@00047C",
+   "addr": "0x00047C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "じゃ、じゃあいってきます、{n}旦那様！留守をお願いしますね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0004DC",
+   "addr": "0x0004DC",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タタッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_M03@0004F0",
+   "addr": "0x0004F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いろはのやつ……{H}",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "file": "Script/dom1Athena_S03.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Athena_S03@0000A8",
+   "addr": "0x0000A8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "さて、昼メシでも食うか。もぐもぐ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0000F0",
+   "addr": "0x0000F0",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "みーつけた！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@00010C",
+   "addr": "0x00010C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ。どうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000130",
+   "addr": "0x000130",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あのね{P22}、オバケしない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ぶっ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000178",
+   "addr": "0x000178",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "きゃあ！きたない！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000198",
+   "addr": "0x000198",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだそりゃ！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ホラ、10日にきもだめしをするで{n}しょう？そのオバケ役の子を{n}探してるんだって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なるほど……。でも絶対しねーよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000250",
+   "addr": "0x000250",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "誰かと見る約束してるの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "別にそうじゃねぇけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@00029C",
+   "addr": "0x00029C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ふーん、ほんとかなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0002C0",
+   "addr": "0x0002C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ、その流し目は{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0002E4",
+   "addr": "0x0002E4",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "わかった。じゃあ、お昼のジャマ{n}してごめんね！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんなんだ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000390",
+   "addr": "0x000390",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "今日はライブやってないな……ん？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0003D8",
+   "addr": "0x0003D8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あ、{P22}{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アテナ、どうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "ちょっと見学。いつかOROCHiで{n}ライブできたらなぁって思って{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アイドルがライブハウスで？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@00048C",
+   "addr": "0x00048C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "うん。ライブハウスって、より{n}みんなと近づいて歌えるでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ほんと、歌うのが好きだなー、{n}アテナは{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000518",
+   "addr": "0x000518",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "もちろん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@000530",
+   "addr": "0x000530",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ちっちゃいときは俺の方が歌うま{n}かったのにな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@00056C",
+   "addr": "0x00056C",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "あたしの家族と{P22}の家族で、{n}よくカラオケ行ってたもんね。{n}……フフフ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0005C0",
+   "addr": "0x0005C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、なんだよその笑い方。バカにし{n}ただろー{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Athena_S03@0005F8",
+   "addr": "0x0005F8",
+   "op": 0,
+   "speaker_id": 3,
+   "speaker": "アテナ",
+   "box": "dialogue",
+   "jp": "そんなことないよーっ！{H}",
+   "en": ""
+  }
+ ]
+}

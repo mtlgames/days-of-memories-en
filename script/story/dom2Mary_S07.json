@@ -1,0 +1,396 @@
+{
+ "file": "Script/dom2Mary_S07.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_S07@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@00005C",
+   "addr": "0x00005C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え……あ、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000080",
+   "addr": "0x000080",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "探したわ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0000A0",
+   "addr": "0x0000A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕を……ですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ。{n}あなたに聞きたいことがあるの{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0000F4",
+   "addr": "0x0000F4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@00011C",
+   "addr": "0x00011C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……最近、あなたの周りで{n}おかしなことはない？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000158",
+   "addr": "0x000158",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "おかしなこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000174",
+   "addr": "0x000174",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう……例えば、大学内でとか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0001A0",
+   "addr": "0x0001A0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大学……は、{n}今夏休みで全然行ってないから、{n}ちょっとわからないですね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そう。それならいいの。{n}ごめんなさい、{n}おかしなことを聞いて{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@00024C",
+   "addr": "0x00024C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なにかあったんですか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お仕事に関係することで、{n}また危険なことに{n}巻き込まれてたり……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "問題ないわ。{n}ありがとう、心配してくれて。{n}それじゃ、私は失礼するわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000338",
+   "addr": "0x000338",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（なんだったんだろう……{n}気になるな）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0003E4",
+   "addr": "0x0003E4",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0003FC",
+   "addr": "0x0003FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "やあ、アントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000418",
+   "addr": "0x000418",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "Ｈｉ、{P11}君{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000434",
+   "addr": "0x000434",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "こんにちは、マリーさん{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000458",
+   "addr": "0x000458",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あの、こないだの話ですけど……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "？　なんのこと？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0004A4",
+   "addr": "0x0004A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "僕の周りでなにかおかしなことが{n}ないかって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0004E8",
+   "addr": "0x0004E8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "！　なにかあったの？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@00050C",
+   "addr": "0x00050C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "い、いえ、そういうわけじゃない{n}ですけど、ずっと気になってて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@00055C",
+   "addr": "0x00055C",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "……ＯＫ、少しだけ、{n}今言える範囲のことを{n}教えてあげるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "私が今調べているのは、清嶺大学よ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0005D4",
+   "addr": "0x0005D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "うちの学校！？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0005F0",
+   "addr": "0x0005F0",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "ええ。学校を揺るがす事態に{n}発展しかねないことが、{n}行われようとしてるわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000648",
+   "addr": "0x000648",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、なんですか、それって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000670",
+   "addr": "0x000670",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "それは言えない。{n}まだ確証はないし、あなたが首を{n}突っ込むことじゃないわ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0006C8",
+   "addr": "0x0006C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0006E8",
+   "addr": "0x0006E8",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "あなたは、{n}今までどおり生活していればいい。{n}なにも聞かず、言わず、考えず{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000740",
+   "addr": "0x000740",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "そうすれば、平和に生きられる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@00076C",
+   "addr": "0x00076C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "で、でも……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000788",
+   "addr": "0x000788",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そんなこと聞いて、{n}今さら知らんふりなんて{n}できないよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@0007D4",
+   "addr": "0x0007D4",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "いいわね、口外しないで。{n}それから、首も突っ込まないで{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000818",
+   "addr": "0x000818",
+   "op": 0,
+   "speaker_id": 60,
+   "speaker": "マリー",
+   "box": "dialogue",
+   "jp": "行くわよ、アントン{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000844",
+   "addr": "0x000844",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_S07@000870",
+   "addr": "0x000870",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  }
+ ]
+}

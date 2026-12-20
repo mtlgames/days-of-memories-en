@@ -1,0 +1,244 @@
+{
+ "file": "Script/dom2Fio_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Fio_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドカーン！",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@00006C",
+   "addr": "0x00006C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ドンガラガッシャーン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000090",
+   "addr": "0x000090",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いきなり、なんだぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0000CC",
+   "addr": "0x0000CC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はわわ、フィオさんの最新作がぁぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "フィオ、何やってんだ？{n}何かが大破したみたいだけど{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ、{P22}さん！その、わたし、{n}風の噂で今日が{P22}さんの{n}誕生日だって知って……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "風の噂？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0001BC",
+   "addr": "0x0001BC",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "それで、こっそりプレゼントを{n}制作してたんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0001F8",
+   "addr": "0x0001F8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "でも、届ける前に粉みじんになって{n}しまいました……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000238",
+   "addr": "0x000238",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "いったい何を作ってくれてたんだい{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "万能戦車メタルスラッグ、{n}バースデーＶｅｒ．です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "戦車かよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "あ……迷惑でしたか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000304_0",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "そんなことない",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000304_1",
+   "addr": "0x000304",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "とても迷惑だ",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000340",
+   "addr": "0x000340",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、そんなことないよ！{n}フィオが一生懸命作ってくれたのに{n}、嬉しくないわけないじゃないか！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0003B4",
+   "addr": "0x0003B4",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "わぁ！そう言ってもらえると、{n}フィオさん嬉しいです！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0003F8",
+   "addr": "0x0003F8",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "壊れちゃったけど、{n}作った甲斐がありました！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "せめて、この壊れた部品だけでも{n}もらってくれますか？{n}形見として……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "……ありがとう。大事にするよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@0004D8",
+   "addr": "0x0004D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "とっても迷惑だよ！{n}なんで戦車なんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000510",
+   "addr": "0x000510",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "はううっ。{n}でもでも、戦車はすごいんですよ？{n}とっても強いんですよ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@000564",
+   "addr": "0x000564",
+   "op": 0,
+   "speaker_id": 58,
+   "speaker": "フィオ",
+   "box": "dialogue",
+   "jp": "がんばって作ったのに……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Fio_L09@00058C",
+   "addr": "0x00058C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（う～ん、フィオの価値観って{n}かなりずれてるな……。{n}軍人の家系だからかな？）{H}",
+   "en": ""
+  }
+ ]
+}

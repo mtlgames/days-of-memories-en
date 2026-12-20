@@ -1,0 +1,334 @@
+{
+ "file": "Script/dom2Mary_L04.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom2Mary_L04@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（すっかり遅くなっちゃったな。{n}またほたるに怒られるよ）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000084",
+   "addr": "0x000084",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（急いで帰ろう）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0000A4",
+   "addr": "0x0000A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "バウ！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　あれ、アントンじゃないか{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000104",
+   "addr": "0x000104",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え、おい、ちょっと……{n}ズボンを引っ張るなって！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000150",
+   "addr": "0x000150",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000180_0",
+   "addr": "0x000180",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "ついて行く",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000180_1",
+   "addr": "0x000180",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "エサをあげる",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0001B8",
+   "addr": "0x0001B8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "わ、わかったよアントン、{n}ついて行くから引っ張るなって{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000208",
+   "addr": "0x000208",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@00021C",
+   "addr": "0x00021C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000244",
+   "addr": "0x000244",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000268",
+   "addr": "0x000268",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "！　……マリーさん！！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@00028C",
+   "addr": "0x00028C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（き、傷だらけじゃないか。{n}気を失ってるみたいだし……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0002D4",
+   "addr": "0x0002D4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アントン、一体なにがあったんだ！{n}？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000314",
+   "addr": "0x000314",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワンワン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@00032C",
+   "addr": "0x00032C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、ああ、そうだね。{n}今はそんなことを言ってる{n}場合じゃなかった{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@00037C",
+   "addr": "0x00037C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "病院に連れて行かなくちゃ……{n}よいしょっと！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（待てよ、ほんとに病院に連れてっ{n}ていいのかな……。なにか複雑な{n}事情がありそうだし……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@00042C",
+   "addr": "0x00042C",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワゥ～{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000440",
+   "addr": "0x000440",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "だいじょうぶだよ、アントン。{n}見たところ、それほど深刻な傷は{n}なさそうだ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000498",
+   "addr": "0x000498",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（よし、今晩はうちに泊まって{n}もらって、明日一緒に病院に行こう{n}）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000524",
+   "addr": "0x000524",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000538",
+   "addr": "0x000538",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "…………{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000574",
+   "addr": "0x000574",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たしか昼飯のパンが残ってたな……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0005A4",
+   "addr": "0x0005A4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゴソゴソ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@0005BC",
+   "addr": "0x0005BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "はい、これお食べ。{n}僕、ちょっと急いでるんだ。{n}また今度な！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000608",
+   "addr": "0x000608",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000624",
+   "addr": "0x000624",
+   "op": 0,
+   "speaker_id": 68,
+   "speaker": "アントン",
+   "box": "dialogue",
+   "jp": "ワォ～ン！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@00063C",
+   "addr": "0x00063C",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "タッタッタ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom2Mary_L04@000658",
+   "addr": "0x000658",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（アントンのやつ、{n}なんか必死だったな……）{H}",
+   "en": ""
+  }
+ ]
+}

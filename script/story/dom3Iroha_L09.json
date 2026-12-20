@@ -1,0 +1,324 @@
+{
+ "file": "Script/dom3Iroha_L09.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Iroha_L09@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "困ります、やめてください！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 26,
+   "speaker": "男",
+   "box": "dialogue",
+   "jp": "黙れ！どういう関係か白状しろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@00009C",
+   "addr": "0x00009C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "なんだ？騒々しい{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0000E0",
+   "addr": "0x0000E0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "ああっ、旦那様ぁっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000100",
+   "addr": "0x000100",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "またおまえか。{n}こりずによくナンパするなぁ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000138",
+   "addr": "0x000138",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "うるせぇ！テメェら、聞いたら夫婦{n}でもなんでもねぇっていうじゃねー{n}か。どういう関係なんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0001A4",
+   "addr": "0x0001A4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "どういうって……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0001C4",
+   "addr": "0x0001C4",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ヨソもんがそろって変なコト考えや{n}がって。この町に何かしたら、{n}ただじゃおかねぇぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000228",
+   "addr": "0x000228",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そんなことしないよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000248",
+   "addr": "0x000248",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "ウソつけ！じゃあ、なんでこんな{n}とこにふたりで住んでんだよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000294",
+   "addr": "0x000294",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そ、それは……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0002B0_0",
+   "addr": "0x0002B0",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "たまたまだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0002B0_1",
+   "addr": "0x0002B0",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "愛し合ってるからだ",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0002EC",
+   "addr": "0x0002EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、たまたまだ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@00030C",
+   "addr": "0x00030C",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "たまたまだァ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000328",
+   "addr": "0x000328",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "たまたま会って、俺がやっかいに{n}なっているだけだ……それ以外の{n}なんでもないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000388",
+   "addr": "0x000388",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……あやしい、あやしいぜオマエ{n}ら。いつかぜったい正体をあばいて{n}やるからな、覚えてろ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000408",
+   "addr": "0x000408",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……大丈夫でしょうか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "う、うん。なんとかなるよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000484",
+   "addr": "0x000484",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あ、愛し合ってるからだぁ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0004AC",
+   "addr": "0x0004AC",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "なんだとォ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0004E0",
+   "addr": "0x0004E0",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0004F8",
+   "addr": "0x0004F8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "た、たしかに俺たちは夫婦じゃない{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000528",
+   "addr": "0x000528",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "けど、愛し合う者同士がいっしょに{n}暮らしてどこが悪い！とやかく言{n}われる筋合いはないぞ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000590",
+   "addr": "0x000590",
+   "op": 0,
+   "speaker_id": 116,
+   "speaker": "狂エ門",
+   "box": "dialogue",
+   "jp": "……ケッ、好きにしろい！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0005C4",
+   "addr": "0x0005C4",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バタンッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0005DC",
+   "addr": "0x0005DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ふぅ、やっと帰ったな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@00060C",
+   "addr": "0x00060C",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "旦那様……。そんな風に{n}思ってくれていたなんて、{n}いろはは感激です……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@000660",
+   "addr": "0x000660",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？いや、今のは追い返すために{n}言っただけで……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0006AC",
+   "addr": "0x0006AC",
+   "op": 0,
+   "speaker_id": 115,
+   "speaker": "いろは",
+   "box": "dialogue",
+   "jp": "私、旦那様に一生ついていきたいで{n}す……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Iroha_L09@0006E4",
+   "addr": "0x0006E4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（うわ、参ったな……）{H}",
+   "en": ""
+  }
+ ]
+}

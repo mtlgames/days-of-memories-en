@@ -1,0 +1,224 @@
+{
+ "file": "Script/dom3Rinka_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Rinka_M02@00003C",
+   "addr": "0x00003C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "あれ？こんな遅くに寺子屋に{n}明かりがついてるぞ。{n}誰かいるのかな？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@00008C",
+   "addr": "0x00008C",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "……いつでもワタシがいるでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 30,
+   "speaker": "？",
+   "box": "dialogue",
+   "jp": "う、うん……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@0000D8",
+   "addr": "0x0000D8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "女の人の話し声がする……。{n}何か相談事をしているみたいだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000120_0",
+   "addr": "0x000120",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "のぞく",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000120_1",
+   "addr": "0x000120",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "のぞかない",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000168",
+   "addr": "0x000168",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（サヤさんと凛花！？）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "それじゃあ、{n}生きていくのが楽しくないワ。{n}もっとラクにならないと{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000200",
+   "addr": "0x000200",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "楽しく生きるなんてあたしには……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000230",
+   "addr": "0x000230",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "今の生き方じゃつらいでしょ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@00025C",
+   "addr": "0x00025C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000270",
+   "addr": "0x000270",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "フワッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000290",
+   "addr": "0x000290",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "アナタはひとりじゃないわ。{n}いつでもアナタを大切に{n}思う人がいる{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@0002E0",
+   "addr": "0x0002E0",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "サヤ……？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@0002F8",
+   "addr": "0x0002F8",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "早くそれに気づいて……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@00031C",
+   "addr": "0x00031C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（サヤさんが凛花を……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": -1,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぎゅぅ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@00035C",
+   "addr": "0x00035C",
+   "op": 0,
+   "speaker_id": 112,
+   "speaker": "サヤ",
+   "box": "dialogue",
+   "jp": "つらい時には甘えていいのよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@00039C",
+   "addr": "0x00039C",
+   "op": 0,
+   "speaker_id": 111,
+   "speaker": "凛花",
+   "box": "dialogue",
+   "jp": "サ、サヤ……く、くるしいよ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@0003C8",
+   "addr": "0x0003C8",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（凛花、サヤさんの前では{n}おとなしいんだな……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000420",
+   "addr": "0x000420",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "きっとこんな夜中にするぐらい{n}だから、人に聞かれたくないこと{n}なんだろう{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Rinka_M02@000478",
+   "addr": "0x000478",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "行こう……{H}",
+   "en": ""
+  }
+ ]
+}

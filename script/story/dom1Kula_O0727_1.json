@@ -1,0 +1,214 @@
+{
+ "file": "Script/dom1Kula_O0727_1.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom1Kula_O0727_1@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "おまえらはクーラの何だ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000070",
+   "addr": "0x000070",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "え？その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@00008C_0",
+   "addr": "0x00008C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "友達です",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@00008C_1",
+   "addr": "0x00008C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "知り合いです",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0000C0",
+   "addr": "0x0000C0",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "友達です！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0000E4",
+   "addr": "0x0000E4",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "トモダチ？トモダチってなに？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000110",
+   "addr": "0x000110",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ガクッ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000124",
+   "addr": "0x000124",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "ハッ。たいした仲だな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000148",
+   "addr": "0x000148",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（……俺はクーラにとってただの{n}知り合い止まりってことかよ……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0001B0",
+   "addr": "0x0001B0",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "ただの知り合いが何しに来たんだよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0001EC",
+   "addr": "0x0001EC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは、その……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000218",
+   "addr": "0x000218",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}なんか知らないっ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@00023C",
+   "addr": "0x00023C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（そんな……。こんなとこまで来て{n}るのに……）{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000278",
+   "addr": "0x000278",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "アンタ、クーラをこんなトコに置い{n}て平気なのかよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0002B8",
+   "addr": "0x0002B8",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "あぁ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0002CC",
+   "addr": "0x0002CC",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "アンタが家を出るのは勝手だけど{n}よ、クーラまでこんな汚いトコに{n}置いておく必要ねーだろ！{H}帰してやれよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000344",
+   "addr": "0x000344",
+   "op": 0,
+   "speaker_id": 37,
+   "speaker": "兄",
+   "box": "dialogue",
+   "jp": "んなのクーラの勝手だろ。クーラが{n}帰りたかったらいつでも帰ってかま{n}わねぇぜ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0003AC",
+   "addr": "0x0003AC",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "イヤ！クーラはお兄ちゃんのそば{n}ならどこでもいーもん！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@0003F0",
+   "addr": "0x0003F0",
+   "op": 0,
+   "speaker_id": 10,
+   "speaker": "海堂",
+   "box": "dialogue",
+   "jp": "クーラ……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@000414",
+   "addr": "0x000414",
+   "op": 0,
+   "speaker_id": 11,
+   "speaker": "クーラ",
+   "box": "dialogue",
+   "jp": "{P22}と狂也が帰りなよ！{n}クーラ帰らないよ！{H}",
+   "en": ""
+  },
+  {
+   "id": "dom1Kula_O0727_1@00044C",
+   "addr": "0x00044C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "（あぁ、なんて言ったらいーんだ{n}よ！）{H}",
+   "en": ""
+  }
+ ]
+}

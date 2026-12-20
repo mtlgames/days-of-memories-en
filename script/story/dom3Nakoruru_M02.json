@@ -1,0 +1,204 @@
+{
+ "file": "Script/dom3Nakoruru_M02.mes",
+ "format": "scenario",
+ "entries": [
+  {
+   "id": "dom3Nakoruru_M02@000048",
+   "addr": "0x000048",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "ナコルル。今日はどうしたんだ？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000074",
+   "addr": "0x000074",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "町で病にかかった人がいると聞いて{n}、お祓いに来ていたんです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@0000BC",
+   "addr": "0x0000BC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "お祓い？{n}そんなことまでできるのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@0000FC",
+   "addr": "0x0000FC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "はい。{n}こう見えても、カムイコタンの{n}巫女ですから{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@00013C_0",
+   "addr": "0x00013C",
+   "op": 1,
+   "choice_idx": 0,
+   "box": "choice",
+   "jp": "カムイコタン？",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@00013C_1",
+   "addr": "0x00013C",
+   "op": 1,
+   "choice_idx": 1,
+   "box": "choice",
+   "jp": "巫女？",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000170",
+   "addr": "0x000170",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "カムイコタン？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@00018C",
+   "addr": "0x00018C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ええ、わたしの故郷、アイヌモシリ{n}にあるとても美しい村のことです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@0001DC",
+   "addr": "0x0001DC",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "アイヌ！？{n}それって、北の果ての大地じゃ{n}ないのか？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000220",
+   "addr": "0x000220",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "よく知っていますね。{n}厳しい自然に囲まれていますが、{n}とてもいいところですよ{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@00027C",
+   "addr": "0x00027C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "そうか……{n}一度行ってみたいものだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@0002BC",
+   "addr": "0x0002BC",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "本当ですか？{n}そう言っていただけると、{n}うれしいです……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000310",
+   "addr": "0x000310",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "いつかすべてが終わったら、{n}ご案内しますね？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@00034C",
+   "addr": "0x00034C",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "それは楽しみだな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000384",
+   "addr": "0x000384",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "巫女？ナコルルがかい？{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@0003A8",
+   "addr": "0x0003A8",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "はい、そうです{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@0003C4",
+   "addr": "0x0003C4",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "大自然の声が聞こえるのも、{n}巫女だからか……{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@00040C",
+   "addr": "0x00040C",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "巫女だから聞こえるのか、{n}聞こえるから巫女なのかは……{n}わかりませんけどね{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000464",
+   "addr": "0x000464",
+   "op": 0,
+   "speaker_id": 2,
+   "speaker": "{P22}",
+   "box": "dialogue",
+   "jp": "な、何かややこしいな{H}",
+   "en": ""
+  },
+  {
+   "id": "dom3Nakoruru_M02@000494",
+   "addr": "0x000494",
+   "op": 0,
+   "speaker_id": 107,
+   "speaker": "ナコルル",
+   "box": "dialogue",
+   "jp": "ふふ、{P22}さんは正直な人ですね{H}",
+   "en": ""
+  }
+ ]
+}
