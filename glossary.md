@@ -176,6 +176,8 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - 用心棒 -> bouncer; 芸妓 -> geisha; 両 -> ryo; お見合い -> marriage meeting; 姉様 (Rimururu) -> Big Sister.
 - DoM3 end tags (identical in every ending): Chiyo `Good work!{n}Hope you had a little fun?` / `...Ah!{n}Oops!`; ドロンッ `*Poof!*`; Shino こんぷりーと `Con-gra-tu-la-tions on the full{n}com-plete!...`; せーのっ `Ready, set...`; みんな `Thank you for finding us!`.
 - 兄様 (Rimururu) -> `{P22}-niisama` / Niisama; {P22}殿 -> `{P22}-dono`; おじ様 (Mikoto) -> Uncle (Uncle Haohmaru, Uncle Gaira); おじい様 -> Grandfather; 覇王丸の兄貴 (Gaira) -> Big Bro Haohmaru.
+- Mai's treasure-hunt riddles are ALL CAPS and fixed (see b064/b065 in script/story dom1Mai/dom1MEZ): serpent riddle `A HOUSE OF FRENZY BEARING THE SERPENT'S NAME`.
+- 住職 -> Head Priest; 妖滅師 -> demon exorcist; 武士道とは死ぬことと見つけたり -> "The Way of the Samurai is found in death!".
 - Places take no honorific in English even if the JP adds さん (Fio's "NeoGeo World-san" -> "NeoGeo World"). Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
 - でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
 - Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).
