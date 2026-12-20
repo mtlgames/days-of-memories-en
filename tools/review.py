@@ -21,6 +21,10 @@ SPEC = "antigravity:gemini-4-neon-high"
 def review(batch, spec):
     pairs = ROOT / f"work/review/{batch}.txt"
     report = ROOT / f"work/review/{batch}.report.md"
+    r = subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "check", batch], cwd=ROOT,
+                       capture_output=True, text=True, encoding="utf-8")
+    if r.returncode or not (ROOT / f"work/tl/{batch}.out.tsv").exists():
+        return f"{batch}: skipped: no passing translator output yet"
     r = subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "pairs", batch, "--out", str(pairs)],
                        cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     if r.returncode:

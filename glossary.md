@@ -153,7 +153,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 | 舞の実家 | Mai's Family Home | | map place | |
 | 水着売り場 | Swimwear Shop | | map place | |
 | 寺子屋橋 | School Bridge | | DoM3 map place | |
-| むさざび屋 | Musasabiya | | DoM3 | |
+| むささび屋 | Musasabiya | | DoM3 | Musasabi-ya |
 | ねおじ山 | Mt. Neoji | | DoM3 | |
 | 剣術道場 | Sword Dojo | | DoM3 | |
 | 江坂歌舞伎座 | Esaka Kabukiza | | DoM3 | |
@@ -168,6 +168,14 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - Money: 円 -> yen ("100 yen").
 - ジェニー先生 -> Jenet-sensei (honorifics kept, D1; never "Ms. Jenet"). 先生 alone as address -> Sensei. Same for every 〜先生: {P11}先生 -> {P11}-sensei, 八神先生 -> Yagami-sensei, ゲーニッツ先生 -> Goenitz-sensei (never Mr./Ms./Professor).
 - サリー / エリザベス -> Sally / Elizabeth (Illusion twins); グリフォンマスク -> Griffon Mask; 鳳凰脚 -> Phoenix Flattener; 日本一の赤豹 -> Japan's Number One Red Panther; マリー・ライアン -> Mary Ryan; 磯子 -> Isoko; チーちゃん -> Chi-chan.
+- Kaido's オレ様 -> "the great me" / "yours truly" (kept as his boast). Kasumi's はい -> "Yes." (formal register, not "Okay."). 砕波 -> Saiha; 丹田 -> tanden; 気 -> ki.
+- 委員長 -> Class President (no abbreviation, D4). 学長 -> the President (university). 秘書ズ -> the Secretary Duo. イトカツ is a ferret (glossary), even where the JP says テン.
+- オロチの遺産 -> Orochi's Legacy; 封印の間 -> the Sealed Chamber; 御三家 -> the Three Clans. 払う者 / 封ずる者 / 護る者 -> the Banisher / the Sealer / the Guardian (never "Purifier"). 草薙の鍵 / 八咫のカギ -> the Kusanagi key / the Yata key.
+- dom2Orochi_X01 riddle: treasures as "Kusanagi Blade, Yasakani Gem, Yata Mirror" in both the prophecy and the choices (choice width). Possessed/Orochi katakana voices -> ALL CAPS.
+- "Mooo" is Hotaru's alone (style reference); other girls' もう/モー -> "Geez" / "Ugh". 学長 is male ("Mr. President" when addressed).
+- 用心棒 -> bouncer; 芸妓 -> geisha; 両 -> ryo; お見合い -> marriage meeting; 姉様 (Rimururu) -> Big Sister.
+- DoM3 end tags (identical in every ending): Chiyo `Good work!{n}Hope you had a little fun?` / `...Ah!{n}Oops!`; ドロンッ `*Poof!*`; Shino こんぷりーと `Con-gra-tu-la-tions on the full{n}com-plete!...`; せーのっ `Ready, set...`; みんな `Thank you for finding us!`.
+- 兄様 (Rimururu) -> `{P22}-niisama` / Niisama; {P22}殿 -> `{P22}-dono`; おじ様 (Mikoto) -> Uncle (Uncle Haohmaru, Uncle Gaira); おじい様 -> Grandfather; 覇王丸の兄貴 (Gaira) -> Big Bro Haohmaru.
 - Places take no honorific in English even if the JP adds さん (Fio's "NeoGeo World-san" -> "NeoGeo World"). Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
 - でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
 - Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).
