@@ -196,6 +196,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - Hotaru refers to herself as "Hotaru" (third person), even on her rare 私 lines (style-reference), never "I" (object "me/my" is fine). Itokatsu is "he". Phone: プルルル -> `*Brrring*`, ピッ -> `*Beep*`. A `♪`-only line keeps empty English (the JP passes through). Fio calls herself "Fio-san" where the JP has フィオさん.
 - Dropped g's (rampagin') are Chiyo's alone in DoM3; Shino speaks plainly. Yuga's register is archaic (thou/thee/hath). Mina uses no contractions.
 - Dropped g's: Chiyo only; Haohmaru, Kyoemon, thugs and everyone else write full -ing. チュッ -> `*Smooch*`. 蜜蜂の舞 -> Mitsubachi Dance. Saya フフ -> `Hehe`, フフフッ -> `Hehehe~`. Shiki uses natural contractions, stiff only when Yuga controls her or for emphasis. A wrong speaker tag in the original JP (dom1King_L06@000560) stays as the game has it.
+- いってらっしゃい/いってきます (send-off) -> "Have a good day." / "See you later." An unrelated old man's おじいさん -> Gramps. Mina's プイッ -> `*Turns away*`.
 - Rinka's 父さん/母さん -> Father/Mother. センセー -> Sensei. Mary's フゥ -> `*Sigh*`. 暗証番号 -> password.
 - Mamahaha's ピー -> `*Screech*`. Chample is "he" (strangers and foes may say "it"). Phone ring always `*Brrring*`.
 - Shiki: 人形 -> doll, 操り人形 -> puppet, 交わる -> consort with. Nakoruru おしおき -> `be punished`. Mamahaha is "she".
