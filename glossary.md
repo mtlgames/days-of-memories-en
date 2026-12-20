@@ -192,3 +192,10 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - {P22}お兄ちゃん (Hotaru) -> `{P22}-oniichan`; bare お兄ちゃん -> Onii-chan. ペッピーノ -> Peppino; ユキ -> Yuki (Kyo's girlfriend).
 - マスター as a bar owner -> bartender; お土産 -> souvenir.
 - A glossary name in the JP does not force the name into English when a pronoun or "you" reads naturally: the check only needs the name somewhere in the line; prefer rephrasing over adding a stiff form of address.
+- Laughs: Mature フフ/ウフフ/フフフ -> `Heh` / `Heh heh` / `Heh heh heh`; Saya ウフッ/フフッ -> `Hehe`; Chizuru ふふ -> `Hee-hee`; Ufufu stays Shermie's only.
+- Hotaru refers to herself as "Hotaru" (third person), never "I"; Fio calls herself "Fio-san" where the JP has フィオさん.
+- Dropped g's (rampagin') are Chiyo's alone in DoM3; Shino speaks plainly. Yuga's register is archaic (thou/thee/hath). Mina uses no contractions.
+- Shiki: 人形 -> doll, 操り人形 -> puppet, 交わる -> consort with. Nakoruru おしおき -> `be punished`. Mamahaha is "she".
+- 旦那様 (Iroha) -> Master. Bare 武士道 -> the way of the warrior; the Hagakure chant -> Way of the Samurai. Kyoemon's オレ様 -> the great Kyoemon.
+- トホホ -> `Boo-hoo`; ガーン -> `*Shock!*`; タッ -> `*Tap*` (footstep) or `*Dash*` (running off); 高飛車 -> high-and-mighty.
+- Lone sound-effect pieces that show in one box with the previous piece start with a space (` *Wham!!*{H}`).

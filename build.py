@@ -41,7 +41,7 @@ JP_PUNCT_RE = re.compile(r"[、。，．・：？！「」『』（）〜…！-
 DEFAULT_PLAYER_NAMES = {
     "playername@000": "Murakami",
     "playername@001": "Daichi",
-    "playername@002": "Amaki",
+    "playername@002": "Amagi",
     "playername@003": "Yu",
     "playername@004": "Murakami",
     "playername@005": "Dainosuke",
