@@ -166,7 +166,9 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - Kula: 兄 -> "big bro"/"big brother" in her lines, "her/your brother" from others; ママ -> "Mama" (Kula), "her/your mom" (others).
 - `{P}` is the player's surname (same as `{P11}`).
 - Money: 円 -> yen ("100 yen").
-- ジェニー先生 -> Jenet-sensei (honorifics kept, D1; never "Ms. Jenet"). 先生 alone as address -> Sensei. Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
+- ジェニー先生 -> Jenet-sensei (honorifics kept, D1; never "Ms. Jenet"). 先生 alone as address -> Sensei. Same for every 〜先生: {P11}先生 -> {P11}-sensei, 八神先生 -> Yagami-sensei, ゲーニッツ先生 -> Goenitz-sensei (never Mr./Ms./Professor).
+- サリー / エリザベス -> Sally / Elizabeth (Illusion twins); グリフォンマスク -> Griffon Mask; 鳳凰脚 -> Phoenix Flattener; 日本一の赤豹 -> Japan's Number One Red Panther; マリー・ライアン -> Mary Ryan; 磯子 -> Isoko; チーちゃん -> Chi-chan.
+- Places take no honorific in English even if the JP adds さん (Fio's "NeoGeo World-san" -> "NeoGeo World"). Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
 - でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
 - Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).
 - Chimes: ♪キーンコーンカーンコーン -> `*Ding-dong-dang-dong*`; sound effects in `*...*`.
