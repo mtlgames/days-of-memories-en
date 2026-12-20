@@ -1,0 +1,15 @@
+# Measured text-box limits for Days of Memories (NDS) VWF engine (Phase 5 width gate).
+# Columns: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# All English groups use proportional VWF pixels (wrap=px); exact pixel & page budgets are enforced by tools/batches.py.
+dialogue	px	204	docs/screenshots/boxes/dialogue.png	3 lines/page; 204 px lines 1-2 (208 px engine box, 4 px margin), 186 px line 3 (clears bottom-right quill); backlog also 26 tiles
+choice	px	204	docs/screenshots/boxes/choice.png	1 line; 26-tile (208 px) yellow highlight bar (OV3 patched to 0x1A tiles)
+speaker_name	px	112	docs/screenshots/boxes/speaker_name.png	1 line; pink nameplate inner width 114 px (115 px hits right border)
+player_name	px	48	docs/screenshots/boxes/player_name.png	1 line, 1..9 ASCII bytes (0xFF-terminated in 10-byte RAM/save slot); 6-tile (48 px) Name Entry buffer
+name_grid	px	8	docs/screenshots/boxes/name_grid.png	1 glyph per 16x16 grid cell (strindex@000 = English VWF alphanumerics; 001..046 kept JP)
+chara_profile	px	116	docs/screenshots/boxes/chara_profile.png	6 lines; x=136..255 (120 px hard cap before BG tilemap wraps to x=0!)
+ending_title	px	188	docs/screenshots/boxes/ending_title.png	1 line, max 32 chars (OV3 max_chars=0x20); yellow highlight bar 192 px
+sound_title	px	200	docs/screenshots/boxes/sound_title.png	1 line, max 32 chars (OV3 max_chars=0x20); yellow highlight bar 208 px
+credits	px	116	docs/screenshots/boxes/credits.png	max 9 lines; OV2 side-column staff roll 15 tiles (120 px) beside CG
+prompt_dialog	px	224	docs/screenshots/boxes/prompt_dialog.png	max 3 lines above Yes/No buttons; 32x12 pink dialog (nameinput, extraopen, saveload@012..018)
+prompt_mapmove	px	196	docs/screenshots/boxes/prompt_mapmove.png	1 line, max 32 chars (OV3 max_chars=0x20); pink banner ~200 px
+saveload_slot	px	220	docs/screenshots/boxes/saveload_slot.png	2 lines; ARM9 fixed-offset date/time template (saveload@000..001) + 6-byte (3-glyph) time labels (saveload@002..011)

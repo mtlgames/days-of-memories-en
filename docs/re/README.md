@@ -14,3 +14,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | 2-byte glyph encoding (0 unknown / 658,193 glyphs), all 5 control codes, 18 plain `.mes` files, 865 `/Script/*.mes` bytecode opcodes, `s16` relative jump warning | verified |
 | [debug.md](debug.md) | Task pool and screen handlers, OV1/field/Extra state bytes, script VM (PC/IP, record jump), warp method, string viewer, save layout + CRC-16/X-25 | verified |
 | [graphics.md](graphics.md) | Complete graphics-text survey: titles, menus, name entry, HUD, save/load, 67 `eplace_*` banners, 6 map tag sheets, 23 heroine nameplates, Extra/Album/Ending/Sound | verified |
+| [engine_en.md](engine_en.md) | Phase 5 VWF font (`0xD1..0xD4`), resident autoload hook (`0x021EE4A0`), 1-byte `0xFF`-terminated player names, OV1 Name Entry, OV3 choice width & 32-bit `op 0x29` jumps, measured box budgets | verified |

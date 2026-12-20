@@ -135,9 +135,14 @@ local function sub() return peek32(SCRIPT_TASK + 0x14) end
 local function buf() return peek32(sub()) end
 local function ip() return peek32(sub() + 0x0C) end
 local function signed16(v) return v >= 0x8000 and v - 0x10000 or v end
+local function signed32(v) return v >= 0x80000000 and v - 0x100000000 or v end
+local function op29_rel(b, off)
+  local r16 = signed16(peek16(b + off + 2))
+  return r16 == 0 and signed32(peek32(b + off + 4)) or r16
+end
 local function records()
   local b, off, list = buf(), 0, {}
-  while off < 0x10000 do
+  while off < 0x40000 do
     local op = peek16(b + off)
     if op > 0x2C then break end
     local size = (op <= 1) and peek16(b + off + 2) or 12
@@ -195,7 +200,7 @@ local function story_frame()
       if op <= 1 or op > 0x2C then break end
       if op == 2 or op == 3 then poke16(b + off + 8, 12) end
       -- a jump past the last text/choice is an exit; switch breaks and skips land on text: keep those
-      if op == 0x29 and off + signed16(peek16(b + off + 2)) > last then poke16(b + off + 2, 12) end
+      if op == 0x29 and off + op29_rel(b, off) > last then poke16(b + off + 2, 12) end
       -- "chain to another event" right after a test: make it a no-op jump
       if op == 0x20 and (prev == 2 or prev == 3) then poke16(b + off, 0x29); poke16(b + off + 2, 12) end
       prev = op
@@ -239,7 +244,18 @@ local function view_frame(n)
     if v.idle < 30 or not drawn(peek16(ip())) then return end
     v.list = records()
     if v.single then
-      v.list = { { off = v.single, op = peek16(buf() + v.single) } }
+      local tgt = v.single
+      if tgt < 0 then
+        -- Find the text/choice record immediately preceding op 0x28 (staff roll trigger)
+        local b = buf()
+        tgt = v.list[#v.list].off
+        for i = 1, #v.list do
+          local r = v.list[i]
+          local sz = peek16(b + r.off + 2)
+          if peek16(b + r.off + sz) == 0x28 then tgt = r.off; break end
+        end
+      end
+      v.list = { { off = tgt, op = peek16(buf() + tgt) } }
       v.k, v.last = 1, 1
     else
       v.k = math.max(1, VIEW_FROM or 1)
@@ -371,7 +387,7 @@ if not warped then
     story = { g = 0, script = "dom1Athena_ending1" }
     new_game(1)
     local function rolling() return peek32(MAIN_TASK) == 0x021C1C5C end
-    view = { state = "start", idle = 0, single = 0xB00, press_until = rolling }
+    view = { state = "start", idle = 0, single = -1, press_until = rolling }
     proof = rolling
   elseif MENUS[SCENE] then
     MENUS[SCENE]()

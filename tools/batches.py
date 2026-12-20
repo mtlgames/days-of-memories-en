@@ -56,7 +56,7 @@ HONORIFICS = {
 }
 NEWLINE = "{n}"  # line break inside jp/en
 PADS = set()
-WIDTH_UNIT = "chars"  # updated to pixel widths via VWF table in Phase 5
+WIDTH_UNIT = "px"  # exact VWF pixel widths from tbl/vwf_widths.tsv (measured in Phase 5)
 LISTS = {"chara_profile"}
 COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker", "box": "box", "dup": "dup"}
 ENTRIES = "entries"
@@ -130,25 +130,125 @@ def entry_key(entry):
     return known[1] if known and known[0] is entry else entry["id"]
 
 
+def box_group(entry):
+    """Map an entry to its measured group in docs/boxes.tsv."""
+    eid = entry["id"]
+    box = entry.get("box", "")
+    if box == "prompt":
+        return "prompt_mapmove" if eid.startswith("mapmove@") else "prompt_dialog"
+    if box == "saveload":
+        return "saveload_slot" if entry.get("index", 99) < 12 else "prompt_dialog"
+    return box
+
+
+# Measured pixel & line budgets per group (docs/boxes.tsv, verified in-game in Phase 5).
+# (max_px, max_lines_per_page, last_line_px_or_None, max_chars_or_None)
+BOX_BUDGETS = {
+    "dialogue": (204, 3, 186, None),
+    "choice": (204, 1, None, None),
+    "speaker_name": (112, 1, None, None),
+    "player_name": (48, 1, None, 9),
+    "chara_profile": (116, 6, None, None),
+    "ending_title": (188, 1, None, 32),
+    "sound_title": (200, 1, None, 32),
+    "credits": (116, 9, None, None),
+    "prompt_dialog": (224, 3, None, None),
+    "prompt_mapmove": (196, 1, None, 32),
+    "saveload_slot": (220, 2, None, None),
+}
+
+# Worst-case runtime player-name width (48 px = max 6-tile Name Entry box / "Dainosuke")
+VAR_MAX_PX = 48
+_VWF_WIDTHS = None
+
+
+def _load_widths():
+    global _VWF_WIDTHS
+    if _VWF_WIDTHS is None:
+        _VWF_WIDTHS = {}
+        wpath = ROOT / "tbl" / "vwf_widths.tsv"
+        if wpath.is_file():
+            for raw in wpath.read_text(encoding="utf-8").splitlines():
+                ch, _, w = raw.partition("\t")
+                if w.strip():
+                    _VWF_WIDTHS[ch] = int(w)
+    return _VWF_WIDTHS
+
+
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    grp = box_group(entry)
+    b = BOX_BUDGETS.get(grp)
+    if not b:
+        return f"{entry['max']}" if entry.get("max") else ""
+    px, lpp, last_px, max_ch = b
+    label = f"{px}px/{lpp}L"
+    if last_px:
+        label += f"(L{lpp}:{last_px}px)"
+    if max_ch:
+        label += f",{max_ch}ch"
+    return label
 
 
 def lines(en):
-    """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+    """The English as the box shows it, one string per line (keeps variable codes for width())."""
+    s = re.sub(r"\{[HWr]\}", "\n", en.replace(NEWLINE, "\n"))
+    return [TOKEN.sub(lambda m: m[0] if re.fullmatch(VARIABLE, m[0]) else "", ln) for ln in s.split("\n")]
 
 
 def width(line, entry):
-    """One line's width: updated with pixel widths from the measured font in Phase 5."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """Exact VWF pixel width of one line, counting {P}/{P11}/{P22} at worst-case 48 px."""
+    if WIDTH_UNIT == "bytes":
+        return len(line.encode())
+    widths = _load_widths()
+    total = 0
+    pos = 0
+    for m in re.finditer(VARIABLE, line):
+        for ch in line[pos : m.start()]:
+            total += widths.get(ch, 8)
+        total += VAR_MAX_PX
+        pos = m.end()
+    for ch in line[pos:]:
+        total += widths.get(ch, 8)
+    return total
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Check measured VWF pixel width, line-3 quill clearance, lines per page, and OV3 char caps."""
+    grp = box_group(entry)
+    if grp == "name_grid":
+        return []
+    b = BOX_BUDGETS.get(grp)
+    if not b:
+        if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
+            return [f"over the {entry['max']} limit"]
+        return []
+    px_lim, lpp, last_px, max_ch = b
+    out = []
+    if grp == "player_name":
+        raw = en.encode("ascii", errors="replace")
+        if len(raw) > 9 or "\\" in en:
+            out.append(f"player_name must be <= 9 ASCII bytes without backslash (got {len(raw)})")
+    if grp == "saveload_slot" and entry.get("index", 99) in range(2, 12):
+        plain = TOKEN.sub("", en)
+        if len(plain) > 3:
+            out.append(f"saveload time label must be <= 3 glyphs (6-byte memcpy, got {len(plain)})")
+    pages = re.split(r"\{[HWr]\}", en)
+    for pi, page in enumerate(pages, 1):
+        if pi > 1 and not page.strip(BLANK):
+            continue
+        plines = lines(page)
+        if len(plines) > lpp:
+            out.append(f"page {pi}: {len(plines)} lines > {lpp} max ({grp})")
+        for li, ln in enumerate(plines, 1):
+            lim = last_px if (last_px and li == lpp) else px_lim
+            w = width(ln, entry)
+            if w > lim:
+                out.append(f"page {pi} line {li}: {w}px > {lim}px ({grp})")
+            if max_ch is not None:
+                ch_len = len(TOKEN.sub("", ln))
+                if ch_len > max_ch:
+                    out.append(f"page {pi} line {li}: {ch_len} chars > {max_ch} cap ({grp})")
+    return out
 
 
 def story(synopsis):
@@ -165,7 +265,7 @@ def story(synopsis):
     return out
 
 
-TABLES = ["tbl/jp.tbl"]
+TABLES = ["tbl/en.tbl"]
 _glyphs = None
 
 

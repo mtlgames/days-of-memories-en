@@ -100,11 +100,29 @@ def parse_root_mes(data: bytes, tbl: Table, stem: str) -> dict:
     }
 
 
+def encode_player_name_1byte(text: str) -> bytes:
+    """Encode an English player name (1..9 printable ASCII chars, no '\\') into a 10-byte 0xFF-terminated slot."""
+    raw = text.encode("ascii")
+    if not (1 <= len(raw) <= 9):
+        raise ValueError(f"player name {text!r} must be 1..9 ASCII bytes, got {len(raw)}")
+    if b"\\" in raw or any(b < 0x20 or b > 0x7E for b in raw):
+        raise ValueError(f"player name {text!r} contains invalid ASCII byte")
+    return raw.ljust(10, b"\xff")
+
+
 def build_root_mes(doc: dict, tbl: Table, use_en: bool = False, align4: bool = False) -> bytes:
     """Encode a parsed root .mes dict back to decompressed bytes."""
+    is_playername = doc.get("file") == "playername.mes"
     out = bytearray()
     for e in doc["entries"]:
-        text = e["en"] if (use_en and e.get("en")) else e["jp"]
+        if use_en and e.get("en"):
+            if is_playername:
+                out += encode_player_name_1byte(e["en"])
+                out += CTRL_NL * 2
+                continue
+            text = e["en"]
+        else:
+            text = e["jp"]
         out += tbl.encode(text)
         out += CTRL_NL * e["sep_n"]
     if align4:
@@ -266,11 +284,16 @@ def build_script_mes(orig_data: bytes, doc: dict, tbl: Table, use_en: bool = Fal
             raise ValueError(f"op {op:#x} at {orig_off:#x} jumps to non-instruction {target_orig:#x}")
         target_idx = orig_off_to_idx[target_orig]
         new_rel = new_offs[target_idx] - new_offs[idx]
-        if not (-32768 <= new_rel <= 32767):
+        if -32768 <= new_rel <= 32767 and (op != 0x29 or new_rel != 0):
+            struct.pack_into("<h", out, new_offs[idx] + rel_off, new_rel)
+        elif op == 0x29:
+            # Extended 32-bit jump handled by OV3 hook (s16 at +2 == 0, s32 at +4)
+            struct.pack_into("<h", out, new_offs[idx] + 2, 0)
+            struct.pack_into("<i", out, new_offs[idx] + 4, new_rel)
+        else:
             raise ValueError(
                 f"{doc['file']} op {op:#x} at {orig_off:#x}->{new_offs[idx]:#x}: "
                 f"relative jump {new_rel} overflows s16"
             )
-        struct.pack_into("<h", out, new_offs[idx] + rel_off, new_rel)
 
     return bytes(out)
