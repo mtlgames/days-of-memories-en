@@ -170,4 +170,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
 - Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).
 - Chimes: ♪キーンコーンカーンコーン -> `*Ding-dong-dang-dong*`; sound effects in `*...*`.
+- DoM2 end tags: Shizuku's 全シナリオ読破 line -> `Wow, you read every scenario{n}in the game!`; 全員 tag -> `Congratulations!` / `Thank you for finding us!`.
+- {P22}お兄ちゃん (Hotaru) -> `{P22}-oniichan`; bare お兄ちゃん -> Onii-chan. ペッピーノ -> Peppino; ユキ -> Yuki (Kyo's girlfriend).
+- マスター as a bar owner -> bartender; お土産 -> souvenir.
 - A glossary name in the JP does not force the name into English when a pronoun or "you" reads naturally: the check only needs the name somewhere in the line; prefer rephrasing over adding a stiff form of address.
