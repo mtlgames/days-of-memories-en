@@ -18,41 +18,151 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 麻宮 アテナ | Athena Asamiya | | Official ROM spelling (`ATHENA ASAMIYA`) | |
-| 藤堂 香澄 | Kasumi Todoh | | Official ROM spelling (`KASUMI TODOH`) | Kasumi Todo |
-| B・ジェニー | B. Jenet | | Official ROM spelling (`B.JENET`) | B. Jenny, Bonne Jenet (for short label) |
+| 麻宮 アテナ / アテナ / 麻宮 | Athena Asamiya / Athena / Asamiya | | Official ROM spelling (`ATHENA ASAMIYA`) | |
+| 藤堂 香澄 / 藤堂香澄 / 香澄 / 藤堂 | Kasumi Todoh / Kasumi / Todoh | | Official ROM spelling (`KASUMI TODOH`); bare 藤堂 can also mean her father Ryuhaku | Kasumi Todo |
+| B・ジェニー / ジェニー | B. Jenet / Jenet | | Official ROM spelling (`B.JENET`) | B. Jenny, Bonne Jenet (for short label) |
 | キング | King | | Official ROM spelling (`KING`) | |
-| 不知火 舞 | Mai Shiranui | | Official ROM spelling (`MAI SHIRANUI`) | |
-| ユリ・サカザキ | Yuri Sakazaki | | Official ROM spelling (`YURI SAKAZAKI`) | |
-| レオナ・ハイデルン | Leona Heidern | | Official ROM spelling (`LEONA HEIDERN`) | |
-| クーラ・ダイアモンド | Kula Diamond | | Official ROM spelling (`KULA DIAMOND`) | |
-| 巳沢 雫 | Shizuku Misawa | | Official ROM spelling (`SHIZUKU MISAWA`) | |
-| 双葉 ほたる | Hotaru Futaba | | Official ROM spelling (`HOTARU FUTABA`) | |
-| キサラ・ウェストフィールド | Kisarah Westfield | | Official ROM spelling (`KISARAH WESTFIELD`) | Kisara |
-| フィオリーナ・ジェルミ | Fiolina Germi | | Official ROM spelling (`FIOLINA GERMI`; short: Fio) | |
-| 神楽 ちづる | Chizuru Kagura | | Official ROM spelling (`CHIZURU KAGURA`) | |
+| 不知火 舞 / 不知火舞 / 舞さん / 不知火 | Mai Shiranui / Mai-san / Shiranui | | Official ROM spelling (`MAI SHIRANUI`). Bare 舞 left out: also the verb 舞う ("dance", ~9 lines); still write Mai for it | |
+| ユリ・サカザキ / ユリ | Yuri Sakazaki / Yuri | | Official ROM spelling (`YURI SAKAZAKI`) | |
+| レオナ・ハイデルン / レオナ | Leona Heidern / Leona | | Official ROM spelling (`LEONA HEIDERN`) | |
+| クーラ・ダイアモンド / クーラ | Kula Diamond / Kula | | Official ROM spelling (`KULA DIAMOND`) | |
+| 巳沢 雫 / 巳沢雫 / 雫 / 巳沢 | Shizuku Misawa / Shizuku / Misawa | | Official ROM spelling (`SHIZUKU MISAWA`) | |
+| 双葉 ほたる / ほたる / 双葉 | Hotaru Futaba / Hotaru / Futaba | | Official ROM spelling (`HOTARU FUTABA`) | |
+| キサラ・ウェストフィールド / キサラ / ウェストフィールド | Kisarah Westfield / Kisarah / Westfield | | Official ROM spelling (`KISARAH WESTFIELD`) | Kisara |
+| フィオリーナ・ジェルミ / フィオリーナ / フィオ / ジェルミ | Fiolina Germi / Fiolina / Fio / Germi | | Official ROM spelling (`FIOLINA GERMI`; short: Fio) | |
+| 神楽 ちづる / ちづる / 神楽 | Chizuru Kagura / Chizuru / Kagura | | Official ROM spelling (`CHIZURU KAGURA`); bare 神楽 can also be her sister Maki | |
 | マチュア | Mature | | Official ROM spelling (`MATURE`) | |
-| ブルー・マリー | Blue Mary | | Official ROM spelling (`BLUE MARY`) | |
+| ブルー・マリー / マリー | Blue Mary / Mary | | Official ROM spelling (`BLUE MARY`) | |
 | ナコルル | Nakoruru | | Official ROM spelling (`NAKORURU`) | |
 | 詩乃 | Shino | | Official ROM spelling (`SHINO`) | |
 | 千夜 | Chiyo | | Official ROM spelling (`CHIYO`) | |
-| 真鏡名 ミナ | Mina Majikina | | Note: ROM `opening_name` prints `MINA MAZIKINA`; standard SNK English is Mina Majikina (confirm in Phase 6) | |
-| 吉野 凛花 | Rinka Yoshino | | Official ROM spelling (`RINKA YOSHINO`) | |
+| 真鏡名 ミナ / ミナ / 真鏡名 | Mina Majikina / Mina / Majikina | | Note: ROM `opening_name` prints `MINA MAZIKINA`; standard SNK English is Mina Majikina (confirm in Phase 6) | |
+| 吉野 凛花 / 吉野凛花 / 凛花 / 吉野 | Rinka Yoshino / Rinka / Yoshino | | Official ROM spelling (`RINKA YOSHINO`) | |
 | サヤ | Saya | | Official ROM spelling (`SAYA`) | |
-| 命 | Mikoto | | Official ROM spelling (`MIKOTO`) | |
-| 色 | Shiki | | Official ROM spelling (`SHIKI`) | |
+| 命さん | Mikoto-san | | Official ROM spelling (`MIKOTO`). Bare 命 left out: it is the common word "life" (命がけ, 命を落とす); write Mikoto where it is her name | |
+| 色さん / 色様 | Shiki-san / Shiki-sama | | Official ROM spelling (`SHIKI`). Bare 色 left out: it is the common word "colour" (色っぽい, 色んな); write Shiki where it is her name | |
 | いろは | Iroha | | Official ROM spelling (`IROHA`) | |
 | 村上 大地 | Daichi Murakami | | DoM1 default protagonist (`/playername.mes` #0/#1) | |
 | 天樹 優 | Yu Amagi | | DoM2 default protagonist (`/playername.mes` #2/#3) | |
 | 村上 大之介 | Dainosuke Murakami | | DoM3 default protagonist (`/playername.mes` #4/#5) | |
 
+### Side characters and NPCs
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 海堂狂也 / 海堂 / 狂也 | Kyoya Kaido / Kaido / Kyoya | | DoM1 rival, Raimon Academy; original, Hepburn | Kaidou |
+| 藤堂竜白 / 竜白 | Ryuhaku Todoh / Ryuhaku | | Kasumi's father; SNK spelling | Ryuhaku Todo |
+| Mr.ビッグ / ビッグ | Mr. Big / Big | | SNK (Art of Fighting) | |
+| ハイデルン | Heidern | | Leona's adoptive father; SNK | |
+| アンディ | Andy | | Andy Bogard; SNK | |
+| タクマ・サカザキ / タクマ | Takuma Sakazaki / Takuma | | Yuri's father; SNK | |
+| 不知火半蔵 / 半蔵 | Hanzo Shiranui / Hanzo | | Mai's grandfather; SNK | |
+| ジャン | Jan | | King's little brother; SNK | |
+| (アラン) | Alan | | Not matched: Jenet's アラン is the exclamation あら～ん "Oh my~" (all 9 uses); write Alan only where it is a name | |
+| 瑞穂 | Mizuho | | DoM1 senpai; original, Hepburn | |
+| 草薙京 / 京 / 草薙 | Kyo Kusanagi / Kyo / Kusanagi | | SNK. 草薙 alone is also the clan/sword: Kusanagi | |
+| 八神庵 / 庵 / 八神 | Iori Yagami / Iori / Yagami | | SNK | |
+| 真吾 | Shingo | | Shingo Yabuki; SNK | |
+| 神楽マキ / マキ | Maki Kagura / Maki | | Chizuru's twin sister; SNK | |
+| バイス | Vice | | SNK | |
+| 社 | Yashiro | | Yashiro Nanakase; SNK. Bare 社 is otherwise rare (神社/会社 are not matched) | |
+| シェルミー | Shermie | | SNK | |
+| クリス | Chris | | SNK | |
+| ゲーニッツ | Goenitz | | SNK | Gaenitz, Genitz |
+| ルガール | Rugal | | SNK | |
+| ユガ | Yuga | | DoM2 villain | |
+| イトカツ | Itokatsu | | Hotaru's ferret; SNK | |
+| アントン | Anton | | Blue Mary's dog; SNK | |
+| 霧島翔 / 翔 | Sho Kirishima / Sho | | DoM2; Hepburn | |
+| 条 | Jo | | DoM2 Kisarah route, "the Red Panther of Esaka"; Hepburn | |
+| 狂エ門 | Kyoemon | | DoM3 rival (not Kyoshiro); Hepburn | Kyoshiro |
+| 覇王丸 | Haohmaru | | SNK | Haomaru |
+| 橘右京 / 右京 | Ukyo Tachibana / Ukyo | | SNK | Ukyou |
+| 牙神幻十郎 / 幻十郎 | Genjuro Kibagami / Genjuro | | SNK | Genjurou |
+| 骸羅 | Gaira | | Gaira Caffeine; SNK | |
+| 和狆 | Wachin | | DoM3 old monk at Koka-in; Hepburn, reading unconfirmed | |
+| 榊銃士浪 / 銃士浪 | Jushiro Sakaki / Jushiro | | DoM3; Hepburn | |
+| 夜血 | Yachi | | DoM3 Saya route thug; Hepburn, reading unconfirmed | |
+| 儚 (speaker only) | Hakana | | DoM3 Nakoruru route; the script reads her name は、かな. Bare 儚 not matched: it is the adjective 儚い "fleeting" | |
+| リムルル | Rimururu | | Nakoruru's sister; SNK | |
+| ガルフォード | Galford | | SNK | |
+| パピィ | Poppy | | Galford's dog; SNK | Puppy |
+| ママハハ | Mamahaha | | Nakoruru's hawk; SNK | |
+| チャンプル | Chample | | Mina's shisa; SNK English spelling | Champuru |
+| 鉄之介 | Tetsunosuke | | Rinka's companion; Hepburn | |
+| つぅちゃん | Tsuu-chan | | Iroha's crane | |
+
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 清嶺学園 | Seirei Academy | | DoM1 school; Hepburn | |
+| 清嶺大学 | Seirei University | | DoM2 university; Hepburn | |
+| 雷門学園 | Raimon Academy | | Kaido's school | |
+| 神楽神社 | Kagura Shrine | | DoM2 | |
+| イリュージョン | Illusion | | King's bar | |
+| ネオジオランド | NeoGeo Land | | DoM1 amusement park | |
+| ネオジオワールド | NeoGeo World | | DoM2 amusement park | |
+| サウスタウン | South Town | | SNK | Southtown |
+| 江坂 | Esaka | | | |
+| カムイコタン | Kamui Kotan | | Nakoruru's village; SNK | |
+| 蜜蜂屋 | Mitsubachiya | | DoM3 Oedo establishment | |
+| 枯華院 | Koka-in | | DoM3 temple (Mikoto, Gaira, Wachin); Hepburn | Kokain |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 極限流 / 極限流道場 | Kyokugen | | Kyokugen-ryu karate / Kyokugen Dojo; SNK | |
+| 不知火流 | Shiranui | | Shiranui-ryu (Mai's ninjutsu) | |
+| 藤堂流 | Todoh | | Todoh-ryu (Kasumi's style) | |
+| 夢想夕雲流 | Muso Sekiun | | Muso Sekiun-ryu (Rinka's sword style); reading unconfirmed | |
+| 武道天覧会 | Imperial Martial Arts Tournament / Imperial Tournament | | DoM1 | |
+| 柔剣部 | Judo-Kendo Club | | DoM1 school club | |
+| 工作部 | Crafts Club | | | |
+| カクテル大会 | Cocktail Contest | | DoM1 King route | |
+| リーリンナイツ | Lilin Knights | | Shermie's band | |
+| NESTS | NESTS | | SNK organisation | Nests |
+| オロチ | Orochi | | SNK | |
+| 三種の神器 | Three Sacred Treasures | | | |
+| 八咫 | Yata | | Yata clan / Mirror | |
+| 八尺瓊 | Yasakani | | Yasakani clan / Jewel | |
+| 寺子屋 | temple school / school | | DoM3 | |
+| エンディングコンプリート | Ending Complete | | System message | |
+| 重ね当て / 超重ね当て | Kasane Ate / Super Kasane Ate | | Kasumi's moves | |
+| 心眼・葛落とし | Shingan Kuzuotoshi | | Kasumi's ultimate move | |
+| 盟王武雷陣 | Meiou Buraijin | | | |
+| イリュージョン・ダンス | Illusion Dance | | King's move | |
+| ファントムストライク | Phantom Strike | | | |
+| ミニッツスパイク | Minute Spike | | Kula's move | |
+| ヒートドライブ | Heat Drive | | | |
+| アイントリガー | Ein Trigger | | Kula's brother's move | |
+| クロウバイツ | Crow Bites | | Kula's brother's move | |
+| カリフォルニアロマンス | California Romance | | | |
+| キャンディー | Candy | | Kula's doll | |
+| バーン家 | the Byrne family | | Jenet's family conglomerate | |
+| ユリ師範 | Master Yuri | | Kaido's name for Yuri | |
+| ローリングサンダー / クレイジーイワン / メニメニトーピードゥ / アンニュイ・マドモアゼル | 'Rolling Thunder' / 'Crazy Ivan' / 'Many Many Torpedo' / 'Ennui Mademoiselle' | | Jenet's songs | |
+| 竜巻槍打 / 白山桃 | Tatsumaki Soda / Hakusanto | | Kasumi's moves | |
+| 虎煌拳 | Ko-Ou Ken | | Kyokugen move | |
+| 闘気 | battle aura | | | |
+| サイコ・ソルジャー / サイコソルジャー | Psycho Soldier | | Athena's song / band | |
+| 傷だらけのトゥルー・ハート | Battle-Scarred True Heart | | Athena's song | |
+| 通学路 | School Route | | map place | |
+| 観光地 | Tourist Spot | | map place | |
+| 肝試し会場 | Test of Courage | | map place | |
+| 星空の見える丘 | Stargazing Hill | | map place | |
+| ダイアモンド家の屋敷 | Diamond Mansion | | map place | |
+| 舞の実家 | Mai's Family Home | | map place | |
+| 水着売り場 | Swimwear Shop | | map place | |
+| 寺子屋橋 | School Bridge | | DoM3 map place | |
+| むさざび屋 | Musasabiya | | DoM3 | |
+| ねおじ山 | Mt. Neoji | | DoM3 | |
+| 剣術道場 | Sword Dojo | | DoM3 | |
+| 江坂歌舞伎座 | Esaka Kabukiza | | DoM3 | |
+| 呉服屋 | Kimono Shop | | DoM3 | |
 
 ## Decisions from earlier batches
-- (none yet)
+- Kaido's all-endings tag 全エンディングコンプリートしやがったな！{H}さすがはオレ様のライバルだな is identical everywhere: `Dammit, you went and got Ending{n}Complete on every route!{H}That's my rival for ya!` (line break may move to fit).
+- {P22}兄ちゃん (Jan) -> `{P22}-niichan`; お姉ちゃん (Jan to King) -> Sis; 父さま (Kasumi) -> Father.
+- Button inputs 下/左下/左/右/右下/Ａ/Ｂ -> Down / Down-Left / Left / Right / Down-Right / A / B, steps joined with ", ".
+- Kula: 兄 -> "big bro"/"big brother" in her lines, "her/your brother" from others; ママ -> "Mama" (Kula), "her/your mom" (others).
+- `{P}` is the player's surname (same as `{P11}`).
+- Money: 円 -> yen ("100 yen").

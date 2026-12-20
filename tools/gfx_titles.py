@@ -1,0 +1,142 @@
+"""Title screens, game-select buttons and the title speech bubble (group titles).
+
+    python -X utf8 tools/gfx_titles.py   -> gfx/out/titles/*.png, gfx/titles.tsv, gfx/titles.manifest.tsv
+"""
+import sys
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from letter import draw, measure  # noqa: E402
+
+ORIG = ROOT / "work/gfx/orig"
+OUT = ROOT / "gfx/out/titles"
+GREEN = (0, 248, 0)
+TSV, MAN = [], []
+
+
+def load(n):
+    return Image.open(ORIG / f"{n}.png").convert("RGB")
+
+
+def box(img, x0, y0, x1, y1, f):
+    """Set every pixel of [x0,x1]x[y0,y1] to f(x, y), reading the untouched original."""
+    src = img.copy()
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            img.putpixel((x, y), f(src, x, y))
+
+
+def centred(img, cx, y, text, **kw):
+    draw(img, cx - measure(text, bold=kw.get("bold", True), scale=kw.get("scale", 1), track=kw.get("track", 0)) // 2, y, text, **kw)
+
+
+def save(img, name, jp, en, char, screen, pal, w=32, bpp=8, cols=0):
+    OUT.mkdir(parents=True, exist_ok=True)
+    img.save(OUT / f"{name}.png")
+    TSV.append(f"{name}.png\t{jp}\t{en}")
+    MAN.append(f"titles\tgfx/out/titles/{name}.png\t{char}\t{screen}\t{pal}\t{w}\t{bpp}\t0\t{cols}")
+
+
+def title01():
+    n = "title01_bg_title01s"
+    img = load(n)
+    ORANGE = (248, 176, 40)
+    box(img, 70, 139, 200, 150, lambda s, x, y: ORANGE)
+    centred(img, 131, 139, "~My Hot Summer with Her~", ink=(80, 80, 176), bold=True)
+    save(img, n, "~僕と彼女の熱い夏~", "~My Hot Summer with Her~", "title01_bg_title01c.bin", "title01_bg_title01s.bin", "title01_p_title01.bin")
+
+
+def title02():
+    n = "title02_bg_title02s"
+    img = load(n)
+
+    def art(x, y):  # is the logo glow under this pixel (the original's ragged edge, estimated)
+        if x < 98 and y > 138 + (x - 71) * 5 / 27:
+            return False
+        return x <= (190 if y <= 135 else 190 - (y - 135) * 2.6)
+
+    def col(s, x):  # glow colour of column x: row 143 is clean under x 98..135, row 130 beyond
+        if x < 98:
+            return (248, 168, 200)
+        if x >= 136:
+            return s.getpixel((x, 130))
+        while s.getpixel((x, 143)) == GREEN:
+            x += 1
+        return s.getpixel((x, 143))
+
+    box(img, 68, 131, 181, 142, lambda s, x, y: col(s, x) if art(x, y) else GREEN)
+    centred(img, 125, 132, "To You, Most Precious to Me", ink=(248, 248, 248), outline=(0, 48, 160), bold=False)
+    save(img, n, "僕の一番大切な君へ", "To You, Most Precious to Me", "title02_bg_title02c.bin", "title02_bg_title02s.bin", "title02_p_title02.bin")
+
+
+def title03():
+    n = "title03_bg_title03s"
+    img = load(n)
+    DARK, EDGE, LIGHT, SHADE = (192, 0, 72), (208, 64, 144), (240, 208, 208), (240, 232, 224)
+    for x in range(82, 191):  # one plate instead of seven cells
+        img.putpixel((x, 135), EDGE)
+        img.putpixel((x, 149), LIGHT)
+        for y in range(136, 149):
+            img.putpixel((x, y), DARK)
+    centred(img, 136, 138, "Oedo Love Scroll", ink=SHADE, bold=True)
+    save(img, n, "大江戸恋愛絵巻", "Oedo Love Scroll", "title03_bg_title03c.bin", "title03_bg_title03s.bin", "title03_p_title03.bin")
+
+
+def title04():
+    n = "title04_bg_title0s"
+    img = load(n)
+    box(img, 80, 101, 175, 122, lambda s, x, y: GREEN)  # katakana "Extra" under the English logo
+    save(img, n, "エキストラ", "(removed: the logo already says EXTRA)", "title04_bg_title0c.bin", "title04_bg_title0s.bin", "title04_p_title04.bin")
+
+
+def main_title():
+    n = "main_title_bg_main_titles"
+    img = load(n)
+    def pink(p):
+        return p[0] >= 232 and p[0] - p[1] >= 40 and p[2] > p[1] >= 64
+
+    pal = {p for p in (img.getpixel((x, y)) for x in range(256) for y in range(256)) if pink(p)}
+
+    def mean(pts):
+        return [sum(p[i] for p in pts) / len(pts) for i in range(3)]
+
+    def clean(x0, x1, y):
+        return [img.getpixel((x, y)) for x in range(x0, x1) if pink(img.getpixel((x, y)))]
+
+    top = mean([p for y in (118,) for p in clean(83, 174, y)])  # the pale glow above the ruby
+    side = {y: mean(clean(66, 82, y) + clean(176, 196, y)) for y in range(119, 131)}  # the pink either side
+
+    def fill(s, x, y):  # glow fading into the side pink, snapped to the palette
+        k = min(1, (y - 118) / 5)
+        want = [top[i] * (1 - k) + side[y][i] * k for i in range(3)]
+        return min(pal, key=lambda p: sum((p[i] - want[i]) ** 2 for i in range(3)))
+
+    box(img, 82, 119, 174, 130, fill)
+    save(img, n, "ディズ オブ メモリーズ", "(removed ruby)", "main_title_bg_main_titlec.bin", "main_title_bg_main_titles.bin", "main_title_p_main_title.bin")
+
+
+def menu_b():
+    for n, dx, ink, out in (("menu_b_bg_menu_bs", 0, (248, 248, 192), (0, 136, 40)), ("menu_b_bg_menu_b_ons", -3, (248, 248, 192), (0, 136, 40))):
+        img = load(n)
+        bg = img.getpixel((142, 130 + dx))
+        box(img, 145 + dx, 120 + dx, 236 + dx, 150 + dx, lambda s, x, y: bg)
+        centred(img, 192 + dx, 127 + dx, "EXTRA", ink=ink, outline=out, bold=True, scale=2)
+        save(img, n, "エキストラ", "EXTRA", "menu_b_bg_menu_bc.bin", f"{n.replace('menu_b_bg_', 'menu_b_bg_')}.bin", "menu_b_p_menu_b.bin")
+
+
+def main():
+    title01()
+    title02()
+    title03()
+    title04()
+    main_title()
+    menu_b()
+    (ROOT / "gfx/titles.tsv").write_text("\n".join(TSV) + "\n", encoding="utf-8")
+    (ROOT / "gfx/titles.manifest.tsv").write_text("\n".join(MAN) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

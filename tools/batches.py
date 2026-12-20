@@ -17,6 +17,7 @@
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
+    python -X utf8 tools/batches.py refresh-terms         rewrite build/terms_bNNN.txt from the current glossary
 
 Copied from the skill's assets/batches.py and adapted for Days of Memories (NDS).
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
@@ -435,14 +436,30 @@ def split(size):
             sys.exit(f"{path} already exists")
         rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-        jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
-        used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
-        never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl
-                 for a in av]
-        (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
-                                                      + "".join(f"{x}\n" for x in never)
-                                                      or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
+        write_terms(name, " ".join(TOKEN.sub("", e["jp"]) for e in batch), terms)
     print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
+
+
+def write_terms(name, jps, terms):
+    """build/terms_<name>.txt: the glossary rows whose JP occurs in the batch, plus the phrasing Avoid list."""
+    # JP and EN forms listed in step (麻宮 アテナ / アテナ -> Athena Asamiya / Athena) pair up by position
+    used = [(j, ens[k] if len(ens) == len(jpl) else " / ".join(ens)) for jpl, ens, _ in terms
+            for k, j in enumerate(jpl) if has_term(jps, j)]
+    never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl
+             for a in av]
+    (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
+                                                  + "".join(f"{x}\n" for x in never)
+                                                  or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
+
+
+def refresh_terms():
+    """Rewrite every batch's terms file from the current glossary (after a glossary update between waves)."""
+    terms = glossary()
+    (ROOT / "build").mkdir(exist_ok=True)
+    for p in existing():
+        write_terms(p.stem, " ".join(TOKEN.sub("", r[-1]) for r in read_tsv(p)), terms)
+    print(f"{len(existing())} terms files rewritten")
+    return 0
 
 
 def read_out(batch):
@@ -467,10 +484,19 @@ def check_batch(batch, entries, terms):
         dup = sorted(i for i, c in Counter(got).items() if c > 1)
         bad.append(f"ids differ: missing {sorted(set(want) - set(got))[:8]} extra {sorted(set(got) - set(want))[:8]} "
                    f"duplicate {dup[:8]} (order must match too)")
+    keep = keep_jp()
+    rows = [r for r in rows if r[0] not in keep]  # kept-Japanese ids are never checked or merged
     for eid, en in rows:
         if eid in entries:
             bad += [f"{eid}: {p}: {en!r}" for p in problems(entries[eid], en, terms)]
     return bad, dict(rows)
+
+
+def keep_jp():
+    """ids listed in script/keep_jp.txt ("id reason" lines)."""
+    path = SCRIPT / "keep_jp.txt"
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    return {ln.split()[0] for ln in lines if ln.strip() and not ln.startswith("#")}
 
 
 def merge(new, overwrite):
@@ -641,6 +667,8 @@ def main(argv):
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
     if cmd == "terms":
         return terms()
+    if cmd == "refresh-terms":
+        return refresh_terms()
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)
