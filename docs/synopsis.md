@@ -276,7 +276,7 @@ blink. Voice: plain young samurai, 俺, stiff period touches (うむ, むぅ, �
 
 **Calendar.** July 1-2 prologue; town festival (`dom3Festival`); a birthday party (`dom3Birthday`); training days.
 
-**Places.** Mt. Neoji (ねおじ山); Musasabi-ya (むささび屋) tea house, which by evening becomes the Mitsubachi-ya
+**Places.** Mt. Neoji (ねおじ山); Musasabiya (むささび屋) tea house, which by evening becomes the Mitsubachi-ya
 (蜜蜂屋) geisha house upstairs; Haohmaru's run-down temple, Kokain-in (枯華院), where Mikoto lies sick; the terakoya
 (Saya: English, Ukyo: senryu); Mina's riverbank; Iroha's house; Kamui Kotan (Nakoruru's village).
 
@@ -314,7 +314,7 @@ cuts it down. ending: he walks with her to Kamui Kotan, planning to take her hom
 ## DoM3 Shino
 scripts: story/dom3Shino_S*.json story/dom3Shino_M*.json story/dom3Shino_L*.json story/dom3Shino_X*.json story/dom3Shino_ending*.json
 
-Shino, the Musasabi-ya's "poster girl": cheeky, money-minded, bad cook. あたい, 〜さ/〜よ, "the lovely Shino-chan".
+Shino, the Musasabiya's "poster girl": cheeky, money-minded, bad cook. あたい, 〜さ/〜よ, "the lovely Shino-chan".
 Big reveal (L10): she and the geisha Chiyo (あちき, 旦那, 〜ですかい/〜でさぁ, sly) are the same woman - and a
 ninja. Before L10, keep them two people. Her grandfather heads the clan; Yuga opens a black gate; clan law says
 an outsider who learns the secret must have his memory erased. ending: he becomes a ninja-in-training, works in

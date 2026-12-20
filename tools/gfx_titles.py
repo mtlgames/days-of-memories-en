@@ -127,6 +127,38 @@ def menu_b():
         save(img, n, "エキストラ", "EXTRA", "menu_b_bg_menu_bc.bin", f"{n.replace('menu_b_bg_', 'menu_b_bg_')}.bin", "menu_b_p_menu_b.bin")
 
 
+def sprite(sheet, start, w, h, cols=8):
+    """The w x h-tile OBJ sprite whose tiles start at `start` (1D mapping), as one image."""
+    s = Image.new("RGB", (w * 8, h * 8))
+    for i in range(w * h):
+        t = start + i
+        s.paste(sheet.crop((t % cols * 8, t // cols * 8, t % cols * 8 + 8, t // cols * 8 + 8)), (i % w * 8, i // w * 8))
+    return s
+
+
+def put(sheet, s, start, w, h, cols=8):
+    for i in range(w * h):
+        t = start + i
+        sheet.paste(s.crop((i % w * 8, i // w * 8, i % w * 8 + 8, i // w * 8 + 8)), (t % cols * 8, t // cols * 8))
+
+
+def titleobj():
+    """Speech bubble: a 64x64 sprite (tiles 0..63) with a 32x40 one (tiles 64..83) as its right end, side by side."""
+    sheet = load("titleobj")
+    cv = Image.new("RGB", (96, 64), GREEN)
+    cv.paste(sprite(sheet, 0, 8, 8), (0, 0))
+    cv.paste(sprite(sheet, 64, 4, 5), (64, 0))
+    box(cv, 4, 3, 91, 34, lambda s, x, y: (248, 248, 248))
+    for y, line in ((6, "Choose a game"), (20, "to play!")):
+        centred(cv, 48, y, line, ink=(64, 64, 64), bold=True)
+    put(sheet, cv.crop((0, 0, 64, 64)), 0, 8, 8)
+    put(sheet, cv.crop((64, 0, 96, 40)), 64, 4, 5)
+    OUT.mkdir(parents=True, exist_ok=True)
+    sheet.save(OUT / "titleobj.png")
+    TSV.append("titleobj.png\t遊びたいタイトルを選んでね。 (タイトルを / 選んでね。)\tChoose a game to play!")
+    MAN.append("titles\tgfx/out/titles/titleobj.png\ttitleobj.nbfcn\t\ttitleobj.nbfpn\t0\t8\t0\t8")
+
+
 def main():
     title01()
     title02()
@@ -134,6 +166,7 @@ def main():
     title04()
     main_title()
     menu_b()
+    titleobj()
     (ROOT / "gfx/titles.tsv").write_text("\n".join(TSV) + "\n", encoding="utf-8")
     (ROOT / "gfx/titles.manifest.tsv").write_text("\n".join(MAN) + "\n", encoding="utf-8")
 

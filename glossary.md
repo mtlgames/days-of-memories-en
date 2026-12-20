@@ -178,6 +178,11 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - 兄様 (Rimururu) -> `{P22}-niisama` / Niisama; {P22}殿 -> `{P22}-dono`; おじ様 (Mikoto) -> Uncle (Uncle Haohmaru, Uncle Gaira); おじい様 -> Grandfather; 覇王丸の兄貴 (Gaira) -> Big Bro Haohmaru.
 - Mai's treasure-hunt riddles are ALL CAPS and fixed (see b064/b065 in script/story dom1Mai/dom1MEZ): serpent riddle `A HOUSE OF FRENZY BEARING THE SERPENT'S NAME`.
 - 住職 -> Head Priest; 妖滅師 -> demon exorcist; 武士道とは死ぬことと見つけたり -> "The Way of the Samurai is found in death!".
+- DoM3 spirits: あやかし -> demon; もののけ -> spirit; 妖気 -> demonic aura; みそぎ -> purification; お祓い -> purification rite. まいほうむ -> My Home (map tag). ユガ様 -> Yuga-sama.
+- Debug menu: 背景テスト -> Background Test (never "BG"), (暗転) -> (Fade), サウンドテスト終了 -> End Sound Test, 個人シナリオ -> Character Scenarios. 異界の門 -> the gate to the other world; チチウシ -> Chichiushi.
+- 師匠 -> Master (capital, no article); 師範 alone -> the head instructor. 飛燕鳳凰脚 / 飛燕鳳来脚 / 飛燕鳳翼脚 -> Hien Ho-Oh Kyaku / Hien Ho-Rai Kyaku / Hien Ho-Yoku Kyaku. Title + さん keeps the honorific (マネージャーさん -> Manager-san).
+- Mature's フフ -> "Heh" (Ufufu is Shermie's). 姉様 (Kagura sisters, Rimururu) -> Big Sister / Sister (either; Chizuru's 御姉様 -> Sister).
+- 闇路蓆徹 -> the Yamiji Kotetsu; 龍巳十四郎 -> Jushiro Tatsumi; 御庭番衆 -> Oniwaban; 半 / 丁 -> Odd / Even.
 - Places take no honorific in English even if the JP adds さん (Fio's "NeoGeo World-san" -> "NeoGeo World"). Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
 - でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
 - Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).

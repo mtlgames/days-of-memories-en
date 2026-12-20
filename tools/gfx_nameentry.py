@@ -102,14 +102,74 @@ def top_screen():
                                  (0, 214, (128, 248, 104), FAMILY), (128, 214, (248, 240, 128), FAMILY),
                                  (0, 238, (128, 248, 104), GIVEN), (128, 238, (248, 240, 128), GIVEN)):
         fill(img, bx + 2, by, bx + 66, by + 15, colour, keep=(PANEL,))
-        draw(img, bx + 10, by + 3, word, ink=BLACK, bold=True)
+        draw(img, bx + 6, by + 3, word, ink=BLACK, bold=False)  # the typed name starts at x 104: keep clear of it
     save(img, n, "プレイヤー名入力 / 名字を入力してください。最大3文字です。 / 名字 名前", f"Enter Player Name / {FAMILY} name, please. Up to 9 letters. / {FAMILY} {GIVEN}",
          "name_screen_u_bg_name_screen_u01c.bin", "name_screen_u_bg_name_screen_u01s.bin", "name_screen_u_p_name_screen_u.bin")
+
+
+def sprite(sheet, start, w, h, cols=8):
+    s = Image.new("RGB", (w * 8, h * 8))
+    for i in range(w * h):
+        t = start + i
+        s.paste(sheet.crop((t % cols * 8, t // cols * 8, t % cols * 8 + 8, t // cols * 8 + 8)), (i % w * 8, i // w * 8))
+    return s
+
+
+def put(sheet, s, start, w, h, cols=8):
+    for i in range(w * h):
+        t = start + i
+        sheet.paste(s.crop((i % w * 8, i // w * 8, i % w * 8 + 8, i // w * 8 + 8)), (t % cols * 8, t // cols * 8))
+
+
+def face_text(sheet, start, w, h, text, ink, outline, scale=1, track=0, bold=False, margin=5, left=5):
+    """Replace the label of a button sprite: repaint its flat face, letter `text` centred, clipped to the face."""
+    s = sprite(sheet, start, w, h)
+    nongreen = [(x, y) for x in range(s.width) for y in range(s.height) if s.getpixel((x, y)) != (0, 248, 0)]
+    x1, y1 = max(p[0] for p in nongreen), max(p[1] for p in nongreen)
+    fx0, fy0, fx1, fy1 = left, 4, x1 - margin, y1 - 5
+    from collections import Counter
+    face = Counter(c for c in (s.getpixel((x, y)) for x in range(fx0, fx1 + 1) for y in range(fy0, fy1 + 1))
+                   if c not in ((80, 32, 0), WHITE, (0, 0, 0))).most_common(1)[0][0]
+    fill(s, fx0, fy0, fx1, fy1, face)
+    t = s.copy()
+    tw = measure(text, bold=bold, scale=scale, track=track)
+    draw(t, (fx0 + fx1 + 1 - tw) // 2, fy0 + (fy1 - fy0 + 1 - 10 * scale) // 2 + (1 if scale == 1 else 0), text, ink=ink, outline=outline if scale > 1 else None, shadow=outline if scale == 1 else None, bold=bold, scale=scale, track=track)
+    for y in range(fy0, fy1 + 1):  # keep the button frame
+        for x in range(fx0, fx1 + 1):
+            s.putpixel((x, y), t.getpixel((x, y)))
+    put(sheet, s, start, w, h)
+
+
+def nameobj():
+    """OK/Delete/Default (3 states each, palette 1) and Yes/No (2 states each, palette 0) in the OBJ sheet.
+    Palette-1 buttons are edited on a palette-1 render, then the sheet is re-rendered in palette 0 for Yes/No."""
+    import gfx
+    import ndspy.rom
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(ROOT / "rom/Days of Memories (Japan).nds"))
+    files = gfx.rom_files(rom)
+    char, pal = gfx.unlz(files["nameobj.nbfcn"])[0], gfx.unlz(files["nameobj.nbfpn"])[0]
+    DARK = (80, 32, 0)
+    sheet = gfx.render(char, pal, 8, palidx=1, cols=8)
+    for starts, text, track, left in (((164, 196, 228), "OK", 0, 5), ((260, 292, 324), "Delete", 0, 5), ((356, 388, 420), "Default", -1, 3)):
+        for s in starts:
+            face_text(sheet, s, 8, 4, text, DARK, WHITE, track=track, left=left)  # dark ink, light drop shadow: legible on every face
+    OUT.mkdir(parents=True, exist_ok=True)
+    sheet.save(OUT / "nameobj_buttons.png")
+    char1, _, _ = gfx.import_png(sheet, char, pal, 8, palidx=1, cols=8)
+    sheet = gfx.render(char1, pal, 8, palidx=0, cols=8)
+    for s, text, outline in ((500, "Yes", BLACK), (532, "Yes", (240, 0, 72)), (564, "No", BLACK), (596, "No", (240, 0, 72))):
+        face_text(sheet, s, 8, 4, text, WHITE, outline, scale=2, margin=6)
+    sheet.save(OUT / "nameobj_yesno.png")
+    TSV.append("nameobj_buttons.png\t決定 / 消す / デフォルト (3 states each)\tOK / Delete / Default")
+    TSV.append("nameobj_yesno.png\tはい / いいえ (2 states each)\tYes / No")
+    for png, pi in (("nameobj_buttons", 1), ("nameobj_yesno", 0)):
+        MAN.append(f"nameentry\tgfx/out/nameentry/{png}.png\tnameobj.nbfcn\t\tnameobj.nbfpn\t0\t8\t{pi}\t8")
 
 
 def main():
     bottom_screens()
     top_screen()
+    nameobj()
     (ROOT / "gfx/nameentry.tsv").write_text("\n".join(TSV) + "\n", encoding="utf-8")
     (ROOT / "gfx/nameentry.manifest.tsv").write_text("\n".join(MAN) + "\n", encoding="utf-8")
 

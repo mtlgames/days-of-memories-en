@@ -89,7 +89,7 @@ Address forms follow the honorific ruling (D1): keep the suffix, given name firs
 | dom2Fio_ending2@0002B4 | (narration: Fio's letter) | わたしは留学生、いずれ国へ{n}帰らなければならない身でした{H} | I'm an exchange student. I always{n}knew I'd have to go home someday.{H} |
 | dom3OP_0701@002F18 | Dainosuke | 名は{P11}{P22}。{n}……君はなぜ、町に降りず{n}こんな山の中で――{H} | The name's {P22} {P11}.{n}...Say, why do you live way up{n}here, instead of in town--{H} |
 | dom3OP_0701@003ACC | Haohmaru | おう、俺はこの近所の寺で{n}暮らしてる覇王丸だ。{n}おめぇさん、名は？{H} | Name's Haohmaru. I live at the{n}temple 'round the corner.{n}And what're you called?{H} |
-| dom3OP_0701@00371C | Shino (as 女) | ええ。あたいは詩乃！このむささび{n}屋の看板娘、美人の詩乃ちゃんとは{n}あたいのことさ！{H} | Yup! I'm Shino! The Musasabi-ya's{n}star attraction, the lovely{n}Shino-chan--that's me!{H} |
+| dom3OP_0701@00371C | Shino (as 女) | ええ。あたいは詩乃！このむささび{n}屋の看板娘、美人の詩乃ちゃんとは{n}あたいのことさ！{H} | Yup! I'm Shino! The Musasabiya's{n}star attraction, the lovely{n}Shino-chan--that's me!{H} |
 | dom3OP_0701@006040 | Chiyo (as 女) | ……こんな夜中に、何をふらふら{n}歩いてなさる。{n}迷子にでもなられたんですかい？{H} | ...Wanderin' about at this hour,{n}are we? Gone and lost your way,{n}good sir?{H} |
 | dom3OP_0702@0020A0 | Ukyo | ……拙者、授業がある故……御免っ{H} | ...I have... a class... and so...{n}Pray, excuse me...!{H} |
 | dom3OP_0702@0005A0 | Mina | ……来ないで。{n}……わたしに関わらないで……{H} | ...Stay away.{n}...Don't get involved with me...{H} |
