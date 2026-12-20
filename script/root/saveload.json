@@ -8,7 +8,7 @@
    "index": 0,
    "box": "saveload",
    "jp": "２０００／００／００　　００：００{n}　　　　　　　　　７／　　　　　時",
-   "en": "",
+   "en": "2000/00/00  00:00{n}         7/     h",
    "sep_n": 2
   },
   {
@@ -16,7 +16,7 @@
    "index": 1,
    "box": "saveload",
    "jp": "２０００／００／００　　００：００{n}　　　　　　　　　　　　　それから",
-   "en": "",
+   "en": "2000/00/00  00:00{n}             Later",
    "sep_n": 2
   },
   {
@@ -24,7 +24,7 @@
    "index": 2,
    "box": "saveload",
    "jp": "　８時",
-   "en": "",
+   "en": " 8h",
    "sep_n": 2
   },
   {
@@ -32,7 +32,7 @@
    "index": 3,
    "box": "saveload",
    "jp": "１２時",
-   "en": "",
+   "en": "12h",
    "sep_n": 2
   },
   {
@@ -40,7 +40,7 @@
    "index": 4,
    "box": "saveload",
    "jp": "１５時",
-   "en": "",
+   "en": "15h",
    "sep_n": 2
   },
   {
@@ -48,7 +48,7 @@
    "index": 5,
    "box": "saveload",
    "jp": "１７時",
-   "en": "",
+   "en": "17h",
    "sep_n": 2
   },
   {
@@ -56,7 +56,7 @@
    "index": 6,
    "box": "saveload",
    "jp": "２０時",
-   "en": "",
+   "en": "20h",
    "sep_n": 2
   },
   {
@@ -64,7 +64,7 @@
    "index": 7,
    "box": "saveload",
    "jp": "辰の刻",
-   "en": "",
+   "en": " 8h",
    "sep_n": 2
   },
   {
@@ -72,7 +72,7 @@
    "index": 8,
    "box": "saveload",
    "jp": "午の刻",
-   "en": "",
+   "en": "12h",
    "sep_n": 2
   },
   {
@@ -80,7 +80,7 @@
    "index": 9,
    "box": "saveload",
    "jp": "未の刻",
-   "en": "",
+   "en": "14h",
    "sep_n": 2
   },
   {
@@ -88,7 +88,7 @@
    "index": 10,
    "box": "saveload",
    "jp": "申の刻",
-   "en": "",
+   "en": "16h",
    "sep_n": 2
   },
   {
@@ -96,7 +96,7 @@
    "index": 11,
    "box": "saveload",
    "jp": "戌の刻",
-   "en": "",
+   "en": "20h",
    "sep_n": 2
   },
   {
@@ -104,7 +104,7 @@
    "index": 12,
    "box": "saveload",
    "jp": "セーブするファイルを{n}選択してください。",
-   "en": "",
+   "en": "Choose a file{n}to save to.",
    "sep_n": 2
   },
   {
@@ -112,7 +112,7 @@
    "index": 13,
    "box": "saveload",
    "jp": "　　プレイデータがあります。{n}　　上書きしてよろしいですか？",
-   "en": "",
+   "en": "  There is play data in this file.{n}  Is it OK to overwrite it?",
    "sep_n": 2
   },
   {
@@ -120,7 +120,7 @@
    "index": 14,
    "box": "saveload",
    "jp": "ファイルを選択してください。",
-   "en": "",
+   "en": "Choose a file.",
    "sep_n": 2
   },
   {
@@ -128,7 +128,7 @@
    "index": 15,
    "box": "saveload",
    "jp": "　　データを読めませんでした。{n}　　電源を切って、カードを差し込み直{n}　　してください",
-   "en": "",
+   "en": "  The data could not be read.{n}  Turn the power off and reinsert{n}  the card.",
    "sep_n": 2
   },
   {
@@ -136,7 +136,7 @@
    "index": 16,
    "box": "saveload",
    "jp": "　　データを書けませんでした{n}　　電源を切って、カードを差し込み直{n}　　してください",
-   "en": "",
+   "en": "  The data could not be written.{n}  Turn the power off and reinsert{n}  the card.",
    "sep_n": 2
   },
   {
@@ -144,7 +144,7 @@
    "index": 17,
    "box": "saveload",
    "jp": "　　セーブデータを初期化します。{n}　　すべてのデータは消去されますが、{n}　　よろしいですか？",
-   "en": "",
+   "en": "  This will reset the save data.{n}  All data will be erased.{n}  Is that OK?",
    "sep_n": 2
   },
   {
@@ -152,7 +152,7 @@
    "index": 18,
    "box": "saveload",
    "jp": "　　タイトル画面に戻ります。{n}　　よろしいですか？",
-   "en": "",
+   "en": "  You will return to the title screen.{n}  Is that OK?",
    "sep_n": 3
   }
  ]

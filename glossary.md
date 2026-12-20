@@ -166,3 +166,8 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 - Kula: 兄 -> "big bro"/"big brother" in her lines, "her/your brother" from others; ママ -> "Mama" (Kula), "her/your mom" (others).
 - `{P}` is the player's surname (same as `{P11}`).
 - Money: 円 -> yen ("100 yen").
+- ジェニー先生 -> Jenet-sensei (honorifics kept, D1; never "Ms. Jenet"). 先生 alone as address -> Sensei. Kダッシュ -> K'; ケンスウ -> Kensou; 押忍 -> Osu!; 師匠 -> Master.
+- でヤンス tic (Classmate 2 / Fan 2) -> ", yessiree!".
+- Debug sprite labels: `Name_Outfit_Expression` (普通 Normal, 笑い Smile, 怒り Angry, 悲しみ Sad, 照れ Blush, 制服 Uniform, 私服 Casual, 道着 Gi).
+- Chimes: ♪キーンコーンカーンコーン -> `*Ding-dong-dang-dong*`; sound effects in `*...*`.
+- A glossary name in the JP does not force the name into English when a pronoun or "you" reads naturally: the check only needs the name somewhere in the line; prefer rephrasing over adding a stiff form of address.

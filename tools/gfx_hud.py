@@ -32,6 +32,23 @@ def wipe(img, rect, fill, t=30, grow=1):
     return hit
 
 
+def rowfill(img, rect, refx):
+    """Each row of rect (inclusive) takes the colour of the clean pixel at refx (x, x+1: keeps a 2 px dither) in that row."""
+    x0, y0, x1, y1 = rect
+    for y in range(y0, y1 + 1):
+        cols = [img.getpixel((refx + i, y)) for i in (0, 1)]
+        for x in range(x0, x1 + 1):
+            img.putpixel((x, y), cols[(x - refx) % 2])
+
+
+def colfill(img, rect, ysrc):
+    """Each column of rect takes the pixel at row ysrc (a clean row above/below the text); ysrc(y) -> row."""
+    x0, y0, x1, y1 = rect
+    for x in range(x0, x1 + 1):
+        for y in range(y0, y1 + 1):
+            img.putpixel((x, y), img.getpixel((x, ysrc(y))))
+
+
 def text_box(img, rect, fill, t=30):
     x0, y0, x1, y1 = rect
     pts = [(x, y) for x in range(x0, x1 + 1) for y in range(y0, y1 + 1) if not near(img.getpixel((x, y)), fill, t)]
