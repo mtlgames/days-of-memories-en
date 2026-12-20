@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (phase 6 passed 2026-12-21: `tools/phase6_check.py` exit 0, all 266 batches reviewed, 32/32 story chapters ok, 136/136 graphics; phase 7 passed: `tools/phase7_check.py` exit 0, 39871/39871 entries re-extract from the build, leaf diff clean). Last build: `build/dom_en.nds` (SHA-1 `51699ea46ae7cfc736789fb76aac9ded468338d8`).
+- **Phase:** 8. QA in the emulator (phase 6 passed 2026-12-21: `tools/phase6_check.py` exit 0, all 266 batches reviewed, 32/32 story chapters ok, 136/136 graphics; phase 7 passed: `tools/phase7_check.py` exit 0, 39871/39871 entries re-extract from the build, leaf diff clean). Last build: `build/dom_en.nds` (SHA-1 `44ccbe867d2fafcc4783f220392d2303c65fd2a0`).
 - **Done:**
   - Step 0: hooks (`tools/hooks/pre-commit`, CHECK=`tools/check.py`), `rom.sha1`, DeSmuME QA fork qa-5 in `tools/desmume/`, selfcheck ok, boot route `tools/routes/boot.txt`, `doctor.py` all PASS, `docs/decisions.md` D1–D7.
   - Phase 1 (Research and recon): complete verified RE in `docs/re/` (`rom_map.md`, `font.md`, `text.md`, `graphics.md`, `README.md`).

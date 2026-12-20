@@ -59,9 +59,10 @@ def main():
                     for x in range(2, 78):
                         cv.putpixel((x, y), fill)
                 track = 0 if measure(en) + 2 <= 76 else -1
-                w = measure(en, track=track)
+                label = en.replace(" ", "  ") if track == -1 else en  # keep word outlines separated when tightly tracked
+                w = measure(label, track=track)
                 assert w + 2 <= 76, (name, en, w)
-                draw(cv, 2 + (76 - w) // 2, 3, en, ink, outline=edge, bold=False, track=track)
+                draw(cv, 2 + (76 - w) // 2, 3, label, ink, outline=edge, bold=False, track=track)
                 for sx, sy, w_, h, cx, cy in tag_rects(i):
                     res.paste(cv.crop((cx, cy, cx + w_, cy + h)), (sx, sy))
             res.save(out / f"{name}.png")

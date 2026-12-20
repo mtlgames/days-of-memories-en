@@ -153,7 +153,7 @@ def import_png(img, char, pal, bpp, palidx=0, screen=None, w=32, cols=16, locked
                 tiles.append(block)
                 new = len(tiles) - 1
                 notes.append(f"tile {t}: new tile {new} for cell {n} (shared tile edited differently)")
-            ents[n] = ents[n] & ~0x3FF & ~0xC00 | new
+            ents[n] = (ents[n] & ~0x3FF) | new
         tiles[t] = keep
     if len(tiles) > 1024:
         raise ValueError("more than 1024 tiles")
@@ -245,9 +245,15 @@ def main(argv):
               f"\t{opt.get('--w', '')}\t{bpp}\t{opt.get('--palidx', 0)}\t{opt.get('--cols', '')}")
         return 0
     if argv[0] == "check":
-        for line in apply(files):
+        rs = rows()
+        for line in apply(files, rs):
             print(line)
-        print(f"{len(rows())} manifest rows import cleanly")
+        bad = verify_screens(files, rs)
+        if bad:
+            for line in bad:
+                print("MISMATCH:", line)
+            return 1
+        print(f"{len(rs)} manifest rows import cleanly (post-apply render verified)")
         return 0
     if argv[0] == "check-rows":
         rs = rows(Path(argv[1]))
@@ -257,10 +263,32 @@ def main(argv):
             return 1
         for line in apply(files, rs):
             print(line)
-        print(f"OK: {len(rs)} rows import cleanly")
+        mism = verify_screens(files, rs)
+        if mism:
+            for line in mism:
+                print("MISMATCH:", line)
+            return 1
+        print(f"OK: {len(rs)} rows import cleanly (post-apply render verified)")
         return 0
     print(__doc__)
     return 2
+
+
+def verify_screens(files, rs):
+    """Render every BG screen row after apply() and verify pixel-exact match against its source PNG."""
+    bad = []
+    for r in rs:
+        if not r.get("screen"):
+            continue
+        bpp, w = int(r.get("bpp") or 8), int(r.get("w") or 32)
+        palidx = int(r.get("palidx") or 0)
+        got = render(unlz(files[r["char"]])[0], unlz(files[r["pal"]])[0], bpp, palidx,
+                     unlz(files[r["screen"]])[0], w)
+        want = Image.open(ROOT / r["png"]).convert("RGB")
+        if got.size != want.size or got.tobytes() != want.tobytes():
+            diff = sum(1 for a, b in zip(got.getdata(), want.getdata()) if a != b)
+            bad.append(f"{r['png']}: {diff} mismatched pixels after apply()")
+    return bad
 
 
 def selftest():
@@ -275,6 +303,15 @@ def selftest():
     img.putpixel((0, 0), (248, 0, 0))  # edit one of two cells sharing tile 0
     c3, s3, notes = import_png(img, char, pal, 8, screen=screen, w=2)
     assert len(c3) == 192 and s3[0:2] == (2).to_bytes(2, "little") and s3[2:4] == (0).to_bytes(2, "little"), notes
+    assert render(c3, pal, 8, screen=s3, w=2).tobytes() == img.tobytes()
+    # Edit a flipped cell sharing tile 1 (cell 3 has hflip=1): allocated tile must round-trip without mirroring
+    img_f = render(char, pal, 8, screen=screen, w=2)
+    img_f.putpixel((8, 8), (248, 0, 0))  # top-left pixel of flipped cell (1, 1)
+    cf, sf, _ = import_png(img_f, char, pal, 8, screen=screen, w=2)
+    assert render(cf, pal, 8, screen=sf, w=2).tobytes() == img_f.tobytes(), "flipped shared tile mirrored"
+    # Also test when the flipped cell's tile is locked (another screen uses it)
+    cf2, sf2, _ = import_png(img_f, char, pal, 8, screen=screen, w=2, locked={1})
+    assert render(cf2, pal, 8, screen=sf2, w=2).tobytes() == img_f.tobytes(), "locked flipped tile mirrored"
     img2 = render(char, pal, 8, cols=2)
     img2.putpixel((8, 0), (248, 248, 248))
     c4, _, _ = import_png(img2, char, pal, 8, cols=2)
