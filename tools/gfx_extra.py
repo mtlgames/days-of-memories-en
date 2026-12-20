@@ -12,6 +12,7 @@ BG screens (extra_u, album_u) are the composed 256x256 screens.
     python -X utf8 tools/gfx_extra.py   -> gfx/out/extra/*.png, gfx/extra.tsv, gfx/extra.manifest.tsv
 """
 import sys
+from collections import Counter
 from pathlib import Path
 
 from PIL import Image
@@ -98,7 +99,16 @@ def menusub():
         assert w + 4 <= 96, text
         draw(cv, (120 - w) // 2, 15, text, WHITE, outline=(232, 0, 120), bold=False, scale=2)
         unstitch(out, cv, rects)
-    save(out, n, "アルバム | エンディング | サウンド (normal x3, selected x3); logos untouched", "Album | Endings | Sound")
+    # game mini-logos (64x64 sprites at sheet y 768/864/960, DoM3 again at 1088): their 4-px subtitles, unreadable at
+    # any size, become a plain bar (DoM1), plain background (DoM2), one plate (DoM3); all inside the 64-px main piece
+    def dominant(Y, x0, y0, x1, y1, ok=lambda p: True):
+        return Counter(p for p in out.crop((x0, Y + y0, x1, Y + y1)).getdata() if ok(p)).most_common(1)[0][0]
+    fill(out, (9, 768 + 37, 63, 768 + 42), dominant(768, 9, 37, 63, 42, lambda p: p[0] > 200 and 150 < p[1] < 220 and p[2] < 160))
+    fill(out, (14, 864 + 34, 53, 864 + 40), dominant(864, 2, 40, 62, 42))
+    for Y in (960, 1088):
+        fill(out, (22, Y + 36, 62, Y + 41), dominant(Y, 22, 36, 62, 41, lambda p: p[1] < 80))
+    save(out, n, "アルバム | エンディング | サウンド (normal x3, selected x3); DoM1-3 mini-logo subtitles erased",
+         "Album | Endings | Sound")
 
 
 # ---- extra_b_icon: Profile / Switch label next to the arrow ---------------------------------------------------

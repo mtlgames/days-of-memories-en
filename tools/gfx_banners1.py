@@ -35,7 +35,7 @@ D2 = {
     18: ("公園", "Park"), 19: ("駅", "Station"), 20: ("街", "Town"), 99: ("移動", "Travel"),
 }
 D3 = {
-    1: ("寺子屋橋", "School Bridge"), 2: ("むさざび屋", "Musasabiya"), 3: ("蜜蜂屋", "Mitsubachiya"),
+    1: ("寺子屋橘", "Tachibana School"), 2: ("むささび屋", "Musasabiya"), 3: ("蜜蜂屋", "Mitsubachiya"),
     4: ("城下町", "Castle Town"), 5: ("ねおじ山", "Mt. Neoji"), 6: ("枯華院", "Koka-in"),
     7: ("剣術道場", "Sword Dojo"), 8: ("河原", "Riverbank"), 9: ("まいほうむ", "My Home"), 10: ("森", "Forest"),
     11: ("破れ屋", "Shabby House"), 12: ("海", "Sea"), 13: ("江坂歌舞伎座", "Esaka Kabukiza"),

@@ -5,6 +5,7 @@ Originals: work/gfx/orig/*.png (render commands in work/gfx/config.txt; saveload
 Helpers shared with tools/gfx_hud.py.
 """
 import sys
+from collections import Counter
 from pathlib import Path
 
 from PIL import Image
@@ -42,10 +43,10 @@ def main():
 
     # --- option_window: Config window (title pill + Save / Load / Text Speed)
     img = Image.open(ORIG / "option_window_bg_option_windows.png").convert("RGB")
-    wipe(img, (44, 6, 132, 18), PILL)
+    wipe(img, (44, 5, 132, 18), PILL)
     put(img, 87, 12, "Config", WHITE, outline=PILL_HALO)
     for y, t in ((36, "Save"), (68, "Load"), (100, "Text Speed")):
-        button(img, (20, y - 9, 156, y + 9), BLUE_BTN, 87, y, t, BLUE_INK, WHITE)
+        button(img, (20, y - 11, 156, y + 10), BLUE_BTN, 87, y, t, BLUE_INK, WHITE)  # rects: rectcover on the original
     keep(img, "option_windows", "コンフィグ / セーブ / ロード / メッセージ速度", "Config / Save / Load / Text Speed")
     row("option_windows", "option_window_bg_option_windowc.bin", "option_window_bg_option_windows.bin", "option_window_p_option_window.bin", 32, 0)
 
@@ -53,14 +54,14 @@ def main():
     img = Image.open(ORIG / "option_window_bg_option_switchs.png").convert("RGB")
     for y0 in (0, 24, 48):
         t = ("Save", "Load", "Text Speed")[y0 // 24]
-        button(img, (15, y0 + 3, 145, y0 + 20), BLUE_BTN, 80, y0 + 12, t, BLUE_INK, WHITE)
-        button(img, (15, y0 + 75, 145, y0 + 92), YEL_BTN, 80, y0 + 84, t, YEL_INK, WHITE)
+        button(img, (13, y0 + 1, 147, y0 + 22), BLUE_BTN, 80, y0 + 12, t, BLUE_INK, WHITE)
+        button(img, (13, y0 + 72, 147, y0 + 94), YEL_BTN, 80, y0 + 84, t, YEL_INK, WHITE)
     keep(img, "option_switchs", "セーブ / ロード / メッセージ速度", "Save / Load / Text Speed")
     row("option_switchs", "option_window_bg_option_windowc.bin", "option_window_bg_option_switchs.bin", "option_window_p_option_window.bin", 32, 0)
 
     # --- speed: Text Speed window (Normal / Fast / Page), blue panel at left, yellow (selected) twins at right
     img = Image.open(ORIG / "speed_bg_speeds.png").convert("RGB")
-    wipe(img, (20, 10, 101, 22), PILL)
+    wipe(img, (20, 8, 104, 22), PILL)
     put(img, 62, 16, "Text Speed", WHITE, outline=PILL_HALO)
     for i, t in enumerate(("Normal", "Fast", "Page")):
         button(img, (38, 33 + 32 * i, 106, 54 + 32 * i), BLUE_BTN, 70, 44 + 32 * i, t, (16, 88, 224), WHITE)
@@ -83,7 +84,7 @@ def main():
         name = f"page0{n}s"
         img = Image.open(ORIG / f"load_save_b_bg_{name}.png").convert("RGB")
         for k, a in enumerate((8, 88, 168)):
-            rowfill(img, (a + 11, 11, a + 66, 23), a + 6)
+            rowfill(img, (a + 9, 11, a + 66, 24), a + 6)
             put(img, a + 36, 18, f"Page {k + 1}", WHITE, outline=navy, bold=True)
         keep(img, f"load_save_b_{name}", "1ページ / 2ページ / 3ページ", "Page 1 / Page 2 / Page 3")
         row(f"load_save_b_{name}", "load_save_b_bg_page01c.bin", f"load_save_b_bg_{name}.bin", "load_save_b_p_load_b.bin", 32, 0)
@@ -102,8 +103,8 @@ def main():
     for t0, text, outline in ((240, "Yes", (0, 0, 0)), (272, "Yes", (240, 0, 72)), (304, "No", (0, 0, 0)), (336, "No", (240, 0, 72))):
         s = get_sprite(img, 8, t0, 8, 4)
         ref = (s.getpixel((6, 14)), s.getpixel((58, 14)))
-        fill = s.getpixel((10, 14))
-        wipe(s, (8, 5, 56, 26), fill, t=40, grow=1)
+        fill = Counter(s.crop((8, 5, 57, 27)).getdata()).most_common(1)[0][0]  # the face, not the outline at (10, 14)
+        wipe(s, (5, 4, 57, 26), fill, t=40, grow=1)
         put(s, 32, 15, text, WHITE, outline=outline, bold=True, scale=2)
         put_sprite(img, 8, t0, 8, 4, s)
     # tabs: faded 64x16 (tiles 368/416/464) and active 64x32 (512/560/608)
@@ -123,7 +124,7 @@ def main():
     img = Image.open(ORIG / "talkobj.png").convert("RGB")
     for t0, fill in ((32, (152, 176, 192)), (48, (192, 248, 200))):
         s = get_sprite(img, 4, t0, 4, 4)
-        wipe(s, (4, 3, 24, 18), fill)
+        wipe(s, (3, 3, 24, 18), fill)  # ロ starts at x 3
         put(s, 14, 11, "Log", (0, 80, 0), bold=True)
         put_sprite(img, 4, t0, 4, 4, s)
     keep(img, "talkobj", "ログ", "Log")

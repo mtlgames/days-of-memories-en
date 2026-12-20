@@ -13,7 +13,7 @@ Policy per `docs/decisions.md` **D5**: *Translate all (titles, menus, banners, c
 | `/title02_bg_title02{c,s}.bin` + `_p_title02.bin` | BG 8bpp, LZ10 | `Days of Memories 2 ～僕の一番大切な君へ～` | Translate subtitle (DoM2) |
 | `/title03_bg_title03{c,s}.bin` + `_p_title03.bin` | BG 8bpp, LZ10 | `Days of Memories 大江戸恋愛絵巻` | Translate subtitle (DoM3) |
 | `/title04_bg_title0{c,s}.bin` + `_p_title04.bin` | BG 8bpp, LZ10 | `EXTRA エキストラ` | Remove/replace `エキストラ` subtitle |
-| `/menu_b_bg_menu_bc.bin` + `_bs.bin` + `_b_ons.bin` + `_p_menu_b.bin` | BG 8bpp, LZ10 | 4 game buttons (normal + selected): DoM1/2/3 mini logos + `エキストラ` | Translate `エキストラ` -> `EXTRA` and mini-logo subtitles |
+| `/menu_b_bg_menu_bc.bin` + `_bs.bin` + `_b_ons.bin` + `_p_menu_b.bin` | BG 8bpp, LZ10 | 4 game buttons (normal + selected): DoM1/2/3 mini logos + `エキストラ` | Translate `エキストラ` -> `EXTRA`; mini-logo subtitles (4 px) erased per D8 |
 | `/titleobj.nbfcn` + `.nbfpn` | OBJ 8bpp 1D sprite sheet, LZ10 | Speech bubble: `遊びたいタイトルを選んでね。` | Translate |
 
 ## 2. Name Entry Screen (OV1)
@@ -64,7 +64,7 @@ All `eplace_*` banners are **10×3 tiles (80×24 px), 8bpp, LZ10**, using each f
 |---|---|---|---|
 | `/extra_u_bg_extra_u{c,s}.bin` + `_p_extra_u.bin` | BG 8bpp (top screen), LZ10 | `エキストラ` | Translate (`EXTRA`) |
 | `/extra_topu_obj.nbfcn` + `.nbfpn` | OBJ 8bpp, LZ10 | Speech bubble: `見たいモードを選んでね。` | Translate |
-| `/extra_menusub.nbfcn` + `.nbfpn` | OBJ 8bpp, LZ10 | `アルバム`, `エンディング`, `サウンド` (normal + selected) + game mini-logos | Translate |
+| `/extra_menusub.nbfcn` + `.nbfpn` | OBJ 8bpp, LZ10 | `アルバム`, `エンディング`, `サウンド` (normal + selected) + game mini-logos (64×64 sprites at sheet y 768/864/960, 1088) | Translate; mini-logo subtitles erased per D8 |
 | `/extra_b_icon.nbfcn` + `.nbfpn` | OBJ 8bpp, LZ10 | `切り替え`, `プロフィール` / bottom icons (normal + selected) | Translate |
 | `/album_u_bg_album_u{c,s}.bin` + `_p_album_u.bin` | BG 8bpp, LZ10 | `アルバム`, `イベントCG閲覧率` | Translate (`ALBUM`, `Event CG Completion`) |
 | `/extra_dom{1,2,3}_albumsub.nbfcn` + `.nbfpn` | OBJ 8bpp, LZ10 | Album heroine tabs (DoM1/2/3 heroine Japanese names + `その他`, normal + selected) | Translate all 3 sheets |

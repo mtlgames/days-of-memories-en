@@ -3,6 +3,7 @@
     python -X utf8 tools/gfx_titles.py   -> gfx/out/titles/*.png, gfx/titles.tsv, gfx/titles.manifest.tsv
 """
 import sys
+from collections import Counter
 from pathlib import Path
 
 from PIL import Image
@@ -118,9 +119,29 @@ def main_title():
     save(img, n, "ディズ オブ メモリーズ", "(removed ruby)", "main_title_bg_main_titlec.bin", "main_title_bg_main_titles.bin", "main_title_p_main_title.bin")
 
 
+def mini_subs(img, d):
+    """The DoM1/2/3 thumbnail logos' 4-px subtitles (unreadable at any size): erased to a plain bar / glow / plate."""
+    def dominant(x0, y0, x1, y1, ok):
+        return Counter(p for p in img.crop((x0, y0, x1 + 1, y1 + 1)).getdata() if ok(p)).most_common(1)[0][0]
+    orange = dominant(30 + d, 72 + d, 98 + d, 76 + d, lambda p: p[0] >= 200 and p[2] <= 110)
+    box(img, 41 + d, 72 + d, 88 + d, 76 + d, lambda s, x, y: orange)  # DoM1: orange bar
+    rim = dominant(30 + d, 77 + d, 98 + d, 77 + d, lambda p: True)
+    box(img, 41 + d, 77 + d, 88 + d, 77 + d, lambda s, x, y: rim)  # its pale bottom edge (the words' rims touch it)
+    ink = lambda p: p[0] <= 224 and p[2] > p[1] + 16  # noqa: E731  DoM2: lavender words on the glow
+    x0, y0, x1, y1 = 166 + d, 66 + d, 214 + d, 74 + d
+    mask = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if ink(img.getpixel((x, y)))}
+    mask |= {(x + e, y) for x, y in mask for e in (-1, 1)}
+    src = img.copy()
+    for x, y in mask:
+        img.putpixel((x, y), next(src.getpixel((x + s, y)) for k in range(1, 40) for s in (-k, k) if (x + s, y) not in mask))
+    plate = dominant(46 + d, 149 + d, 87 + d, 155 + d, lambda p: p[1] < 100)  # DoM3: seven cells -> one plate
+    box(img, 46 + d, 149 + d, 86 + d, 154 + d, lambda s, x, y: plate)
+
+
 def menu_b():
     for n, dx, ink, out in (("menu_b_bg_menu_bs", 0, (248, 248, 192), (0, 136, 40)), ("menu_b_bg_menu_b_ons", -3, (248, 248, 192), (0, 136, 40))):
         img = load(n)
+        mini_subs(img, dx)
         bg = img.getpixel((142, 130 + dx))
         box(img, 145 + dx, 120 + dx, 236 + dx, 150 + dx, lambda s, x, y: bg)
         centred(img, 192 + dx, 127 + dx, "EXTRA", ink=ink, outline=out, bold=True, scale=2)

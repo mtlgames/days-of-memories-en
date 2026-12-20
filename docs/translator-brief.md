@@ -59,7 +59,9 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.
 
 ## Mistakes reviewers found (read; grows between waves)
-- (none yet)
+- Kept in `glossary.md` under "Decisions from earlier batches" (read it there).
+- Don't romanize a common noun to satisfy a name rule (社 "shrine" is not Yashiro; 命 "life" is not Mikoto).
+- 心が折れる is "my spirit breaks", not heartbreak. A club name takes no "-senpai" (工作部先輩 -> Crafts Club Senior).
 
 ## Report (reply with only this)
 Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`.

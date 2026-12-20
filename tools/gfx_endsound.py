@@ -40,9 +40,45 @@ def header(img, text, x0=14):
     draw(img, 16, 6, text, PINK, outline=WHITE, bold=True)
 
 
+def sub1(img):
+    """DoM1 logo: orange bar (x 44..218, y 141..152, a left-to-right gradient): refill each column with its bar colour."""
+    fill = None
+    for x in range(45, 218):
+        col = [img.getpixel((x, y)) for y in range(141, 153)]
+        bar_px = Counter(p for p in col if p[0] == 248 and p[2] < p[1] - 40)
+        fill = bar_px.most_common(1)[0][0] if bar_px else fill  # column all lettering: the one to its left
+        for y in range(141, 153):
+            img.putpixel((x, y), fill)
+    draw(img, 131 - measure(SUBS[0][1], bold=True) // 2, 141, SUBS[0][1], (152, 144, 200))
+
+def sub2(img):
+    """DoM2 logo: lavender words with a white rim over the glow: scrub them (nearest clean pixel in the row), redraw."""
+    text = lambda p: (p[0] <= 224 and p[2] > p[1] + 16) or min(p) >= 224  # noqa: E731
+    box = [(x, y) for y in range(137, 155) for x in range(48, 174)]
+    mask = {(x, y) for x, y in box if text(img.getpixel((x, y)))}
+    mask |= {(x + dx, y) for x, y in mask for dx in (-1, 1) if 48 <= x + dx < 174}
+    src = img.copy()
+    for x, y in mask:
+        for d in range(1, 60):
+            c = next((src.getpixel((x + s, y)) for s in (-d, d) if (x + s, y) not in mask), None)
+            if c:
+                img.putpixel((x, y), c)
+                break
+    draw(img, 108 - measure(SUBS[1][1], bold=False) // 2, 140, SUBS[1][1], (152, 144, 200), outline=(248, 240, 232), bold=False)
+
+def sub3(img):
+    """DoM3 logo: seven pink kanji cells (x 82..189, y 137..150) become one plate, like title03."""
+    for x in range(82, 190):
+        for y in range(137, 151):
+            img.putpixel((x, y), (224, 112, 152))
+    draw(img, 136 - measure(SUBS[2][1], bold=True) // 2, 138, SUBS[2][1], (240, 208, 200))
+
+SUBS = [("～僕と彼女の熱い夏～", "~My Hot Summer with Her~", sub1), ("僕の一番大切な君へ", "To You, Most Precious to Me", sub2),
+        ("大江戸恋愛絵巻", "Oedo Love Scroll", sub3)]
+
 def bar(img, text="Switch Page"):
     for y in range(170, 187):
-        for x in range(76, 154):
+        for x in range(76, 157):
             img.putpixel((x, y), BAR_FILL)
     w = measure(text, bold=True)
     draw(img, 117 - w // 2, 174, text, WHITE, outline=BAR_LINE, bold=True)
@@ -89,7 +125,9 @@ def main():
     out = ROOT / "gfx/out/endsound"
     out.mkdir(parents=True, exist_ok=True)
     tsv, man = [], []
-    jobs = [(n, en, jp, lambda im, en=en, n=n: header(im, en, 12 if n.startswith("sound") else 14)) for n, en, jp in U]
+    jobs = [(n, f"{en} / {SUBS[int(n[-1]) - 1][1]}", f"{jp} / {SUBS[int(n[-1]) - 1][0]}",
+             lambda im, en=en, n=n: (header(im, en, 12 if n.startswith("sound") else 14), SUBS[int(n[-1]) - 1][2](im)))
+            for n, en, jp in U]
     jobs += [(f"ending_b{n}", "Switch Page", "ページ切り替え", bar) for n in ("01", "02", "03", "04", "05")]
     jobs += [(f"soundmode_b{n}", "Switch Page / Page 1 / Page 2", "ページ切り替え / 1ページ / 2ページ",
               lambda im: (bar(im), sound_tabs(im))) for n in ("01", "02")]

@@ -36,7 +36,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 | ナコルル | Nakoruru | | Official ROM spelling (`NAKORURU`) | |
 | 詩乃 | Shino | | Official ROM spelling (`SHINO`) | |
 | 千夜 | Chiyo | | Official ROM spelling (`CHIYO`) | |
-| 真鏡名 ミナ / ミナ / 真鏡名 | Mina Majikina / Mina / Majikina | | Note: ROM `opening_name` prints `MINA MAZIKINA`; standard SNK English is Mina Majikina (confirm in Phase 6) | |
+| 真鏡名 ミナ / ミナ / 真鏡名 | Mina Majikina / Mina / Majikina | | Note: ROM `opening_name` prints `MINA MAZIKINA`; standard SNK English is Mina Majikina | |
 | 吉野 凛花 / 吉野凛花 / 凛花 / 吉野 | Rinka Yoshino / Rinka / Yoshino | | Official ROM spelling (`RINKA YOSHINO`) | |
 | サヤ | Saya | | Official ROM spelling (`SAYA`) | |
 | 命さん | Mikoto-san | | Official ROM spelling (`MIKOTO`). Bare 命 left out: it is the common word "life" (命がけ, 命を落とす); write Mikoto where it is her name | |
@@ -64,7 +64,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 | 真吾 | Shingo | | Shingo Yabuki; SNK | |
 | 神楽マキ / マキ | Maki Kagura / Maki | | Chizuru's twin sister; SNK | |
 | バイス | Vice | | SNK | |
-| 社 | Yashiro | | Yashiro Nanakase; SNK. Bare 社 is otherwise rare (神社/会社 are not matched) | |
+| 社 (speaker only) | Yashiro | | Yashiro Nanakase; SNK. Bare 社 not matched: it is also the word "shrine" (dom2Chizuru_L01@000580); write Yashiro where it is his name | |
 | シェルミー | Shermie | | SNK | |
 | クリス | Chris | | SNK | |
 | ゲーニッツ | Goenitz | | SNK | Gaenitz, Genitz |
@@ -105,6 +105,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 | 江坂 | Esaka | | | |
 | カムイコタン | Kamui Kotan | | Nakoruru's village; SNK | |
 | 蜜蜂屋 | Mitsubachiya | | DoM3 Oedo establishment | |
+| 工作部 | Crafts Club | | DoM1 school club; under Places so it takes no honorific (工作部先輩 -> Crafts Club Senior) | |
 | 枯華院 | Koka-in | | DoM3 temple (Mikoto, Gaira, Wachin); Hepburn | Kokain |
 
 ## Items / skills / terms
@@ -116,7 +117,6 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 | 夢想夕雲流 | Muso Sekiun | | Muso Sekiun-ryu (Rinka's sword style); reading unconfirmed | |
 | 武道天覧会 | Imperial Martial Arts Tournament / Imperial Tournament | | DoM1 | |
 | 柔剣部 | Judo-Kendo Club | | DoM1 school club | |
-| 工作部 | Crafts Club | | | |
 | カクテル大会 | Cocktail Contest | | DoM1 King route | |
 | リーリンナイツ | Lilin Knights | | Shermie's band | |
 | NESTS | NESTS | | SNK organisation | Nests |
@@ -152,7 +152,7 @@ Official English heroine spellings verified from in-ROM graphic `/opening_name_b
 | ダイアモンド家の屋敷 | Diamond Mansion | | map place | |
 | 舞の実家 | Mai's Family Home | | map place | |
 | 水着売り場 | Swimwear Shop | | map place | |
-| 寺子屋橋 | School Bridge | | DoM3 map place | |
+| 寺子屋橘 | Tachibana School | | DoM3 map place (Ukyo's temple school; 橘, not 橋) | |
 | むささび屋 | Musasabiya | | DoM3 | Musasabi-ya |
 | ねおじ山 | Mt. Neoji | | DoM3 | |
 | 剣術道場 | Sword Dojo | | DoM3 | |
