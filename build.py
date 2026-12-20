@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import arm_patch  # noqa: E402
 import check_rom  # noqa: E402
 import font_en  # noqa: E402
+import gfx  # noqa: E402
 import lz10  # noqa: E402
 import mes  # noqa: E402
 import ndsrom  # noqa: E402
@@ -167,6 +168,8 @@ def build_bytes(
     font_fid = files_map["Font_DOM.nbfc"]
     rom.files[font_fid] = font_en.patch_font(bytes(rom.files[font_fid]))
     arm_patch.apply_all(rom)
+    for note in gfx.apply(gfx.rom_files(rom)):  # redrawn graphics text (gfx/manifest.tsv)
+        print(note)
 
     # Rebuild modified .mes files
     en_tbl = tbl.Table.load(str(EN_TBL_PATH))
