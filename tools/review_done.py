@@ -8,6 +8,7 @@ Verdict: `ok` when the report lists no Critical/Important finding, else `fixed`.
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,7 +55,14 @@ def main(batches):
             polish += f"\n## {b}\n" + "".join(f"- [ ] {m}\n" for m in f["Minor"])
         print(f"{b}: {rev[b].split(chr(9), 1)[1]} | {out.splitlines()[-1]}")
     REVIEW.write_text("".join(rev[k] + "\n" for k in sorted(rev)), encoding="utf-8", newline="\n")
-    POLISH.write_text(polish, encoding="utf-8", newline="\n")
+    for _ in range(10):  # qa_gate verdict (story pass) may hold the file for a moment on Windows
+        try:
+            POLISH.write_text(polish, encoding="utf-8", newline="\n")
+            break
+        except OSError:
+            time.sleep(2)
+    else:
+        sys.exit("docs/polish.md stayed locked: re-run to file the Minors")
 
 
 if __name__ == "__main__":
