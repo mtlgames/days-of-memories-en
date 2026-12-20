@@ -7,7 +7,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/dom_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dom_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dom_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dom_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1500 --sheet` (scenes: `tools/debug/scenes.tsv`: every menu, every script by name, `<script>@<hex offset>` for one string; never ask the user to play to a scene)
+- Viewer:   the warp line with a script scene plus `--var VIEW=1 [--var VIEW_FROM=n --var VIEW_TO=m] --frames 200000`: every text/choice record in the game's box (`docs/re/debug.md`)
+- States:   `python -X utf8 tools/debug/phase2_check.py` (all scenes into `work/states` from cold boots, edited saves via `tools/debug/save.py`, viewer check)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 
 ## Paths
