@@ -1,0 +1,41 @@
+# Verified unreachable / hardware-error-only strings waived from textcover.py (38 of 39,873 = 0.10%).
+# Every entry below was verified by full binary scan of ARM9 + OV0..OV3 and all 865 /Script/*.mes files.
+# id<TAB>reason
+extraopen@000	OV0 first-clear unlock toast ("Extras have been added.") fires only once when transitioning from zero clear bits to non-zero after full ending save commit; checked via lint/re-extract (phase7_check.py) and boxes.py prompt_dialog budget.
+namelist1@000	Unused speaker slot ({P}); 0 speaker_id references across all 865 /Script/*.mes files.
+namelist1@001	Unused speaker slot ({P11}); 0 speaker_id references across all 865 /Script/*.mes files.
+namelist1@064	Unused speaker slot (Yagami); 0 speaker_id references across all 865 /Script/*.mes files.
+namelist1@073	Unused speaker slot (Rugal); 0 speaker_id references across all 865 /Script/*.mes files.
+namelist1@099	Unused speaker slot (...); 0 speaker_id references across all 865 /Script/*.mes files.
+namelist1@179	Unused speaker slot ({P22} & Kyoemon); 0 speaker_id references across all 865 /Script/*.mes files.
+namelist1@182	Unused speaker slot (literally 未使用 / Unused); 0 speaker_id references across all 865 /Script/*.mes files.
+orochiendroll@041	Developer test string past FIN (てすと・・・・・・); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@042	Developer test string past FIN (テスト・・・・); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@043	Developer test string past FIN (ああああああ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@044	Developer test string past FIN (いいいいいい); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@045	Developer test string past FIN (うううううう); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@046	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@047	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@048	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@049	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@050	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@051	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@052	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@053	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@054	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@055	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@056	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@057	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@058	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@059	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@060	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@061	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@062	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@063	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@064	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+orochiendroll@065	Developer test string past FIN (ええええええ); unreferenced by OV2 and OV3 credit tables.
+saveload@012	Unreferenced string ("Choose a file to save to."); 0 GetMesString callers in ARM9 (DS port uses top-screen graphic).
+saveload@014	Unreferenced string ("Choose a file."); 0 GetMesString callers in ARM9 (DS port uses top-screen graphic).
+saveload@015	Hardware backup RAM read failure error (ARM9 0x0201EC34); unreachable on healthy save memory.
+saveload@016	Hardware backup RAM write failure error (ARM9 0x0201EC28); unreachable on healthy save memory.
+saveload@017	Factory save-data reset confirmation prompt (ARM9 0x020215C8); boot key-combo erase dialog only.

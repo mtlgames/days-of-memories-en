@@ -46,7 +46,7 @@ def title01():
     img = load(n)
     ORANGE = (248, 176, 40)
     box(img, 70, 139, 200, 150, lambda s, x, y: ORANGE)
-    centred(img, 131, 139, "~My Hot Summer with Her~", ink=(80, 80, 176), bold=True)
+    centred(img, 131, 139, "~My Hot Summer with Her~", ink=(80, 80, 176), bold=False)
     save(img, n, "~僕と彼女の熱い夏~", "~My Hot Summer with Her~", "title01_bg_title01c.bin", "title01_bg_title01s.bin", "title01_p_title01.bin")
 
 
@@ -96,26 +96,58 @@ def title04():
 def main_title():
     n = "main_title_bg_main_titles"
     img = load(n)
+    src = img.copy()
+
     def pink(p):
-        return p[0] >= 232 and p[0] - p[1] >= 40 and p[2] > p[1] >= 64
+        return 224 <= p[0] <= 248 and 64 <= p[1] <= 128 and 120 <= p[2] <= 176
 
-    pal = {p for p in (img.getpixel((x, y)) for x in range(256) for y in range(256)) if pink(p)}
+    pal = {p for p in (src.getpixel((x, y)) for x in range(256) for y in range(256)) if pink(p)}
+    # Sample clean backdrop pink from the band above/beside the katakana ruby (excluding green & white)
+    samples = []
+    for y in range(112, 130):
+        for x in range(68, 192):
+            if 82 <= x <= 175 and 118 <= y <= 130:
+                continue
+            p = src.getpixel((x, y))
+            if pink(p):
+                samples.append((x, y, p))
 
-    def mean(pts):
-        return [sum(p[i] for p in pts) / len(pts) for i in range(3)]
+    def bg_fill(x, y):
+        near = sorted(samples, key=lambda s: (s[0] - x) ** 2 + ((s[1] - y) * 3) ** 2)[:16]
+        want = [sum(p[i] for _, _, p in near) / len(near) for i in range(3)]
+        return min(pal, key=lambda c: sum((c[i] - want[i]) ** 2 for i in range(3)))
 
-    def clean(x0, x1, y):
-        return [img.getpixel((x, y)) for x in range(x0, x1) if pink(img.getpixel((x, y)))]
+    WHITE = (248, 248, 248)
+    aa_pal = {src.getpixel((x, y)) for y in range(108, 120) for x in range(68, 192)
+              if src.getpixel((x, y))[0] >= 224 and src.getpixel((x, y))[2] >= src.getpixel((x, y))[1]}
 
-    top = mean([p for y in (118,) for p in clean(83, 174, y)])  # the pale glow above the ruby
-    side = {y: mean(clean(66, 82, y) + clean(176, 196, y)) for y in range(119, 131)}  # the pink either side
-
-    def fill(s, x, y):  # glow fading into the side pink, snapped to the palette
-        k = min(1, (y - 118) / 5)
-        want = [top[i] * (1 - k) + side[y][i] * k for i in range(3)]
-        return min(pal, key=lambda p: sum((p[i] - want[i]) ** 2 for i in range(3)))
-
-    box(img, 82, 119, 174, 130, fill)
+    # 1. Erase katakana (x=82..175, y=119..129) with smoothly interpolated backdrop pink
+    for y in range(119, 130):
+        for x in range(82, 176):
+            img.putpixel((x, y), bg_fill(x, y))
+    # 2. Restore the 1-px cursive letter bottoms & soft pink halo below row y=118 (no flat horizontal cut)
+    for x in range(82, 176):
+        above = src.getpixel((x, 118))
+        bg0 = img.getpixel((x, 119))
+        if above[1] >= 180:
+            # Cursive stroke ended at y=118: round it smoothly into y=119..120
+            img.putpixel((x, 119), min(aa_pal, key=lambda c: sum((c[i] - (above[i] * 2 + bg0[i]) / 3) ** 2 for i in range(3))))
+            img.putpixel((x, 120), min(aa_pal, key=lambda c: sum((c[i] - (above[i] + bg0[i] * 3) / 4) ** 2 for i in range(3))))
+        elif above[1] >= 115:
+            img.putpixel((x, 119), min(aa_pal, key=lambda c: sum((c[i] - (above[i] + bg0[i] * 2) / 3) ** 2 for i in range(3))))
+    # 3. Trim the pink backdrop tightly under "Memories" (y=124..135) into a smooth arch hugging the cursive
+    #    baseline (~3 px pink outline + 1 px white rim + transparent green below), removing the katakana belly.
+    for x in range(89, 167):
+        dist = abs(x - 127.5) / 39.0
+        # Shallow arch: y_edge = 123 in the middle, curving smoothly down to 129 where it meets the side curls
+        y_edge = int(round(123 + 6 * (dist ** 3)))
+        for y in range(y_edge, 136):
+            if y == y_edge:
+                img.putpixel((x, y), bg_fill(x, y))
+            elif y == y_edge + 1:
+                img.putpixel((x, y), WHITE)
+            else:
+                img.putpixel((x, y), GREEN)
     save(img, n, "ディズ オブ メモリーズ", "(removed ruby)", "main_title_bg_main_titlec.bin", "main_title_bg_main_titles.bin", "main_title_p_main_title.bin")
 
 

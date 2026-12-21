@@ -257,6 +257,9 @@ def main(argv: list[str] | None = None) -> int:
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_bytes(built)
+    if not args.identity and not args.marker and not qa_map:
+        import strings
+        strings.write_strings(args.out.parent / "strings.tsv", ROM)
     rel = args.out.relative_to(ROOT) if args.out.is_relative_to(ROOT) else args.out
     print(f"built {rel} ({len(built):,} bytes)")
     return 0

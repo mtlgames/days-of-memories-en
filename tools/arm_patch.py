@@ -36,6 +36,7 @@ ORIG_ARM9 = {
     0x0201E1C0: [0xE3A01000, 0xE3A00001],
     0x0201E2EC: [0x13A00008, 0x158D002C, 0x03A0000C, 0x058D002C, 0xE3580000],
     0x0201E714: [0xE59F1028],
+    0x0201F81C: [0xE280000C],  # Save/Load slot surname->given gap (add r0, r0, #12 -> #5)
 }
 
 ORIG_OV3 = {
@@ -43,6 +44,7 @@ ORIG_OV3 = {
     0x021CC5B4: [0xE1A07827],
     0x021CC888: [0xE1A0C82C],
     0x021CC8F0: [0xE1A0C82C],
+    0x021CCBD8: [0xE3A02D05],  # Orochi credits BG tilemap dst offset (row 5 col 0 = 0x140 -> col 4 = 0x148, +32 px)
     0x021CDE64: [0xE1D230F2],
     0x021D0970: [0xE1D000F2],
     0x021D0988: [0xE1D100F2],
@@ -54,6 +56,7 @@ ORIG_OV1 = {
     0x021BFF18: [0xE1A01005],
     0x021BFF3C: [0x3AFFFFED],
     0x021C04E0: [0xE3A00001],
+    0x021C0790: [0xE1A01201, 0xE2811066, 0xE1A01B81, 0xE18E13A1],
     0x021C0DB0: [0xE1510000],
     0x021C0F50: [0xE1510000],
     0x021C10B4: [0xE1510000],
@@ -99,7 +102,7 @@ def _asm_payload() -> tuple[bytes, dict[str, int]]:
     b hook_ov1_insert_sur       @ +0x28
     b hook_ov1_insert_giv       @ +0x2C
     b hook_ov1_delete           @ +0x30
-    nop                         @ +0x34
+    b hook_ov1_cursor_x         @ +0x34
     nop                         @ +0x38
     nop                         @ +0x3C
 
@@ -513,6 +516,42 @@ del_jp:
     ldrb r0, [r4, #0x35]
     ldrb r2, [r4, #0x36]
     ldr  pc, lit_ov1_del_resume
+
+    @ OV1 Name Entry cursor OAM X positioning (called via BL from 0x021C0794).
+    @ On entry: r4 = task struct, r1 = slot (0..2), r2 = OAM attr0|attr1 base (0x40002006), r0 = OAM buf ptr.
+    @ Returns packed OAM word in r1, preserving r0 and r4.
+hook_ov1_cursor_x:
+    push {{r0, r2, r3, lr}}
+    ldrb r3, [r4, #0x35]
+    cmp  r3, #0
+    ldreq r0, lit_savebuf_sur
+    ldrne r0, lit_savebuf_giv
+    ldrb r3, [r0]
+    cmp  r3, #0xFF
+    beq  cx_empty
+    cmp  r3, #0x20
+    blo  cx_jp
+    cmp  r3, #0x7E
+    bhi  cx_jp
+    cmp  r3, #0x5C
+    beq  cx_jp
+    @ 1-byte ASCII name: position caret at pixel end (104 + MeasureLineWidth(buf), clamped to 154)
+    bl   hook_measure_line_width
+    add  r1, r0, #104
+    cmp  r1, #154
+    movhi r1, #154
+    b    cx_pack
+cx_empty:
+    mov  r1, #104
+    b    cx_pack
+cx_jp:
+    lsl  r1, r1, #4
+    add  r1, r1, #0x66
+cx_pack:
+    ldr  r2, [sp, #4]              @ reload saved attr0|attr1 base (0x40002006)
+    lsl  r1, r1, #0x17
+    orr  r1, r2, r1, lsr #7
+    pop  {{r0, r2, r3, pc}}
 """
     ks = keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM)
     encoding, _ = ks.asm(src, addr=HOOK_BASE)
@@ -535,6 +574,7 @@ del_jp:
         "hook_ov1_insert_sur": HOOK_BASE + 0x28,
         "hook_ov1_insert_giv": HOOK_BASE + 0x2C,
         "hook_ov1_delete": HOOK_BASE + 0x30,
+        "hook_ov1_cursor_x": HOOK_BASE + 0x34,
     }
     return payload, entries
 
@@ -625,6 +665,14 @@ def patch_arm9(orig_arm9: bytes) -> tuple[bytes, dict[str, int]]:
         "ARM9 MeasureLineWidth",
     )
 
+    # Save/Load slot line-2 surname->given spacing: 12 px (JP) -> 5 px (EN), leaving 7 px before "7/ 1 8h" even for WWWWWW WWWWWW
+    _patch_words(
+        buf, ARM9_BASE, 0x0201F81C,
+        ORIG_ARM9[0x0201F81C],
+        [0xE2800005],
+        "ARM9 Save/Load name gap",
+    )
+
     return bytes(buf), entries
 
 
@@ -635,6 +683,7 @@ def patch_ov3(orig_ov3: bytes, entries: dict[str, int]) -> bytes:
     _patch_words(buf, OV3_BASE, 0x021CC5B4, ORIG_OV3[0x021CC5B4], [0xE3A0701A], "OV3 choice_b w")  # mov r7, #0x1a
     _patch_words(buf, OV3_BASE, 0x021CC888, ORIG_OV3[0x021CC888], [0xE3A0C01A], "OV3 choice_c w")  # mov ip, #0x1a
     _patch_words(buf, OV3_BASE, 0x021CC8F0, ORIG_OV3[0x021CC8F0], [0xE3A0C01A], "OV3 choice_d w")  # mov ip, #0x1a
+    _patch_words(buf, OV3_BASE, 0x021CCBD8, ORIG_OV3[0x021CCBD8], [0xE3A02F52], "OV3 orochi_cr x")  # mov r2, #0x148 (+32 px)
 
     _patch_words(
         buf, OV3_BASE, 0x021CDE64, ORIG_OV3[0x021CDE64],
@@ -667,6 +716,18 @@ def patch_ov1(orig_ov1: bytes, entries: dict[str, int]) -> bytes:
 
     # Default to tab 0 (English alphanumerics strindex@000) instead of tab 1 (kana/kanji)
     _patch_words(buf, OV1_BASE, 0x021C04E0, ORIG_OV1[0x021C04E0], [0xE3A00000], "OV1 default tab 0")
+
+    # Cursor OAM X: dynamic pixel-end caret for 1-byte ASCII names (104 + MeasureLineWidth)
+    _patch_words(
+        buf, OV1_BASE, 0x021C0790, ORIG_OV1[0x021C0790],
+        [
+            0xE1A0200E,  # mov r2, lr
+            encode_b(0x021C0794, entries["hook_ov1_cursor_x"], link=True),
+            nop,
+            nop,
+        ],
+        "OV1 cursor x",
+    )
 
     # Empty checks accept NUL byte 0 as well as 0x6E5C
     for addr in (0x021C0DB0, 0x021C0F50, 0x021C10B4):

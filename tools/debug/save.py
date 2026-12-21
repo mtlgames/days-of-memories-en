@@ -80,6 +80,13 @@ def name_bytes(h):
     return (b + b'\x5c\x6e' * 5)[:10]
 
 
+def ascii_name_bytes(s):
+    b = s.encode('ascii')
+    if not (1 <= len(b) <= 9):
+        raise SystemExit('ascii name: 1..9 printable ASCII bytes')
+    return b + b'\xff' * (10 - len(b))
+
+
 def edit(a):
     raw, footer = split(a.save)
     start, size = record(a.game, a.slot)
@@ -99,10 +106,30 @@ def edit(a):
         raw[body:body + 10] = name_bytes(a.surname)
     if a.given:
         raw[body + 10:body + 20] = name_bytes(a.given)
+    if getattr(a, 'ascii_surname', None):
+        raw[body:body + 10] = ascii_name_bytes(a.ascii_surname)
+    if getattr(a, 'ascii_given', None):
+        raw[body + 10:body + 20] = ascii_name_bytes(a.ascii_given)
     fix(raw, start, size)
-    if a.unlock:
+    if getattr(a, 'fill_slots', False):
+        rec = bytes(raw[start:start + size])
+        for sl in range(9):
+            s0, _ = record(a.game, sl)
+            raw[s0:s0 + size] = rec
+            if getattr(a, 'vary_times', False):
+                b0 = s0 + 4
+                if sl < 5:
+                    struct.pack_into('<H', raw, b0 + 0x4C, sl)      # time-of-day 0..4 (8h..20h / feudal times)
+                elif sl == 5:
+                    struct.pack_into('<H', raw, b0 + 0x48, 0)       # day=0 -> saveload@001 "Afterward"
+                fix(raw, s0, size)
+    if getattr(a, 'unlock', False) or getattr(a, 'unlock_all', False):
         s, n = SYSTEM
-        struct.pack_into('<3I', raw, s + 4, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF)
+        if getattr(a, 'unlock_all', False):
+            # 0x00..0x0B clear flags, 0x0C..0x23 CG unlock bits, 0x24..0x2F sound track unlock bits (keep 0x30..0x37 config)
+            raw[s + 4:s + 4 + 0x30] = b'\xff' * 0x30
+        else:
+            struct.pack_into('<3I', raw, s + 4, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF)
         fix(raw, s, n)
     open(a.out, 'wb').write(bytes(raw) + footer)
     print('wrote', a.out)
@@ -131,7 +158,12 @@ if __name__ == '__main__':
     p.add_argument('--pc')
     p.add_argument('--surname')
     p.add_argument('--given')
+    p.add_argument('--ascii-surname')
+    p.add_argument('--ascii-given')
     p.add_argument('--unlock', action='store_true')
+    p.add_argument('--unlock-all', action='store_true')
+    p.add_argument('--fill-slots', action='store_true')
+    p.add_argument('--vary-times', action='store_true')
     sub.add_parser('selftest')
     a = ap.parse_args()
     if a.cmd == 'info':

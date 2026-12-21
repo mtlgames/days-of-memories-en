@@ -85,7 +85,7 @@ def main():
         img = Image.open(ORIG / f"load_save_b_bg_{name}.png").convert("RGB")
         for k, a in enumerate((8, 88, 168)):
             rowfill(img, (a + 9, 11, a + 66, 24), a + 6)
-            put(img, a + 36, 18, f"Page {k + 1}", WHITE, outline=navy, bold=True)
+            put(img, a + 36, 16, f"Page {k + 1}", WHITE, outline=navy, bold=False)
         keep(img, f"load_save_b_{name}", "1ページ / 2ページ / 3ページ", "Page 1 / Page 2 / Page 3")
         row(f"load_save_b_{name}", "load_save_b_bg_page01c.bin", f"load_save_b_bg_{name}.bin", "load_save_b_p_load_b.bin", 32, 0)
 
@@ -96,7 +96,7 @@ def main():
         for i in range(3):
             c.paste(get_sprite(img, 8, t0 + 32 * i, 8, 4), (64 * i, 0))
         rowfill(c, (44, 3, 146, 19), 40)
-        put(c, 91, 10, "Return to Title", WHITE, outline=outline, bold=True)
+        put(c, 87, 11, "Return to Title", WHITE, outline=outline, bold=True)
         for i in range(3):
             put_sprite(img, 8, t0 + 32 * i, 8, 4, c.crop((64 * i, 0, 64 * i + 64, 32)))
     # Yes / No: 64x32 sprites; grey (black outline) and yellow (red outline) twins
@@ -111,11 +111,11 @@ def main():
     for k, (ta, tb) in enumerate(((368, 512), (416, 560), (464, 608))):
         s = get_sprite(img, 8, ta, 8, 2)
         rowfill(s, (9, 3, 63, 15), 5)
-        put(s, 38, 9, f"Page {k + 1}", WHITE, outline=(224, 160, 128))
+        put(s, 38, 8, f"Page {k + 1}", WHITE, outline=(224, 160, 128))
         put_sprite(img, 8, ta, 8, 2, s)
         s = get_sprite(img, 8, tb, 8, 4)
         rowfill(s, (5, 3, 63, 16), 3)
-        put(s, 36, 10, f"Page {k + 1}", WHITE, outline=(200, 16, 104))
+        put(s, 36, 9, f"Page {k + 1}", WHITE, outline=(200, 16, 104))
         put_sprite(img, 8, tb, 8, 4, s)
     keep(img, "saveloadobj", "タイトルにもどる / はい / いいえ / 1ページ..3ページ", "Return to Title / Yes / No / Page 1..3")
     row("saveloadobj", "saveloadobj.nbfcn", "", "saveloadobj.nbfpn", 0, 8)

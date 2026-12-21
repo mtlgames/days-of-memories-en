@@ -36,6 +36,7 @@ def scrub(img, x0, x1, y1):
 
 
 def header(img, text, x0=14):
+    scrub(img, 10, 126, 18)  # clear left tips of エ/サ beside the corner starburst without clipping its bottom petal
     scrub(img, x0, 126, 21)
     draw(img, 16, 6, text, PINK, outline=WHITE, bold=True)
 
@@ -49,7 +50,7 @@ def sub1(img):
         fill = bar_px.most_common(1)[0][0] if bar_px else fill  # column all lettering: the one to its left
         for y in range(141, 153):
             img.putpixel((x, y), fill)
-    draw(img, 131 - measure(SUBS[0][1], bold=True) // 2, 141, SUBS[0][1], (152, 144, 200))
+    draw(img, 131 - measure(SUBS[0][1], bold=False) // 2, 141, SUBS[0][1], (152, 144, 200), bold=False)
 
 def sub2(img):
     """DoM2 logo: lavender words with a white rim over the glow: scrub them (nearest clean pixel in the row), redraw."""

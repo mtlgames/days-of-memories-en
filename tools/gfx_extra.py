@@ -64,15 +64,16 @@ def fill(img, rect, colour):
 
 
 def inpaint(img, mask, rect):
-    """Replace masked pixels by the nearest unmasked pixel in the same row of rect (left first), else the column."""
+    """Replace masked pixels by the commonest colour among the 7 nearest unmasked pixels in rect (avoids 1-px smears)."""
     x0, y0, x1, y1 = rect
     src = img.copy()
     mask = {(x + dx, y + dy) for x, y in mask for dx in (-1, 0, 1) for dy in (-1, 0, 1)
             if x0 <= x + dx < x1 and y0 <= y + dy < y1}  # antialiased fringe pixels can share art colours
-    keep =[(x, y) for y in range(y0, y1) for x in range(x0, x1) if (x, y) not in mask]
+    keep = [(x, y) for y in range(y0, y1) for x in range(x0, x1) if (x, y) not in mask]
     for x, y in sorted(mask):
-        q = min(keep, key=lambda p: (p[0] - x) ** 2 + (p[1] - y) ** 2)  # nearest unmasked pixel
-        img.putpixel((x, y), src.getpixel(q))
+        near = sorted(keep, key=lambda p: (p[0] - x) ** 2 + (p[1] - y) ** 2)[:7]
+        col = Counter(src.getpixel(p) for p in near).most_common(1)[0][0]
+        img.putpixel((x, y), col)
 
 
 def ringed(img, x, y, text, ink, ring, **kw):
@@ -194,11 +195,16 @@ def tabs(sheetname, t0, names, jp, ink_is_white):
         other = major if k < len(names) - 1 and cnt[major] >= 20 else pick
         ink, ring = (WHITE, other) if ink_is_white else (other, WHITE)
         mask = {(x, y) for y in range(y0, y1) for x in range(x0, x1) if cv.getpixel((x, y)) in (ink, ring) or cv.getpixel((x, y)) not in art}
-        right = max(x for x, _ in mask)
-        inpaint(cv, mask, TRECT)
+        if sheetname == "extra_dom3_albumsub":
+            # In extra_dom3_albumsub.nbfpn, pal0 indices 201 (pal1 yellow) and 204 (pal1 pink) share RGB (208,192,192).
+            # Exclude (208,192,192) from inpaint sources so changed pixels pick index 181 (pal1 pink) instead of 201.
+            inpaint(cv, mask | {(x, y) for y in range(y0, y1) for x in range(x0, x1) if cv.getpixel((x, y)) == (208, 192, 192)}, TRECT)
+        else:
+            inpaint(cv, mask, TRECT)
         w = measure(name, bold=True)
+        right = 69  # uniform right edge inside folder border; y=27 keeps top outline (y=26) clear of portrait border (y=25)
         assert w + 2 <= right - 6, (name, w, right)
-        draw(cv, right - 1 - w, 26, name, ink, outline=ring, bold=True)
+        draw(cv, right - w, 27, name, ink, outline=ring, bold=True)
         unstitch(out, cv, rects)
     save(out, sheetname, jp, " | ".join(names))
 

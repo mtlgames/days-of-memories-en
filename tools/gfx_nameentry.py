@@ -44,13 +44,57 @@ def save(img, name, jp, en, char, screen, pal, w=32, bpp=8, cols=0):
     MAN.append(f"nameentry\tgfx/out/nameentry/{name}.png\t{char}\t{screen}\t{pal}\t{w}\t{bpp}\t0\t{cols}")
 
 
+_HEADER_CAPS = {
+    "F": ["####", "#...", "###.", "#...", "#...", "#...", "#...", "#..."],
+    "A": [".##.", "#..#", "#..#", "####", "#..#", "#..#", "#..#", "#..#"],
+    "M": ["#...#", "##.##", "#.#.#", "#...#", "#...#", "#...#", "#...#", "#...#"],
+    "I": ["###", ".#.", ".#.", ".#.", ".#.", ".#.", ".#.", "###"],
+    "L": ["#...", "#...", "#...", "#...", "#...", "#...", "#...", "####"],
+    "Y": ["#...#", "#...#", ".#.#.", "..#..", "..#..", "..#..", "..#..", "..#.."],
+    "G": [".###", "#...", "#...", "#.##", "#..#", "#..#", "#..#", ".###"],
+    "V": ["#...#", "#...#", "#...#", "#...#", "#...#", ".#.#.", ".#.#.", "..#.."],
+    "E": ["####", "#...", "#...", "###.", "#...", "#...", "#...", "####"],
+    "N": ["#..#", "##.#", "#.##", "#..#", "#..#", "#..#", "#..#", "#..#"],
+}
+
+
+def draw_header_word(img, cx, y_ink, word, ink, outline):
+    """Draw 8-px-tall crisp uppercase header word centred at cx with 1-px outline (stays in y_ink-1..y_ink+8)."""
+    pts, x = set(), 0
+    for ch in word:
+        rows = _HEADER_CAPS[ch]
+        w = len(rows[0])
+        for ry, row in enumerate(rows):
+            for rx, c in enumerate(row):
+                if c == "#":
+                    pts.add((x + rx, ry))
+        x += w + 1
+    total_w = x - 1
+    ox = cx - total_w // 2
+    ring = {(px + dx, py + dy) for px, py in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - pts
+    for px, py in ring:
+        img.putpixel((ox + px, y_ink + py), outline)
+    for px, py in pts:
+        img.putpixel((ox + px, y_ink + py), ink)
+
+
 def bottom(n, tabs, strip):
     img = load(n)
     PINK, OUTL = (248, 72, 136), (144, 16, 80)
     # field label: top bar cells (x 32..63) and the two source blocks below the screen (x 0..31 = surname, 32..63 = given name)
-    for x0, y0, word in ((32, 0, FAMILY), (0, 192, FAMILY), (32, 192, GIVEN)):
+    # 8-px-tall caps at y0 + 7 (outline y0+6..y0+15) match JP 名字/名前 vertical bounds with 2-px pink margin at y0+4..y0+5.
+    for x0, y0, word in ((32, 0, FAMILY.upper()), (0, 192, FAMILY.upper()), (32, 192, GIVEN.upper())):
         fill(img, x0, y0 + 4, x0 + 31, y0 + 15, PINK)
-        centred(img, x0 + 16, y0 + 5, word, ink=WHITE, outline=OUTL, bold=False)
+        draw_header_word(img, x0 + 16, y0 + 7, word, ink=WHITE, outline=OUTL)
+    # Unify the 3 small JP character slots (x=102..149, y=6..21) into one clean 56 px English input field (x=102..158)
+    BOX_BORDER, BOX_FILL = (232, 0, 120), (248, 184, 208)
+    fill(img, 103, 7, 157, 20, BOX_FILL)
+    for x in range(102, 159):
+        img.putpixel((x, 6), BOX_BORDER)
+        img.putpixel((x, 21), BOX_BORDER)
+    for y in range(6, 22):
+        img.putpixel((102, y), BOX_BORDER)
+        img.putpixel((158, y), BOX_BORDER)
     for (bg, x0, x1, y0, y1, ink, outl, text, ytxt, cx) in tabs:
         fill(img, x0, y0, x1, y1, bg)
         centred(img, cx, ytxt, text, ink=ink, outline=outl, bold=True)
@@ -168,6 +212,13 @@ def nameobj():
     sheet = gfx.render(char1, pal, 8, palidx=0, cols=8)
     for s, text, outline in ((500, "Yes", BLACK), (532, "Yes", (240, 0, 72)), (564, "No", BLACK), (596, "No", (240, 0, 72))):
         face_text(sheet, s, 8, 4, text, WHITE, outline, scale=2, margin=6)
+    # Replace the 16x16 3-slot yellow box cursor (tile 16, 2x2 tiles, pal 0) with a clean 2-px vertical caret
+    # positioned dynamically by OV1 hook_ov1_cursor_x at the pixel end of English names.
+    caret = Image.new("RGB", (16, 16), (0, 248, 0))
+    for y in range(2, 14):
+        caret.putpixel((1, y), (120, 136, 200))
+        caret.putpixel((2, y), (120, 136, 200))
+    put(sheet, caret, 16, 2, 2)
     sheet.save(OUT / "nameobj_yesno.png")
     TSV.append("nameobj_buttons.png\t決定 / 消す / デフォルト (3 states each)\tOK / Delete / Default")
     TSV.append("nameobj_yesno.png\tはい / いいえ (2 states each)\tYes / No")

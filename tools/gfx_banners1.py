@@ -58,17 +58,33 @@ def banner(orig_png, text, out_png):
     track = 0
     lines = [text]
     sp = [i for i, c in enumerate(text) if c == " "]
-    if measure(text) > W - 2:  # track -1 merges the outlines: break at the space nearest the middle, else tighten
-        if sp:
+    if measure(text) > W - 2:
+        if measure(text, track=-1) <= W - 2:  # single-line tight tracking fits cleanly inside 24 px bar height
+            track = -1
+        elif sp:
             i = min(sp, key=lambda i: abs(i - len(text) / 2))
             lines = [text[:i], text[i + 1:]]
         else:
             track = -1
-    lh = 11
-    y0 = (H - (10 + lh * (len(lines) - 1))) // 2
+    lh = 10 if len(lines) == 2 else 11
+    y0 = 2 if len(lines) == 2 else (H - 10) // 2
     for k, ln in enumerate(lines):
-        draw(img, (W - measure(ln, track=track)) // 2, y0 + k * lh, ln, ink, outline=outline, bold=False, track=track)
-        assert measure(ln, track=track) <= W - 2, (text, ln)
+        if track < 0 and " " in ln:
+            # Keep tight tracking inside words while preserving a crisp word gap so words never run together.
+            words = ln.split(" ")
+            ww = [measure(w, track=track) for w in words]
+            for gap in (4, 3):
+                tw = sum(ww) + gap * (len(words) - 1)
+                if tw <= W - 2:
+                    break
+            assert tw <= W - 2, (text, ln, tw)
+            x = (W - tw) // 2
+            for w, cw in zip(words, ww):
+                draw(img, x, y0 + k * lh, w, ink, outline=outline, bold=False, track=track)
+                x += cw + gap
+        else:
+            draw(img, (W - measure(ln, track=track)) // 2, y0 + k * lh, ln, ink, outline=outline, bold=False, track=track)
+            assert measure(ln, track=track) <= W - 2, (text, ln)
     Path(out_png).parent.mkdir(parents=True, exist_ok=True)
     img.save(out_png)
     return len(lines), track

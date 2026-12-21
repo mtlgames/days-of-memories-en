@@ -84,6 +84,10 @@ local function to_name_entry(g)
   step(ov1(0x10), {}, 40)
 end
 local function new_game(g)
+  if FROM_CONFIRM then
+    step(ov1(0x10), { { "LEFT", 6 }, { "-", 15 }, { "A", 6 }, { "-", 30 } }, 5)
+    return
+  end
   to_name_entry(g)
   step(ov1(0x10), { { "t28,184", 6 }, { "-", 60 }, { "t28,184", 6 }, { "-", 60 }, { "LEFT", 6 }, { "-", 15 }, { "A", 6 }, { "-", 30 } }, 1)
 end
@@ -199,10 +203,10 @@ local function story_frame()
       local op = peek16(b + off)
       if op <= 1 or op > 0x2C then break end
       if op == 2 or op == 3 then poke16(b + off + 8, 12) end
-      -- a jump past the last text/choice is an exit; switch breaks and skips land on text: keep those
-      if op == 0x29 and off + op29_rel(b, off) > last then poke16(b + off + 2, 12) end
-      -- "chain to another event" right after a test: make it a no-op jump
-      if op == 0x20 and (prev == 2 or prev == 3) then poke16(b + off, 0x29); poke16(b + off + 2, 12) end
+      -- a jump past the last text/choice is an exit; in VIEW=1 also skip lead-in jumps (e.g. dom2Festival +67 KB)
+      if op == 0x29 and (VIEW or off + op29_rel(b, off) > last) then poke16(b + off + 2, 12) end
+      -- "chain to another event" right after a test, or a lead-in exit (0x2B before record 1, e.g. dom1OP_0701_1): make it a no-op jump
+      if (op == 0x20 and (prev == 2 or prev == 3)) or (VIEW and op == 0x2B) then poke16(b + off, 0x29); poke16(b + off + 2, 12) end
       prev = op
       off = off + 12
     end
@@ -277,14 +281,14 @@ local function view_frame(n)
       local k = v.state == "jump" and v.k - 1 or v.k
       L.shot(string.format("v%04d_%05X_p%d.png", k, prev.off, v.page))
       if v.page > 20 then error(string.format("warp.lua: viewer stuck on %X", prev.off)) end
-      v.t0 = n
+      v.t0, v.tries = n, 0
       if v.state == "jump" then jump_to(cur.off) else press_a() end
       return
     end
-    if v.state == "tail" and pc ~= cur.off then
+    if v.state == "tail" and (pc ~= cur.off or peek32(SCRIPT_TASK) ~= H_SCRIPT) then
       L.log(string.format("VIEW_DONE %s %d", story.script, v.last - (VIEW_FROM or 1) + 1)); L.stop(); return
     end
-    if n - v.t0 > 120 then  -- the press was eaten (box still opening): press again
+    if n - v.t0 > 450 then  -- the press was eaten (box still opening or long page typing): press again
       v.tries = (v.tries or 0) + 1
       if v.tries > 5 then error(string.format("warp.lua: viewer stuck before %X (pc %X)", cur.off, pc)) end
       v.t0 = n
@@ -292,7 +296,7 @@ local function view_frame(n)
     end
   elseif v.state == "show" then
     local r = v.list[v.k]
-    if not drawn(r.op) and n - v.t0 < 600 then return end
+    if not drawn(r.op) and n - v.t0 < 900 then return end
     if n - v.t0 < 4 or not L.route_done() then return end
     if v.single then
       if not v.logged then L.log(string.format("JUMP %s %X frame %d", story.script, r.off, n)); v.logged = true end
@@ -301,6 +305,11 @@ local function view_frame(n)
     end
     L.shot(string.format("v%04d_%05X.png", v.k, r.off))
     L.log(string.format("VIEW %s %d %X %d frame %d", story.script, v.k, r.off, r.op, n))
+    L.log(string.format("TEXT %08X %s#%d", (story.g + 1) * 0x1000000 + story.id * 0x1000 + v.k, story.script, v.k))
+    if r.op == 0 then
+      local sp = peek16(buf() + r.off + 6)
+      if sp < 512 then L.log(string.format("TEXT %08X namelist1@%03d", 0x04000000 + sp, sp)) end
+    end
     v.page, v.t0 = 1, n
     if v.k >= v.last then v.state = "tail"; press_a(); return end
     v.k, v.state, v.tries = v.k + 1, "jump", 0
@@ -399,7 +408,10 @@ end
 
 local last
 L.on_frame(function(n)
-  if unlock then for i = 0, 2 do poke32(CLEAR_FLAGS + 4 * i, 0xFFFFFFFF) end end
+  if unlock then
+    for i = 0, 2 do poke32(CLEAR_FLAGS + 4 * i, 0xFFFFFFFF) end
+    if peek32(MAIN_TASK) == H_EXTRA then for i = 3, 11 do poke32(CLEAR_FLAGS + 4 * i, 0xFFFFFFFF) end end
+  end
   run_steps()
   if story then story_frame() end
   if view and story and story.done then view_frame(n) end

@@ -136,25 +136,30 @@ def import_png(img, char, pal, bpp, palidx=0, screen=None, w=32, cols=16, locked
                  for i in range(64)]
         want.setdefault(t, []).append((n, flip(block, h, v)))
     original = [list(t) for t in tiles]
+    keep_tile = {}
+    reassign = []
     for t, uses in want.items():
         variants = []
         for n, block in uses:
             if block not in variants:
                 variants.append(block)
         if len(variants) == 1 and t not in locked:
-            tiles[t] = variants[0]
+            keep_tile[t] = variants[0]
             continue
         keep = original[t] if t in locked or original[t] in variants else variants[0]
+        keep_tile[t] = keep
         for n, block in uses:
-            if block == keep:
-                continue
-            new = tiles.index(block) if block in tiles else None
-            if new is None:
-                tiles.append(block)
-                new = len(tiles) - 1
-                notes.append(f"tile {t}: new tile {new} for cell {n} (shared tile edited differently)")
-            ents[n] = (ents[n] & ~0x3FF) | new
-        tiles[t] = keep
+            if block != keep:
+                reassign.append((n, block))
+    for t, blk in keep_tile.items():
+        tiles[t] = blk
+    for n, block in reassign:
+        new = next((i for i, blk in enumerate(tiles) if blk == block), None)
+        if new is None:
+            tiles.append(block)
+            new = len(tiles) - 1
+            notes.append(f"tile {ents[n] & 0x3FF}: new tile {new} for cell {n} (shared tile edited differently)")
+        ents[n] = (ents[n] & ~0x3FF) | new
     if len(tiles) > 1024:
         raise ValueError("more than 1024 tiles")
     if len(tiles) > len(original):
@@ -173,6 +178,65 @@ def rows(path=MANIFEST):
     return out
 
 
+def compact_char(char, bpp, screens, keep_fixed=()):
+    """Deduplicate identical tiles and reclaim unused slots when a charset grew past its original tile count.
+    `screens`: list of (screen_bytes, w). `keep_fixed`: tile indices (e.g. from unlisted screens) that stay in place.
+    Returns (new_char, [new_screen_bytes, ...]).
+    """
+    tiles = tiles_of(char, bpp)
+    fixed = {0} | set(keep_fixed)
+    screen_ents = [[int.from_bytes(s[i:i + 2], "little") for i in range(0, len(s) - 1, 2)] for s, _ in screens]
+    used = set(fixed)
+    for ents in screen_ents:
+        used |= {e & 0x3FF for e in ents}
+    # Map identical non-fixed tiles to their first occurrence (preferring a fixed tile if identical)
+    by_blk = {}
+    for t in sorted(fixed):
+        if t < len(tiles):
+            by_blk.setdefault(bytes(tiles[t]), t)
+    canon = {}
+    for t in sorted(used):
+        if t >= len(tiles):
+            continue
+        if t in fixed:
+            canon[t] = t
+        else:
+            b = bytes(tiles[t])
+            if b in by_blk:
+                canon[t] = by_blk[b]
+            else:
+                by_blk[b] = t
+                canon[t] = t
+    need = sorted(set(canon.values()) | (fixed & set(range(len(tiles)))))
+    # Keep fixed tiles at their original indices; pack movable tiles into the lowest free slots
+    new_tiles = [None] * max(len(need), (max(fixed) + 1) if fixed else 0)
+    remap = {}
+    for t in sorted(fixed):
+        if t < len(tiles):
+            new_tiles[t] = tiles[t]
+            remap[t] = t
+    slot = 0
+    for t in need:
+        if t in remap:
+            continue
+        while slot < len(new_tiles) and new_tiles[slot] is not None:
+            slot += 1
+        if slot == len(new_tiles):
+            new_tiles.append(tiles[t])
+        else:
+            new_tiles[slot] = tiles[t]
+        remap[t] = slot
+        slot += 1
+    # Fill any interior gaps below max(fixed) with blank tile 0
+    blank = [0] * 64
+    new_tiles = [blank if blk is None else blk for blk in new_tiles]
+    out_screens = []
+    for ents in screen_ents:
+        out_screens.append(b"".join(((e & ~0x3FF) | remap[canon[e & 0x3FF]]).to_bytes(2, "little")
+                                    if (e & 0x3FF) in canon else e.to_bytes(2, "little") for e in ents))
+    return pack(new_tiles, bpp), out_screens
+
+
 def apply(files, rs=None):
     """files: {nitro path: bytes} (getter/setter view, compressed as stored). Applies every manifest row in order."""
     rs = rows() if rs is None else rs
@@ -183,6 +247,14 @@ def apply(files, rs=None):
     for r in rs:
         if r.get("screen"):
             screen_users.setdefault(r["screen"], set()).add(r["char"])
+    orig_counts = {}
+    czip_map, szip_map = {}, {}
+    for ch, grp in by_char.items():
+        if any(r.get("screen") for r in grp):
+            raw, cz = unlz(files[ch])
+            bpp = int(grp[0].get("bpp") or 8)
+            orig_counts[ch] = len(tiles_of(raw, bpp))
+            czip_map[ch] = cz
     log = []
     for r in rs:
         bpp, w = int(r.get("bpp") or 8), int(r.get("w") or 32)
@@ -192,6 +264,7 @@ def apply(files, rs=None):
         screen = szip = None
         if r.get("screen"):
             screen, szip = unlz(files[r["screen"]])
+            szip_map[r["screen"]] = szip
         locked = set()
         for other in by_char[r["char"]]:
             if other is not r and other.get("screen") and other["screen"] != r.get("screen"):
@@ -204,6 +277,35 @@ def apply(files, rs=None):
         if nscreen is not None and nscreen != screen:
             files[r["screen"]] = relz(nscreen) if szip else nscreen
         log += [f"{r['png']}: {n}" for n in notes]
+    # Compact only charsets whose tile growth overflows VRAM into adjacent BGs (option_windowc -> DoM3 gaugec);
+    # other charsets may have hardcoded ARM9 tile indices (e.g. load_save_b slot frames) that must keep their IDs.
+    COMPACT_CHARS = {"option_window_bg_option_windowc.bin"}
+    all_names = list(files.keys()) if hasattr(files, "keys") else []
+    for ch, orig_n in orig_counts.items():
+        if ch not in COMPACT_CHARS:
+            continue
+        grp = [r for r in by_char[ch] if r.get("screen")]
+        bpp = int(grp[0].get("bpp") or 8)
+        cur_char, _ = unlz(files[ch])
+        cur_n = len(tiles_of(cur_char, bpp))
+        if cur_n <= orig_n:
+            continue
+        managed = {r["screen"] for r in grp}
+        if any(len(screen_users.get(s, ())) > 1 for s in managed):
+            continue
+        keep_fixed = set()
+        if "_bg_" in ch and all_names:
+            prefix = ch.rsplit("_bg_", 1)[0] + "_bg_"
+            for name in all_names:
+                if name.startswith(prefix) and name != ch and name not in managed and name.endswith("s.bin"):
+                    keep_fixed |= {c[2] for c in cells(unlz(files[name])[0], 32, bpp)}
+        scrs = [(unlz(files[r["screen"]])[0], int(r.get("w") or 32)) for r in grp]
+        comp_char, comp_scrs = compact_char(cur_char, bpp, scrs, keep_fixed=keep_fixed)
+        comp_n = len(tiles_of(comp_char, bpp))
+        files[ch] = relz(comp_char) if czip_map[ch] else comp_char
+        for r, ns in zip(grp, comp_scrs):
+            files[r["screen"]] = relz(ns) if szip_map[r["screen"]] else ns
+        log.append(f"{ch}: compacted {cur_n} -> {comp_n} tiles (orig {orig_n})")
     return log
 
 
@@ -217,6 +319,9 @@ def rom_files(rom):
 
         def __setitem__(self, k, v):
             rom.files[names[k]] = v
+
+        def keys(self):
+            return names.keys()
     return View()
 
 

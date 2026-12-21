@@ -102,10 +102,11 @@ def main():
         man.append(f"hud\tgfx/out/hud/{n}.png\t{char}\t{screen}\t{pal}\t{w}\t8\t0\t{cols}")
 
     # gauge: 武/知/怒 badges -> STR/INT/ANG (white letters, dark outline), badge colour restored flat
+    # Circle badges span x=17..38 (centre cx=27.5), y=16*i+1..16*i+14.
     img = Image.open(ORIG / "gauge_bg_gauges.png").convert("RGB")
     for i, (en, fill) in enumerate((("STR", (16, 104, 248)), ("INT", (248, 240, 16)), ("ANG", (240, 8, 0)))):
-        wipe(img, (22, 16 * i + 1, 38, 16 * i + 14), fill, t=20)
-        put(img, 29, 16 * i + 8, en, (248, 248, 248), outline=(48, 48, 48))
+        wipe(img, (19, 16 * i + 1, 37, 16 * i + 14), fill, t=20)
+        put(img, 28, 16 * i + 8, en, (248, 248, 248), outline=(48, 48, 48), track=-1)
     save(img, "gauge", "武 / 知 / 怒", "STR / INT / ANG", "gauge_bg_gaugec.bin", "gauge_bg_gauges.bin", "gauge_p_gauge.bin", 32, 0)
 
     # weekdays: 32x16 sprites at tile rows 20.. (cols 4): Mon..Sat blue, Sun red
@@ -124,17 +125,70 @@ def main():
     img.save(out / "infobarobj.png")
     man.append("hud\tgfx/out/hud/infobarobj.png\tinfobarobj.nbfcn\t\tinfobarobj.nbfpn\t0\t8\t0\t4")
 
-    # DoM3 time of day: 5 kanji sprites 32x32 (tiles 0..79, cols 4) + 辰の刻's tail 64x32 (tiles 80..111).
-    # Clock time in the kanji sprite (two lines), tail sprite blank.
+    # DoM3 time of day: 5 kanji sprites 32x32 (tiles 0..79, cols 4) + shared tail 64x32 (tiles 80..111), both drawn
+    # at screen (172, 0). Extract the game's own 16x16 blue digits (0..9) from infobarobj.png and snap them to
+    # infobar3obj's palette so 8:00 / 12:00 / 14:00 / 16:00 / 20:00 match "7/ 1" height (y=4..19) and styling!
     img = Image.open(ORIG / "infobar3obj.png").convert("RGB")
-    times = [("辰", "8", "AM"), ("午", "12", "PM"), ("未", "2", "PM"), ("申", "4", "PM"), ("戌", "8", "PM")]
-    for k, (jp, a, b) in enumerate(times):
+    pal3 = sorted(set(img.getdata()) - {G})
+    digits_src = Image.open(ORIG / "infobarobj.png").convert("RGB")
+
+    def snap3(c):
+        return min(pal3, key=lambda p: (p[0] - c[0]) ** 2 + (p[1] - c[1]) ** 2 + (p[2] - c[2]) ** 2)
+
+    def get_digit(d):
+        # Each digit d (0..9) in infobarobj.png (cols=4) is 2 tile rows: tiles [8*d, 8*d+1] top 16x8, [8*d+2, 8*d+3] bottom 16x8
+        sp = Image.new("RGB", (16, 16), G)
+        sp.paste(digits_src.crop((0, d * 16, 16, d * 16 + 8)), (0, 0))
+        sp.paste(digits_src.crop((16, d * 16, 32, d * 16 + 8)), (0, 8))
+        xs = [x for y in range(16) for x in range(16) if sp.getpixel((x, y)) != G]
+        x0, x1 = min(xs), max(xs)
+        out_d = Image.new("RGB", (x1 - x0 + 1, 16), G)
+        for y in range(16):
+            for x in range(x0, x1 + 1):
+                c = sp.getpixel((x, y))
+                if c != G:
+                    out_d.putpixel((x - x0, y), snap3(c))
+        return out_d
+
+    digs = {str(d): get_digit(d) for d in range(10)}
+
+    def paste_opaque(dst, src, ox, oy):
+        for y in range(src.height):
+            for x in range(src.width):
+                c = src.getpixel((x, y))
+                if c != G and 0 <= ox + x < dst.width and 0 <= oy + y < dst.height:
+                    dst.putpixel((ox + x, oy + y), c)
+
+    # Hour sprites (right-aligned to x=25 inside 32x32 so 1-digit "8" and 2-digit "12".."20" meet the shared ":00" cleanly)
+    times = [("辰", "8", "8:00"), ("午", "12", "12:00"), ("未", "14", "14:00"), ("申", "16", "16:00"), ("戌", "20", "20:00")]
+    for k, (jp, hr, label) in enumerate(times):
         s = Image.new("RGB", (32, 32), G)
-        for line, cy in ((a, 10), (b, 23)):
-            put(s, 16, cy, line, (72, 216, 248), outline=(8, 16, 88), halo=(184, 168, 192))
+        kerning = -1
+        total_w = sum(digs[ch].width for ch in hr) + kerning * (len(hr) - 1)
+        x = 26 - total_w
+        for ch in hr:
+            paste_opaque(s, digs[ch], x, 4)
+            x += digs[ch].width + kerning
         put_sprite(img, 4, 16 * k, 4, 4, s)
-        tsv.append(f"infobar3obj.png\t{jp}の刻\t{a} {b}")
-    put_sprite(img, 4, 80, 8, 4, Image.new("RGB", (64, 32), G))
+        tsv.append(f"infobar3obj.png\t{jp}の刻\t{label}")
+
+    # Shared tail sprite (64x32 at tiles 80..111): bold ":" at x=27..30 + "00" at x=31..55, y=4..19
+    tail = Image.new("RGB", (64, 32), G)
+    # Colon dots matching the digit ink/outline/halo
+    colon = Image.new("RGB", (6, 16), G)
+    INK3, OUT3, HALO3 = (72, 216, 248), (8, 16, 88), (184, 168, 192)
+    dot_pts = {(x, y) for cy in (5, 11) for x in (2, 3) for y in (cy, cy + 1)}
+    r1 = {(x + dx, y + dy) for x, y in dot_pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - dot_pts
+    r2 = {(x + dx, y + dy) for x, y in r1 for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - r1 - dot_pts
+    for pts, col in ((r2, HALO3), (r1, OUT3), (dot_pts, INK3)):
+        for x, y in pts:
+            if 0 <= x < 6 and 0 <= y < 16:
+                colon.putpixel((x, y), col)
+    paste_opaque(tail, colon, 26, 4)
+    d0 = digs["0"]
+    paste_opaque(tail, d0, 32, 4)
+    paste_opaque(tail, d0, 32 + d0.width - 1, 4)
+    put_sprite(img, 4, 80, 8, 4, tail)
     check(img, "infobar3obj", (72, 216, 248), (8, 16, 88), (184, 168, 192))
     img.save(out / "infobar3obj.png")
     man.append("hud\tgfx/out/hud/infobar3obj.png\tinfobar3obj.nbfcn\t\tinfobar3obj.nbfpn\t0\t8\t0\t4")

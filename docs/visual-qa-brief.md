@@ -42,11 +42,26 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - a map or scene still loading after a warp;
 - anything identical in the original's sheet.
 - Dialogue sheets are string-viewer crops of the bottom-screen text box (name plate + 3 lines), one tile per page,
-  in script order; the top screen is cut off on purpose. Tiles are grouped by record number, so the JP twin shows
-  the same records (its page count may differ).
+  in script order; the top screen is cut off on purpose. Choice sheets (`*_ch_NN`) are bottom-screen crops of the
+  choice menu (`0,192,256,168`, up to 5 options + star cursor). Tiles are grouped by record number, so the JP twin
+  shows the same records (its page count may differ).
 - A lone `{P22}`/`{P11}` is the player's name (Daichi, Yu, Dainosuke, Murakami, Amagi).
 - The kana/kanji pages of the name-entry picker are intended Japanese (English is tab 0).
 - A line that is only a music note (♪) is the game's own.
+- Normal 2-3 line word-wrapping where the previous line is full and the last line holds a normal word (>= 5 chars,
+  e.g. "Dainosuke-san!", "souvenirs!", "working.") is expected text wrapping, not a broken line break; flag only
+  actual mid-word splits, overflows, or tiny <= 4-char orphans when the previous line clearly had room.
+- The tiny 4-px subtitles inside the DoM1/2/3 thumbnail logos on `select`, `select_extra`, `extra_album`,
+  `extra_ending`, and `extra_sound` are intentionally erased (unreadable at 4 px; `docs/decisions.md` D8).
+- `extra_album`, `extra_ending`, `extra_sound`, and `backlog_dom1..2` are category/opening screen proofs; their
+  opened detail views are covered separately by `album_heroines_*`, `ending_list_*`, `sound_list_*`, `ex_*`, and
+  `stress_*`. Do not flag them as "detail view not toured".
+- `credits_00` is a single-frame warp proof (fade/CG transition); full staff rolls are covered by `ex_credits*`.
+- On `name_entry_*`, the A-Z/Symbols picker grid draws 8-px VWF glyphs inside 16x16 tiles (left-aligned by the game's
+  OV1 tile renderer); on `field_dom3`, the circular gauge icons read `STR`, `INT`, `ANG` (standard 3-letter badges).
+- Our proportional VWF font's uppercase `A` has a 1-px pointed apex (`..#..` over `.#.#.`); do not flag it as a stray dot or `Å`.
+- Inline continuation records without `{H}` (e.g. `*Thump*,` / ` *Thump*`, `*Whack*,` / ` *Crack!*`, `*Cough*,` / ` *Cough*,`, or syllable-split lines ending in `{n}` like `Yes, don't you worry, my` / `dar-` / `li-` / `ng~` and `Otherwise, that's a` / `no-` / `no-`) append into a single box in real play and appear as separate tiles only in the string viewer; do not flag them as mid-sentence breaks or missing spaces.
+- Our VWF space is 3 px wide (so `Mr. Big` and `! M-Mai-san?!` have a 3-px space after `.` / `!`; do not confuse a 3-px space with a missing space).
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

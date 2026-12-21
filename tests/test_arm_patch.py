@@ -59,8 +59,8 @@ def test_arm_payload_disassembles_cleanly():
     assert pool[1] == 0x02028D78
     assert pool[2] == 0x02028D82
     md = capstone.Cs(capstone.CS_ARCH_ARM, capstone.CS_MODE_ARM)
-    jt = list(md.disasm(payload[:0x34], arm_patch.HOOK_BASE))
-    assert len(jt) == 13 and all(i.mnemonic == "b" for i in jt)
+    jt = list(md.disasm(payload[:0x38], arm_patch.HOOK_BASE))
+    assert len(jt) == 14 and all(i.mnemonic == "b" for i in jt)
     # Trim trailing zero padding (code ends before 32-byte alignment zeros)
     code_end = len(payload)
     while code_end > 0xD4 and struct.unpack_from("<I", payload, code_end - 4)[0] == 0:
