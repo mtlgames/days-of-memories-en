@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (phase 8 passed 2026-12-21: `tools/phase8_check.py` exit 0, 3217/3217 visual-QA sheets ok, `textcover.py` 39835/39873 + 38 waived, `qa_inkbox.py` 7/7, smoke ok). Last build: `build/dom_en.nds` (SHA-1 `adf5697039bcb0660b7178a8b256716008b0e5c8`).
+- **Phase:** 9. Release passed 2026-12-21: `tools/release.py --version 1.0` exit 0 -> `release/Days_of_Memories_EN_v1.0.zip` (xdelta + RELEASE_README.md, audit ok). Story pass re-run with `claude:claude-sonnet-5-5` (D10; antigravity spec unsupported by skill script), 4 Importants + 5 Manager-dialect lines fixed, polish.md all ticked (disposition: accepted for 1.0), 15 scenes re-toured, gate waived for the nameentry-gfx/tour build drift (warp + smoke re-checked). NOT published: owner runs `gh release create`. (Phase 8 passed 2026-12-21: `tools/phase8_check.py` exit 0, 3217/3217 visual-QA sheets ok, `textcover.py` 39835/39873 + 38 waived, `qa_inkbox.py` 7/7, smoke ok). Last build: `build/dom_en.nds` (SHA-1 `adf5697039bcb0660b7178a8b256716008b0e5c8`).
 - **Done:**
   - Step 0: hooks (`tools/hooks/pre-commit`, CHECK=`tools/check.py`), `rom.sha1`, DeSmuME QA fork qa-5 in `tools/desmume/`, selfcheck ok, boot route `tools/routes/boot.txt`, `doctor.py` all PASS, `docs/decisions.md` D1–D7.
   - Phase 1 (Research and recon): complete verified RE in `docs/re/` (`rom_map.md`, `font.md`, `text.md`, `graphics.md`, `README.md`).
