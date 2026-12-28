@@ -68,6 +68,11 @@ scripts (the walker in `mes_records.py` parses every file with 0 errors). About 
 Found with it: `dom1OP_0701_1` starts with the developers' debug menu (`ゲームスタート / 背景テスト / キャラテスト /
 サウンドモード`, record 1 at `0x54`), reached only by jumping there: it is script text too, to translate.
 
+## melonDS
+
+`tools/debug/melonds.py` runs the melonDS DS libretro core headless with scripted input: it boots a save through
+Continue and plays the city-map searches, reading memory but never writing it (command and save in its docstring).
+
 ## Saves
 
 DeSmuME `.dsv` = 32 KB raw backup + footer. Records: `u16 CRC-16/X-25` (ARM9 `0x02019AEC`: poly `0x8408`
@@ -84,6 +89,8 @@ reflected, init and xorout `0xFFFF`) over `u16 0x49AC` + body, then the magic, t
 Slot 9 is the autosave that the new-game menu's `Continue` resumes (written at new game and periodically by task
 `0x0201A03C`). Body fields: `+0x00` surname, `+0x0A` given name (10 bytes each: glyph codes, `5C6E` padding),
 `+0x18` u32 (46 DoM1 / 53 DoM2-3 at the start; meaning unverified), `+0x1C` u32 resume PC (verified: an edited PC
-resumes on that line). With a save the new-game menu reads New Game / Continue (`t128,92`) / Load Game.
+resumes on that line; one that is no instruction hangs Continue), `+0x20` u8 1 after a city-map search has returned,
+`+0x2E` u16 its op `0x1F` (the load replays the script from there), `+0x34` u32 variables 0.. (5 day, 6 time slot,
+8 place, 9 heroine). With a save the new-game menu reads New Game / Continue (`t128,92`) / Load Game.
 Base saves: every cold new game writes slot 9; `phase2_check.py` copies the one from each `field_domN` run into
 `work/saves/dom{1,2,3}_base.dsv` and edits those (saves never go in git: the pre-commit hook refuses `.dsv`).
