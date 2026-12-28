@@ -225,8 +225,12 @@ def _iter_instructions(data: bytes):
         raise ValueError(f"trailing bytes at {off} != {n}")
 
 
+# op -> position of its u16 absolute script offset: 0x1F open the city map, 0x23 ending (its copy is never read)
+ABS_OFFSET_OPS = {0x1F: 2, 0x23: 4}
+
+
 def build_script_mes(orig_data: bytes, doc: dict, tbl: Table, use_en: bool = False) -> bytes:
-    """Repack a scenario /Script/*.mes file from orig_data + doc entries, recalculating all s16 relative jumps."""
+    """Repack a scenario /Script/*.mes file from orig_data + doc entries, recalculating every script offset."""
     by_op0: dict[int, dict] = {}
     by_op1: dict[int, list[dict]] = {}
     for e in doc["entries"]:
@@ -295,5 +299,14 @@ def build_script_mes(orig_data: bytes, doc: dict, tbl: Table, use_en: bool = Fal
                 f"{doc['file']} op {op:#x} at {orig_off:#x}->{new_offs[idx]:#x}: "
                 f"relative jump {new_rel} overflows s16"
             )
+
+    # Absolute u16 offsets: the VM reloads the script after the map screen and resumes at op 0x1F's (issue #1).
+    for idx, (orig_off, op, raw) in enumerate(insts):
+        if op in ABS_OFFSET_OPS:
+            at = ABS_OFFSET_OPS[op]
+            target = struct.unpack_from("<H", raw, at)[0]
+            if target not in orig_off_to_idx:
+                raise ValueError(f"op {op:#x} at {orig_off:#x} resumes at non-instruction {target:#x}")
+            struct.pack_into("<H", out, new_offs[idx] + at, new_offs[orig_off_to_idx[target]])
 
     return bytes(out)

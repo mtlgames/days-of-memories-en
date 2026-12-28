@@ -76,8 +76,13 @@ Every instruction starts with a `u16 opcode` (`0x0000..0x002C`), 4-byte aligned:
    - Calls `0x021CCED0`, freeing the current script, looking up the next script ID via table `0x021DF588`, loading `Script/%s`, and resetting PC to offset `0`.
 6. **`0x002B` — End of Script** (fixed 12 bytes):
    - Sets end flag and returns `1`.
-7. **All other opcodes (`0x04..0x28`, `0x2A`, `0x2C`)**:
-   - Fixed **12 bytes**, always advance `PC += 12`, contain no text and no script byte offsets (verified exhaustively across Switch 1 & Switch 2).
+7. **`0x001F` — Open the City Map** (18 records, fixed 12 bytes):
+   - `+0x02` `u16`: **absolute offset** to resume at, always the next op. `0x021D01C4` stores it at `0x02028D22`; the map ends the script task, and the new one (`0x021D5600` -> `0x021CB42C`) reloads the script and starts at `base + offset`. The script is looked up again from the day, time slot, heroine and place variables (5, 6, 9, 8; `0x021CAD7C`). v1.0 left the Japanese offset here, so the VM ran text as code and froze (issue #1).
+8. **`0x0023` — Ending** (52 records, fixed 12 bytes): `+0x02` ending id, `+0x04` `u16` absolute offset of the next op. `0x021D03FC` never reads that offset; it is relocated all the same.
+9. **All other opcodes (`0x04..0x1E`, `0x21`, `0x22`, `0x24..0x28`, `0x2A`, `0x2C`)**:
+   - Fixed **12 bytes**, always advance `PC += 12`, contain no text and no script byte offsets (no argument slot tracks the instruction addresses across the 865 scripts).
+
+`tests/test_script_offsets.py` checks every jump and absolute offset in all 865 English scripts; give it a ROM path to check a build. `tools/debug/mapsearch.lua` plays the map searches.
 
 ### CRITICAL REBUILD WARNING: Signed 16-bit Relative Jumps
 
